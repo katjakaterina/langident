@@ -1,0 +1,466 @@
+# text = In twenty years, will there be fewer cars in use than there are today?
+# sent_id = 0
+1	In	in	ADP	IN	_	3	case	_	start_char=2|end_char=4|SpacesBefore=\s\s
+2	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=5|end_char=11
+3	years	year	NOUN	NNS	Number=Plur	7	obl	_	start_char=12|end_char=17|SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	start_char=17|end_char=18
+5	will	will	AUX	MD	VerbForm=Fin	7	aux	_	start_char=19|end_char=23
+6	there	there	PRON	EX	_	7	expl	_	start_char=24|end_char=29
+7	be	be	VERB	VB	VerbForm=Inf	0	root	_	start_char=30|end_char=32
+8	fewer	few	ADJ	JJR	Degree=Cmp	9	amod	_	start_char=33|end_char=38
+9	cars	car	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=39|end_char=43
+10	in	in	ADP	IN	_	11	case	_	start_char=44|end_char=46
+11	use	use	NOUN	NN	Number=Sing	9	nmod	_	start_char=47|end_char=50
+12	than	than	SCONJ	IN	_	14	mark	_	start_char=51|end_char=55
+13	there	there	PRON	EX	_	14	expl	_	start_char=56|end_char=61
+14	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	start_char=62|end_char=65
+15	today	today	NOUN	NN	Number=Sing	14	obl:tmod	_	start_char=66|end_char=71|SpaceAfter=No
+16	?	?	PUNCT	.	_	7	punct	_	start_char=71|end_char=72
+
+# text = I think that there will be fewer cars in use than there are today.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=73|end_char=74
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=75|end_char=80
+3	that	that	SCONJ	IN	_	6	mark	_	start_char=81|end_char=85
+4	there	there	PRON	EX	_	6	expl	_	start_char=86|end_char=91
+5	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=92|end_char=96
+6	be	be	VERB	VB	VerbForm=Inf	2	ccomp	_	start_char=97|end_char=99
+7	fewer	few	ADJ	JJR	Degree=Cmp	8	amod	_	start_char=100|end_char=105
+8	cars	car	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=106|end_char=110
+9	in	in	ADP	IN	_	10	case	_	start_char=111|end_char=113
+10	use	use	NOUN	NN	Number=Sing	8	nmod	_	start_char=114|end_char=117
+11	than	than	SCONJ	IN	_	13	mark	_	start_char=118|end_char=122
+12	there	there	PRON	EX	_	13	expl	_	start_char=123|end_char=128
+13	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	_	start_char=129|end_char=132
+14	today	today	NOUN	NN	Number=Sing	13	obl:tmod	_	start_char=133|end_char=138|SpaceAfter=No
+15	.	.	PUNCT	.	_	2	punct	_	start_char=138|end_char=139
+
+# text = It is true that cars are significantly important as transportation ways for middle distance, and the middle-distance transportation will become more important because we need communication and transaction with those who live places where are far from the places where we live in.
+# sent_id = 2
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	expl	_	start_char=140|end_char=142
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=143|end_char=145
+3	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=146|end_char=150
+4	that	that	SCONJ	IN	_	8	mark	_	start_char=151|end_char=155
+5	cars	car	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=156|end_char=160
+6	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=161|end_char=164
+7	significantly	significantly	ADV	RB	_	8	advmod	_	start_char=165|end_char=178
+8	important	important	ADJ	JJ	Degree=Pos	3	csubj	_	start_char=179|end_char=188
+9	as	as	ADP	IN	_	11	case	_	start_char=189|end_char=191
+10	transportation	transportation	NOUN	NN	Number=Sing	11	compound	_	start_char=192|end_char=206
+11	ways	way	NOUN	NNS	Number=Plur	8	obl	_	start_char=207|end_char=211
+12	for	for	ADP	IN	_	14	case	_	start_char=212|end_char=215
+13	middle	middle	ADJ	JJ	Degree=Pos	14	amod	_	start_char=216|end_char=222
+14	distance	distance	NOUN	NN	Number=Sing	11	nmod	_	start_char=223|end_char=231|SpaceAfter=No
+15	,	,	PUNCT	,	_	16	punct	_	start_char=231|end_char=232
+16	and	and	CCONJ	CC	_	23	cc	_	start_char=233|end_char=236
+17	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=237|end_char=240
+18	middle	middle	ADJ	JJ	Degree=Pos	20	amod	_	start_char=241|end_char=247|SpaceAfter=No
+19	-	-	PUNCT	HYPH	_	18	punct	_	start_char=247|end_char=248|SpaceAfter=No
+20	distance	distance	NOUN	NN	Number=Sing	21	compound	_	start_char=248|end_char=256
+21	transportation	transportation	NOUN	NN	Number=Sing	23	nsubj	_	start_char=257|end_char=271
+22	will	will	AUX	MD	VerbForm=Fin	23	aux	_	start_char=272|end_char=276
+23	become	become	VERB	VB	VerbForm=Inf	8	conj	_	start_char=277|end_char=283
+24	more	more	ADV	RBR	Degree=Cmp	25	advmod	_	start_char=284|end_char=288
+25	important	important	ADJ	JJ	Degree=Pos	23	xcomp	_	start_char=289|end_char=298
+26	because	because	SCONJ	IN	_	28	mark	_	start_char=299|end_char=306
+27	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	28	nsubj	_	start_char=307|end_char=309
+28	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	23	advcl	_	start_char=310|end_char=314
+29	communication	communication	NOUN	NN	Number=Sing	28	obj	_	start_char=315|end_char=328
+30	and	and	CCONJ	CC	_	31	cc	_	start_char=329|end_char=332
+31	transaction	transaction	NOUN	NN	Number=Sing	29	conj	_	start_char=333|end_char=344
+32	with	with	ADP	IN	_	33	case	_	start_char=345|end_char=349
+33	those	that	PRON	DT	Number=Plur|PronType=Dem	29	nmod	_	start_char=350|end_char=355
+34	who	who	PRON	WP	PronType=Rel	35	nsubj	_	start_char=356|end_char=359
+35	live	live	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	33	acl:relcl	_	start_char=360|end_char=364
+36	places	place	NOUN	NNS	Number=Plur	35	obj	_	start_char=365|end_char=371
+37	where	where	ADV	WRB	PronType=Rel	39	advmod	_	start_char=372|end_char=377
+38	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	39	cop	_	start_char=378|end_char=381
+39	far	far	ADV	RB	Degree=Pos	36	acl:relcl	_	start_char=382|end_char=385
+40	from	from	ADP	IN	_	42	case	_	start_char=386|end_char=390
+41	the	the	DET	DT	Definite=Def|PronType=Art	42	det	_	start_char=391|end_char=394
+42	places	place	NOUN	NNS	Number=Plur	39	obl	_	start_char=395|end_char=401
+43	where	where	ADV	WRB	PronType=Rel	45	advmod	_	start_char=402|end_char=407
+44	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	45	nsubj	_	start_char=408|end_char=410
+45	live	live	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	42	acl:relcl	_	start_char=411|end_char=415
+46	in	in	ADP	IN	_	45	obl	_	start_char=416|end_char=418|SpaceAfter=No
+47	.	.	PUNCT	.	_	3	punct	_	start_char=418|end_char=419
+
+# text = However, for two reasons, I think that there will be fewer cars in use than there are today.
+# sent_id = 3
+1	However	however	ADV	RB	_	8	advmod	_	start_char=420|end_char=427|SpaceAfter=No
+2	,	,	PUNCT	,	_	8	punct	_	start_char=427|end_char=428
+3	for	for	ADP	IN	_	5	case	_	start_char=429|end_char=432
+4	two	two	NUM	CD	NumForm=Word|NumType=Card	5	nummod	_	start_char=433|end_char=436
+5	reasons	reason	NOUN	NNS	Number=Plur	8	obl	_	start_char=437|end_char=444|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=444|end_char=445
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=446|end_char=447
+8	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=448|end_char=453
+9	that	that	SCONJ	IN	_	12	mark	_	start_char=454|end_char=458
+10	there	there	PRON	EX	_	12	expl	_	start_char=459|end_char=464
+11	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=465|end_char=469
+12	be	be	VERB	VB	VerbForm=Inf	8	ccomp	_	start_char=470|end_char=472
+13	fewer	few	ADJ	JJR	Degree=Cmp	14	amod	_	start_char=473|end_char=478
+14	cars	car	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=479|end_char=483
+15	in	in	ADP	IN	_	16	case	_	start_char=484|end_char=486
+16	use	use	NOUN	NN	Number=Sing	14	nmod	_	start_char=487|end_char=490
+17	than	than	SCONJ	IN	_	19	mark	_	start_char=491|end_char=495
+18	there	there	PRON	EX	_	19	expl	_	start_char=496|end_char=501
+19	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	advcl	_	start_char=502|end_char=505
+20	today	today	NOUN	NN	Number=Sing	19	obl:tmod	_	start_char=506|end_char=511|SpaceAfter=No
+21	.	.	PUNCT	.	_	8	punct	_	start_char=511|end_char=512
+
+# text = The first reason is the increasing of substitutional transportation ways and the second reason is that the long-distance transportation becomes more impotant than the middle-distance transporation.
+# sent_id = 4
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=513|end_char=516
+2	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	3	amod	_	start_char=517|end_char=522
+3	reason	reason	NOUN	NN	Number=Sing	6	nsubj	_	start_char=523|end_char=529
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=530|end_char=532
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=533|end_char=536
+6	increasing	increasing	NOUN	NN	Number=Sing	0	root	_	start_char=537|end_char=547
+7	of	of	ADP	IN	_	10	case	_	start_char=548|end_char=550
+8	substitutional	substitutional	ADJ	JJ	Degree=Pos	10	amod	_	start_char=551|end_char=565
+9	transportation	transportation	NOUN	NN	Number=Sing	10	compound	_	start_char=566|end_char=580
+10	ways	way	NOUN	NNS	Number=Plur	6	nmod	_	start_char=581|end_char=585
+11	and	and	CCONJ	CC	_	22	cc	_	start_char=586|end_char=589
+12	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=590|end_char=593
+13	second	second	ADJ	JJ	Degree=Pos|NumType=Ord	14	amod	_	start_char=594|end_char=600
+14	reason	reason	NOUN	NN	Number=Sing	22	nsubj:outer	_	start_char=601|end_char=607
+15	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	start_char=608|end_char=610
+16	that	that	SCONJ	IN	_	22	mark	_	start_char=611|end_char=615
+17	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=616|end_char=619
+18	long	long	ADJ	JJ	Degree=Pos	20	amod	_	start_char=620|end_char=624|SpaceAfter=No
+19	-	-	PUNCT	HYPH	_	20	punct	_	start_char=624|end_char=625|SpaceAfter=No
+20	distance	distance	NOUN	NN	Number=Sing	21	compound	_	start_char=625|end_char=633
+21	transportation	transportation	NOUN	NN	Number=Sing	22	nsubj	_	start_char=634|end_char=648
+22	becomes	become	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	start_char=649|end_char=656
+23	more	more	ADV	RBR	Degree=Cmp	24	advmod	_	start_char=657|end_char=661
+24	impotant	impotant	ADJ	JJ	Degree=Pos	22	xcomp	_	start_char=662|end_char=670
+25	than	than	ADP	IN	_	30	case	_	start_char=671|end_char=675
+26	the	the	DET	DT	Definite=Def|PronType=Art	30	det	_	start_char=676|end_char=679
+27	middle	middle	ADJ	JJ	Degree=Pos	29	amod	_	start_char=680|end_char=686|SpaceAfter=No
+28	-	-	PUNCT	HYPH	_	29	punct	_	start_char=686|end_char=687|SpaceAfter=No
+29	distance	distance	NOUN	NN	Number=Sing	30	compound	_	start_char=687|end_char=695
+30	transporation	transporation	NOUN	NN	Number=Sing	24	obl	_	start_char=696|end_char=709|SpaceAfter=No
+31	.	.	PUNCT	.	_	6	punct	_	start_char=709|end_char=710|SpacesAfter=\n\s\s
+
+# text = First, it is true that middle-distance transportation becomes more important.
+# sent_id = 5
+1	First	first	ADV	RB	NumType=Ord	5	advmod	_	start_char=713|end_char=718|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=718|end_char=719
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	expl	_	start_char=720|end_char=722
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=723|end_char=725
+5	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=726|end_char=730
+6	that	that	SCONJ	IN	_	11	mark	_	start_char=731|end_char=735
+7	middle	middle	ADJ	JJ	Degree=Pos	9	amod	_	start_char=736|end_char=742|SpaceAfter=No
+8	-	-	PUNCT	HYPH	_	7	punct	_	start_char=742|end_char=743|SpaceAfter=No
+9	distance	distance	NOUN	NN	Number=Sing	10	compound	_	start_char=743|end_char=751
+10	transportation	transportation	NOUN	NN	Number=Sing	11	nsubj	_	start_char=752|end_char=766
+11	becomes	become	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	csubj	_	start_char=767|end_char=774
+12	more	more	ADV	RBR	Degree=Cmp	13	advmod	_	start_char=775|end_char=779
+13	important	important	ADJ	JJ	Degree=Pos	11	xcomp	_	start_char=780|end_char=789|SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	start_char=789|end_char=790
+
+# text = However, ways of middle-distance transportation are not only cars.
+# sent_id = 6
+1	However	however	ADV	RB	_	12	advmod	_	start_char=791|end_char=798|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=798|end_char=799
+3	ways	way	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=800|end_char=804
+4	of	of	ADP	IN	_	8	case	_	start_char=805|end_char=807
+5	middle	middle	ADJ	JJ	Degree=Pos	7	amod	_	start_char=808|end_char=814|SpaceAfter=No
+6	-	-	PUNCT	HYPH	_	7	punct	_	start_char=814|end_char=815|SpaceAfter=No
+7	distance	distance	NOUN	NN	Number=Sing	8	compound	_	start_char=815|end_char=823
+8	transportation	transportation	NOUN	NN	Number=Sing	3	nmod	_	start_char=824|end_char=838
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=839|end_char=842
+10	not	not	PART	RB	_	12	advmod	_	start_char=843|end_char=846
+11	only	only	ADV	RB	_	12	advmod	_	start_char=847|end_char=851
+12	cars	car	NOUN	NNS	Number=Plur	0	root	_	start_char=852|end_char=856|SpaceAfter=No
+13	.	.	PUNCT	.	_	12	punct	_	start_char=856|end_char=857
+
+# text = For example, buses are in use for middle-distance transportation.
+# sent_id = 7
+1	For	for	ADP	IN	_	2	case	_	start_char=858|end_char=861
+2	example	example	NOUN	NN	Number=Sing	7	obl	_	start_char=862|end_char=869|SpaceAfter=No
+3	,	,	PUNCT	,	_	7	punct	_	start_char=869|end_char=870
+4	buses	bus	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=871|end_char=876
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=877|end_char=880
+6	in	in	ADP	IN	_	7	case	_	start_char=881|end_char=883
+7	use	use	NOUN	NN	Number=Sing	0	root	_	start_char=884|end_char=887
+8	for	for	ADP	IN	_	12	case	_	start_char=888|end_char=891
+9	middle	middle	ADJ	JJ	Degree=Pos	11	amod	_	start_char=892|end_char=898|SpaceAfter=No
+10	-	-	PUNCT	HYPH	_	9	punct	_	start_char=898|end_char=899|SpaceAfter=No
+11	distance	distance	NOUN	NN	Number=Sing	12	compound	_	start_char=899|end_char=907
+12	transportation	transportation	NOUN	NN	Number=Sing	7	nmod	_	start_char=908|end_char=922|SpaceAfter=No
+13	.	.	PUNCT	.	_	7	punct	_	start_char=922|end_char=923
+
+# text = Recently, we pay attention to the negative effect of cars on environment because gases which are issued by cars are said to have effects which make the atomosphere warmer.
+# sent_id = 8
+1	Recently	recently	ADV	RB	_	4	advmod	_	start_char=924|end_char=932|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=932|end_char=933
+3	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=934|end_char=936
+4	pay	pay	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=937|end_char=940
+5	attention	attention	NOUN	NN	Number=Sing	4	obj	_	start_char=941|end_char=950
+6	to	to	ADP	IN	_	9	case	_	start_char=951|end_char=953
+7	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=954|end_char=957
+8	negative	negative	ADJ	JJ	Degree=Pos	9	amod	_	start_char=958|end_char=966
+9	effect	effect	NOUN	NN	Number=Sing	4	obl	_	start_char=967|end_char=973
+10	of	of	ADP	IN	_	11	case	_	start_char=974|end_char=976
+11	cars	car	NOUN	NNS	Number=Plur	9	nmod	_	start_char=977|end_char=981
+12	on	on	ADP	IN	_	13	case	_	start_char=982|end_char=984
+13	environment	environment	NOUN	NN	Number=Sing	11	nmod	_	start_char=985|end_char=996
+14	because	because	SCONJ	IN	_	22	mark	_	start_char=997|end_char=1004
+15	gases	gas	NOUN	NNS	Number=Plur	22	nsubj:pass	_	start_char=1005|end_char=1010
+16	which	which	PRON	WDT	PronType=Rel	18	nsubj:pass	_	start_char=1011|end_char=1016
+17	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	aux:pass	_	start_char=1017|end_char=1020
+18	issued	issue	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	15	acl:relcl	_	start_char=1021|end_char=1027
+19	by	by	ADP	IN	_	20	case	_	start_char=1028|end_char=1030
+20	cars	car	NOUN	NNS	Number=Plur	18	obl	_	start_char=1031|end_char=1035
+21	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	aux:pass	_	start_char=1036|end_char=1039
+22	said	say	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	4	advcl	_	start_char=1040|end_char=1044
+23	to	to	PART	TO	_	24	mark	_	start_char=1045|end_char=1047
+24	have	have	VERB	VB	VerbForm=Inf	22	xcomp	_	start_char=1048|end_char=1052
+25	effects	effect	NOUN	NNS	Number=Plur	24	obj	_	start_char=1053|end_char=1060
+26	which	which	PRON	WDT	PronType=Rel	27	nsubj	_	start_char=1061|end_char=1066
+27	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	acl:relcl	_	start_char=1067|end_char=1071
+28	the	the	DET	DT	Definite=Def|PronType=Art	29	det	_	start_char=1072|end_char=1075
+29	atomosphere	atomosphere	NOUN	NN	Number=Sing	27	obj	_	start_char=1076|end_char=1087
+30	warmer	warm	ADJ	JJR	Degree=Cmp	27	xcomp	_	start_char=1088|end_char=1094|SpaceAfter=No
+31	.	.	PUNCT	.	_	4	punct	_	start_char=1094|end_char=1095
+
+# text = Therefore, the movement occurs that we use buses instead of my cars in order to reduce cars which are in use at the same time.
+# sent_id = 9
+1	Therefore	therefore	ADV	RB	_	5	advmod	_	start_char=1096|end_char=1105|SpaceAfter=No
+2	,	,	PUNCT	,	_	5	punct	_	start_char=1105|end_char=1106
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1107|end_char=1110
+4	movement	movement	NOUN	NN	Number=Sing	5	nsubj	_	start_char=1111|end_char=1119
+5	occurs	occur	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1120|end_char=1126
+6	that	that	SCONJ	IN	_	8	mark	_	start_char=1127|end_char=1131
+7	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	8	nsubj	_	start_char=1132|end_char=1134
+8	use	use	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	5	ccomp	_	start_char=1135|end_char=1138
+9	buses	bus	NOUN	NNS	Number=Plur	8	obj	_	start_char=1139|end_char=1144
+10	instead	instead	ADV	RB	_	13	case	_	start_char=1145|end_char=1152
+11	of	of	ADP	IN	_	10	fixed	_	start_char=1153|end_char=1155
+12	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=1156|end_char=1158
+13	cars	car	NOUN	NNS	Number=Plur	8	obl	_	start_char=1159|end_char=1163
+14	in	in	ADP	IN	_	17	mark	_	start_char=1164|end_char=1166
+15	order	order	NOUN	NN	Number=Sing	14	fixed	_	start_char=1167|end_char=1172
+16	to	to	PART	TO	_	17	mark	_	start_char=1173|end_char=1175
+17	reduce	reduce	VERB	VB	VerbForm=Inf	8	advcl	_	start_char=1176|end_char=1182
+18	cars	car	NOUN	NNS	Number=Plur	17	obj	_	start_char=1183|end_char=1187
+19	which	which	PRON	WDT	PronType=Rel	22	nsubj	_	start_char=1188|end_char=1193
+20	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	start_char=1194|end_char=1197
+21	in	in	ADP	IN	_	22	case	_	start_char=1198|end_char=1200
+22	use	use	NOUN	NN	Number=Sing	18	acl:relcl	_	start_char=1201|end_char=1204
+23	at	at	ADP	IN	_	26	case	_	start_char=1205|end_char=1207
+24	the	the	DET	DT	Definite=Def|PronType=Art	26	det	_	start_char=1208|end_char=1211
+25	same	same	ADJ	JJ	Degree=Pos	26	amod	_	start_char=1212|end_char=1216
+26	time	time	NOUN	NN	Number=Sing	22	obl	_	start_char=1217|end_char=1221|SpaceAfter=No
+27	.	.	PUNCT	.	_	5	punct	_	start_char=1221|end_char=1222
+
+# text = When we consider this trend, there will be fewer cars in use than there are today.
+# sent_id = 10
+1	When	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=1223|end_char=1227
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=1228|end_char=1230
+3	consider	consider	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=1231|end_char=1239
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=1240|end_char=1244
+5	trend	trend	NOUN	NN	Number=Sing	3	obj	_	start_char=1245|end_char=1250|SpaceAfter=No
+6	,	,	PUNCT	,	_	3	punct	_	start_char=1250|end_char=1251
+7	there	there	PRON	EX	_	9	expl	_	start_char=1252|end_char=1257
+8	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=1258|end_char=1262
+9	be	be	VERB	VB	VerbForm=Inf	0	root	_	start_char=1263|end_char=1265
+10	fewer	few	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=1266|end_char=1271
+11	cars	car	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=1272|end_char=1276
+12	in	in	ADP	IN	_	13	case	_	start_char=1277|end_char=1279
+13	use	use	NOUN	NN	Number=Sing	11	nmod	_	start_char=1280|end_char=1283
+14	than	than	SCONJ	IN	_	16	mark	_	start_char=1284|end_char=1288
+15	there	there	PRON	EX	_	16	expl	_	start_char=1289|end_char=1294
+16	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=1295|end_char=1298
+17	today	today	NOUN	NN	Number=Sing	16	obl:tmod	_	start_char=1299|end_char=1304|SpaceAfter=No
+18	.	.	PUNCT	.	_	9	punct	_	start_char=1304|end_char=1305|SpacesAfter=\n\s\s
+
+# text = Second, although I think that middle-distance transportation becomes more important, long-distance transportation must become more important than middle-distance transportation, since the necessity of long-distance transportation because Information Technology allows us to find new infomation about the overseas and to encourage us to go abroad.
+# sent_id = 11
+1	Second	second	ADV	RB	NumType=Ord	20	advmod	_	start_char=1308|end_char=1314|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1314|end_char=1315
+3	although	although	SCONJ	IN	_	5	mark	_	start_char=1316|end_char=1324
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1325|end_char=1326
+5	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	20	advcl	_	start_char=1327|end_char=1332
+6	that	that	DET	DT	Number=Sing|PronType=Dem	10	det	_	start_char=1333|end_char=1337
+7	middle	middle	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1338|end_char=1344|SpaceAfter=No
+8	-	-	PUNCT	HYPH	_	7	punct	_	start_char=1344|end_char=1345|SpaceAfter=No
+9	distance	distance	NOUN	NN	Number=Sing	10	compound	_	start_char=1345|end_char=1353
+10	transportation	transportation	NOUN	NN	Number=Sing	11	nsubj	_	start_char=1354|end_char=1368
+11	becomes	become	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	ccomp	_	start_char=1369|end_char=1376
+12	more	more	ADV	RBR	Degree=Cmp	13	advmod	_	start_char=1377|end_char=1381
+13	important	important	ADJ	JJ	Degree=Pos	11	xcomp	_	start_char=1382|end_char=1391|SpaceAfter=No
+14	,	,	PUNCT	,	_	5	punct	_	start_char=1391|end_char=1392
+15	long	long	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1393|end_char=1397|SpaceAfter=No
+16	-	-	PUNCT	HYPH	_	15	punct	_	start_char=1397|end_char=1398|SpaceAfter=No
+17	distance	distance	NOUN	NN	Number=Sing	18	compound	_	start_char=1398|end_char=1406
+18	transportation	transportation	NOUN	NN	Number=Sing	20	nsubj	_	start_char=1407|end_char=1421
+19	must	must	AUX	MD	VerbForm=Fin	20	aux	_	start_char=1422|end_char=1426
+20	become	become	VERB	VB	VerbForm=Inf	0	root	_	start_char=1427|end_char=1433
+21	more	more	ADV	RBR	Degree=Cmp	22	advmod	_	start_char=1434|end_char=1438
+22	important	important	ADJ	JJ	Degree=Pos	20	xcomp	_	start_char=1439|end_char=1448
+23	than	than	ADP	IN	_	27	case	_	start_char=1449|end_char=1453
+24	middle	middle	ADJ	JJ	Degree=Pos	26	amod	_	start_char=1454|end_char=1460|SpaceAfter=No
+25	-	-	PUNCT	HYPH	_	24	punct	_	start_char=1460|end_char=1461|SpaceAfter=No
+26	distance	distance	NOUN	NN	Number=Sing	27	compound	_	start_char=1461|end_char=1469
+27	transportation	transportation	NOUN	NN	Number=Sing	22	obl	_	start_char=1470|end_char=1484|SpaceAfter=No
+28	,	,	PUNCT	,	_	31	punct	_	start_char=1484|end_char=1485
+29	since	since	ADP	IN	_	31	case	_	start_char=1486|end_char=1491
+30	the	the	DET	DT	Definite=Def|PronType=Art	31	det	_	start_char=1492|end_char=1495
+31	necessity	necessity	NOUN	NN	Number=Sing	22	obl	_	start_char=1496|end_char=1505
+32	of	of	ADP	IN	_	36	case	_	start_char=1506|end_char=1508
+33	long	long	ADJ	JJ	Degree=Pos	35	amod	_	start_char=1509|end_char=1513|SpaceAfter=No
+34	-	-	PUNCT	HYPH	_	33	punct	_	start_char=1513|end_char=1514|SpaceAfter=No
+35	distance	distance	NOUN	NN	Number=Sing	36	compound	_	start_char=1514|end_char=1522
+36	transportation	transportation	NOUN	NN	Number=Sing	31	nmod	_	start_char=1523|end_char=1537
+37	because	because	SCONJ	IN	_	40	mark	_	start_char=1538|end_char=1545
+38	Information	Information	PROPN	NNP	Number=Sing	39	compound	_	start_char=1546|end_char=1557
+39	Technology	Technology	PROPN	NNP	Number=Sing	40	nsubj	_	start_char=1558|end_char=1568
+40	allows	allow	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	advcl	_	start_char=1569|end_char=1575
+41	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	40	iobj	_	start_char=1576|end_char=1578
+42	to	to	PART	TO	_	43	mark	_	start_char=1579|end_char=1581
+43	find	find	VERB	VB	VerbForm=Inf	40	xcomp	_	start_char=1582|end_char=1586
+44	new	new	ADJ	JJ	Degree=Pos	45	amod	_	start_char=1587|end_char=1590
+45	infomation	infomation	NOUN	NN	Number=Sing	43	obj	_	start_char=1591|end_char=1601
+46	about	about	ADP	IN	_	48	case	_	start_char=1602|end_char=1607
+47	the	the	DET	DT	Definite=Def|PronType=Art	48	det	_	start_char=1608|end_char=1611
+48	overseas	overseas	ADJ	JJ	Degree=Pos	45	nmod	_	start_char=1612|end_char=1620
+49	and	and	CCONJ	CC	_	51	cc	_	start_char=1621|end_char=1624
+50	to	to	PART	TO	_	51	mark	_	start_char=1625|end_char=1627
+51	encourage	encourage	VERB	VB	VerbForm=Inf	43	conj	_	start_char=1628|end_char=1637
+52	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	51	obj	_	start_char=1638|end_char=1640
+53	to	to	PART	TO	_	54	mark	_	start_char=1641|end_char=1643
+54	go	go	VERB	VB	VerbForm=Inf	51	xcomp	_	start_char=1644|end_char=1646
+55	abroad	abroad	ADV	RB	_	54	advmod	_	start_char=1647|end_char=1653|SpaceAfter=No
+56	.	.	PUNCT	.	_	20	punct	_	start_char=1653|end_char=1654
+
+# text = Therefore, although middle-distance transportation may become more important, international transportation becomes important than this.
+# sent_id = 12
+1	Therefore	therefore	ADV	RB	_	15	advmod	_	start_char=1655|end_char=1664|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1664|end_char=1665
+3	although	although	SCONJ	IN	_	9	mark	_	start_char=1666|end_char=1674
+4	middle	middle	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1675|end_char=1681|SpaceAfter=No
+5	-	-	PUNCT	HYPH	_	6	punct	_	start_char=1681|end_char=1682|SpaceAfter=No
+6	distance	distance	NOUN	NN	Number=Sing	7	compound	_	start_char=1682|end_char=1690
+7	transportation	transportation	NOUN	NN	Number=Sing	9	nsubj	_	start_char=1691|end_char=1705
+8	may	may	AUX	MD	VerbForm=Fin	9	aux	_	start_char=1706|end_char=1709
+9	become	become	VERB	VB	VerbForm=Inf	15	advcl	_	start_char=1710|end_char=1716
+10	more	more	ADV	RBR	Degree=Cmp	11	advmod	_	start_char=1717|end_char=1721
+11	important	important	ADJ	JJ	Degree=Pos	9	xcomp	_	start_char=1722|end_char=1731|SpaceAfter=No
+12	,	,	PUNCT	,	_	9	punct	_	start_char=1731|end_char=1732
+13	international	international	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1733|end_char=1746
+14	transportation	transportation	NOUN	NN	Number=Sing	15	nsubj	_	start_char=1747|end_char=1761
+15	becomes	become	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1762|end_char=1769
+16	important	important	ADJ	JJ	Degree=Pos	15	xcomp	_	start_char=1770|end_char=1779
+17	than	than	ADP	IN	_	18	case	_	start_char=1780|end_char=1784
+18	this	this	PRON	DT	Number=Sing|PronType=Dem	16	obl	_	start_char=1785|end_char=1789|SpaceAfter=No
+19	.	.	PUNCT	.	_	15	punct	_	start_char=1789|end_char=1790|SpacesAfter=\s\s
+
+# text = And, if international transportation is more importatnt relatively and expenditure by people remains unchanged, people reduces the expenditure for middle-distance, there are fewer cars in use than there are today.
+# sent_id = 13
+1	And	and	CCONJ	CC	_	18	cc	_	start_char=1792|end_char=1795|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1795|end_char=1796
+3	if	if	SCONJ	IN	_	8	mark	_	start_char=1797|end_char=1799
+4	international	international	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1800|end_char=1813
+5	transportation	transportation	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1814|end_char=1828
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=1829|end_char=1831
+7	more	more	ADV	RBR	Degree=Cmp	8	advmod	_	start_char=1832|end_char=1836
+8	importatnt	importatnt	ADJ	JJ	Degree=Pos	18	advcl	_	start_char=1837|end_char=1847
+9	relatively	relatively	ADV	RB	Degree=Pos	14	advmod	_	start_char=1848|end_char=1858
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=1859|end_char=1862
+11	expenditure	expenditure	NOUN	NN	Number=Sing	9	conj	_	start_char=1863|end_char=1874
+12	by	by	ADP	IN	_	13	case	_	start_char=1875|end_char=1877
+13	people	person	NOUN	NNS	Number=Plur	8	obl	_	start_char=1878|end_char=1884
+14	remains	remain	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	advcl	_	start_char=1885|end_char=1892
+15	unchanged	unchanged	ADJ	JJ	Degree=Pos	14	xcomp	_	start_char=1893|end_char=1902|SpaceAfter=No
+16	,	,	PUNCT	,	_	18	punct	_	start_char=1902|end_char=1903
+17	people	person	NOUN	NNS	Number=Plur	18	nsubj	_	start_char=1904|end_char=1910
+18	reduces	reduce	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1911|end_char=1918
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=1919|end_char=1922
+20	expenditure	expenditure	NOUN	NN	Number=Sing	18	obj	_	start_char=1923|end_char=1934
+21	for	for	ADP	IN	_	24	case	_	start_char=1935|end_char=1938
+22	middle	middle	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1939|end_char=1945|SpaceAfter=No
+23	-	-	PUNCT	HYPH	_	22	punct	_	start_char=1945|end_char=1946|SpaceAfter=No
+24	distance	distance	NOUN	NN	Number=Sing	20	nmod	_	start_char=1946|end_char=1954|SpaceAfter=No
+25	,	,	PUNCT	,	_	27	punct	_	start_char=1954|end_char=1955
+26	there	there	PRON	EX	_	27	expl	_	start_char=1956|end_char=1961
+27	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	parataxis	_	start_char=1962|end_char=1965
+28	fewer	few	ADJ	JJR	Degree=Cmp	29	amod	_	start_char=1966|end_char=1971
+29	cars	car	NOUN	NNS	Number=Plur	27	nsubj	_	start_char=1972|end_char=1976
+30	in	in	ADP	IN	_	31	case	_	start_char=1977|end_char=1979
+31	use	use	NOUN	NN	Number=Sing	29	nmod	_	start_char=1980|end_char=1983
+32	than	than	SCONJ	IN	_	34	mark	_	start_char=1984|end_char=1988
+33	there	there	PRON	EX	_	34	expl	_	start_char=1989|end_char=1994
+34	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	27	advcl	_	start_char=1995|end_char=1998
+35	today	today	NOUN	NN	Number=Sing	34	obl:tmod	_	start_char=1999|end_char=2004|SpaceAfter=No
+36	.	.	PUNCT	.	_	18	punct	_	start_char=2004|end_char=2005|SpacesAfter=\n\s\s
+
+# text = For the above two reasons, I think that there will be fewer cars in use than there are today.
+# sent_id = 14
+1	For	for	ADP	IN	_	5	case	_	start_char=2008|end_char=2011
+2	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=2012|end_char=2015
+3	above	above	ADJ	JJ	Degree=Pos	5	amod	_	start_char=2016|end_char=2021
+4	two	two	NUM	CD	NumForm=Word|NumType=Card	5	nummod	_	start_char=2022|end_char=2025
+5	reasons	reason	NOUN	NNS	Number=Plur	8	obl	_	start_char=2026|end_char=2033|SpaceAfter=No
+6	,	,	PUNCT	,	_	5	punct	_	start_char=2033|end_char=2034
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=2035|end_char=2036
+8	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2037|end_char=2042
+9	that	that	SCONJ	IN	_	12	mark	_	start_char=2043|end_char=2047
+10	there	there	PRON	EX	_	12	expl	_	start_char=2048|end_char=2053
+11	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=2054|end_char=2058
+12	be	be	VERB	VB	VerbForm=Inf	8	ccomp	_	start_char=2059|end_char=2061
+13	fewer	few	ADJ	JJR	Degree=Cmp	14	amod	_	start_char=2062|end_char=2067
+14	cars	car	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=2068|end_char=2072
+15	in	in	ADP	IN	_	16	case	_	start_char=2073|end_char=2075
+16	use	use	NOUN	NN	Number=Sing	14	nmod	_	start_char=2076|end_char=2079
+17	than	than	SCONJ	IN	_	19	mark	_	start_char=2080|end_char=2084
+18	there	there	PRON	EX	_	19	expl	_	start_char=2085|end_char=2090
+19	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	advcl	_	start_char=2091|end_char=2094
+20	today	today	NOUN	NN	Number=Sing	19	obl:tmod	_	start_char=2095|end_char=2100|SpaceAfter=No
+21	.	.	PUNCT	.	_	8	punct	_	start_char=2100|end_char=2101
+
+# text = However, this does not imply that cars are less important than today; I mean that long-distance transportation is by far more important than middle-distance transportation and ways for middle-distance transportation change.
+# sent_id = 15
+1	However	however	ADV	RB	_	6	advmod	_	start_char=2102|end_char=2109|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=2109|end_char=2110
+3	this	this	PRON	DT	Number=Sing|PronType=Dem	6	nsubj	_	start_char=2111|end_char=2115
+4	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=2116|end_char=2120
+5	not	not	PART	RB	_	6	advmod	_	start_char=2121|end_char=2124
+6	imply	imply	VERB	VB	VerbForm=Inf	0	root	_	start_char=2125|end_char=2130
+7	that	that	SCONJ	IN	_	11	mark	_	start_char=2131|end_char=2135
+8	cars	car	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=2136|end_char=2140
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=2141|end_char=2144
+10	less	less	ADV	RBR	Degree=Cmp	11	advmod	_	start_char=2145|end_char=2149
+11	important	important	ADJ	JJ	Degree=Pos	6	ccomp	_	start_char=2150|end_char=2159
+12	than	than	ADP	IN	_	13	case	_	start_char=2160|end_char=2164
+13	today	today	NOUN	NN	Number=Sing	11	obl	_	start_char=2165|end_char=2170|SpaceAfter=No
+14	;	;	PUNCT	:	_	6	punct	_	start_char=2170|end_char=2171
+15	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	16	nsubj	_	start_char=2172|end_char=2173
+16	mean	mean	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	parataxis	_	start_char=2174|end_char=2178
+17	that	that	DET	DT	Number=Sing|PronType=Dem	21	det	_	start_char=2179|end_char=2183
+18	long	long	ADJ	JJ	Degree=Pos	20	amod	_	start_char=2184|end_char=2188|SpaceAfter=No
+19	-	-	PUNCT	HYPH	_	20	punct	_	start_char=2188|end_char=2189|SpaceAfter=No
+20	distance	distance	NOUN	NN	Number=Sing	21	compound	_	start_char=2189|end_char=2197
+21	transportation	transportation	NOUN	NN	Number=Sing	26	nsubj	_	start_char=2198|end_char=2212
+22	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	cop	_	start_char=2213|end_char=2215
+23	by	by	ADP	IN	_	24	case	_	start_char=2216|end_char=2218
+24	far	far	ADV	RB	Degree=Pos	25	obl	_	start_char=2219|end_char=2222
+25	more	more	ADV	RBR	Degree=Cmp	26	advmod	_	start_char=2223|end_char=2227
+26	important	important	ADJ	JJ	Degree=Pos	16	ccomp	_	start_char=2228|end_char=2237
+27	than	than	ADP	IN	_	31	case	_	start_char=2238|end_char=2242
+28	middle	middle	ADJ	JJ	Degree=Pos	30	amod	_	start_char=2243|end_char=2249|SpaceAfter=No
+29	-	-	PUNCT	HYPH	_	30	punct	_	start_char=2249|end_char=2250|SpaceAfter=No
+30	distance	distance	NOUN	NN	Number=Sing	31	compound	_	start_char=2250|end_char=2258
+31	transportation	transportation	NOUN	NN	Number=Sing	26	obl	_	start_char=2259|end_char=2273
+32	and	and	CCONJ	CC	_	33	cc	_	start_char=2274|end_char=2277
+33	ways	way	NOUN	NNS	Number=Plur	31	conj	_	start_char=2278|end_char=2282
+34	for	for	ADP	IN	_	39	case	_	start_char=2283|end_char=2286
+35	middle	middle	ADJ	JJ	Degree=Pos	37	amod	_	start_char=2287|end_char=2293|SpaceAfter=No
+36	-	-	PUNCT	HYPH	_	37	punct	_	start_char=2293|end_char=2294|SpaceAfter=No
+37	distance	distance	NOUN	NN	Number=Sing	39	compound	_	start_char=2294|end_char=2302
+38	transportation	transportation	NOUN	NN	Number=Sing	39	compound	_	start_char=2303|end_char=2317
+39	change	change	NOUN	NN	Number=Sing	33	nmod	_	start_char=2318|end_char=2324|SpaceAfter=No
+40	.	.	PUNCT	.	_	6	punct	_	start_char=2324|end_char=2325|SpaceAfter=No
+

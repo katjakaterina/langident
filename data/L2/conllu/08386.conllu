@@ -1,0 +1,355 @@
+# text = I disagree with the statement .
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=10
+3	with	with	ADP	IN	_	5	case	_	start_char=11|end_char=15
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=16|end_char=19
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=20|end_char=29
+6	.	.	PUNCT	.	_	2	punct	_	start_char=30|end_char=31
+
+# text = In my opinion, people understand ideas and concepts by learning the facts.
+# sent_id = 1
+1	In	in	ADP	IN	_	3	case	_	start_char=32|end_char=34
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=35|end_char=37
+3	opinion	opinion	NOUN	NN	Number=Sing	6	obl	_	start_char=38|end_char=45|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=45|end_char=46|SpacesAfter=\s\s
+5	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=48|end_char=54|SpacesAfter=\s\s
+6	understand	understand	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=56|end_char=66
+7	ideas	idea	NOUN	NNS	Number=Plur	6	obj	_	start_char=67|end_char=72
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=73|end_char=76
+9	concepts	concept	NOUN	NNS	Number=Plur	7	conj	_	start_char=77|end_char=85
+10	by	by	SCONJ	IN	_	11	mark	_	start_char=86|end_char=88
+11	learning	learn	VERB	VBG	VerbForm=Ger	6	advcl	_	start_char=89|end_char=97
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=98|end_char=101
+13	facts	fact	NOUN	NNS	Number=Plur	11	obj	_	start_char=102|end_char=107|SpaceAfter=No
+14	.	.	PUNCT	.	_	6	punct	_	start_char=107|end_char=108|SpacesAfter=\s\s
+
+# text = It seems that we are unable to get the ideas or concepts untill we really know the fatcs.
+# sent_id = 2
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	expl	_	start_char=110|end_char=112
+2	seems	seem	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=113|end_char=118
+3	that	that	SCONJ	IN	_	6	mark	_	start_char=119|end_char=123
+4	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	start_char=124|end_char=126
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=127|end_char=130
+6	unable	unable	ADJ	JJ	Degree=Pos	2	csubj	_	start_char=131|end_char=137
+7	to	to	PART	TO	_	8	mark	_	start_char=138|end_char=140
+8	get	get	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=141|end_char=144
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=145|end_char=148
+10	ideas	idea	NOUN	NNS	Number=Plur	8	obj	_	start_char=149|end_char=154
+11	or	or	CCONJ	CC	_	12	cc	_	start_char=155|end_char=157
+12	concepts	concept	NOUN	NNS	Number=Plur	10	conj	_	start_char=158|end_char=166|SpacesAfter=\s\s
+13	untill	untill	SCONJ	IN	_	16	mark	_	start_char=168|end_char=174
+14	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	16	nsubj	_	start_char=175|end_char=177
+15	really	really	ADV	RB	_	16	advmod	_	start_char=178|end_char=184|SpacesAfter=\s\s
+16	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	8	advcl	_	start_char=186|end_char=190
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=191|end_char=194
+18	fatcs	fatcs	NOUN	NNS	Number=Plur	16	obj	_	start_char=195|end_char=200|SpaceAfter=No
+19	.	.	PUNCT	.	_	2	punct	_	start_char=200|end_char=201|SpacesAfter=\n\n
+
+# text = First, it is difficult for us to get the new idea or concept right away.
+# sent_id = 3
+1	First	first	ADV	RB	NumType=Ord	5	advmod	_	start_char=203|end_char=208|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=208|end_char=209|SpacesAfter=\s\s
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	expl	_	start_char=211|end_char=213
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=214|end_char=216
+5	difficult	difficult	ADJ	JJ	Degree=Pos	0	root	_	start_char=217|end_char=226
+6	for	for	SCONJ	IN	_	9	mark	_	start_char=227|end_char=230
+7	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	9	nsubj	_	start_char=231|end_char=233
+8	to	to	PART	TO	_	9	mark	_	start_char=234|end_char=236
+9	get	get	VERB	VB	VerbForm=Inf	5	csubj	_	start_char=237|end_char=240
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=241|end_char=244
+11	new	new	ADJ	JJ	Degree=Pos	12	amod	_	start_char=245|end_char=248
+12	idea	idea	NOUN	NN	Number=Sing	9	obj	_	start_char=249|end_char=253
+13	or	or	CCONJ	CC	_	14	cc	_	start_char=254|end_char=256
+14	concept	concept	NOUN	NN	Number=Sing	12	conj	_	start_char=257|end_char=264
+15	right	right	ADV	RB	_	16	advmod	_	start_char=265|end_char=270
+16	away	away	ADV	RB	_	9	advmod	_	start_char=271|end_char=275|SpaceAfter=No
+17	.	.	PUNCT	.	_	5	punct	_	start_char=275|end_char=276|SpacesAfter=\s\s\s
+
+# text = For instance, whenever the professors gives the new lecture, they need to organise the materials and manage to set up the lecturing in order to make students understand what they teach in class.
+# sent_id = 4
+1	For	for	ADP	IN	_	2	case	_	start_char=279|end_char=282
+2	instance	instance	NOUN	NN	Number=Sing	13	obl	_	start_char=283|end_char=291|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=291|end_char=292|SpacesAfter=\s\s
+4	whenever	whenever	ADV	WRB	PronType=Int	7	advmod	_	start_char=294|end_char=302
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=303|end_char=306
+6	professors	professor	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=307|end_char=317
+7	gives	give	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	_	start_char=318|end_char=323
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=324|end_char=327
+9	new	new	ADJ	JJ	Degree=Pos	10	amod	_	start_char=328|end_char=331
+10	lecture	lecture	NOUN	NN	Number=Sing	7	obj	_	start_char=332|end_char=339|SpaceAfter=No
+11	,	,	PUNCT	,	_	7	punct	_	start_char=339|end_char=340
+12	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=341|end_char=345
+13	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=346|end_char=350
+14	to	to	PART	TO	_	15	mark	_	start_char=351|end_char=353
+15	organise	organise	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=354|end_char=362
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=363|end_char=366
+17	materials	material	NOUN	NNS	Number=Plur	15	obj	_	start_char=367|end_char=376
+18	and	and	CCONJ	CC	_	19	cc	_	start_char=377|end_char=380
+19	manage	manage	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	conj	_	start_char=381|end_char=387
+20	to	to	PART	TO	_	21	mark	_	start_char=388|end_char=390
+21	set	set	VERB	VB	VerbForm=Inf	19	xcomp	_	start_char=391|end_char=394
+22	up	up	ADP	RP	_	21	compound:prt	_	start_char=395|end_char=397|SpacesAfter=\s\s
+23	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=399|end_char=402
+24	lecturing	lecturing	NOUN	NN	Number=Sing	21	obj	_	start_char=403|end_char=412
+25	in	in	ADP	IN	_	28	mark	_	start_char=413|end_char=415
+26	order	order	NOUN	NN	Number=Sing	25	fixed	_	start_char=416|end_char=421
+27	to	to	PART	TO	_	28	mark	_	start_char=422|end_char=424|SpacesAfter=\s\s
+28	make	make	VERB	VB	VerbForm=Inf	21	advcl	_	start_char=426|end_char=430
+29	students	student	NOUN	NNS	Number=Plur	28	obj	_	start_char=431|end_char=439
+30	understand	understand	VERB	VB	VerbForm=Inf	28	xcomp	_	start_char=440|end_char=450|SpacesAfter=\s\s
+31	what	what	PRON	WP	PronType=Rel	33	obj	_	start_char=452|end_char=456
+32	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	33	nsubj	_	start_char=457|end_char=461
+33	teach	teach	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	30	ccomp	_	start_char=462|end_char=467
+34	in	in	ADP	IN	_	35	case	_	start_char=468|end_char=470
+35	class	class	NOUN	NN	Number=Sing	33	obl	_	start_char=471|end_char=476|SpaceAfter=No
+36	.	.	PUNCT	.	_	13	punct	_	start_char=476|end_char=477
+
+# text = In fact, most professors would introduce the ideas and concepts at the beginning of the lectures, explain the details by taking some examples, and summarize the essence by the end of the lectures.
+# sent_id = 5
+1	In	in	ADP	IN	_	2	case	_	start_char=478|end_char=480
+2	fact	fact	NOUN	NN	Number=Sing	7	obl	_	start_char=481|end_char=485|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=485|end_char=486
+4	most	most	ADJ	JJS	Degree=Sup	5	amod	_	start_char=487|end_char=491
+5	professors	professor	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=492|end_char=502
+6	would	would	AUX	MD	VerbForm=Fin	7	aux	_	start_char=503|end_char=508
+7	introduce	introduce	VERB	VB	VerbForm=Inf	0	root	_	start_char=509|end_char=518
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=519|end_char=522
+9	ideas	idea	NOUN	NNS	Number=Plur	7	obj	_	start_char=523|end_char=528
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=529|end_char=532
+11	concepts	concept	NOUN	NNS	Number=Plur	9	conj	_	start_char=533|end_char=541|SpacesAfter=\s\s
+12	at	at	ADP	IN	_	14	case	_	start_char=543|end_char=545
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=546|end_char=549
+14	beginning	beginning	NOUN	NN	Number=Sing	7	obl	_	start_char=550|end_char=559
+15	of	of	ADP	IN	_	17	case	_	start_char=560|end_char=562
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=563|end_char=566
+17	lectures	lecture	NOUN	NNS	Number=Plur	14	nmod	_	start_char=567|end_char=575|SpaceAfter=No
+18	,	,	PUNCT	,	_	19	punct	_	start_char=575|end_char=576
+19	explain	explain	VERB	VB	VerbForm=Inf	7	advcl	_	start_char=577|end_char=584
+20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=585|end_char=588
+21	details	detail	NOUN	NNS	Number=Plur	19	obj	_	start_char=589|end_char=596
+22	by	by	SCONJ	IN	_	23	mark	_	start_char=597|end_char=599
+23	taking	take	VERB	VBG	VerbForm=Ger	19	advcl	_	start_char=600|end_char=606
+24	some	some	DET	DT	_	25	det	_	start_char=607|end_char=611
+25	examples	example	NOUN	NNS	Number=Plur	23	obj	_	start_char=612|end_char=620|SpaceAfter=No
+26	,	,	PUNCT	,	_	28	punct	_	start_char=620|end_char=621
+27	and	and	CCONJ	CC	_	28	cc	_	start_char=622|end_char=625
+28	summarize	summarize	VERB	VB	VerbForm=Inf	23	conj	_	start_char=626|end_char=635
+29	the	the	DET	DT	Definite=Def|PronType=Art	30	det	_	start_char=636|end_char=639
+30	essence	essence	NOUN	NN	Number=Sing	28	obj	_	start_char=640|end_char=647
+31	by	by	ADP	IN	_	33	case	_	start_char=648|end_char=650
+32	the	the	DET	DT	Definite=Def|PronType=Art	33	det	_	start_char=651|end_char=654
+33	end	end	NOUN	NN	Number=Sing	28	obl	_	start_char=655|end_char=658
+34	of	of	ADP	IN	_	36	case	_	start_char=659|end_char=661
+35	the	the	DET	DT	Definite=Def|PronType=Art	36	det	_	start_char=662|end_char=665
+36	lectures	lecture	NOUN	NNS	Number=Plur	33	nmod	_	start_char=666|end_char=674|SpaceAfter=No
+37	.	.	PUNCT	.	_	7	punct	_	start_char=674|end_char=675
+
+# text = obviously, it could make students understand better, even though not all of the students stay on the same level.
+# sent_id = 6
+1	obviously	obviously	ADV	RB	_	5	advmod	_	start_char=676|end_char=685|SpaceAfter=No
+2	,	,	PUNCT	,	_	5	punct	_	start_char=685|end_char=686
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=687|end_char=689
+4	could	could	AUX	MD	VerbForm=Fin	5	aux	_	start_char=690|end_char=695
+5	make	make	VERB	VB	VerbForm=Inf	0	root	_	start_char=696|end_char=700
+6	students	student	NOUN	NNS	Number=Plur	5	obj	_	start_char=701|end_char=709
+7	understand	understand	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=710|end_char=720
+8	better	good	ADJ	JJR	Degree=Cmp	7	xcomp	_	start_char=721|end_char=727|SpaceAfter=No
+9	,	,	PUNCT	,	_	7	punct	_	start_char=727|end_char=728
+10	even	even	ADV	RB	_	17	advmod	_	start_char=729|end_char=733
+11	though	though	SCONJ	IN	_	17	mark	_	start_char=734|end_char=740
+12	not	not	PART	RB	_	13	advmod	_	start_char=741|end_char=744
+13	all	all	DET	DT	_	17	nsubj	_	start_char=745|end_char=748
+14	of	of	ADP	IN	_	16	case	_	start_char=749|end_char=751
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=752|end_char=755
+16	students	student	NOUN	NNS	Number=Plur	13	nmod	_	start_char=756|end_char=764
+17	stay	stay	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	start_char=765|end_char=769
+18	on	on	ADP	IN	_	21	case	_	start_char=770|end_char=772
+19	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=773|end_char=776
+20	same	same	ADJ	JJ	Degree=Pos	21	amod	_	start_char=777|end_char=781
+21	level	level	NOUN	NN	Number=Sing	17	obl	_	start_char=782|end_char=787|SpaceAfter=No
+22	.	.	PUNCT	.	_	5	punct	_	start_char=787|end_char=788|SpacesAfter=\s\n\n
+
+# text = Second, some ideas and concepts are really abstract, especially those mathematical issues.
+# sent_id = 7
+1	Second	second	ADV	RB	NumType=Ord	9	advmod	_	start_char=791|end_char=797|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=797|end_char=798
+3	some	some	DET	DT	_	4	det	_	start_char=799|end_char=803
+4	ideas	idea	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=804|end_char=809
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=810|end_char=813
+6	concepts	concept	NOUN	NNS	Number=Plur	4	conj	_	start_char=814|end_char=822
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=823|end_char=826
+8	really	really	ADV	RB	_	9	advmod	_	start_char=827|end_char=833
+9	abstract	abstract	ADJ	JJ	Degree=Pos	0	root	_	start_char=834|end_char=842|SpaceAfter=No
+10	,	,	PUNCT	,	_	14	punct	_	start_char=842|end_char=843
+11	especially	especially	ADV	RB	_	14	advmod	_	start_char=844|end_char=854
+12	those	that	DET	DT	Number=Plur|PronType=Dem	14	det	_	start_char=855|end_char=860|SpacesAfter=\s\s
+13	mathematical	mathematical	ADJ	JJ	Degree=Pos	14	amod	_	start_char=862|end_char=874|SpacesAfter=\s\s
+14	issues	issue	NOUN	NNS	Number=Plur	9	parataxis	_	start_char=876|end_char=882|SpaceAfter=No
+15	.	.	PUNCT	.	_	9	punct	_	start_char=882|end_char=883
+
+# text = we usually learn fast as long as we practise by ourselves.
+# sent_id = 8
+1	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=884|end_char=886
+2	usually	usually	ADV	RB	_	3	advmod	_	start_char=887|end_char=894
+3	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=895|end_char=900
+4	fast	fast	ADV	RB	Degree=Pos	3	advmod	_	start_char=901|end_char=905
+5	as	as	ADV	RB	_	6	advmod	_	start_char=906|end_char=908
+6	long	long	ADV	RB	Degree=Pos	3	advmod	_	start_char=909|end_char=913
+7	as	as	SCONJ	IN	_	9	mark	_	start_char=914|end_char=916
+8	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	9	nsubj	_	start_char=917|end_char=919
+9	practise	practise	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	6	advcl	_	start_char=920|end_char=928
+10	by	by	ADP	IN	_	11	case	_	start_char=929|end_char=931
+11	ourselves	ourselves	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs|Reflex=Yes	9	obl	_	start_char=932|end_char=941|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=941|end_char=942
+
+# text = for example, I still remember my mathematical teach back to primary school.
+# sent_id = 9
+1	for	for	ADP	IN	_	2	case	_	start_char=943|end_char=946
+2	example	example	NOUN	NN	Number=Sing	6	obl	_	start_char=947|end_char=954|SpaceAfter=No
+3	,	,	PUNCT	,	_	6	punct	_	start_char=954|end_char=955|SpacesAfter=\s\s
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=957|end_char=958
+5	still	still	ADV	RB	_	6	advmod	_	start_char=959|end_char=964
+6	remember	remember	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=965|end_char=973
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=974|end_char=976
+8	mathematical	mathematical	ADJ	JJ	Degree=Pos	9	amod	_	start_char=977|end_char=989
+9	teach	teach	NOUN	NN	Number=Sing	6	obj	_	start_char=990|end_char=995
+10	back	back	ADV	RB	_	9	advmod	_	start_char=996|end_char=1000
+11	to	to	ADP	IN	_	13	case	_	start_char=1001|end_char=1003
+12	primary	primary	ADJ	JJ	Degree=Pos	13	compound	_	start_char=1004|end_char=1011
+13	school	school	NOUN	NN	Number=Sing	10	obl	_	start_char=1012|end_char=1018|SpaceAfter=No
+14	.	.	PUNCT	.	_	6	punct	_	start_char=1018|end_char=1019|SpacesAfter=\s\s
+
+# text = Obviously, she did great job to teach us how to undertand the classes and how to work out the questions.
+# sent_id = 10
+1	Obviously	obviously	ADV	RB	_	4	advmod	_	start_char=1021|end_char=1030|SpaceAfter=No
+2	,	,	PUNCT	,	_	4	punct	_	start_char=1030|end_char=1031
+3	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=1032|end_char=1035
+4	did	do	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1036|end_char=1039
+5	great	great	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1040|end_char=1045
+6	job	job	NOUN	NN	Number=Sing	4	obj	_	start_char=1046|end_char=1049
+7	to	to	PART	TO	_	8	mark	_	start_char=1050|end_char=1052
+8	teach	teach	VERB	VB	VerbForm=Inf	4	advcl	_	start_char=1053|end_char=1058
+9	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	8	iobj	_	start_char=1059|end_char=1061
+10	how	how	ADV	WRB	PronType=Int	12	advmod	_	start_char=1062|end_char=1065
+11	to	to	PART	TO	_	12	mark	_	start_char=1066|end_char=1068
+12	undertand	undertand	VERB	VB	VerbForm=Inf	8	ccomp	_	start_char=1069|end_char=1078
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=1079|end_char=1082
+14	classes	class	NOUN	NNS	Number=Plur	12	obj	_	start_char=1083|end_char=1090
+15	and	and	CCONJ	CC	_	18	cc	_	start_char=1091|end_char=1094|SpacesAfter=\s\s
+16	how	how	ADV	WRB	PronType=Int	18	advmod	_	start_char=1096|end_char=1099
+17	to	to	PART	TO	_	18	mark	_	start_char=1100|end_char=1102
+18	work	work	VERB	VB	VerbForm=Inf	12	conj	_	start_char=1103|end_char=1107
+19	out	out	ADP	RP	_	18	compound:prt	_	start_char=1108|end_char=1111
+20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=1112|end_char=1115
+21	questions	question	NOUN	NNS	Number=Plur	18	obj	_	start_char=1116|end_char=1125|SpaceAfter=No
+22	.	.	PUNCT	.	_	4	punct	_	start_char=1125|end_char=1126
+
+# text = One day, when we talked about the square of the objective, our teacher got a few students to stand up and measure the length and width of our classroom so that we could figure out the exact numbers of objective and caculate the square of the room immediately.
+# sent_id = 11
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	2	nummod	_	start_char=1127|end_char=1130
+2	day	day	NOUN	NN	Number=Sing	16	obl:tmod	_	start_char=1131|end_char=1134|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1134|end_char=1135
+4	when	when	ADV	WRB	PronType=Int	6	advmod	_	start_char=1136|end_char=1140
+5	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	start_char=1141|end_char=1143
+6	talked	talk	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	16	advcl	_	start_char=1144|end_char=1150
+7	about	about	ADP	IN	_	9	case	_	start_char=1151|end_char=1156
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1157|end_char=1160
+9	square	square	NOUN	NN	Number=Sing	6	obl	_	start_char=1161|end_char=1167
+10	of	of	ADP	IN	_	12	case	_	start_char=1168|end_char=1170
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1171|end_char=1174
+12	objective	objective	NOUN	NN	Number=Sing	9	nmod	_	start_char=1175|end_char=1184|SpaceAfter=No
+13	,	,	PUNCT	,	_	6	punct	_	start_char=1184|end_char=1185|SpacesAfter=\s\s
+14	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=1187|end_char=1190
+15	teacher	teacher	NOUN	NN	Number=Sing	16	nsubj	_	start_char=1191|end_char=1198
+16	got	get	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1199|end_char=1202|SpacesAfter=\s\s
+17	a	a	DET	DT	Definite=Ind|PronType=Art	19	det	_	start_char=1204|end_char=1205
+18	few	few	ADJ	JJ	Degree=Pos	19	amod	_	start_char=1206|end_char=1209
+19	students	student	NOUN	NNS	Number=Plur	16	obj	_	start_char=1210|end_char=1218
+20	to	to	PART	TO	_	21	mark	_	start_char=1219|end_char=1221
+21	stand	stand	VERB	VB	VerbForm=Inf	16	advcl	_	start_char=1222|end_char=1227
+22	up	up	ADP	RP	_	21	compound:prt	_	start_char=1228|end_char=1230
+23	and	and	CCONJ	CC	_	24	cc	_	start_char=1231|end_char=1234
+24	measure	measure	VERB	VB	VerbForm=Inf	21	conj	_	start_char=1235|end_char=1242
+25	the	the	DET	DT	Definite=Def|PronType=Art	26	det	_	start_char=1243|end_char=1246
+26	length	length	NOUN	NN	Number=Sing	24	obj	_	start_char=1247|end_char=1253
+27	and	and	CCONJ	CC	_	28	cc	_	start_char=1254|end_char=1257
+28	width	width	NOUN	NN	Number=Sing	26	conj	_	start_char=1258|end_char=1263
+29	of	of	ADP	IN	_	31	case	_	start_char=1264|end_char=1266
+30	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	31	nmod:poss	_	start_char=1267|end_char=1270
+31	classroom	classroom	NOUN	NN	Number=Sing	26	nmod	_	start_char=1271|end_char=1280
+32	so	so	SCONJ	IN	_	36	mark	_	start_char=1281|end_char=1283
+33	that	that	SCONJ	IN	_	32	fixed	_	start_char=1284|end_char=1288
+34	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	36	nsubj	_	start_char=1289|end_char=1291
+35	could	could	AUX	MD	VerbForm=Fin	36	aux	_	start_char=1292|end_char=1297
+36	figure	figure	VERB	VB	VerbForm=Inf	24	advcl	_	start_char=1298|end_char=1304
+37	out	out	ADP	RP	_	36	compound:prt	_	start_char=1305|end_char=1308
+38	the	the	DET	DT	Definite=Def|PronType=Art	40	det	_	start_char=1309|end_char=1312
+39	exact	exact	ADJ	JJ	Degree=Pos	40	amod	_	start_char=1313|end_char=1318
+40	numbers	number	NOUN	NNS	Number=Plur	36	obj	_	start_char=1319|end_char=1326
+41	of	of	ADP	IN	_	42	case	_	start_char=1327|end_char=1329
+42	objective	objective	NOUN	NN	Number=Sing	40	nmod	_	start_char=1330|end_char=1339
+43	and	and	CCONJ	CC	_	44	cc	_	start_char=1340|end_char=1343
+44	caculate	caculate	VERB	VB	VerbForm=Inf	36	conj	_	start_char=1344|end_char=1352
+45	the	the	DET	DT	Definite=Def|PronType=Art	46	det	_	start_char=1353|end_char=1356
+46	square	square	NOUN	NN	Number=Sing	44	obj	_	start_char=1357|end_char=1363
+47	of	of	ADP	IN	_	49	case	_	start_char=1364|end_char=1366
+48	the	the	DET	DT	Definite=Def|PronType=Art	49	det	_	start_char=1367|end_char=1370
+49	room	room	NOUN	NN	Number=Sing	46	nmod	_	start_char=1371|end_char=1375|SpacesAfter=\s\s
+50	immediately	immediately	ADV	RB	_	44	advmod	_	start_char=1377|end_char=1388|SpaceAfter=No
+51	.	.	PUNCT	.	_	16	punct	_	start_char=1388|end_char=1389
+
+# text = As a result, we learnt the idea and concept through the factss we did.
+# sent_id = 12
+1	As	as	ADP	IN	_	3	case	_	start_char=1390|end_char=1392
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=1393|end_char=1394
+3	result	result	NOUN	NN	Number=Sing	6	obl	_	start_char=1395|end_char=1401|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=1401|end_char=1402
+5	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	start_char=1403|end_char=1405
+6	learnt	learn	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1406|end_char=1412
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1413|end_char=1416
+8	idea	idea	NOUN	NN	Number=Sing	6	obj	_	start_char=1417|end_char=1421
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=1422|end_char=1425
+10	concept	concept	NOUN	NN	Number=Sing	8	conj	_	start_char=1426|end_char=1433
+11	through	through	ADP	IN	_	13	case	_	start_char=1434|end_char=1441
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1442|end_char=1445
+13	factss	factss	NOUN	NN	Number=Sing	6	obl	_	start_char=1446|end_char=1452
+14	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	15	nsubj	_	start_char=1453|end_char=1455
+15	did	do	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	13	acl:relcl	_	start_char=1456|end_char=1459|SpaceAfter=No
+16	.	.	PUNCT	.	_	6	punct	_	start_char=1459|end_char=1460|SpacesAfter=\s\s\n\n
+
+# text = In conclusion, I personally believe that people hardly to understand the ideas and concepts unless they learn the facts.
+# sent_id = 13
+1	In	in	ADP	IN	_	2	case	_	start_char=1464|end_char=1466
+2	conclusion	conclusion	NOUN	NN	Number=Sing	6	obl	_	start_char=1467|end_char=1477|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1477|end_char=1478
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=1479|end_char=1480
+5	personally	personally	ADV	RB	_	6	advmod	_	start_char=1481|end_char=1491
+6	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1492|end_char=1499
+7	that	that	SCONJ	IN	_	11	mark	_	start_char=1500|end_char=1504
+8	people	person	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=1505|end_char=1511
+9	hardly	hardly	ADV	RB	_	11	advmod	_	start_char=1512|end_char=1518
+10	to	to	PART	TO	_	11	mark	_	start_char=1519|end_char=1521
+11	understand	understand	VERB	VB	VerbForm=Inf	6	ccomp	_	start_char=1522|end_char=1532
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1533|end_char=1536
+13	ideas	idea	NOUN	NNS	Number=Plur	11	obj	_	start_char=1537|end_char=1542
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=1543|end_char=1546
+15	concepts	concept	NOUN	NNS	Number=Plur	13	conj	_	start_char=1547|end_char=1555
+16	unless	unless	SCONJ	IN	_	18	mark	_	start_char=1556|end_char=1562
+17	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	18	nsubj	_	start_char=1563|end_char=1567
+18	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	advcl	_	start_char=1568|end_char=1573
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=1574|end_char=1577
+20	facts	fact	NOUN	NNS	Number=Plur	18	obj	_	start_char=1578|end_char=1583|SpaceAfter=No
+21	.	.	PUNCT	.	_	6	punct	_	start_char=1583|end_char=1584
+
+# text = Facts help us to completely understand and solve
+# sent_id = 14
+1	Facts	fact	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=1585|end_char=1590
+2	help	help	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1591|end_char=1595
+3	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	2	obj	_	start_char=1596|end_char=1598
+4	to	to	PART	TO	_	6	mark	_	start_char=1599|end_char=1601
+5	completely	completely	ADV	RB	_	6	advmod	_	start_char=1602|end_char=1612
+6	understand	understand	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=1613|end_char=1623
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=1624|end_char=1627
+8	solve	solve	VERB	VB	VerbForm=Inf	6	conj	_	start_char=1628|end_char=1633|SpaceAfter=No
+

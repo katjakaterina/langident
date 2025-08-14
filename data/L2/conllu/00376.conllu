@@ -1,0 +1,296 @@
+# text = When I think of TV commercials, catalogs, and advertisements in a town, I certain agree that most advertisements make products seem much better than they really are.
+# sent_id = 0
+1	When	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=0|end_char=4
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=5|end_char=6
+3	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	18	advcl	_	start_char=7|end_char=12
+4	of	of	ADP	IN	_	6	case	_	start_char=13|end_char=15
+5	TV	TV	NOUN	NN	Number=Sing	6	compound	_	start_char=16|end_char=18
+6	commercials	commercial	NOUN	NNS	Number=Plur	3	obl	_	start_char=19|end_char=30|SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	start_char=30|end_char=31
+8	catalogs	catalog	NOUN	NNS	Number=Plur	6	conj	_	start_char=32|end_char=40|SpaceAfter=No
+9	,	,	PUNCT	,	_	11	punct	_	start_char=40|end_char=41
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=42|end_char=45
+11	advertisements	advertisement	NOUN	NNS	Number=Plur	6	conj	_	start_char=46|end_char=60
+12	in	in	ADP	IN	_	14	case	_	start_char=61|end_char=63
+13	a	a	DET	DT	Definite=Ind|PronType=Art	14	det	_	start_char=64|end_char=65
+14	town	town	NOUN	NN	Number=Sing	3	obl	_	start_char=66|end_char=70|SpaceAfter=No
+15	,	,	PUNCT	,	_	3	punct	_	start_char=70|end_char=71
+16	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	18	nsubj	_	start_char=72|end_char=73
+17	certain	certain	ADJ	JJ	Degree=Pos	18	advmod	_	start_char=74|end_char=81
+18	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=82|end_char=87
+19	that	that	SCONJ	IN	_	22	mark	_	start_char=88|end_char=92
+20	most	most	ADJ	JJS	Degree=Sup	21	amod	_	start_char=93|end_char=97
+21	advertisements	advertisement	NOUN	NNS	Number=Plur	22	nsubj	_	start_char=98|end_char=112
+22	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	ccomp	_	start_char=113|end_char=117
+23	products	product	NOUN	NNS	Number=Plur	22	obj	_	start_char=118|end_char=126
+24	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	xcomp	_	start_char=127|end_char=131
+25	much	much	ADV	RB	_	26	advmod	_	start_char=132|end_char=136
+26	better	good	ADJ	JJR	Degree=Cmp	24	xcomp	_	start_char=137|end_char=143
+27	than	than	SCONJ	IN	_	30	mark	_	start_char=144|end_char=148
+28	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	30	nsubj	_	start_char=149|end_char=153
+29	really	really	ADV	RB	_	30	advmod	_	start_char=154|end_char=160
+30	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	26	advcl	_	start_char=161|end_char=164|SpaceAfter=No
+31	.	.	PUNCT	.	_	18	punct	_	start_char=164|end_char=165|SpacesAfter=\s\n\n
+
+# text = The purpose of advertisements is promoting the products' sales.
+# sent_id = 1
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=168|end_char=171
+2	purpose	purpose	NOUN	NN	Number=Sing	6	nsubj:outer	_	start_char=172|end_char=179
+3	of	of	ADP	IN	_	4	case	_	start_char=180|end_char=182
+4	advertisements	advertisement	NOUN	NNS	Number=Plur	2	nmod	_	start_char=183|end_char=197
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=198|end_char=200
+6	promoting	promote	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=201|end_char=210
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=211|end_char=214
+8-9	products'	_	_	_	_	_	_	_	start_char=215|end_char=224
+8	products	product	NOUN	NNS	Number=Plur	10	nmod:poss	_	start_char=215|end_char=223
+9	'	's	PART	POS	_	8	case	_	start_char=223|end_char=224
+10	sales	sale	NOUN	NNS	Number=Plur	6	obj	_	start_char=225|end_char=230|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=230|end_char=231
+
+# text = Therefore, I think it is a natural sequence that advertisements try to make prtoducts seem better as much as possible.
+# sent_id = 2
+1	Therefore	therefore	ADV	RB	_	4	advmod	_	start_char=232|end_char=241|SpaceAfter=No
+2	,	,	PUNCT	,	_	4	punct	_	start_char=241|end_char=242
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=243|end_char=244
+4	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=245|end_char=250
+5	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	9	expl	_	start_char=251|end_char=253
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=254|end_char=256
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=257|end_char=258
+8	natural	natural	ADJ	JJ	Degree=Pos	9	amod	_	start_char=259|end_char=266
+9	sequence	sequence	NOUN	NN	Number=Sing	4	ccomp	_	start_char=267|end_char=275
+10	that	that	PRON	WDT	PronType=Rel	12	mark	_	start_char=276|end_char=280
+11	advertisements	advertisement	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=281|end_char=295
+12	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	start_char=296|end_char=299
+13	to	to	PART	TO	_	14	mark	_	start_char=300|end_char=302
+14	make	make	VERB	VB	VerbForm=Inf	12	xcomp	_	start_char=303|end_char=307
+15	prtoducts	prtoduct	NOUN	NNS	Number=Plur	14	obj	_	start_char=308|end_char=317
+16	seem	seem	VERB	VB	VerbForm=Inf	14	xcomp	_	start_char=318|end_char=322
+17	better	good	ADJ	JJR	Degree=Cmp	16	xcomp	_	start_char=323|end_char=329
+18	as	as	ADV	RB	_	19	advmod	_	start_char=330|end_char=332
+19	much	much	ADV	RB	Degree=Pos	16	advmod	_	start_char=333|end_char=337
+20	as	as	SCONJ	IN	_	21	mark	_	start_char=338|end_char=340
+21	possible	possible	ADJ	JJ	Degree=Pos	19	advcl	_	start_char=341|end_char=349|SpaceAfter=No
+22	.	.	PUNCT	.	_	4	punct	_	start_char=349|end_char=350
+
+# text = Therefore, customers should be aware of the nature of advertisements and should carefully examine the products before purchase.
+# sent_id = 3
+1	Therefore	therefore	ADV	RB	_	6	advmod	_	start_char=351|end_char=360|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=360|end_char=361
+3	customers	customer	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=362|end_char=371
+4	should	should	AUX	MD	VerbForm=Fin	6	aux	_	start_char=372|end_char=378
+5	be	be	AUX	VB	VerbForm=Inf	6	cop	_	start_char=379|end_char=381
+6	aware	aware	ADJ	JJ	Degree=Pos	0	root	_	start_char=382|end_char=387
+7	of	of	ADP	IN	_	9	case	_	start_char=388|end_char=390
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=391|end_char=394
+9	nature	nature	NOUN	NN	Number=Sing	6	obl	_	start_char=395|end_char=401
+10	of	of	ADP	IN	_	11	case	_	start_char=402|end_char=404
+11	advertisements	advertisement	NOUN	NNS	Number=Plur	9	nmod	_	start_char=405|end_char=419
+12	and	and	CCONJ	CC	_	15	cc	_	start_char=420|end_char=423
+13	should	should	AUX	MD	VerbForm=Fin	15	aux	_	start_char=424|end_char=430
+14	carefully	carefully	ADV	RB	_	15	advmod	_	start_char=431|end_char=440
+15	examine	examine	VERB	VB	VerbForm=Inf	6	conj	_	start_char=441|end_char=448
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=449|end_char=452
+17	products	product	NOUN	NNS	Number=Plur	15	obj	_	start_char=453|end_char=461
+18	before	before	ADP	IN	_	19	case	_	start_char=462|end_char=468
+19	purchase	purchase	NOUN	NN	Number=Sing	15	obl	_	start_char=469|end_char=477|SpaceAfter=No
+20	.	.	PUNCT	.	_	6	punct	_	start_char=477|end_char=478|SpacesAfter=\s\n\n
+
+# text = However, this nature of advertisements has become a growing concern today.
+# sent_id = 4
+1	However	however	ADV	RB	_	8	advmod	_	start_char=481|end_char=488|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=488|end_char=489
+3	this	this	DET	DT	Number=Sing|PronType=Dem	4	det	_	start_char=490|end_char=494
+4	nature	nature	NOUN	NN	Number=Sing	8	nsubj	_	start_char=495|end_char=501
+5	of	of	ADP	IN	_	6	case	_	start_char=502|end_char=504
+6	advertisements	advertisement	NOUN	NNS	Number=Plur	4	nmod	_	start_char=505|end_char=519
+7	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux	_	start_char=520|end_char=523
+8	become	become	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=524|end_char=530
+9	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=531|end_char=532
+10	growing	grow	VERB	VBG	VerbForm=Ger	11	amod	_	start_char=533|end_char=540
+11	concern	concern	NOUN	NN	Number=Sing	8	xcomp	_	start_char=541|end_char=548
+12	today	today	NOUN	NN	Number=Sing	11	obl:tmod	_	start_char=549|end_char=554|SpaceAfter=No
+13	.	.	PUNCT	.	_	8	punct	_	start_char=554|end_char=555
+
+# text = It has been for a while since catalog shoppings started, and online shoppings have been significantly increasing lately.
+# sent_id = 5
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=556|end_char=558
+2	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=559|end_char=562
+3	been	be	AUX	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=563|end_char=567
+4	for	for	ADP	IN	_	6	case	_	start_char=568|end_char=571
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=572|end_char=573
+6	while	while	NOUN	NN	Number=Sing	3	obl	_	start_char=574|end_char=579
+7	since	since	SCONJ	IN	_	10	mark	_	start_char=580|end_char=585
+8	catalog	catalog	NOUN	NN	Number=Sing	9	compound	_	start_char=586|end_char=593
+9	shoppings	shopping	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=594|end_char=603
+10	started	start	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	3	advcl	_	start_char=604|end_char=611|SpaceAfter=No
+11	,	,	PUNCT	,	_	18	punct	_	start_char=611|end_char=612
+12	and	and	CCONJ	CC	_	18	cc	_	start_char=613|end_char=616
+13	online	online	ADJ	JJ	Degree=Pos	14	amod	_	start_char=617|end_char=623
+14	shoppings	shopping	NOUN	NNS	Number=Plur	18	nsubj	_	start_char=624|end_char=633
+15	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	aux	_	start_char=634|end_char=638
+16	been	be	AUX	VBN	Tense=Past|VerbForm=Part	18	aux	_	start_char=639|end_char=643
+17	significantly	significantly	ADV	RB	_	18	advmod	_	start_char=644|end_char=657
+18	increasing	increase	VERB	VBG	Tense=Pres|VerbForm=Part	3	conj	_	start_char=658|end_char=668
+19	lately	lately	ADV	RB	_	18	advmod	_	start_char=669|end_char=675|SpaceAfter=No
+20	.	.	PUNCT	.	_	3	punct	_	start_char=675|end_char=676
+
+# text = Customes cannot look closely at or touch products before perchase on catalog and online shoppings.
+# sent_id = 6
+1	Customes	custome	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=677|end_char=685
+2-3	cannot	_	_	_	_	_	_	_	start_char=686|end_char=692
+2	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=686|end_char=689
+3	not	not	PART	RB	_	4	advmod	_	start_char=689|end_char=692
+4	look	look	VERB	VB	VerbForm=Inf	0	root	_	start_char=693|end_char=697
+5	closely	closely	ADV	RB	_	4	advmod	_	start_char=698|end_char=705
+6	at	at	ADP	IN	_	9	case	_	start_char=706|end_char=708
+7	or	or	CCONJ	CC	_	8	cc	_	start_char=709|end_char=711
+8	touch	touch	VERB	VB	VerbForm=Inf	6	conj	_	start_char=712|end_char=717
+9	products	product	NOUN	NNS	Number=Plur	4	obl	_	start_char=718|end_char=726
+10	before	before	ADP	IN	_	11	case	_	start_char=727|end_char=733
+11	perchase	perchase	NOUN	NN	Number=Sing	4	obl	_	start_char=734|end_char=742
+12	on	on	ADP	IN	_	13	case	_	start_char=743|end_char=745
+13	catalog	catalog	NOUN	NN	Number=Sing	11	nmod	_	start_char=746|end_char=753
+14	and	and	CCONJ	CC	_	16	cc	_	start_char=754|end_char=757
+15	online	online	ADJ	JJ	Degree=Pos	16	amod	_	start_char=758|end_char=764
+16	shoppings	shopping	NOUN	NNS	Number=Plur	13	conj	_	start_char=765|end_char=774|SpaceAfter=No
+17	.	.	PUNCT	.	_	4	punct	_	start_char=774|end_char=775
+
+# text = If advertisements make products look too much better than they are really are, customers may regret the purchase when they have the products in their hands.
+# sent_id = 7
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=776|end_char=778
+2	advertisements	advertisement	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=779|end_char=793
+3	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	_	start_char=794|end_char=798
+4	products	product	NOUN	NNS	Number=Plur	3	obj	_	start_char=799|end_char=807
+5	look	look	VERB	VB	Mood=Ind|VerbForm=Fin	3	xcomp	_	start_char=808|end_char=812
+6	too	too	ADV	RB	_	7	advmod	_	start_char=813|end_char=816
+7	much	much	ADV	RB	_	8	advmod	_	start_char=817|end_char=821
+8	better	good	ADJ	JJR	Degree=Cmp	5	xcomp	_	start_char=822|end_char=828
+9	than	than	SCONJ	IN	_	13	mark	_	start_char=829|end_char=833
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=834|end_char=838
+11	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=839|end_char=842
+12	really	really	ADV	RB	_	13	advmod	_	start_char=843|end_char=849
+13	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	advcl	_	start_char=850|end_char=853|SpaceAfter=No
+14	,	,	PUNCT	,	_	17	punct	_	start_char=853|end_char=854
+15	customers	customer	NOUN	NNS	Number=Plur	17	nsubj	_	start_char=855|end_char=864
+16	may	may	AUX	MD	VerbForm=Fin	17	aux	_	start_char=865|end_char=868
+17	regret	regret	VERB	VB	VerbForm=Inf	0	root	_	start_char=869|end_char=875
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=876|end_char=879
+19	purchase	purchase	NOUN	NN	Number=Sing	17	obj	_	start_char=880|end_char=888
+20	when	when	ADV	WRB	PronType=Int	22	advmod	_	start_char=889|end_char=893
+21	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	22	nsubj	_	start_char=894|end_char=898
+22	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	_	start_char=899|end_char=903
+23	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=904|end_char=907
+24	products	product	NOUN	NNS	Number=Plur	22	obj	_	start_char=908|end_char=916
+25	in	in	ADP	IN	_	27	case	_	start_char=917|end_char=919
+26	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	27	nmod:poss	_	start_char=920|end_char=925
+27	hands	hand	NOUN	NNS	Number=Plur	24	nmod	_	start_char=926|end_char=931|SpaceAfter=No
+28	.	.	PUNCT	.	_	17	punct	_	start_char=931|end_char=932
+
+# text = I often see this situation happens around me.
+# sent_id = 8
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=933|end_char=934
+2	often	often	ADV	RB	Degree=Pos	3	advmod	_	start_char=935|end_char=940
+3	see	see	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=941|end_char=944
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=945|end_char=949
+5	situation	situation	NOUN	NN	Number=Sing	6	nsubj	_	start_char=950|end_char=959
+6	happens	happen	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	start_char=960|end_char=967
+7	around	around	ADP	IN	_	8	case	_	start_char=968|end_char=974
+8	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	6	obl	_	start_char=975|end_char=977|SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	start_char=977|end_char=978|SpacesAfter=\s\n\n
+
+# text = I think it relies on the marketing strategies and also moral of sellers how much better advertisements are allowed to make products seem.
+# sent_id = 9
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=981|end_char=982
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=983|end_char=988
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=989|end_char=991
+4	relies	rely	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=992|end_char=998
+5	on	on	ADP	IN	_	8	case	_	start_char=999|end_char=1001
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1002|end_char=1005
+7	marketing	marketing	NOUN	NN	Number=Sing	8	compound	_	start_char=1006|end_char=1015
+8	strategies	strategy	NOUN	NNS	Number=Plur	4	obl	_	start_char=1016|end_char=1026
+9	and	and	CCONJ	CC	_	11	cc	_	start_char=1027|end_char=1030
+10	also	also	ADV	RB	_	11	advmod	_	start_char=1031|end_char=1035
+11	moral	moral	ADJ	JJ	Degree=Pos	8	conj	_	start_char=1036|end_char=1041
+12	of	of	ADP	IN	_	13	case	_	start_char=1042|end_char=1044
+13	sellers	seller	NOUN	NNS	Number=Plur	11	obl	_	start_char=1045|end_char=1052
+14	how	how	ADV	WRB	PronType=Int	15	advmod	_	start_char=1053|end_char=1056
+15	much	much	ADJ	JJ	Degree=Pos	19	advmod	_	start_char=1057|end_char=1061
+16	better	good	ADJ	JJR	Degree=Cmp	17	amod	_	start_char=1062|end_char=1068
+17	advertisements	advertisement	NOUN	NNS	Number=Plur	19	nsubj:pass	_	start_char=1069|end_char=1083
+18	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	aux:pass	_	start_char=1084|end_char=1087
+19	allowed	allow	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	11	acl	_	start_char=1088|end_char=1095
+20	to	to	PART	TO	_	21	mark	_	start_char=1096|end_char=1098
+21	make	make	VERB	VB	VerbForm=Inf	19	advcl	_	start_char=1099|end_char=1103
+22	products	product	NOUN	NNS	Number=Plur	21	obj	_	start_char=1104|end_char=1112
+23	seem	seem	VERB	VB	VerbForm=Inf	21	xcomp	_	start_char=1113|end_char=1117|SpaceAfter=No
+24	.	.	PUNCT	.	_	2	punct	_	start_char=1117|end_char=1118
+
+# text = Sellers definetely should provide as detailed written information as possible other than " a nice picture."
+# sent_id = 10
+1	Sellers	seller	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1119|end_char=1126
+2	definetely	definetely	ADV	RB	_	4	advmod	_	start_char=1127|end_char=1137
+3	should	should	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1138|end_char=1144
+4	provide	provide	VERB	VB	VerbForm=Inf	0	root	_	start_char=1145|end_char=1152
+5	as	as	ADV	RB	_	6	advmod	_	start_char=1153|end_char=1155
+6	detailed	detailed	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1156|end_char=1164
+7	written	write	VERB	VBN	Tense=Past|VerbForm=Part	8	amod	_	start_char=1165|end_char=1172
+8	information	information	NOUN	NN	Number=Sing	4	obj	_	start_char=1173|end_char=1184
+9	as	as	SCONJ	IN	_	10	mark	_	start_char=1185|end_char=1187
+10	possible	possible	ADJ	JJ	Degree=Pos	6	advcl	_	start_char=1188|end_char=1196
+11	other	other	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=1197|end_char=1202
+12	than	than	ADP	IN	_	16	case	_	start_char=1203|end_char=1207
+13	"	"	PUNCT	``	_	16	punct	_	start_char=1208|end_char=1209
+14	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=1210|end_char=1211
+15	nice	nice	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1212|end_char=1216
+16	picture	picture	NOUN	NN	Number=Sing	11	obl	_	start_char=1217|end_char=1224|SpaceAfter=No
+17	.	.	PUNCT	.	_	4	punct	_	start_char=1224|end_char=1225|SpaceAfter=No
+18	"	"	PUNCT	''	_	4	punct	_	start_char=1225|end_char=1226
+
+# text = Sellers also may need to provide the information that customers often misunderstand about the product.
+# sent_id = 11
+1	Sellers	seller	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1227|end_char=1234
+2	also	also	ADV	RB	_	4	advmod	_	start_char=1235|end_char=1239
+3	may	may	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1240|end_char=1243
+4	need	need	VERB	VB	VerbForm=Inf	0	root	_	start_char=1244|end_char=1248
+5	to	to	PART	TO	_	6	mark	_	start_char=1249|end_char=1251
+6	provide	provide	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=1252|end_char=1259
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1260|end_char=1263
+8	information	information	NOUN	NN	Number=Sing	6	obj	_	start_char=1264|end_char=1275
+9	that	that	PRON	WDT	PronType=Rel	12	obj	_	start_char=1276|end_char=1280
+10	customers	customer	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=1281|end_char=1290
+11	often	often	ADV	RB	_	12	advmod	_	start_char=1291|end_char=1296
+12	misunderstand	misunderstand	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	start_char=1297|end_char=1310
+13	about	about	ADP	IN	_	15	case	_	start_char=1311|end_char=1316
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=1317|end_char=1320
+15	product	product	NOUN	NN	Number=Sing	12	obl	_	start_char=1321|end_char=1328|SpaceAfter=No
+16	.	.	PUNCT	.	_	4	punct	_	start_char=1328|end_char=1329
+
+# text = Sellers who are sincere about their products eventually attain customers' trust, and become a winner in the field of products, hopefully.
+# sent_id = 12
+1	Sellers	seller	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=1330|end_char=1337
+2	who	who	PRON	WP	PronType=Rel	4	nsubj	_	start_char=1338|end_char=1341
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=1342|end_char=1345
+4	sincere	sincere	ADJ	JJ	Degree=Pos	1	acl:relcl	_	start_char=1346|end_char=1353
+5	about	about	ADP	IN	_	7	case	_	start_char=1354|end_char=1359
+6	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=1360|end_char=1365
+7	products	product	NOUN	NNS	Number=Plur	4	obl	_	start_char=1366|end_char=1374
+8	eventually	eventually	ADV	RB	_	9	advmod	_	start_char=1375|end_char=1385
+9	attain	attain	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1386|end_char=1392
+10-11	customers'	_	_	_	_	_	_	_	start_char=1393|end_char=1403
+10	customers	customer	NOUN	NNS	Number=Plur	12	nmod:poss	_	start_char=1393|end_char=1402
+11	'	's	PART	POS	_	10	case	_	start_char=1402|end_char=1403
+12	trust	trust	NOUN	NN	Number=Sing	9	obj	_	start_char=1404|end_char=1409|SpaceAfter=No
+13	,	,	PUNCT	,	_	15	punct	_	start_char=1409|end_char=1410
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=1411|end_char=1414
+15	become	become	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	conj	_	start_char=1415|end_char=1421
+16	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	_	start_char=1422|end_char=1423
+17	winner	winner	NOUN	NN	Number=Sing	15	xcomp	_	start_char=1424|end_char=1430
+18	in	in	ADP	IN	_	20	case	_	start_char=1431|end_char=1433
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=1434|end_char=1437
+20	field	field	NOUN	NN	Number=Sing	17	nmod	_	start_char=1438|end_char=1443
+21	of	of	ADP	IN	_	22	case	_	start_char=1444|end_char=1446
+22	products	product	NOUN	NNS	Number=Plur	20	nmod	_	start_char=1447|end_char=1455|SpaceAfter=No
+23	,	,	PUNCT	,	_	24	punct	_	start_char=1455|end_char=1456
+24	hopefully	hopefully	ADV	RB	_	15	advmod	_	start_char=1457|end_char=1466|SpaceAfter=No
+25	.	.	PUNCT	.	_	9	punct	_	start_char=1466|end_char=1467|SpaceAfter=No
+

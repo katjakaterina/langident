@@ -1,0 +1,413 @@
+# text = I agree with this statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=4|end_char=5|SpacesBefore=\s\s\s\s
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=6|end_char=11
+3	with	with	ADP	IN	_	5	case	_	start_char=12|end_char=16
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=17|end_char=21
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=22|end_char=31|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=31|end_char=32
+
+# text = the people who want to be successful must do something speciall.
+# sent_id = 1
+1	the	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=33|end_char=36
+2	people	person	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=37|end_char=43
+3	who	who	PRON	WP	PronType=Rel	4	nsubj	_	start_char=44|end_char=47
+4	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	start_char=48|end_char=52
+5	to	to	PART	TO	_	7	mark	_	start_char=53|end_char=55
+6	be	be	AUX	VB	VerbForm=Inf	7	cop	_	start_char=56|end_char=58
+7	successful	successful	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=59|end_char=69
+8	must	must	AUX	MD	VerbForm=Fin	9	aux	_	start_char=70|end_char=74
+9	do	do	VERB	VB	VerbForm=Inf	0	root	_	start_char=75|end_char=77
+10	something	something	PRON	NN	Number=Sing|PronType=Ind	9	obj	_	start_char=78|end_char=87
+11	speciall	speciall	ADJ	JJ	Degree=Pos	10	amod	_	start_char=88|end_char=96|SpaceAfter=No
+12	.	.	PUNCT	.	_	9	punct	_	start_char=96|end_char=97
+
+# text = you can't just stay there and keep the thing you have already known.
+# sent_id = 2
+1	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	5	nsubj	_	start_char=98|end_char=101
+2-3	can't	_	_	_	_	_	_	_	start_char=102|end_char=107
+2	ca	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=102|end_char=104
+3	n't	not	PART	RB	_	5	advmod	_	start_char=104|end_char=107
+4	just	just	ADV	RB	_	5	advmod	_	start_char=108|end_char=112
+5	stay	stay	VERB	VB	VerbForm=Inf	0	root	_	start_char=113|end_char=117
+6	there	there	ADV	RB	PronType=Dem	5	advmod	_	start_char=118|end_char=123
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=124|end_char=127
+8	keep	keep	VERB	VB	VerbForm=Inf	5	conj	_	start_char=128|end_char=132
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=133|end_char=136
+10	thing	thing	NOUN	NN	Number=Sing	8	obj	_	start_char=137|end_char=142
+11	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	14	nsubj	_	start_char=143|end_char=146
+12	have	have	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=147|end_char=151
+13	already	already	ADV	RB	_	14	advmod	_	start_char=152|end_char=159
+14	known	know	VERB	VBN	Tense=Past|VerbForm=Part	10	acl:relcl	_	start_char=160|end_char=165|SpaceAfter=No
+15	.	.	PUNCT	.	_	5	punct	_	start_char=165|end_char=166|SpacesAfter=\n\s\s\s\s
+
+# text = The most important thing for a successful people is creative, you must do something that nobody did it before.
+# sent_id = 3
+1	The	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=171|end_char=174
+2	most	most	ADV	RBS	Degree=Sup	3	advmod	_	start_char=175|end_char=179
+3	important	important	ADJ	JJ	Degree=Pos	4	amod	_	start_char=180|end_char=189
+4	thing	thing	NOUN	NN	Number=Sing	10	nsubj	_	start_char=190|end_char=195
+5	for	for	ADP	IN	_	8	case	_	start_char=196|end_char=199
+6	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=200|end_char=201
+7	successful	successful	ADJ	JJ	Degree=Pos	8	amod	_	start_char=202|end_char=212
+8	people	person	NOUN	NNS	Number=Plur	4	nmod	_	start_char=213|end_char=219
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=220|end_char=222
+10	creative	creative	ADJ	JJ	Degree=Pos	0	root	_	start_char=223|end_char=231|SpaceAfter=No
+11	,	,	PUNCT	,	_	10	punct	_	start_char=231|end_char=232
+12	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	14	nsubj	_	start_char=233|end_char=236
+13	must	must	AUX	MD	VerbForm=Fin	14	aux	_	start_char=237|end_char=241
+14	do	do	VERB	VB	VerbForm=Inf	10	parataxis	_	start_char=242|end_char=244
+15	something	something	PRON	NN	Number=Sing|PronType=Ind	14	obj	_	start_char=245|end_char=254
+16	that	that	PRON	WDT	PronType=Rel	18	obl	_	start_char=255|end_char=259
+17	nobody	nobody	PRON	NN	Number=Sing|PronType=Neg	18	nsubj	_	start_char=260|end_char=266
+18	did	do	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	15	acl:relcl	_	start_char=267|end_char=270
+19	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	18	obj	_	start_char=271|end_char=273
+20	before	before	ADV	RB	_	18	advmod	_	start_char=274|end_char=280|SpaceAfter=No
+21	.	.	PUNCT	.	_	10	punct	_	start_char=280|end_char=281
+
+# text = for example, at the early of the national basketball assosiation(NBA), that time, every plyer all shoot without the jumping, i don't know why they didn't shoot with the jump, maybe just because nobody thought about it, they all just stayed there in that little circle.
+# sent_id = 4
+1	for	for	ADP	IN	_	2	case	_	start_char=282|end_char=285
+2	example	example	NOUN	NN	Number=Sing	30	obl	_	start_char=286|end_char=293|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=293|end_char=294
+4	at	at	ADP	IN	_	6	case	_	start_char=295|end_char=297
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=298|end_char=301
+6	early	early	ADJ	JJ	Degree=Pos	30	obl	_	start_char=302|end_char=307
+7	of	of	ADP	IN	_	11	case	_	start_char=308|end_char=310
+8	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=311|end_char=314
+9	national	national	ADJ	JJ	Degree=Pos	11	amod	_	start_char=315|end_char=323
+10	basketball	basketball	NOUN	NN	Number=Sing	11	compound	_	start_char=324|end_char=334
+11	assosiation	assosiation	NOUN	NN	Number=Sing	6	nmod	_	start_char=335|end_char=346|SpaceAfter=No
+12	(	(	PUNCT	-LRB-	_	13	punct	_	start_char=346|end_char=347|SpaceAfter=No
+13	NBA	NBA	PROPN	NNP	Number=Sing	11	appos	_	start_char=347|end_char=350|SpaceAfter=No
+14	)	)	PUNCT	-RRB-	_	13	punct	_	start_char=350|end_char=351|SpaceAfter=No
+15	,	,	PUNCT	,	_	6	punct	_	start_char=351|end_char=352
+16	that	that	DET	DT	Number=Sing|PronType=Dem	17	det	_	start_char=353|end_char=357
+17	time	time	NOUN	NN	Number=Sing	22	obl:tmod	_	start_char=358|end_char=362|SpaceAfter=No
+18	,	,	PUNCT	,	_	17	punct	_	start_char=362|end_char=363
+19	every	every	DET	DT	_	20	det	_	start_char=364|end_char=369
+20	plyer	plyer	NOUN	NN	Number=Sing	22	nsubj	_	start_char=370|end_char=375
+21	all	all	DET	DT	_	20	advmod	_	start_char=376|end_char=379
+22	shoot	shoot	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	30	ccomp	_	start_char=380|end_char=385
+23	without	without	ADP	IN	_	25	case	_	start_char=386|end_char=393
+24	the	the	DET	DT	Definite=Def|PronType=Art	25	det	_	start_char=394|end_char=397
+25	jumping	jump	NOUN	NN	Number=Sing	22	obl	_	start_char=398|end_char=405|SpaceAfter=No
+26	,	,	PUNCT	,	_	6	punct	_	start_char=405|end_char=406
+27	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	30	nsubj	_	start_char=407|end_char=408
+28-29	don't	_	_	_	_	_	_	_	start_char=409|end_char=414
+28	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	30	aux	_	start_char=409|end_char=411
+29	n't	not	PART	RB	_	30	advmod	_	start_char=411|end_char=414
+30	know	know	VERB	VB	VerbForm=Inf	0	root	_	start_char=415|end_char=419
+31	why	why	ADV	WRB	PronType=Rel	30	obj	_	start_char=420|end_char=423
+32	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	35	nsubj	_	start_char=424|end_char=428
+33-34	didn't	_	_	_	_	_	_	_	start_char=429|end_char=435
+33	did	do	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	35	aux	_	start_char=429|end_char=432
+34	n't	not	PART	RB	_	35	advmod	_	start_char=432|end_char=435
+35	shoot	shoot	VERB	VB	VerbForm=Inf	31	advcl:relcl	_	start_char=436|end_char=441
+36	with	with	ADP	IN	_	38	case	_	start_char=442|end_char=446
+37	the	the	DET	DT	Definite=Def|PronType=Art	38	det	_	start_char=447|end_char=450
+38	jump	jump	NOUN	NN	Number=Sing	35	obl	_	start_char=451|end_char=455|SpaceAfter=No
+39	,	,	PUNCT	,	_	40	punct	_	start_char=455|end_char=456
+40	maybe	maybe	ADV	RB	_	51	advmod	_	start_char=457|end_char=462
+41	just	just	ADV	RB	_	44	advmod	_	start_char=463|end_char=467
+42	because	because	SCONJ	IN	_	44	mark	_	start_char=468|end_char=475
+43	nobody	nobody	PRON	NN	Number=Sing|PronType=Neg	44	nsubj	_	start_char=476|end_char=482
+44	thought	think	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	51	advcl	_	start_char=483|end_char=490
+45	about	about	ADP	IN	_	46	case	_	start_char=491|end_char=496
+46	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	44	obl	_	start_char=497|end_char=499|SpaceAfter=No
+47	,	,	PUNCT	,	_	51	punct	_	start_char=499|end_char=500
+48	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	51	nsubj	_	start_char=501|end_char=505
+49	all	all	DET	DT	_	48	det	_	start_char=506|end_char=509
+50	just	just	ADV	RB	_	51	advmod	_	start_char=510|end_char=514
+51	stayed	stay	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	30	parataxis	_	start_char=515|end_char=521
+52	there	there	ADV	RB	PronType=Dem	51	advmod	_	start_char=522|end_char=527
+53	in	in	ADP	IN	_	56	case	_	start_char=528|end_char=530
+54	that	that	DET	DT	Number=Sing|PronType=Dem	56	det	_	start_char=531|end_char=535
+55	little	little	ADJ	JJ	Degree=Pos	56	amod	_	start_char=536|end_char=542
+56	circle	circle	NOUN	NN	Number=Sing	51	obl	_	start_char=543|end_char=549|SpaceAfter=No
+57	.	.	PUNCT	.	_	30	punct	_	start_char=549|end_char=550
+
+# text = Then on day, somebody suddenly thought about it,why we can't shoot with jumping?
+# sent_id = 5
+1	Then	then	ADV	RB	PronType=Dem	7	advmod	_	start_char=551|end_char=555
+2	on	on	ADP	IN	_	3	case	_	start_char=556|end_char=558
+3	day	day	NOUN	NN	Number=Sing	7	obl	_	start_char=559|end_char=562|SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	start_char=562|end_char=563
+5	somebody	somebody	PRON	NN	Number=Sing|PronType=Ind	7	nsubj	_	start_char=564|end_char=572
+6	suddenly	suddenly	ADV	RB	_	7	advmod	_	start_char=573|end_char=581
+7	thought	think	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=582|end_char=589
+8	about	about	ADP	IN	_	9	case	_	start_char=590|end_char=595
+9	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	obl	_	start_char=596|end_char=598|SpaceAfter=No
+10	,	,	PUNCT	,	_	15	punct	_	start_char=598|end_char=599|SpaceAfter=No
+11	why	why	ADV	WRB	PronType=Int	15	advmod	_	start_char=599|end_char=602
+12	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	15	nsubj	_	start_char=603|end_char=605
+13-14	can't	_	_	_	_	_	_	_	start_char=606|end_char=611
+13	ca	can	AUX	MD	VerbForm=Fin	15	aux	_	start_char=606|end_char=608
+14	n't	not	PART	RB	_	15	advmod	_	start_char=608|end_char=611
+15	shoot	shoot	VERB	VB	VerbForm=Inf	7	parataxis	_	start_char=612|end_char=617
+16	with	with	ADP	IN	_	17	case	_	start_char=618|end_char=622
+17	jumping	jump	NOUN	NN	Number=Sing	15	obl	_	start_char=623|end_char=630|SpaceAfter=No
+18	?	?	PUNCT	.	_	7	punct	_	start_char=630|end_char=631
+
+# text = If we jump, it hleps to close the hoop,and it also helps improve the shooting point, it's harder to be blocked.
+# sent_id = 6
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=632|end_char=634
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=635|end_char=637
+3	jump	jump	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	6	advcl	_	start_char=638|end_char=642|SpaceAfter=No
+4	,	,	PUNCT	,	_	6	punct	_	start_char=642|end_char=643
+5	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=644|end_char=646
+6	hleps	hlep	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=647|end_char=652
+7	to	to	PART	TO	_	8	mark	_	start_char=653|end_char=655
+8	close	close	VERB	VB	VerbForm=Inf	6	advcl	_	start_char=656|end_char=661|SpacesAfter=\s\s
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=663|end_char=666
+10	hoop	hoop	NOUN	NN	Number=Sing	8	obj	_	start_char=667|end_char=671|SpaceAfter=No
+11	,	,	PUNCT	,	_	15	punct	_	start_char=671|end_char=672|SpaceAfter=No
+12	and	and	CCONJ	CC	_	15	cc	_	start_char=672|end_char=675
+13	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	15	nsubj	_	start_char=676|end_char=678
+14	also	also	ADV	RB	_	15	advmod	_	start_char=679|end_char=683
+15	helps	help	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	start_char=684|end_char=689
+16	improve	improve	VERB	VB	VerbForm=Inf	15	xcomp	_	start_char=690|end_char=697
+17	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=698|end_char=701
+18	shooting	shooting	NOUN	NN	Number=Sing	19	compound	_	start_char=702|end_char=710
+19	point	point	NOUN	NN	Number=Sing	16	obj	_	start_char=711|end_char=716|SpaceAfter=No
+20	,	,	PUNCT	,	_	23	punct	_	start_char=716|end_char=717
+21-22	it's	_	_	_	_	_	_	_	start_char=718|end_char=722
+21	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	23	nsubj	_	start_char=718|end_char=720
+22	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	start_char=720|end_char=722
+23	harder	hard	ADJ	JJR	Degree=Cmp	6	parataxis	_	start_char=723|end_char=729
+24	to	to	PART	TO	_	26	mark	_	start_char=730|end_char=732
+25	be	be	AUX	VB	VerbForm=Inf	26	aux:pass	_	start_char=733|end_char=735
+26	blocked	block	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	23	csubj	_	start_char=736|end_char=743|SpaceAfter=No
+27	.	.	PUNCT	.	_	6	punct	_	start_char=743|end_char=744
+
+# text = So, this person began to practice the jump shooting, and then he became a very good basketball player that time.
+# sent_id = 7
+1	So	so	ADV	RB	_	5	advmod	_	start_char=745|end_char=747|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=747|end_char=748
+3	this	this	DET	DT	Number=Sing|PronType=Dem	4	det	_	start_char=749|end_char=753
+4	person	person	NOUN	NN	Number=Sing	5	nsubj	_	start_char=754|end_char=760
+5	began	begin	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=761|end_char=766
+6	to	to	PART	TO	_	7	mark	_	start_char=767|end_char=769
+7	practice	practice	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=770|end_char=778
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=779|end_char=782
+9	jump	jump	NOUN	NN	Number=Sing	10	compound	_	start_char=783|end_char=787
+10	shooting	shooting	NOUN	NN	Number=Sing	7	obj	_	start_char=788|end_char=796|SpaceAfter=No
+11	,	,	PUNCT	,	_	15	punct	_	start_char=796|end_char=797
+12	and	and	CCONJ	CC	_	15	cc	_	start_char=798|end_char=801
+13	then	then	ADV	RB	PronType=Dem	15	advmod	_	start_char=802|end_char=806
+14	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	nsubj	_	start_char=807|end_char=809
+15	became	become	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	conj	_	start_char=810|end_char=816
+16	a	a	DET	DT	Definite=Ind|PronType=Art	20	det	_	start_char=817|end_char=818
+17	very	very	ADV	RB	_	18	advmod	_	start_char=819|end_char=823
+18	good	good	ADJ	JJ	Degree=Pos	20	amod	_	start_char=824|end_char=828|SpacesAfter=\s\s
+19	basketball	basketball	NOUN	NN	Number=Sing	20	compound	_	start_char=830|end_char=840
+20	player	player	NOUN	NN	Number=Sing	15	xcomp	_	start_char=841|end_char=847
+21	that	that	DET	DT	Number=Sing|PronType=Dem	22	det	_	start_char=848|end_char=852
+22	time	time	NOUN	NN	Number=Sing	20	nmod:tmod	_	start_char=853|end_char=857|SpaceAfter=No
+23	.	.	PUNCT	.	_	5	punct	_	start_char=857|end_char=858
+
+# text = This is the story that really easy to see, why successful people try new things and take risks than only doing what they already know.
+# sent_id = 8
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=859|end_char=863
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=864|end_char=866
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=867|end_char=870
+4	story	story	NOUN	NN	Number=Sing	0	root	_	start_char=871|end_char=876
+5	that	that	PRON	WDT	PronType=Rel	7	nsubj	_	start_char=877|end_char=881
+6	really	really	ADV	RB	_	7	advmod	_	start_char=882|end_char=888
+7	easy	easy	ADJ	JJ	Degree=Pos	4	acl:relcl	_	start_char=889|end_char=893
+8	to	to	PART	TO	_	9	mark	_	start_char=894|end_char=896
+9	see	see	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=897|end_char=900|SpaceAfter=No
+10	,	,	PUNCT	,	_	14	punct	_	start_char=900|end_char=901
+11	why	why	ADV	WRB	PronType=Int	14	advmod	_	start_char=902|end_char=905
+12	successful	successful	ADJ	JJ	Degree=Pos	13	amod	_	start_char=906|end_char=916
+13	people	person	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=917|end_char=923
+14	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis	_	start_char=924|end_char=927
+15	new	new	ADJ	JJ	Degree=Pos	16	amod	_	start_char=928|end_char=931
+16	things	thing	NOUN	NNS	Number=Plur	14	obj	_	start_char=932|end_char=938
+17	and	and	CCONJ	CC	_	18	cc	_	start_char=939|end_char=942
+18	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	conj	_	start_char=943|end_char=947
+19	risks	risk	NOUN	NNS	Number=Plur	18	obj	_	start_char=948|end_char=953
+20	than	than	SCONJ	IN	_	22	mark	_	start_char=954|end_char=958
+21	only	only	ADV	RB	_	22	advmod	_	start_char=959|end_char=963
+22	doing	do	VERB	VBG	VerbForm=Ger	18	advcl	_	start_char=964|end_char=969
+23	what	what	PRON	WP	PronType=Rel	22	obj	_	start_char=970|end_char=974
+24	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	26	nsubj	_	start_char=975|end_char=979
+25	already	already	ADV	RB	_	26	advmod	_	start_char=980|end_char=987
+26	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	acl:relcl	_	start_char=988|end_char=992|SpaceAfter=No
+27	.	.	PUNCT	.	_	4	punct	_	start_char=992|end_char=993
+
+# text = That player could just practice no jump shooting and became a good player, but he tried something new, and he changed basketball history.
+# sent_id = 9
+1	That	that	DET	DT	Number=Sing|PronType=Dem	2	det	_	start_char=994|end_char=998
+2	player	player	NOUN	NN	Number=Sing	5	nsubj	_	start_char=999|end_char=1005
+3	could	could	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1006|end_char=1011
+4	just	just	ADV	RB	_	5	advmod	_	start_char=1012|end_char=1016
+5	practice	practice	VERB	VB	VerbForm=Inf	0	root	_	start_char=1017|end_char=1025|SpacesAfter=\s\s
+6	no	no	DET	DT	_	8	det	_	start_char=1027|end_char=1029
+7	jump	jump	NOUN	NN	Number=Sing	8	compound	_	start_char=1030|end_char=1034
+8	shooting	shooting	NOUN	NN	Number=Sing	5	obj	_	start_char=1035|end_char=1043
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=1044|end_char=1047
+10	became	become	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	conj	_	start_char=1048|end_char=1054
+11	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=1055|end_char=1056
+12	good	good	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1057|end_char=1061
+13	player	player	NOUN	NN	Number=Sing	10	xcomp	_	start_char=1062|end_char=1068|SpaceAfter=No
+14	,	,	PUNCT	,	_	17	punct	_	start_char=1068|end_char=1069
+15	but	but	CCONJ	CC	_	17	cc	_	start_char=1070|end_char=1073
+16	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	start_char=1074|end_char=1076
+17	tried	try	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	conj	_	start_char=1077|end_char=1082
+18	something	something	PRON	NN	Number=Sing|PronType=Ind	17	obj	_	start_char=1083|end_char=1092
+19	new	new	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1093|end_char=1096|SpaceAfter=No
+20	,	,	PUNCT	,	_	23	punct	_	start_char=1096|end_char=1097
+21	and	and	CCONJ	CC	_	23	cc	_	start_char=1098|end_char=1101
+22	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	23	nsubj	_	start_char=1102|end_char=1104
+23	changed	change	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	conj	_	start_char=1105|end_char=1112
+24	basketball	basketball	NOUN	NN	Number=Sing	25	compound	_	start_char=1113|end_char=1123
+25	history	history	NOUN	NN	Number=Sing	23	obj	_	start_char=1124|end_char=1131|SpaceAfter=No
+26	.	.	PUNCT	.	_	5	punct	_	start_char=1131|end_char=1132|SpacesAfter=\n\s\s\s\s
+
+# text = i think "try new things" is a very important skill for a successful person, nobody can be successful without this skill.
+# sent_id = 10
+1	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1137|end_char=1138
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1139|end_char=1144
+3	"	"	PUNCT	``	_	4	punct	_	start_char=1145|end_char=1146|SpaceAfter=No
+4	try	try	VERB	VB	Mood=Imp|VerbForm=Fin	12	csubj	_	start_char=1146|end_char=1149
+5	new	new	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1150|end_char=1153
+6	things	thing	NOUN	NNS	Number=Plur	4	obj	_	start_char=1154|end_char=1160|SpaceAfter=No
+7	"	"	PUNCT	''	_	4	punct	_	start_char=1160|end_char=1161
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=1162|end_char=1164
+9	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=1165|end_char=1166
+10	very	very	ADV	RB	_	11	advmod	_	start_char=1167|end_char=1171
+11	important	important	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1172|end_char=1181
+12	skill	skill	NOUN	NN	Number=Sing	2	ccomp	_	start_char=1182|end_char=1187
+13	for	for	ADP	IN	_	16	case	_	start_char=1188|end_char=1191
+14	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=1192|end_char=1193
+15	successful	successful	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1194|end_char=1204
+16	person	person	NOUN	NN	Number=Sing	12	nmod	_	start_char=1205|end_char=1211|SpaceAfter=No
+17	,	,	PUNCT	,	_	2	punct	_	start_char=1211|end_char=1212
+18	nobody	nobody	PRON	NN	Number=Sing|PronType=Neg	21	nsubj	_	start_char=1213|end_char=1219
+19	can	can	AUX	MD	VerbForm=Fin	21	aux	_	start_char=1220|end_char=1223
+20	be	be	AUX	VB	VerbForm=Inf	21	cop	_	start_char=1224|end_char=1226
+21	successful	successful	ADJ	JJ	Degree=Pos	2	parataxis	_	start_char=1227|end_char=1237
+22	without	without	ADP	IN	_	24	case	_	start_char=1238|end_char=1245
+23	this	this	DET	DT	Number=Sing|PronType=Dem	24	det	_	start_char=1246|end_char=1250
+24	skill	skill	NOUN	NN	Number=Sing	21	obl	_	start_char=1251|end_char=1256|SpaceAfter=No
+25	.	.	PUNCT	.	_	2	punct	_	start_char=1256|end_char=1257
+
+# text = when you learnning something, you just stay where you are, don't go to blaze a new area, you are still just same as other people, you will never be successful.
+# sent_id = 11
+1	when	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=1258|end_char=1262
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=1263|end_char=1266
+3	learnning	learnn	VERB	VBG	VerbForm=Ger	8	advcl	_	start_char=1267|end_char=1276
+4	something	something	PRON	NN	Number=Sing|PronType=Ind	3	obj	_	start_char=1277|end_char=1286|SpaceAfter=No
+5	,	,	PUNCT	,	_	3	punct	_	start_char=1286|end_char=1287
+6	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	8	nsubj	_	start_char=1288|end_char=1291
+7	just	just	ADV	RB	_	8	advmod	_	start_char=1292|end_char=1296
+8	stay	stay	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1297|end_char=1301
+9	where	where	ADV	WRB	PronType=Rel	8	ccomp	_	start_char=1302|end_char=1307
+10	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	11	nsubj	_	start_char=1308|end_char=1311
+11	are	be	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	advcl:relcl	_	start_char=1312|end_char=1315|SpaceAfter=No
+12	,	,	PUNCT	,	_	15	punct	_	start_char=1315|end_char=1316
+13-14	don't	_	_	_	_	_	_	_	start_char=1317|end_char=1322
+13	do	do	AUX	VB	Mood=Imp|VerbForm=Fin	15	aux	_	start_char=1317|end_char=1319
+14	n't	not	PART	RB	_	15	advmod	_	start_char=1319|end_char=1322
+15	go	go	VERB	VB	Mood=Imp|VerbForm=Fin	8	parataxis	_	start_char=1323|end_char=1325
+16	to	to	PART	TO	_	17	mark	_	start_char=1326|end_char=1328
+17	blaze	blaze	VERB	VB	VerbForm=Inf	15	advcl	_	start_char=1329|end_char=1334
+18	a	a	DET	DT	Definite=Ind|PronType=Art	20	det	_	start_char=1335|end_char=1336
+19	new	new	ADJ	JJ	Degree=Pos	20	amod	_	start_char=1337|end_char=1340
+20	area	area	NOUN	NN	Number=Sing	17	obj	_	start_char=1341|end_char=1345|SpaceAfter=No
+21	,	,	PUNCT	,	_	8	punct	_	start_char=1345|end_char=1346
+22	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	26	nsubj	_	start_char=1347|end_char=1350
+23	are	be	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	26	cop	_	start_char=1351|end_char=1354
+24	still	still	ADV	RB	_	26	advmod	_	start_char=1355|end_char=1360
+25	just	just	ADV	RB	_	26	advmod	_	start_char=1361|end_char=1365
+26	same	same	ADJ	JJ	Degree=Pos	8	parataxis	_	start_char=1366|end_char=1370
+27	as	as	ADP	IN	_	29	case	_	start_char=1371|end_char=1373
+28	other	other	ADJ	JJ	Degree=Pos	29	amod	_	start_char=1374|end_char=1379
+29	people	person	NOUN	NNS	Number=Plur	26	obl	_	start_char=1380|end_char=1386|SpaceAfter=No
+30	,	,	PUNCT	,	_	8	punct	_	start_char=1386|end_char=1387
+31	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	35	nsubj	_	start_char=1388|end_char=1391
+32	will	will	AUX	MD	VerbForm=Fin	35	aux	_	start_char=1392|end_char=1396
+33	never	never	ADV	RB	_	35	advmod	_	start_char=1397|end_char=1402
+34	be	be	AUX	VB	VerbForm=Inf	35	cop	_	start_char=1403|end_char=1405
+35	successful	successful	ADJ	JJ	Degree=Pos	8	parataxis	_	start_char=1406|end_char=1416|SpaceAfter=No
+36	.	.	PUNCT	.	_	8	punct	_	start_char=1416|end_char=1417|SpacesAfter=\s\n\s\s\s\s
+
+# text = Trying do something new is not that easy, when all the people doing same thing, only yourself against them or do something different, sometimes you will ask yourself are you doing the right things?
+# sent_id = 12
+1	Trying	try	VERB	VBG	VerbForm=Ger	8	csubj	_	start_char=1423|end_char=1429
+2	do	do	VERB	VBP	Mood=Ind|VerbForm=Fin	1	xcomp	_	start_char=1430|end_char=1432
+3	something	something	PRON	NN	Number=Sing|PronType=Ind	1	obj	_	start_char=1433|end_char=1442
+4	new	new	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1443|end_char=1446
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=1447|end_char=1449
+6	not	not	PART	RB	_	8	advmod	_	start_char=1450|end_char=1453
+7	that	that	ADV	RB	_	8	advmod	_	start_char=1454|end_char=1458
+8	easy	easy	ADJ	JJ	Degree=Pos	0	root	_	start_char=1459|end_char=1463|SpaceAfter=No
+9	,	,	PUNCT	,	_	8	punct	_	start_char=1463|end_char=1464
+10	when	when	ADV	WRB	PronType=Int	14	advmod	_	start_char=1465|end_char=1469
+11	all	all	DET	PDT	_	13	det:predet	_	start_char=1470|end_char=1473
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1474|end_char=1477
+13	people	person	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=1478|end_char=1484
+14	doing	do	VERB	VBG	VerbForm=Ger	8	advcl	_	start_char=1485|end_char=1490
+15	same	same	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1491|end_char=1495
+16	thing	thing	NOUN	NN	Number=Sing	14	obj	_	start_char=1496|end_char=1501|SpaceAfter=No
+17	,	,	PUNCT	,	_	19	punct	_	start_char=1501|end_char=1502
+18	only	only	ADV	RB	_	19	advmod	_	start_char=1503|end_char=1507
+19	yourself	yourself	PRON	PRP	Case=Acc|Number=Sing|Person=2|PronType=Prs|Reflex=Yes	14	conj	_	start_char=1508|end_char=1516
+20	against	against	ADP	IN	_	21	case	_	start_char=1517|end_char=1524
+21	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	19	nmod	_	start_char=1525|end_char=1529
+22	or	or	CCONJ	CC	_	23	cc	_	start_char=1530|end_char=1532
+23	do	do	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	conj	_	start_char=1533|end_char=1535
+24	something	something	PRON	NN	Number=Sing|PronType=Ind	23	obj	_	start_char=1536|end_char=1545
+25	different	different	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1546|end_char=1555|SpaceAfter=No
+26	,	,	PUNCT	,	_	8	punct	_	start_char=1555|end_char=1556
+27	sometimes	sometimes	ADV	RB	_	30	advmod	_	start_char=1557|end_char=1566
+28	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	30	nsubj	_	start_char=1567|end_char=1570
+29	will	will	AUX	MD	VerbForm=Fin	30	aux	_	start_char=1571|end_char=1575
+30	ask	ask	VERB	VB	VerbForm=Inf	8	parataxis	_	start_char=1576|end_char=1579
+31	yourself	yourself	PRON	PRP	Case=Acc|Number=Sing|Person=2|PronType=Prs|Reflex=Yes	30	iobj	_	start_char=1580|end_char=1588
+32	are	be	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	34	aux	_	start_char=1589|end_char=1592
+33	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	34	nsubj	_	start_char=1593|end_char=1596
+34	doing	do	VERB	VBG	Tense=Pres|VerbForm=Part	30	ccomp	_	start_char=1597|end_char=1602
+35	the	the	DET	DT	Definite=Def|PronType=Art	37	det	_	start_char=1603|end_char=1606
+36	right	right	ADJ	JJ	Degree=Pos	37	amod	_	start_char=1607|end_char=1612
+37	things	thing	NOUN	NNS	Number=Plur	34	obj	_	start_char=1613|end_char=1619|SpaceAfter=No
+38	?	?	PUNCT	.	_	8	punct	_	start_char=1619|end_char=1620
+
+# text = But it must cost you something to be successful, you must do something different so you can be successful, don't be normal as them, trying do something new.
+# sent_id = 13
+1	But	but	CCONJ	CC	_	4	cc	_	start_char=1621|end_char=1624
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=1625|end_char=1627
+3	must	must	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1628|end_char=1632
+4	cost	cost	VERB	VB	VerbForm=Inf	0	root	_	start_char=1633|end_char=1637
+5	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	4	iobj	_	start_char=1638|end_char=1641
+6	something	something	PRON	NN	Number=Sing|PronType=Ind	4	obj	_	start_char=1642|end_char=1651
+7	to	to	PART	TO	_	9	mark	_	start_char=1652|end_char=1654
+8	be	be	AUX	VB	VerbForm=Inf	9	cop	_	start_char=1655|end_char=1657
+9	successful	successful	ADJ	JJ	Degree=Pos	6	acl	_	start_char=1658|end_char=1668|SpaceAfter=No
+10	,	,	PUNCT	,	_	4	punct	_	start_char=1668|end_char=1669
+11	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	13	nsubj	_	start_char=1670|end_char=1673
+12	must	must	AUX	MD	VerbForm=Fin	13	aux	_	start_char=1674|end_char=1678
+13	do	do	VERB	VB	VerbForm=Inf	4	parataxis	_	start_char=1679|end_char=1681
+14	something	something	PRON	NN	Number=Sing|PronType=Ind	13	obj	_	start_char=1682|end_char=1691
+15	different	different	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1692|end_char=1701
+16	so	so	ADV	RB	_	20	advmod	_	start_char=1702|end_char=1704
+17	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	20	nsubj	_	start_char=1705|end_char=1708
+18	can	can	AUX	MD	VerbForm=Fin	20	aux	_	start_char=1709|end_char=1712
+19	be	be	AUX	VB	VerbForm=Inf	20	cop	_	start_char=1713|end_char=1715
+20	successful	successful	ADJ	JJ	Degree=Pos	13	parataxis	_	start_char=1716|end_char=1726|SpaceAfter=No
+21	,	,	PUNCT	,	_	25	punct	_	start_char=1726|end_char=1727
+22-23	don't	_	_	_	_	_	_	_	start_char=1728|end_char=1733
+22	do	do	AUX	VB	Mood=Imp|VerbForm=Fin	25	aux	_	start_char=1728|end_char=1730
+23	n't	not	PART	RB	_	25	advmod	_	start_char=1730|end_char=1733
+24	be	be	AUX	VB	Mood=Imp|VerbForm=Fin	25	cop	_	start_char=1734|end_char=1736
+25	normal	normal	ADJ	JJ	Degree=Pos	20	parataxis	_	start_char=1737|end_char=1743
+26	as	as	ADP	IN	_	27	case	_	start_char=1744|end_char=1746
+27	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	25	obl	_	start_char=1747|end_char=1751|SpaceAfter=No
+28	,	,	PUNCT	,	_	4	punct	_	start_char=1751|end_char=1752
+29	trying	try	VERB	VBG	VerbForm=Ger	4	parataxis	_	start_char=1753|end_char=1759
+30	do	do	VERB	VB	VerbForm=Inf	29	xcomp	_	start_char=1760|end_char=1762
+31	something	something	PRON	NN	Number=Sing|PronType=Ind	30	obj	_	start_char=1763|end_char=1772
+32	new	new	ADJ	JJ	Degree=Pos	31	amod	_	start_char=1773|end_char=1776|SpaceAfter=No
+33	.	.	PUNCT	.	_	4	punct	_	start_char=1776|end_char=1777|SpaceAfter=No
+

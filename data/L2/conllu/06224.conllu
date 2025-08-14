@@ -1,0 +1,425 @@
+# text = Let me introduce first.
+# sent_id = 0
+1	Let	let	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=0|end_char=3
+2	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	1	obj	_	start_char=4|end_char=6
+3	introduce	introduce	VERB	VB	VerbForm=Inf	1	xcomp	_	start_char=7|end_char=16
+4	first	first	ADV	RB	NumType=Ord	3	advmod	_	start_char=17|end_char=22|SpaceAfter=No
+5	.	.	PUNCT	.	_	1	punct	_	start_char=22|end_char=23
+
+# text = I am from Japan and have grown up there.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=24|end_char=25
+2	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=26|end_char=28
+3	from	from	ADP	IN	_	4	case	_	start_char=29|end_char=33
+4	Japan	Japan	PROPN	NNP	Number=Sing	0	root	_	start_char=34|end_char=39
+5	and	and	CCONJ	CC	_	7	cc	_	start_char=40|end_char=43
+6	have	have	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=44|end_char=48
+7	grown	grow	VERB	VBN	Tense=Past|VerbForm=Part	4	conj	_	start_char=49|end_char=54
+8	up	up	ADP	RP	_	7	compound:prt	_	start_char=55|end_char=57
+9	there	there	ADV	RB	PronType=Dem	7	advmod	_	start_char=58|end_char=63|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=63|end_char=64
+
+# text = I totally agreed with that yong people recently do not give enough time to helping their communities.
+# sent_id = 2
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=65|end_char=66
+2	totally	totally	ADV	RB	_	3	advmod	_	start_char=67|end_char=74
+3	agreed	agree	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=75|end_char=81
+4	with	with	ADP	IN	_	7	case	_	start_char=82|end_char=86
+5	that	that	DET	DT	Number=Sing|PronType=Dem	7	det	_	start_char=87|end_char=91
+6	yong	yong	PROPN	NNP	Number=Sing	7	compound	_	start_char=92|end_char=96
+7	people	person	NOUN	NNS	Number=Plur	3	obl	_	start_char=97|end_char=103
+8	recently	recently	ADV	RB	_	11	advmod	_	start_char=104|end_char=112
+9	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	aux	_	start_char=113|end_char=115
+10	not	not	PART	RB	_	11	advmod	_	start_char=116|end_char=119
+11	give	give	VERB	VB	VerbForm=Inf	3	ccomp	_	start_char=120|end_char=124
+12	enough	enough	ADJ	JJ	Degree=Pos	13	amod	_	start_char=125|end_char=131
+13	time	time	NOUN	NN	Number=Sing	11	obj	_	start_char=132|end_char=136
+14	to	to	SCONJ	IN	_	15	mark	_	start_char=137|end_char=139
+15	helping	help	VERB	VBG	VerbForm=Ger	13	acl	_	start_char=140|end_char=147
+16	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	17	nmod:poss	_	start_char=148|end_char=153
+17	communities	community	NOUN	NNS	Number=Plur	15	obj	_	start_char=154|end_char=165|SpaceAfter=No
+18	.	.	PUNCT	.	_	3	punct	_	start_char=165|end_char=166
+
+# text = The some reasons why young people does not are that in Japanese society, there are more interests, such as playing video games and interuption like busy for studying.
+# sent_id = 3
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=167|end_char=170
+2	some	some	DET	DT	_	3	det	_	start_char=171|end_char=175
+3	reasons	reason	NOUN	NNS	Number=Plur	16	nsubj:outer	_	start_char=176|end_char=183
+4	why	why	ADV	WRB	PronType=Rel	9	advmod	_	start_char=184|end_char=187
+5	young	young	ADJ	JJ	Degree=Pos	6	amod	_	start_char=188|end_char=193
+6	people	person	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=194|end_char=200
+7	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=201|end_char=205
+8	not	not	PART	RB	_	9	advmod	_	start_char=206|end_char=209
+9	are	be	AUX	VB	VerbForm=Inf	3	acl:relcl	_	start_char=210|end_char=213
+10	that	that	SCONJ	IN	_	13	mark	_	start_char=214|end_char=218
+11	in	in	ADP	IN	_	13	case	_	start_char=219|end_char=221
+12	Japanese	Japanese	ADJ	JJ	Degree=Pos	13	amod	_	start_char=222|end_char=230
+13	society	society	NOUN	NN	Number=Sing	9	obl	_	start_char=231|end_char=238|SpaceAfter=No
+14	,	,	PUNCT	,	_	13	punct	_	start_char=238|end_char=239
+15	there	there	PRON	EX	_	16	expl	_	start_char=240|end_char=245
+16	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=246|end_char=249
+17	more	more	ADJ	JJR	Degree=Cmp	18	amod	_	start_char=250|end_char=254
+18	interests	interest	NOUN	NNS	Number=Plur	16	nsubj	_	start_char=255|end_char=264|SpaceAfter=No
+19	,	,	PUNCT	,	_	22	punct	_	start_char=264|end_char=265
+20	such	such	ADJ	JJ	Degree=Pos	22	mark	_	start_char=266|end_char=270
+21	as	as	SCONJ	IN	_	20	fixed	_	start_char=271|end_char=273
+22	playing	play	VERB	VBG	VerbForm=Ger	18	acl	_	start_char=274|end_char=281
+23	video	video	NOUN	NN	Number=Sing	24	compound	_	start_char=282|end_char=287
+24	games	game	NOUN	NNS	Number=Plur	22	obj	_	start_char=288|end_char=293
+25	and	and	CCONJ	CC	_	26	cc	_	start_char=294|end_char=297
+26	interuption	interuption	NOUN	NN	Number=Sing	24	conj	_	start_char=298|end_char=309
+27	like	like	ADP	IN	_	28	case	_	start_char=310|end_char=314
+28	busy	busy	ADJ	JJ	Degree=Pos	26	nmod	_	start_char=315|end_char=319
+29	for	for	SCONJ	IN	_	30	mark	_	start_char=320|end_char=323
+30	studying	study	VERB	VBG	VerbForm=Ger	22	advcl	_	start_char=324|end_char=332|SpaceAfter=No
+31	.	.	PUNCT	.	_	16	punct	_	start_char=332|end_char=333
+
+# text = Or the young people tend to not have any interests to others.
+# sent_id = 4
+1	Or	or	CCONJ	CC	_	5	cc	_	start_char=334|end_char=336
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=337|end_char=340
+3	young	young	ADJ	JJ	Degree=Pos	4	amod	_	start_char=341|end_char=346
+4	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=347|end_char=353
+5	tend	tend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=354|end_char=358
+6	to	to	PART	TO	_	8	mark	_	start_char=359|end_char=361
+7	not	not	PART	RB	_	8	advmod	_	start_char=362|end_char=365
+8	have	have	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=366|end_char=370
+9	any	any	DET	DT	_	10	det	_	start_char=371|end_char=374
+10	interests	interest	NOUN	NNS	Number=Plur	8	obj	_	start_char=375|end_char=384
+11	to	to	ADP	IN	_	12	case	_	start_char=385|end_char=387
+12	others	other	NOUN	NNS	Number=Plur	10	nmod	_	start_char=388|end_char=394|SpaceAfter=No
+13	.	.	PUNCT	.	_	5	punct	_	start_char=394|end_char=395|SpacesAfter=\s\n\n
+
+# text = Most of elderly people said "a long time ago of young people have sufficient time for helping their communities."
+# sent_id = 5
+1	Most	most	ADJ	JJS	Degree=Sup	5	nsubj	_	start_char=398|end_char=402
+2	of	of	ADP	IN	_	4	case	_	start_char=403|end_char=405
+3	elderly	elderly	ADJ	JJ	Degree=Pos	4	amod	_	start_char=406|end_char=413
+4	people	person	NOUN	NNS	Number=Plur	1	nmod	_	start_char=414|end_char=420
+5	said	say	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=421|end_char=425
+6	"	"	PUNCT	``	_	14	punct	_	start_char=426|end_char=427|SpaceAfter=No
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=427|end_char=428
+8	long	long	ADJ	JJ	Degree=Pos	9	amod	_	start_char=429|end_char=433
+9	time	time	NOUN	NN	Number=Sing	10	obl:npmod	_	start_char=434|end_char=438
+10	ago	ago	ADV	RB	_	14	advmod	_	start_char=439|end_char=442
+11	of	of	ADP	IN	_	13	case	_	start_char=443|end_char=445
+12	young	young	ADJ	JJ	Degree=Pos	13	amod	_	start_char=446|end_char=451
+13	people	person	NOUN	NNS	Number=Plur	10	obl	_	start_char=452|end_char=458
+14	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	ccomp	_	start_char=459|end_char=463
+15	sufficient	sufficient	ADJ	JJ	Degree=Pos	16	amod	_	start_char=464|end_char=474
+16	time	time	NOUN	NN	Number=Sing	14	obj	_	start_char=475|end_char=479
+17	for	for	SCONJ	IN	_	18	mark	_	start_char=480|end_char=483
+18	helping	help	VERB	VBG	VerbForm=Ger	16	acl	_	start_char=484|end_char=491
+19	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	20	nmod:poss	_	start_char=492|end_char=497
+20	communities	community	NOUN	NNS	Number=Plur	18	obj	_	start_char=498|end_char=509|SpaceAfter=No
+21	.	.	PUNCT	.	_	5	punct	_	start_char=509|end_char=510|SpaceAfter=No
+22	"	"	PUNCT	''	_	5	punct	_	start_char=510|end_char=511
+
+# text = However, time is always changing, therefore, youth does not want to help or not like their communities at all.
+# sent_id = 6
+1	However	however	ADV	RB	_	6	advmod	_	start_char=512|end_char=519|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=519|end_char=520
+3	time	time	NOUN	NN	Number=Sing	6	nsubj	_	start_char=521|end_char=525
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=526|end_char=528
+5	always	always	ADV	RB	_	6	advmod	_	start_char=529|end_char=535
+6	changing	change	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=536|end_char=544|SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	start_char=544|end_char=545
+8	therefore	therefore	ADV	RB	_	13	advmod	_	start_char=546|end_char=555|SpaceAfter=No
+9	,	,	PUNCT	,	_	13	punct	_	start_char=555|end_char=556
+10	youth	youth	NOUN	NN	Number=Sing	13	nsubj	_	start_char=557|end_char=562
+11	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=563|end_char=567
+12	not	not	PART	RB	_	13	advmod	_	start_char=568|end_char=571
+13	want	want	VERB	VB	VerbForm=Inf	6	parataxis	_	start_char=572|end_char=576
+14	to	to	PART	TO	_	15	mark	_	start_char=577|end_char=579
+15	help	help	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=580|end_char=584
+16	or	or	CCONJ	CC	_	18	cc	_	start_char=585|end_char=587
+17	not	not	PART	RB	_	18	advmod	_	start_char=588|end_char=591
+18	like	like	VERB	VB	VerbForm=Inf	15	conj	_	start_char=592|end_char=596
+19	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	20	nmod:poss	_	start_char=597|end_char=602
+20	communities	community	NOUN	NNS	Number=Plur	18	obj	_	start_char=603|end_char=614
+21	at	at	ADP	IN	_	22	case	_	start_char=615|end_char=617
+22	all	all	DET	DT	_	18	obl	_	start_char=618|end_char=621|SpaceAfter=No
+23	.	.	PUNCT	.	_	6	punct	_	start_char=621|end_char=622
+
+# text = Even if their parents may be not care of those communities, so they might not to push their sons or daughters going to communities.
+# sent_id = 7
+1	Even	even	ADV	RB	_	8	advmod	_	start_char=623|end_char=627
+2	if	if	SCONJ	IN	_	8	mark	_	start_char=628|end_char=630
+3	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=631|end_char=636
+4	parents	parent	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=637|end_char=644
+5	may	may	AUX	MD	VerbForm=Fin	8	aux	_	start_char=645|end_char=648
+6	be	be	AUX	VB	VerbForm=Inf	8	cop	_	start_char=649|end_char=651
+7	not	not	PART	RB	_	8	advmod	_	start_char=652|end_char=655
+8	care	care	NOUN	NN	Number=Sing	18	advcl	_	start_char=656|end_char=660
+9	of	of	ADP	IN	_	11	case	_	start_char=661|end_char=663
+10	those	that	DET	DT	Number=Plur|PronType=Dem	11	det	_	start_char=664|end_char=669
+11	communities	community	NOUN	NNS	Number=Plur	8	nmod	_	start_char=670|end_char=681|SpaceAfter=No
+12	,	,	PUNCT	,	_	18	punct	_	start_char=681|end_char=682
+13	so	so	ADV	RB	_	18	advmod	_	start_char=683|end_char=685
+14	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	18	nsubj	_	start_char=686|end_char=690
+15	might	might	AUX	MD	VerbForm=Fin	18	aux	_	start_char=691|end_char=696
+16	not	not	PART	RB	_	18	advmod	_	start_char=697|end_char=700
+17	to	to	PART	TO	_	18	mark	_	start_char=701|end_char=703
+18	push	push	VERB	VB	VerbForm=Inf	0	root	_	start_char=704|end_char=708
+19	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	20	nmod:poss	_	start_char=709|end_char=714
+20	sons	son	NOUN	NNS	Number=Plur	18	obj	_	start_char=715|end_char=719
+21	or	or	CCONJ	CC	_	22	cc	_	start_char=720|end_char=722
+22	daughters	daughter	NOUN	NNS	Number=Plur	20	conj	_	start_char=723|end_char=732
+23	going	go	VERB	VBG	VerbForm=Ger	18	xcomp	_	start_char=733|end_char=738
+24	to	to	ADP	IN	_	25	case	_	start_char=739|end_char=741
+25	communities	community	NOUN	NNS	Number=Plur	23	obl	_	start_char=742|end_char=753|SpaceAfter=No
+26	.	.	PUNCT	.	_	18	punct	_	start_char=753|end_char=754|SpacesAfter=\s\n\n
+
+# text = On the other hand, because Japanese are studying so harder than playing, and some of youth has to focus on studying instead of helping the communities, so they do not have time to go communities.
+# sent_id = 8
+1	On	on	ADP	IN	_	4	case	_	start_char=757|end_char=759
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=760|end_char=763
+3	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=764|end_char=769
+4	hand	hand	NOUN	NN	Number=Sing	9	obl	_	start_char=770|end_char=774|SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	start_char=774|end_char=775
+6	because	because	SCONJ	IN	_	9	mark	_	start_char=776|end_char=783
+7	Japanese	Japanese	ADJ	JJ	Degree=Pos	9	nsubj	_	start_char=784|end_char=792
+8	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=793|end_char=796
+9	studying	study	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=797|end_char=805
+10	so	so	ADV	RB	_	11	advmod	_	start_char=806|end_char=808
+11	harder	hard	ADJ	JJR	Degree=Cmp	9	advmod	_	start_char=809|end_char=815
+12	than	than	SCONJ	IN	_	13	mark	_	start_char=816|end_char=820
+13	playing	play	VERB	VBG	VerbForm=Ger	11	advcl	_	start_char=821|end_char=828|SpaceAfter=No
+14	,	,	PUNCT	,	_	19	punct	_	start_char=828|end_char=829
+15	and	and	CCONJ	CC	_	19	cc	_	start_char=830|end_char=833
+16	some	some	DET	DT	_	19	nsubj	_	start_char=834|end_char=838
+17	of	of	ADP	IN	_	18	case	_	start_char=839|end_char=841
+18	youth	youth	NOUN	NN	Number=Sing	16	nmod	_	start_char=842|end_char=847
+19	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	conj	_	start_char=848|end_char=851
+20	to	to	PART	TO	_	21	mark	_	start_char=852|end_char=854
+21	focus	focus	VERB	VB	VerbForm=Inf	19	xcomp	_	start_char=855|end_char=860
+22	on	on	SCONJ	IN	_	23	mark	_	start_char=861|end_char=863
+23	studying	study	VERB	VBG	VerbForm=Ger	21	advcl	_	start_char=864|end_char=872
+24	instead	instead	ADV	RB	_	26	mark	_	start_char=873|end_char=880
+25	of	of	SCONJ	IN	_	24	fixed	_	start_char=881|end_char=883
+26	helping	help	VERB	VBG	VerbForm=Ger	23	advcl	_	start_char=884|end_char=891
+27	the	the	DET	DT	Definite=Def|PronType=Art	28	det	_	start_char=892|end_char=895
+28	communities	community	NOUN	NNS	Number=Plur	26	obj	_	start_char=896|end_char=907|SpaceAfter=No
+29	,	,	PUNCT	,	_	34	punct	_	start_char=907|end_char=908
+30	so	so	SCONJ	IN	_	34	mark	_	start_char=909|end_char=911
+31	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	34	nsubj	_	start_char=912|end_char=916
+32	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	34	aux	_	start_char=917|end_char=919
+33	not	not	PART	RB	_	34	advmod	_	start_char=920|end_char=923
+34	have	have	VERB	VB	VerbForm=Inf	19	advcl	_	start_char=924|end_char=928
+35	time	time	NOUN	NN	Number=Sing	34	obj	_	start_char=929|end_char=933
+36	to	to	PART	TO	_	37	mark	_	start_char=934|end_char=936
+37	go	go	VERB	VB	VerbForm=Inf	35	acl	_	start_char=937|end_char=939
+38	communities	community	NOUN	NNS	Number=Plur	37	obj	_	start_char=940|end_char=951|SpaceAfter=No
+39	.	.	PUNCT	.	_	9	punct	_	start_char=951|end_char=952
+
+# text = Not only Japanese study so hard, but also does Asian study very hard if we compare between Asia and North America.
+# sent_id = 9
+1	Not	not	PART	RB	_	4	advmod	_	start_char=953|end_char=956
+2	only	only	ADV	RB	_	4	advmod	_	start_char=957|end_char=961
+3	Japanese	Japanese	ADJ	JJ	Degree=Pos	4	amod	_	start_char=962|end_char=970
+4	study	study	NOUN	NN	Number=Sing	0	root	_	start_char=971|end_char=976
+5	so	so	ADV	RB	_	6	advmod	_	start_char=977|end_char=979
+6	hard	hard	ADV	RB	Degree=Pos	4	advmod	_	start_char=980|end_char=984|SpaceAfter=No
+7	,	,	PUNCT	,	_	10	punct	_	start_char=984|end_char=985
+8	but	but	CCONJ	CC	_	10	cc	_	start_char=986|end_char=989
+9	also	also	ADV	RB	_	10	advmod	_	start_char=990|end_char=994
+10	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	start_char=995|end_char=999
+11	Asian	Asian	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1000|end_char=1005
+12	study	study	NOUN	NN	Number=Sing	10	nsubj	_	start_char=1006|end_char=1011
+13	very	very	ADV	RB	_	14	advmod	_	start_char=1012|end_char=1016
+14	hard	hard	ADV	RB	Degree=Pos	10	advmod	_	start_char=1017|end_char=1021
+15	if	if	SCONJ	IN	_	17	mark	_	start_char=1022|end_char=1024
+16	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	17	nsubj	_	start_char=1025|end_char=1027
+17	compare	compare	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=1028|end_char=1035
+18	between	between	ADP	IN	_	19	case	_	start_char=1036|end_char=1043
+19	Asia	Asia	PROPN	NNP	Number=Sing	17	obl	_	start_char=1044|end_char=1048
+20	and	and	CCONJ	CC	_	22	cc	_	start_char=1049|end_char=1052
+21	North	North	PROPN	NNP	Number=Sing	22	compound	_	start_char=1053|end_char=1058
+22	America	America	PROPN	NNP	Number=Sing	19	conj	_	start_char=1059|end_char=1066|SpaceAfter=No
+23	.	.	PUNCT	.	_	4	punct	_	start_char=1066|end_char=1067|SpacesAfter=\n
+
+# text = Americans may have enough time to helping their communities because I saw young Americans by using my eyes.
+# sent_id = 10
+1	Americans	American	PROPN	NNPS	Number=Plur	3	nsubj	_	start_char=1068|end_char=1077
+2	may	may	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1078|end_char=1081
+3	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=1082|end_char=1086
+4	enough	enough	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1087|end_char=1093
+5	time	time	NOUN	NN	Number=Sing	3	obj	_	start_char=1094|end_char=1098
+6	to	to	SCONJ	IN	_	7	mark	_	start_char=1099|end_char=1101
+7	helping	help	VERB	VBG	VerbForm=Ger	5	acl	_	start_char=1102|end_char=1109
+8	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=1110|end_char=1115
+9	communities	community	NOUN	NNS	Number=Plur	7	obj	_	start_char=1116|end_char=1127
+10	because	because	SCONJ	IN	_	12	mark	_	start_char=1128|end_char=1135
+11	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	start_char=1136|end_char=1137
+12	saw	see	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	3	advcl	_	start_char=1138|end_char=1141
+13	young	young	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1142|end_char=1147
+14	Americans	American	PROPN	NNPS	Number=Plur	12	obj	_	start_char=1148|end_char=1157
+15	by	by	SCONJ	IN	_	16	mark	_	start_char=1158|end_char=1160
+16	using	use	VERB	VBG	VerbForm=Ger	12	advcl	_	start_char=1161|end_char=1166
+17	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	18	nmod:poss	_	start_char=1167|end_char=1169
+18	eyes	eye	NOUN	NNS	Number=Plur	16	obj	_	start_char=1170|end_char=1174|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=1174|end_char=1175
+
+# text = Also, I heard from my friends who are Americans that Japanese are studying hard than Americans.
+# sent_id = 11
+1	Also	also	ADV	RB	_	4	advmod	_	start_char=1176|end_char=1180|SpaceAfter=No
+2	,	,	PUNCT	,	_	4	punct	_	start_char=1180|end_char=1181
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1182|end_char=1183
+4	heard	hear	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1184|end_char=1189
+5	from	from	ADP	IN	_	7	case	_	start_char=1190|end_char=1194
+6	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=1195|end_char=1197
+7	friends	friend	NOUN	NNS	Number=Plur	4	obl	_	start_char=1198|end_char=1205
+8	who	who	PRON	WP	PronType=Rel	10	nsubj	_	start_char=1206|end_char=1209
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=1210|end_char=1213
+10	Americans	American	PROPN	NNPS	Number=Plur	7	acl:relcl	_	start_char=1214|end_char=1223
+11	that	that	PRON	WDT	PronType=Rel	14	obj	_	start_char=1224|end_char=1228
+12	Japanese	Japanese	PROPN	NNP	Number=Sing	14	nsubj	_	start_char=1229|end_char=1237
+13	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=1238|end_char=1241
+14	studying	study	VERB	VBG	Tense=Pres|VerbForm=Part	10	acl:relcl	_	start_char=1242|end_char=1250
+15	hard	hard	ADV	RB	Degree=Pos	14	advmod	_	start_char=1251|end_char=1255
+16	than	than	ADP	IN	_	17	case	_	start_char=1256|end_char=1260
+17	Americans	American	PROPN	NNPS	Number=Plur	14	obl	_	start_char=1261|end_char=1270|SpaceAfter=No
+18	.	.	PUNCT	.	_	4	punct	_	start_char=1270|end_char=1271
+
+# text = It means that Japanese do not have time to helping their communities.
+# sent_id = 12
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1272|end_char=1274
+2	means	mean	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1275|end_char=1280
+3	that	that	SCONJ	IN	_	7	mark	_	start_char=1281|end_char=1285
+4	Japanese	Japanese	ADJ	JJ	Degree=Pos	7	nsubj	_	start_char=1286|end_char=1294
+5	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=1295|end_char=1297
+6	not	not	PART	RB	_	7	advmod	_	start_char=1298|end_char=1301
+7	have	have	VERB	VB	VerbForm=Inf	2	ccomp	_	start_char=1302|end_char=1306
+8	time	time	NOUN	NN	Number=Sing	7	obj	_	start_char=1307|end_char=1311
+9	to	to	SCONJ	IN	_	10	mark	_	start_char=1312|end_char=1314
+10	helping	help	VERB	VBG	VerbForm=Ger	8	acl	_	start_char=1315|end_char=1322
+11	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=1323|end_char=1328
+12	communities	community	NOUN	NNS	Number=Plur	10	obj	_	start_char=1329|end_char=1340|SpaceAfter=No
+13	.	.	PUNCT	.	_	2	punct	_	start_char=1340|end_char=1341|SpacesAfter=\n\n
+
+# text = In Japan, there are one of the worst booms for young people.
+# sent_id = 13
+1	In	in	ADP	IN	_	2	case	_	start_char=1343|end_char=1345
+2	Japan	Japan	PROPN	NNP	Number=Sing	5	obl	_	start_char=1346|end_char=1351|SpaceAfter=No
+3	,	,	PUNCT	,	_	5	punct	_	start_char=1351|end_char=1352
+4	there	there	PRON	EX	_	5	expl	_	start_char=1353|end_char=1358
+5	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1359|end_char=1362
+6	one	one	NUM	CD	NumForm=Word|NumType=Card	5	nsubj	_	start_char=1363|end_char=1366
+7	of	of	ADP	IN	_	10	case	_	start_char=1367|end_char=1369
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=1370|end_char=1373
+9	worst	bad	ADJ	JJS	Degree=Sup	10	amod	_	start_char=1374|end_char=1379
+10	booms	boom	NOUN	NNS	Number=Plur	6	nmod	_	start_char=1380|end_char=1385
+11	for	for	ADP	IN	_	13	case	_	start_char=1386|end_char=1389
+12	young	young	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1390|end_char=1395
+13	people	person	NOUN	NNS	Number=Plur	10	nmod	_	start_char=1396|end_char=1402|SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	start_char=1402|end_char=1403
+
+# text = We called the boom: "Hikikomori Phenominon."
+# sent_id = 14
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	start_char=1404|end_char=1406
+2	called	call	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1407|end_char=1413
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1414|end_char=1417
+4	boom	boom	NOUN	NN	Number=Sing	2	obj	_	start_char=1418|end_char=1422|SpaceAfter=No
+5	:	:	PUNCT	:	_	4	punct	_	start_char=1422|end_char=1423
+6	"	"	PUNCT	``	_	8	punct	_	start_char=1424|end_char=1425|SpaceAfter=No
+7	Hikikomori	Hikikomori	PROPN	NNP	Number=Sing	8	compound	_	start_char=1425|end_char=1435
+8	Phenominon	Phenominon	PROPN	NNP	Number=Sing	4	appos	_	start_char=1436|end_char=1446|SpaceAfter=No
+9	.	.	PUNCT	.	_	2	punct	_	start_char=1446|end_char=1447|SpaceAfter=No
+10	"	"	PUNCT	''	_	2	punct	_	start_char=1447|end_char=1448
+
+# text = Young Japanese (young adults too!) tends to stay at their houses, especirooms, and spend time there in a whole day.
+# sent_id = 15
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1449|end_char=1454
+2	Japanese	Japanese	ADJ	JJ	Degree=Pos	9	nsubj	_	start_char=1455|end_char=1463
+3	(	(	PUNCT	-LRB-	_	5	punct	_	start_char=1464|end_char=1465|SpaceAfter=No
+4	young	young	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1465|end_char=1470
+5	adults	adult	NOUN	NNS	Number=Plur	2	appos	_	start_char=1471|end_char=1477
+6	too	too	ADV	RB	_	5	advmod	_	start_char=1478|end_char=1481|SpaceAfter=No
+7	!	!	PUNCT	.	_	5	punct	_	start_char=1481|end_char=1482|SpaceAfter=No
+8	)	)	PUNCT	-RRB-	_	5	punct	_	start_char=1482|end_char=1483
+9	tends	tend	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1484|end_char=1489
+10	to	to	PART	TO	_	11	mark	_	start_char=1490|end_char=1492
+11	stay	stay	VERB	VB	VerbForm=Inf	9	xcomp	_	start_char=1493|end_char=1497
+12	at	at	ADP	IN	_	14	case	_	start_char=1498|end_char=1500
+13	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=1501|end_char=1506
+14	houses	house	NOUN	NNS	Number=Plur	11	obl	_	start_char=1507|end_char=1513|SpaceAfter=No
+15	,	,	PUNCT	,	_	16	punct	_	start_char=1513|end_char=1514
+16	especirooms	especiroom	NOUN	NNS	Number=Plur	14	conj	_	start_char=1515|end_char=1526|SpaceAfter=No
+17	,	,	PUNCT	,	_	19	punct	_	start_char=1526|end_char=1527
+18	and	and	CCONJ	CC	_	19	cc	_	start_char=1528|end_char=1531
+19	spend	spend	VERB	VB	VerbForm=Inf	11	conj	_	start_char=1532|end_char=1537
+20	time	time	NOUN	NN	Number=Sing	19	obj	_	start_char=1538|end_char=1542
+21	there	there	ADV	RB	PronType=Dem	19	advmod	_	start_char=1543|end_char=1548
+22	in	in	ADP	IN	_	25	case	_	start_char=1549|end_char=1551
+23	a	a	DET	DT	Definite=Ind|PronType=Art	25	det	_	start_char=1552|end_char=1553
+24	whole	whole	ADJ	JJ	Degree=Pos	25	amod	_	start_char=1554|end_char=1559
+25	day	day	NOUN	NN	Number=Sing	19	obl	_	start_char=1560|end_char=1563|SpaceAfter=No
+26	.	.	PUNCT	.	_	9	punct	_	start_char=1563|end_char=1564
+
+# text = It means that they do not have any interests outside of the world.
+# sent_id = 16
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1565|end_char=1567
+2	means	mean	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1568|end_char=1573
+3	that	that	SCONJ	IN	_	7	mark	_	start_char=1574|end_char=1578
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	start_char=1579|end_char=1583
+5	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=1584|end_char=1586
+6	not	not	PART	RB	_	7	advmod	_	start_char=1587|end_char=1590
+7	have	have	VERB	VB	VerbForm=Inf	2	ccomp	_	start_char=1591|end_char=1595
+8	any	any	DET	DT	_	9	det	_	start_char=1596|end_char=1599
+9	interests	interest	NOUN	NNS	Number=Plur	7	obj	_	start_char=1600|end_char=1609
+10	outside	outside	ADP	IN	_	13	case	_	start_char=1610|end_char=1617
+11	of	of	ADP	IN	_	13	case	_	start_char=1618|end_char=1620
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1621|end_char=1624
+13	world	world	NOUN	NN	Number=Sing	9	nmod	_	start_char=1625|end_char=1630|SpaceAfter=No
+14	.	.	PUNCT	.	_	2	punct	_	start_char=1630|end_char=1631
+
+# text = They never work for job, go to school, and never going out.
+# sent_id = 17
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=1632|end_char=1636
+2	never	never	ADV	RB	_	3	advmod	_	start_char=1637|end_char=1642
+3	work	work	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1643|end_char=1647
+4	for	for	ADP	IN	_	5	case	_	start_char=1648|end_char=1651
+5	job	job	NOUN	NN	Number=Sing	3	obl	_	start_char=1652|end_char=1655|SpaceAfter=No
+6	,	,	PUNCT	,	_	7	punct	_	start_char=1655|end_char=1656
+7	go	go	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=1657|end_char=1659
+8	to	to	ADP	IN	_	9	case	_	start_char=1660|end_char=1662
+9	school	school	NOUN	NN	Number=Sing	7	obl	_	start_char=1663|end_char=1669|SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	start_char=1669|end_char=1670
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=1671|end_char=1674
+12	never	never	ADV	RB	_	13	advmod	_	start_char=1675|end_char=1680
+13	going	go	VERB	VBG	VerbForm=Ger	3	conj	_	start_char=1681|end_char=1686
+14	out	out	ADV	RB	_	13	advmod	_	start_char=1687|end_char=1690|SpaceAfter=No
+15	.	.	PUNCT	.	_	3	punct	_	start_char=1690|end_char=1691|SpacesAfter=\s\n\n
+
+# text = In conclusion, the reasons why in recent years young people do not have time to spend are changing period, busy for studying, and bad phenominon.
+# sent_id = 18
+1	In	in	ADP	IN	_	2	case	_	start_char=1694|end_char=1696
+2	conclusion	conclusion	NOUN	NN	Number=Sing	19	obl	_	start_char=1697|end_char=1707|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1707|end_char=1708
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1709|end_char=1712
+5	reasons	reason	NOUN	NNS	Number=Plur	19	nsubj	_	start_char=1713|end_char=1720
+6	why	why	ADV	WRB	PronType=Rel	14	advmod	_	start_char=1721|end_char=1724
+7	in	in	ADP	IN	_	9	case	_	start_char=1725|end_char=1727
+8	recent	recent	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1728|end_char=1734
+9	years	year	NOUN	NNS	Number=Plur	14	obl	_	start_char=1735|end_char=1740
+10	young	young	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1741|end_char=1746
+11	people	person	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=1747|end_char=1753
+12	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=1754|end_char=1756
+13	not	not	PART	RB	_	14	advmod	_	start_char=1757|end_char=1760
+14	have	have	VERB	VB	VerbForm=Inf	5	acl:relcl	_	start_char=1761|end_char=1765
+15	time	time	NOUN	NN	Number=Sing	14	obj	_	start_char=1766|end_char=1770
+16	to	to	PART	TO	_	17	mark	_	start_char=1771|end_char=1773
+17	spend	spend	VERB	VB	VerbForm=Inf	15	acl	_	start_char=1774|end_char=1779
+18	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	start_char=1780|end_char=1783
+19	changing	change	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1784|end_char=1792
+20	period	period	NOUN	NN	Number=Sing	19	obj	_	start_char=1793|end_char=1799|SpaceAfter=No
+21	,	,	PUNCT	,	_	22	punct	_	start_char=1799|end_char=1800
+22	busy	busy	ADJ	JJ	Degree=Pos	20	conj	_	start_char=1801|end_char=1805
+23	for	for	SCONJ	IN	_	24	mark	_	start_char=1806|end_char=1809
+24	studying	study	VERB	VBG	VerbForm=Ger	22	advcl	_	start_char=1810|end_char=1818|SpaceAfter=No
+25	,	,	PUNCT	,	_	28	punct	_	start_char=1818|end_char=1819
+26	and	and	CCONJ	CC	_	28	cc	_	start_char=1820|end_char=1823
+27	bad	bad	ADJ	JJ	Degree=Pos	28	amod	_	start_char=1824|end_char=1827
+28	phenominon	phenominon	NOUN	NN	Number=Sing	20	conj	_	start_char=1828|end_char=1838|SpaceAfter=No
+29	.	.	PUNCT	.	_	20	punct	_	start_char=1838|end_char=1839|SpaceAfter=No
+

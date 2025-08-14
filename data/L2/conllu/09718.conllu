@@ -1,0 +1,219 @@
+# text = I think it is not so simple to explain about this.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=7
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	expl	_	start_char=8|end_char=10
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=11|end_char=13
+5	not	not	PART	RB	_	7	advmod	_	start_char=14|end_char=17
+6	so	so	ADV	RB	_	7	advmod	_	start_char=18|end_char=20
+7	simple	simple	ADJ	JJ	Degree=Pos	2	ccomp	_	start_char=21|end_char=27
+8	to	to	PART	TO	_	9	mark	_	start_char=28|end_char=30
+9	explain	explain	VERB	VB	VerbForm=Inf	7	csubj	_	start_char=31|end_char=38
+10	about	about	ADP	IN	_	11	case	_	start_char=39|end_char=44
+11	this	this	PRON	DT	Number=Sing|PronType=Dem	9	obl	_	start_char=45|end_char=49|SpaceAfter=No
+12	.	.	PUNCT	.	_	2	punct	_	start_char=49|end_char=50|SpacesAfter=\n
+
+# text = Why?
+# sent_id = 1
+1	Why	why	ADV	WRB	PronType=Int	0	root	_	start_char=51|end_char=54|SpaceAfter=No
+2	?	?	PUNCT	.	_	1	punct	_	start_char=54|end_char=55|SpacesAfter=\n
+
+# text = Because I ask this question to myself different times.
+# sent_id = 2
+1	Because	because	SCONJ	IN	_	3	mark	_	start_char=56|end_char=63|SpacesAfter=\s\s
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=65|end_char=66
+3	ask	ask	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=67|end_char=70
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=71|end_char=75
+5	question	question	NOUN	NN	Number=Sing	3	obj	_	start_char=76|end_char=84
+6	to	to	ADP	IN	_	7	case	_	start_char=85|end_char=87
+7	myself	myself	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	3	obl	_	start_char=88|end_char=94
+8	different	different	ADJ	JJ	Degree=Pos	9	amod	_	start_char=95|end_char=104
+9	times	time	NOUN	NNS	Number=Plur	3	obl:tmod	_	start_char=105|end_char=110|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=110|end_char=111|SpacesAfter=\n
+
+# text = I am a student.
+# sent_id = 3
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=112|end_char=113
+2	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=114|end_char=116
+3	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=117|end_char=118
+4	student	student	NOUN	NN	Number=Sing	0	root	_	start_char=119|end_char=126|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=126|end_char=127
+
+# text = I study civil enginnering in Milan.
+# sent_id = 4
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=128|end_char=129
+2	study	study	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=130|end_char=135
+3	civil	civil	ADJ	JJ	Degree=Pos	4	amod	_	start_char=136|end_char=141
+4	enginnering	enginnering	NOUN	NN	Number=Sing	2	obj	_	start_char=142|end_char=153
+5	in	in	ADP	IN	_	6	case	_	start_char=154|end_char=156
+6	Milan	Milan	PROPN	NNP	Number=Sing	2	obl	_	start_char=157|end_char=162|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=162|end_char=163|SpaceAfter=No
+
+# text = During my different exams I have found some important subjects:general subjects(for example maths) and specific subjects (for example road construction or structural design).
+# sent_id = 5
+1	During	during	ADP	IN	_	4	case	_	start_char=163|end_char=169
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=170|end_char=172
+3	different	different	ADJ	JJ	Degree=Pos	4	amod	_	start_char=173|end_char=182
+4	exams	exam	NOUN	NNS	Number=Plur	7	obl	_	start_char=183|end_char=188
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=189|end_char=190
+6	have	have	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=191|end_char=195
+7	found	find	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=196|end_char=201
+8	some	some	DET	DT	_	10	det	_	start_char=202|end_char=206
+9	important	important	ADJ	JJ	Degree=Pos	10	amod	_	start_char=207|end_char=216
+10	subjects	subject	NOUN	NNS	Number=Plur	7	obj	_	start_char=217|end_char=225|SpaceAfter=No
+11	:	:	PUNCT	:	_	13	punct	_	start_char=225|end_char=226|SpaceAfter=No
+12	general	general	ADJ	JJ	Degree=Pos	13	amod	_	start_char=226|end_char=233
+13	subjects	subject	NOUN	NNS	Number=Plur	10	appos	_	start_char=234|end_char=242|SpaceAfter=No
+14	(	(	PUNCT	-LRB-	_	17	punct	_	start_char=242|end_char=243|SpaceAfter=No
+15	for	for	ADP	IN	_	17	case	_	start_char=243|end_char=246
+16	example	example	NOUN	NN	Number=Sing	17	compound	_	start_char=247|end_char=254
+17	maths	math	NOUN	NNS	Number=Plur	13	nmod	_	start_char=255|end_char=260|SpaceAfter=No
+18	)	)	PUNCT	-RRB-	_	17	punct	_	start_char=260|end_char=261
+19	and	and	CCONJ	CC	_	21	cc	_	start_char=262|end_char=265
+20	specific	specific	ADJ	JJ	Degree=Pos	21	amod	_	start_char=266|end_char=274
+21	subjects	subject	NOUN	NNS	Number=Plur	13	conj	_	start_char=275|end_char=283
+22	(	(	PUNCT	-LRB-	_	26	punct	_	start_char=284|end_char=285|SpaceAfter=No
+23	for	for	ADP	IN	_	26	case	_	start_char=285|end_char=288
+24	example	example	NOUN	NN	Number=Sing	26	compound	_	start_char=289|end_char=296
+25	road	road	NOUN	NN	Number=Sing	26	compound	_	start_char=297|end_char=301
+26	construction	construction	NOUN	NN	Number=Sing	21	nmod	_	start_char=302|end_char=314
+27	or	or	CCONJ	CC	_	29	cc	_	start_char=315|end_char=317
+28	structural	structural	ADJ	JJ	Degree=Pos	29	amod	_	start_char=318|end_char=328
+29	design	design	NOUN	NN	Number=Sing	26	conj	_	start_char=329|end_char=335|SpaceAfter=No
+30	)	)	PUNCT	-RRB-	_	26	punct	_	start_char=335|end_char=336|SpaceAfter=No
+31	.	.	PUNCT	.	_	7	punct	_	start_char=336|end_char=337|SpacesAfter=\n
+
+# text = General subjects help you to understand the specific subjects.
+# sent_id = 6
+1	General	General	ADJ	JJ	Degree=Pos	2	amod	_	start_char=338|end_char=345
+2	subjects	subject	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=346|end_char=354
+3	help	help	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=355|end_char=359
+4	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	3	obj	_	start_char=360|end_char=363
+5	to	to	PART	TO	_	6	mark	_	start_char=364|end_char=366
+6	understand	understand	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=367|end_char=377
+7	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=378|end_char=381
+8	specific	specific	ADJ	JJ	Degree=Pos	9	amod	_	start_char=382|end_char=390
+9	subjects	subject	NOUN	NNS	Number=Plur	6	obj	_	start_char=391|end_char=399|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=399|end_char=400|SpacesAfter=\n
+
+# text = But the problem is this: when I will take my degree people will see me as civil enginner.
+# sent_id = 7
+1	But	but	CCONJ	CC	_	5	cc	_	start_char=401|end_char=404
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=405|end_char=408
+3	problem	problem	NOUN	NN	Number=Sing	5	nsubj	_	start_char=409|end_char=416
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=417|end_char=419
+5	this	this	PRON	DT	Number=Sing|PronType=Dem	0	root	_	start_char=420|end_char=424|SpaceAfter=No
+6	:	:	PUNCT	:	_	5	punct	_	start_char=424|end_char=425
+7	when	when	ADV	WRB	PronType=Int	10	advmod	_	start_char=426|end_char=430
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	start_char=431|end_char=432
+9	will	will	AUX	MD	VerbForm=Fin	10	aux	_	start_char=433|end_char=437
+10	take	take	VERB	VB	VerbForm=Inf	15	advcl	_	start_char=438|end_char=442
+11	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=443|end_char=445
+12	degree	degree	NOUN	NN	Number=Sing	10	obj	_	start_char=446|end_char=452
+13	people	person	NOUN	NNS	Number=Plur	15	nsubj	_	start_char=453|end_char=459
+14	will	will	AUX	MD	VerbForm=Fin	15	aux	_	start_char=460|end_char=464
+15	see	see	VERB	VB	VerbForm=Inf	5	parataxis	_	start_char=465|end_char=468
+16	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	15	obj	_	start_char=469|end_char=471
+17	as	as	ADP	IN	_	19	case	_	start_char=472|end_char=474
+18	civil	civil	ADJ	JJ	Degree=Pos	19	amod	_	start_char=475|end_char=480
+19	enginner	enginner	NOUN	NN	Number=Sing	15	obl	_	start_char=481|end_char=489|SpaceAfter=No
+20	.	.	PUNCT	.	_	5	punct	_	start_char=489|end_char=490|SpacesAfter=\n
+
+# text = What I can do in particular is not important.
+# sent_id = 8
+1	What	what	PRON	WP	PronType=Rel	9	nsubj	_	start_char=491|end_char=495
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=496|end_char=497
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=498|end_char=501
+4	do	do	VERB	VB	VerbForm=Inf	1	acl:relcl	_	start_char=502|end_char=504
+5	in	in	ADP	IN	_	6	case	_	start_char=505|end_char=507
+6	particular	particular	ADJ	JJ	Degree=Pos	4	obl	_	start_char=508|end_char=518
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=519|end_char=521
+8	not	not	PART	RB	_	9	advmod	_	start_char=522|end_char=525
+9	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=526|end_char=535|SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	start_char=535|end_char=536|SpacesAfter=\n
+
+# text = I think that university must teaches different accademic subjects, so you can have a wide vision about a work, like a civil enginner.
+# sent_id = 9
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=537|end_char=538
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=539|end_char=544
+3	that	that	SCONJ	IN	_	6	mark	_	start_char=545|end_char=549
+4	university	university	NOUN	NN	Number=Sing	6	nsubj	_	start_char=550|end_char=560
+5	must	must	AUX	MD	VerbForm=Fin	6	aux	_	start_char=561|end_char=565
+6	teaches	teach	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=566|end_char=573
+7	different	different	ADJ	JJ	Degree=Pos	9	amod	_	start_char=574|end_char=583
+8	accademic	accademic	ADJ	JJ	Degree=Pos	9	amod	_	start_char=584|end_char=593
+9	subjects	subject	NOUN	NNS	Number=Plur	6	obj	_	start_char=594|end_char=602|SpaceAfter=No
+10	,	,	PUNCT	,	_	14	punct	_	start_char=602|end_char=603
+11	so	so	ADV	RB	_	14	mark	_	start_char=604|end_char=606
+12	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	14	nsubj	_	start_char=607|end_char=610
+13	can	can	AUX	MD	VerbForm=Fin	14	aux	_	start_char=611|end_char=614
+14	have	have	VERB	VB	VerbForm=Inf	6	advcl	_	start_char=615|end_char=619
+15	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	_	start_char=620|end_char=621
+16	wide	wide	ADJ	JJ	Degree=Pos	17	amod	_	start_char=622|end_char=626
+17	vision	vision	NOUN	NN	Number=Sing	14	obj	_	start_char=627|end_char=633
+18	about	about	ADP	IN	_	20	case	_	start_char=634|end_char=639
+19	a	a	DET	DT	Definite=Ind|PronType=Art	20	det	_	start_char=640|end_char=641
+20	work	work	NOUN	NN	Number=Sing	17	nmod	_	start_char=642|end_char=646|SpaceAfter=No
+21	,	,	PUNCT	,	_	25	punct	_	start_char=646|end_char=647
+22	like	like	ADP	IN	_	25	case	_	start_char=648|end_char=652
+23	a	a	DET	DT	Definite=Ind|PronType=Art	25	det	_	start_char=653|end_char=654
+24	civil	civil	ADJ	JJ	Degree=Pos	25	amod	_	start_char=655|end_char=660
+25	enginner	enginner	NOUN	NN	Number=Sing	20	nmod	_	start_char=661|end_char=669|SpaceAfter=No
+26	.	.	PUNCT	.	_	2	punct	_	start_char=669|end_char=670|SpacesAfter=\n
+
+# text = After a degree, every person will improve his Knoledge in one specific subject.
+# sent_id = 10
+1	After	after	ADP	IN	_	3	case	_	start_char=671|end_char=676
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=677|end_char=678
+3	degree	degree	NOUN	NN	Number=Sing	8	obl	_	start_char=679|end_char=685|SpaceAfter=No
+4	,	,	PUNCT	,	_	8	punct	_	start_char=685|end_char=686
+5	every	every	DET	DT	_	6	det	_	start_char=687|end_char=692
+6	person	person	NOUN	NN	Number=Sing	8	nsubj	_	start_char=693|end_char=699
+7	will	will	AUX	MD	VerbForm=Fin	8	aux	_	start_char=700|end_char=704
+8	improve	improve	VERB	VB	VerbForm=Inf	0	root	_	start_char=705|end_char=712
+9	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=713|end_char=716
+10	Knoledge	Knoledge	PROPN	NNP	Number=Sing	8	obj	_	start_char=717|end_char=725
+11	in	in	ADP	IN	_	14	case	_	start_char=726|end_char=728
+12	one	one	NUM	CD	NumForm=Word|NumType=Card	14	nummod	_	start_char=729|end_char=732
+13	specific	specific	ADJ	JJ	Degree=Pos	14	amod	_	start_char=733|end_char=741
+14	subject	subject	NOUN	NN	Number=Sing	8	obl	_	start_char=742|end_char=749|SpaceAfter=No
+15	.	.	PUNCT	.	_	8	punct	_	start_char=749|end_char=750|SpacesAfter=\n
+
+# text = In my situation, for example, a civil enginner will specialize in road construction or skyscrapers or off shore structure.
+# sent_id = 11
+1	In	in	ADP	IN	_	3	case	_	start_char=751|end_char=753
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=754|end_char=756
+3	situation	situation	NOUN	NN	Number=Sing	12	obl	_	start_char=757|end_char=766|SpaceAfter=No
+4	,	,	PUNCT	,	_	12	punct	_	start_char=766|end_char=767
+5	for	for	ADP	IN	_	6	case	_	start_char=768|end_char=771
+6	example	example	NOUN	NN	Number=Sing	12	obl	_	start_char=772|end_char=779|SpaceAfter=No
+7	,	,	PUNCT	,	_	6	punct	_	start_char=779|end_char=780
+8	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=781|end_char=782
+9	civil	civil	ADJ	JJ	Degree=Pos	10	amod	_	start_char=783|end_char=788
+10	enginner	enginner	NOUN	NN	Number=Sing	12	nsubj	_	start_char=789|end_char=797
+11	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=798|end_char=802
+12	specialize	specialize	VERB	VB	VerbForm=Inf	0	root	_	start_char=803|end_char=813
+13	in	in	ADP	IN	_	15	case	_	start_char=814|end_char=816
+14	road	road	NOUN	NN	Number=Sing	15	compound	_	start_char=817|end_char=821
+15	construction	construction	NOUN	NN	Number=Sing	12	obl	_	start_char=822|end_char=834
+16	or	or	CCONJ	CC	_	17	cc	_	start_char=835|end_char=837
+17	skyscrapers	skyscraper	NOUN	NNS	Number=Plur	15	conj	_	start_char=838|end_char=849
+18	or	or	CCONJ	CC	_	21	cc	_	start_char=850|end_char=852
+19	off	off	ADP	IN	_	21	case	_	start_char=853|end_char=856
+20	shore	shore	NOUN	NN	Number=Sing	21	compound	_	start_char=857|end_char=862
+21	structure	structure	NOUN	NN	Number=Sing	15	conj	_	start_char=863|end_char=872|SpaceAfter=No
+22	.	.	PUNCT	.	_	12	punct	_	start_char=872|end_char=873|SpacesAfter=\n
+
+# text = It depends what part of civil enginner he like.
+# sent_id = 12
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=874|end_char=876
+2	depends	depend	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=877|end_char=884
+3	what	what	DET	WDT	PronType=Int	4	det	_	start_char=885|end_char=889
+4	part	part	NOUN	NN	Number=Sing	9	obj	_	start_char=890|end_char=894
+5	of	of	ADP	IN	_	7	case	_	start_char=895|end_char=897
+6	civil	civil	ADJ	JJ	Degree=Pos	7	amod	_	start_char=898|end_char=903
+7	enginner	enginner	NOUN	NN	Number=Sing	4	nmod	_	start_char=904|end_char=912
+8	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=913|end_char=915
+9	like	like	VERB	VBP	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=916|end_char=920|SpaceAfter=No
+10	.	.	PUNCT	.	_	2	punct	_	start_char=920|end_char=921|SpaceAfter=No
+

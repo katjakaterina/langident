@@ -1,0 +1,78 @@
+# text = In my opinion, to specialize in one specific subject is rather than to have broad knowledge of many academic subjects.
+# sent_id = 0
+1	In	in	ADP	IN	_	3	case	_	start_char=0|end_char=2
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=3|end_char=5
+3	opinion	opinion	NOUN	NN	Number=Sing	15	obl	_	start_char=6|end_char=13|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=13|end_char=14
+5	to	to	PART	TO	_	6	mark	_	start_char=15|end_char=17
+6	specialize	specialize	VERB	VB	VerbForm=Inf	15	csubj:outer	_	start_char=18|end_char=28
+7	in	in	ADP	IN	_	10	case	_	start_char=29|end_char=31
+8	one	one	NUM	CD	NumForm=Word|NumType=Card	10	nummod	_	start_char=32|end_char=35
+9	specific	specific	ADJ	JJ	Degree=Pos	10	amod	_	start_char=36|end_char=44
+10	subject	subject	NOUN	NN	Number=Sing	6	obl	_	start_char=45|end_char=52
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	start_char=53|end_char=55
+12	rather	rather	ADV	RB	_	15	cc	_	start_char=56|end_char=62
+13	than	than	ADP	IN	_	12	fixed	_	start_char=63|end_char=67
+14	to	to	PART	TO	_	15	mark	_	start_char=68|end_char=70
+15	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=71|end_char=75
+16	broad	broad	ADJ	JJ	Degree=Pos	17	amod	_	start_char=76|end_char=81
+17	knowledge	knowledge	NOUN	NN	Number=Sing	15	obj	_	start_char=82|end_char=91
+18	of	of	ADP	IN	_	21	case	_	start_char=92|end_char=94
+19	many	many	ADJ	JJ	Degree=Pos	21	amod	_	start_char=95|end_char=99
+20	academic	academic	ADJ	JJ	Degree=Pos	21	amod	_	start_char=100|end_char=108
+21	subjects	subject	NOUN	NNS	Number=Plur	17	nmod	_	start_char=109|end_char=117|SpaceAfter=No
+22	.	.	PUNCT	.	_	15	punct	_	start_char=117|end_char=118|SpacesAfter=\s\n
+
+# text = The reason why is because specific subject use to our life.
+# sent_id = 1
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=120|end_char=123
+2	reason	reason	NOUN	NN	Number=Sing	0	root	_	start_char=124|end_char=130
+3	why	why	ADV	WRB	PronType=Int	4	advmod	_	start_char=131|end_char=134
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	start_char=135|end_char=137
+5	because	because	SCONJ	IN	_	8	mark	_	start_char=138|end_char=145
+6	specific	specific	ADJ	JJ	Degree=Pos	8	amod	_	start_char=146|end_char=154
+7	subject	subject	NOUN	NN	Number=Sing	8	compound	_	start_char=155|end_char=162
+8	use	use	NOUN	NN	Number=Sing	2	acl	_	start_char=163|end_char=166
+9	to	to	ADP	IN	_	11	case	_	start_char=167|end_char=169
+10	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	11	nmod:poss	_	start_char=170|end_char=173
+11	life	life	NOUN	NN	Number=Sing	8	nmod	_	start_char=174|end_char=178|SpaceAfter=No
+12	.	.	PUNCT	.	_	2	punct	_	start_char=178|end_char=179|SpacesAfter=\n
+
+# text = For example, we know + flew -.
+# sent_id = 2
+1	For	for	ADP	IN	_	2	case	_	start_char=180|end_char=183
+2	example	example	NOUN	NN	Number=Sing	5	obl	_	start_char=184|end_char=191|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=191|end_char=192
+4	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	start_char=193|end_char=195
+5	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=196|end_char=200
+6	+	+	SYM	SYM	_	7	cc	_	start_char=201|end_char=202
+7	flew	fly	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	5	conj	_	start_char=203|end_char=207
+8	-.	-.	PUNCT	.	_	5	punct	_	start_char=208|end_char=210
+
+# text = But factully Secondly, It need to experiance.
+# sent_id = 3
+1	But	but	CCONJ	CC	_	6	cc	_	start_char=211|end_char=214
+2	factully	factully	ADV	RB	_	6	advmod	_	start_char=215|end_char=223|SpacesAfter=\s\n
+3	Secondly	secondly	ADV	RB	_	6	advmod	_	start_char=225|end_char=233|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=233|end_char=234
+5	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=235|end_char=237
+6	need	need	VERB	VBP	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=238|end_char=242
+7	to	to	PART	TO	_	8	mark	_	start_char=243|end_char=245
+8	experiance	experiance	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=246|end_char=256|SpaceAfter=No
+9	.	.	PUNCT	.	_	6	punct	_	start_char=256|end_char=257|SpacesAfter=\s\n
+
+# text = so old man is power fainally, It become a money.
+# sent_id = 4
+1	so	so	ADV	RB	_	5	advmod	_	start_char=259|end_char=261
+2	old	old	ADJ	JJ	Degree=Pos	3	amod	_	start_char=262|end_char=265
+3	man	man	NOUN	NN	Number=Sing	5	nsubj	_	start_char=266|end_char=269
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=270|end_char=272
+5	power	power	NOUN	NN	Number=Sing	0	root	_	start_char=273|end_char=278|SpacesAfter=\n
+6	fainally	fainally	ADV	RB	_	5	advmod	_	start_char=279|end_char=287|SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	start_char=287|end_char=288
+8	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=289|end_char=291
+9	become	become	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	parataxis	_	start_char=292|end_char=298
+10	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=299|end_char=300
+11	money	money	NOUN	NN	Number=Sing	9	xcomp	_	start_char=301|end_char=306|SpaceAfter=No
+12	.	.	PUNCT	.	_	5	punct	_	start_char=306|end_char=307|SpaceAfter=No
+

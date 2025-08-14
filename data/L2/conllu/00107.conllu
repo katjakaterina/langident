@@ -1,0 +1,324 @@
+# text = This statement is true and false at the same time.
+# sent_id = 0
+1	This	this	DET	DT	Number=Sing|PronType=Dem	2	det	_	start_char=5|end_char=9|SpacesBefore=\s\s\s\s\s
+2	statement	statement	NOUN	NN	Number=Sing	4	nsubj	_	start_char=10|end_char=19
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=20|end_char=22
+4	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=23|end_char=27
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=28|end_char=31
+6	false	false	ADJ	JJ	Degree=Pos	4	conj	_	start_char=32|end_char=37
+7	at	at	ADP	IN	_	10	case	_	start_char=38|end_char=40
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=41|end_char=44
+9	same	same	ADJ	JJ	Degree=Pos	10	amod	_	start_char=45|end_char=49
+10	time	time	NOUN	NN	Number=Sing	4	obl	_	start_char=50|end_char=54|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=54|end_char=55|SpacesAfter=\n\s\s\s\s\s
+
+# text = First of all, young people are interested in their own life and how to make it better for them.
+# sent_id = 1
+1	First	first	ADV	RB	NumType=Ord	8	advmod	_	start_char=61|end_char=66
+2	of	of	ADP	IN	_	3	case	_	start_char=67|end_char=69
+3	all	all	DET	DT	_	1	obl	_	start_char=70|end_char=73|SpaceAfter=No
+4	,	,	PUNCT	,	_	8	punct	_	start_char=73|end_char=74
+5	young	young	ADJ	JJ	Degree=Pos	6	amod	_	start_char=75|end_char=80
+6	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=81|end_char=87|SpacesAfter=\s\s
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=89|end_char=92
+8	interested	interested	ADJ	JJ	Degree=Pos	0	root	_	start_char=93|end_char=103
+9	in	in	ADP	IN	_	12	case	_	start_char=104|end_char=106
+10	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=107|end_char=112
+11	own	own	ADJ	JJ	Degree=Pos	12	amod	_	start_char=113|end_char=116
+12	life	life	NOUN	NN	Number=Sing	8	obl	_	start_char=117|end_char=121
+13	and	and	CCONJ	CC	_	16	cc	_	start_char=122|end_char=125
+14	how	how	ADV	WRB	PronType=Int	12	conj	_	start_char=126|end_char=129
+15	to	to	PART	TO	_	16	mark	_	start_char=130|end_char=132
+16	make	make	VERB	VB	VerbForm=Inf	14	acl	_	start_char=133|end_char=137
+17	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	16	obj	_	start_char=138|end_char=140
+18	better	good	ADJ	JJR	Degree=Cmp	16	xcomp	_	start_char=141|end_char=147
+19	for	for	ADP	IN	_	20	case	_	start_char=148|end_char=151
+20	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	18	obl	_	start_char=152|end_char=156|SpaceAfter=No
+21	.	.	PUNCT	.	_	8	punct	_	start_char=156|end_char=157
+
+# text = For instance, a high school graduate will focus on attending college and afterwards taking a job and make a family.
+# sent_id = 2
+1	For	for	ADP	IN	_	2	case	_	start_char=158|end_char=161
+2	instance	instance	NOUN	NN	Number=Sing	9	obl	_	start_char=162|end_char=170|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=170|end_char=171
+4	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=172|end_char=173
+5	high	high	ADJ	JJ	Degree=Pos	6	amod	_	start_char=174|end_char=178
+6	school	school	NOUN	NN	Number=Sing	7	compound	_	start_char=179|end_char=185
+7	graduate	graduate	NOUN	NN	Number=Sing	9	nsubj	_	start_char=186|end_char=194
+8	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=195|end_char=199
+9	focus	focus	VERB	VB	VerbForm=Inf	0	root	_	start_char=200|end_char=205
+10	on	on	SCONJ	IN	_	11	mark	_	start_char=206|end_char=208
+11	attending	attend	VERB	VBG	VerbForm=Ger	9	advcl	_	start_char=209|end_char=218
+12	college	college	NOUN	NN	Number=Sing	11	obj	_	start_char=219|end_char=226
+13	and	and	CCONJ	CC	_	15	cc	_	start_char=227|end_char=230
+14	afterwards	afterwards	ADV	RB	_	15	advmod	_	start_char=231|end_char=241
+15	taking	take	VERB	VBG	VerbForm=Ger	11	conj	_	start_char=242|end_char=248
+16	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	_	start_char=249|end_char=250
+17	job	job	NOUN	NN	Number=Sing	15	obj	_	start_char=251|end_char=254
+18	and	and	CCONJ	CC	_	19	cc	_	start_char=255|end_char=258
+19	make	make	VERB	VB	VerbForm=Inf	15	conj	_	start_char=259|end_char=263
+20	a	a	DET	DT	Definite=Ind|PronType=Art	21	det	_	start_char=264|end_char=265
+21	family	family	NOUN	NN	Number=Sing	19	obj	_	start_char=266|end_char=272|SpaceAfter=No
+22	.	.	PUNCT	.	_	9	punct	_	start_char=272|end_char=273|SpaceAfter=No
+
+# text = He won't care about a social problems in his society and will say :"I must focus on my own life.
+# sent_id = 3
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=273|end_char=275
+2-3	won't	_	_	_	_	_	_	_	start_char=276|end_char=281
+2	wo	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=276|end_char=278
+3	n't	not	PART	RB	_	4	advmod	_	start_char=278|end_char=281
+4	care	care	VERB	VB	VerbForm=Inf	0	root	_	start_char=282|end_char=286
+5	about	about	ADP	IN	_	8	case	_	start_char=287|end_char=292
+6	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=293|end_char=294
+7	social	social	ADJ	JJ	Degree=Pos	8	amod	_	start_char=295|end_char=301
+8	problems	problem	NOUN	NNS	Number=Plur	4	obl	_	start_char=302|end_char=310
+9	in	in	ADP	IN	_	11	case	_	start_char=311|end_char=313
+10	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	11	nmod:poss	_	start_char=314|end_char=317
+11	society	society	NOUN	NN	Number=Sing	8	nmod	_	start_char=318|end_char=325
+12	and	and	CCONJ	CC	_	14	cc	_	start_char=326|end_char=329
+13	will	will	AUX	MD	VerbForm=Fin	14	aux	_	start_char=330|end_char=334
+14	say	say	VERB	VB	VerbForm=Inf	4	conj	_	start_char=335|end_char=338
+15	:"	:"	PUNCT	``	_	14	punct	_	start_char=339|end_char=341|SpaceAfter=No
+16	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	18	nsubj	_	start_char=341|end_char=342
+17	must	must	AUX	MD	VerbForm=Fin	18	aux	_	start_char=343|end_char=347
+18	focus	focus	VERB	VB	VerbForm=Inf	14	ccomp	_	start_char=348|end_char=353
+19	on	on	ADP	IN	_	22	case	_	start_char=354|end_char=356
+20	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	22	nmod:poss	_	start_char=357|end_char=359
+21	own	own	ADJ	JJ	Degree=Pos	22	amod	_	start_char=360|end_char=363
+22	life	life	NOUN	NN	Number=Sing	18	obl	_	start_char=364|end_char=368|SpaceAfter=No
+23	.	.	PUNCT	.	_	4	punct	_	start_char=368|end_char=369
+
+# text = I don't have time for these things".
+# sent_id = 4
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=370|end_char=371
+2-3	don't	_	_	_	_	_	_	_	start_char=372|end_char=377
+2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=372|end_char=374
+3	n't	not	PART	RB	_	4	advmod	_	start_char=374|end_char=377
+4	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=378|end_char=382
+5	time	time	NOUN	NN	Number=Sing	4	obj	_	start_char=383|end_char=387
+6	for	for	ADP	IN	_	8	case	_	start_char=388|end_char=391
+7	these	this	DET	DT	Number=Plur|PronType=Dem	8	det	_	start_char=392|end_char=397
+8	things	thing	NOUN	NNS	Number=Plur	5	nmod	_	start_char=398|end_char=404|SpaceAfter=No
+9	"	"	PUNCT	''	_	4	punct	_	start_char=404|end_char=405|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=405|end_char=406|SpacesAfter=\n\s\s\s\s\n\s\s\s\s\s
+
+# text = Second,
+# sent_id = 5
+1	Second	second	ADV	RB	NumType=Ord	0	root	_	start_char=417|end_char=423|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=423|end_char=424
+
+# text = In most of young people, they tend to have fun instead of working very hard.
+# sent_id = 6
+1	In	in	ADP	IN	_	2	case	_	start_char=425|end_char=427
+2	most	most	ADJ	JJS	Degree=Sup	8	obl	_	start_char=428|end_char=432
+3	of	of	ADP	IN	_	5	case	_	start_char=433|end_char=435
+4	young	young	ADJ	JJ	Degree=Pos	5	amod	_	start_char=436|end_char=441
+5	people	person	NOUN	NNS	Number=Plur	2	nmod	_	start_char=442|end_char=448|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	start_char=448|end_char=449
+7	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	8	nsubj	_	start_char=450|end_char=454
+8	tend	tend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=455|end_char=459
+9	to	to	PART	TO	_	10	mark	_	start_char=460|end_char=462
+10	have	have	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=463|end_char=467
+11	fun	fun	NOUN	NN	Number=Sing	10	obj	_	start_char=468|end_char=471
+12	instead	instead	ADV	RB	_	14	mark	_	start_char=472|end_char=479
+13	of	of	SCONJ	IN	_	12	fixed	_	start_char=480|end_char=482
+14	working	work	VERB	VBG	VerbForm=Ger	10	advcl	_	start_char=483|end_char=490
+15	very	very	ADV	RB	_	16	advmod	_	start_char=491|end_char=495
+16	hard	hard	ADV	RB	Degree=Pos	14	advmod	_	start_char=496|end_char=500|SpaceAfter=No
+17	.	.	PUNCT	.	_	8	punct	_	start_char=500|end_char=501
+
+# text = To illustrate,A high-school student who get a summer holiday will think primarily about how to make it enjoyable.
+# sent_id = 7
+1	To	to	PART	TO	_	2	mark	_	start_char=502|end_char=504
+2	illustrate	illustrate	VERB	VB	VerbForm=Inf	15	advcl	_	start_char=505|end_char=515|SpaceAfter=No
+3	,	,	PUNCT	,	_	15	punct	_	start_char=515|end_char=516|SpaceAfter=No
+4	A	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=516|end_char=517|SpacesAfter=\s\s
+5	high	high	ADJ	JJ	Degree=Pos	7	amod	_	start_char=519|end_char=523|SpaceAfter=No
+6	-	-	PUNCT	HYPH	_	7	punct	_	start_char=523|end_char=524|SpaceAfter=No
+7	school	school	NOUN	NN	Number=Sing	8	compound	_	start_char=524|end_char=530
+8	student	student	NOUN	NN	Number=Sing	15	nsubj	_	start_char=531|end_char=538
+9	who	who	PRON	WP	PronType=Rel	10	nsubj	_	start_char=539|end_char=542
+10	get	get	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	start_char=543|end_char=546
+11	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=547|end_char=548
+12	summer	summer	NOUN	NN	Number=Sing	13	compound	_	start_char=549|end_char=555
+13	holiday	holiday	NOUN	NN	Number=Sing	10	obj	_	start_char=556|end_char=563
+14	will	will	AUX	MD	VerbForm=Fin	15	aux	_	start_char=564|end_char=568
+15	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=569|end_char=574
+16	primarily	primarily	ADV	RB	_	15	advmod	_	start_char=575|end_char=584
+17	about	about	ADP	IN	_	18	case	_	start_char=585|end_char=590
+18	how	how	ADV	WRB	PronType=Int	15	obl	_	start_char=591|end_char=594
+19	to	to	PART	TO	_	20	mark	_	start_char=595|end_char=597
+20	make	make	VERB	VB	VerbForm=Inf	18	acl	_	start_char=598|end_char=602
+21	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	20	obj	_	start_char=603|end_char=605|SpacesAfter=\s\s
+22	enjoyable	enjoyable	ADJ	JJ	Degree=Pos	20	xcomp	_	start_char=607|end_char=616|SpaceAfter=No
+23	.	.	PUNCT	.	_	15	punct	_	start_char=616|end_char=617
+
+# text = He thinks about travelling abroad or going to beach.
+# sent_id = 8
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=618|end_char=620
+2	thinks	think	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=621|end_char=627
+3	about	about	SCONJ	IN	_	4	mark	_	start_char=628|end_char=633
+4	travelling	travel	VERB	VBG	VerbForm=Ger	2	advcl	_	start_char=634|end_char=644
+5	abroad	abroad	ADV	RB	_	4	advmod	_	start_char=645|end_char=651
+6	or	or	CCONJ	CC	_	7	cc	_	start_char=652|end_char=654
+7	going	go	VERB	VBG	VerbForm=Ger	4	conj	_	start_char=655|end_char=660
+8	to	to	ADP	IN	_	9	case	_	start_char=661|end_char=663
+9	beach	beach	NOUN	NN	Number=Sing	7	obl	_	start_char=664|end_char=669|SpaceAfter=No
+10	.	.	PUNCT	.	_	2	punct	_	start_char=669|end_char=670
+
+# text = He won't usually think about giving some of his allowance to a charity organization.
+# sent_id = 9
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=671|end_char=673
+2-3	won't	_	_	_	_	_	_	_	start_char=674|end_char=679
+2	wo	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=674|end_char=676
+3	n't	not	PART	RB	_	5	advmod	_	start_char=676|end_char=679
+4	usually	usually	ADV	RB	_	5	advmod	_	start_char=680|end_char=687
+5	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=688|end_char=693
+6	about	about	SCONJ	IN	_	7	mark	_	start_char=694|end_char=699
+7	giving	give	VERB	VBG	VerbForm=Ger	5	advcl	_	start_char=700|end_char=706
+8	some	some	DET	DT	_	7	obj	_	start_char=707|end_char=711
+9	of	of	ADP	IN	_	11	case	_	start_char=712|end_char=714
+10	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	11	nmod:poss	_	start_char=715|end_char=718
+11	allowance	allowance	NOUN	NN	Number=Sing	8	nmod	_	start_char=719|end_char=728
+12	to	to	ADP	IN	_	15	case	_	start_char=729|end_char=731
+13	a	a	DET	DT	Definite=Ind|PronType=Art	15	det	_	start_char=732|end_char=733
+14	charity	charity	NOUN	NN	Number=Sing	15	compound	_	start_char=734|end_char=741
+15	organization	organization	NOUN	NN	Number=Sing	7	obl	_	start_char=742|end_char=754|SpaceAfter=No
+16	.	.	PUNCT	.	_	5	punct	_	start_char=754|end_char=755|SpacesAfter=\s\n\n\s\s\s\s\s
+
+# text = But, However , it doesn't apply for each individual person or community .
+# sent_id = 10
+1	But	but	CCONJ	CC	_	8	cc	_	start_char=763|end_char=766|SpaceAfter=No
+2	,	,	PUNCT	,	_	8	punct	_	start_char=766|end_char=767
+3	However	however	ADV	RB	_	8	advmod	_	start_char=768|end_char=775
+4	,	,	PUNCT	,	_	8	punct	_	start_char=776|end_char=777
+5	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	start_char=778|end_char=780
+6-7	doesn't	_	_	_	_	_	_	_	start_char=781|end_char=788
+6	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux	_	start_char=781|end_char=785
+7	n't	not	PART	RB	_	8	advmod	_	start_char=785|end_char=788
+8	apply	apply	VERB	VB	VerbForm=Inf	0	root	_	start_char=789|end_char=794
+9	for	for	ADP	IN	_	12	case	_	start_char=795|end_char=798
+10	each	each	DET	DT	_	12	det	_	start_char=799|end_char=803
+11	individual	individual	NOUN	NN	Number=Sing	12	compound	_	start_char=804|end_char=814
+12	person	person	NOUN	NN	Number=Sing	8	obl	_	start_char=815|end_char=821
+13	or	or	CCONJ	CC	_	14	cc	_	start_char=822|end_char=824
+14	community	community	NOUN	NN	Number=Sing	12	conj	_	start_char=825|end_char=834
+15	.	.	PUNCT	.	_	8	punct	_	start_char=835|end_char=836
+
+# text = Nowadays, a lot of youths support charity organization.
+# sent_id = 11
+1	Nowadays	nowadays	ADV	RB	_	4	advmod	_	start_char=837|end_char=845|SpaceAfter=No
+2	,	,	PUNCT	,	_	4	punct	_	start_char=845|end_char=846
+3	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=847|end_char=848
+4	lot	lot	NOUN	NN	Number=Sing	0	root	_	start_char=849|end_char=852
+5	of	of	ADP	IN	_	9	case	_	start_char=853|end_char=855
+6	youths	youth	NOUN	NNS	Number=Plur	7	compound	_	start_char=856|end_char=862
+7	support	support	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	amod	_	start_char=863|end_char=870
+8	charity	charity	NOUN	NN	Number=Sing	9	compound	_	start_char=871|end_char=878
+9	organization	organization	NOUN	NN	Number=Sing	4	nmod	_	start_char=879|end_char=891|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=891|end_char=892
+
+# text = For example, In Saudi Arabia, a lot of youths support the charity organizations with money.
+# sent_id = 12
+1	For	for	ADP	IN	_	2	case	_	start_char=893|end_char=896
+2	example	example	NOUN	NN	Number=Sing	12	obl	_	start_char=897|end_char=904|SpaceAfter=No
+3	,	,	PUNCT	,	_	12	punct	_	start_char=904|end_char=905
+4	In	in	ADP	IN	_	6	case	_	start_char=906|end_char=908
+5	Saudi	Saudi	ADJ	NNP	Degree=Pos	6	amod	_	start_char=909|end_char=914
+6	Arabia	Arabia	PROPN	NNP	Number=Sing	12	obl	_	start_char=915|end_char=921|SpaceAfter=No
+7	,	,	PUNCT	,	_	12	punct	_	start_char=921|end_char=922
+8	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=923|end_char=924
+9	lot	lot	NOUN	NN	Number=Sing	12	nsubj	_	start_char=925|end_char=928
+10	of	of	ADP	IN	_	11	case	_	start_char=929|end_char=931
+11	youths	youth	NOUN	NNS	Number=Plur	9	nmod	_	start_char=932|end_char=938
+12	support	support	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=939|end_char=946
+13	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=947|end_char=950
+14	charity	charity	NOUN	NN	Number=Sing	15	compound	_	start_char=951|end_char=958
+15	organizations	organization	NOUN	NNS	Number=Plur	12	obj	_	start_char=959|end_char=972
+16	with	with	ADP	IN	_	17	case	_	start_char=973|end_char=977
+17	money	money	NOUN	NN	Number=Sing	12	obl	_	start_char=978|end_char=983|SpaceAfter=No
+18	.	.	PUNCT	.	_	12	punct	_	start_char=983|end_char=984|SpaceAfter=No
+
+# text = Thus, satisfying the demands of poor families in Saudi Arabia.
+# sent_id = 13
+1	Thus	thus	ADV	RB	_	3	advmod	_	start_char=984|end_char=988|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=988|end_char=989
+3	satisfying	satisfy	VERB	VBG	VerbForm=Ger	0	root	_	start_char=990|end_char=1000
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1001|end_char=1004
+5	demands	demand	NOUN	NNS	Number=Plur	3	obj	_	start_char=1005|end_char=1012
+6	of	of	ADP	IN	_	8	case	_	start_char=1013|end_char=1015
+7	poor	poor	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1016|end_char=1020
+8	families	family	NOUN	NNS	Number=Plur	5	nmod	_	start_char=1021|end_char=1029
+9	in	in	ADP	IN	_	11	case	_	start_char=1030|end_char=1032
+10	Saudi	Saudi	ADJ	NNP	Degree=Pos	11	amod	_	start_char=1033|end_char=1038
+11	Arabia	Arabia	PROPN	NNP	Number=Sing	8	nmod	_	start_char=1039|end_char=1045|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=1045|end_char=1046
+
+# text = Another example is ,in Ramadan ( The season of fasting for Saudis), there are a lot of youths providing dates and water to the drivers in the traffic signs in order to break their fast.
+# sent_id = 14
+1	Another	another	DET	DT	_	2	det	_	start_char=1047|end_char=1054
+2	example	example	NOUN	NN	Number=Sing	17	nsubj:outer	_	start_char=1055|end_char=1062
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	start_char=1063|end_char=1065
+4	,	,	PUNCT	,	_	17	punct	_	start_char=1066|end_char=1067|SpaceAfter=No
+5	in	in	ADP	IN	_	6	case	_	start_char=1067|end_char=1069
+6	Ramadan	Ramadan	PROPN	NNP	Number=Sing	17	obl	_	start_char=1070|end_char=1077
+7	(	(	PUNCT	-LRB-	_	9	punct	_	start_char=1078|end_char=1079
+8	The	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1080|end_char=1083
+9	season	season	NOUN	NN	Number=Sing	6	appos	_	start_char=1084|end_char=1090
+10	of	of	ADP	IN	_	11	case	_	start_char=1091|end_char=1093
+11	fasting	fasting	NOUN	NN	Number=Sing	9	nmod	_	start_char=1094|end_char=1101
+12	for	for	ADP	IN	_	13	case	_	start_char=1102|end_char=1105
+13	Saudis	Saudi	PROPN	NNPS	Number=Plur	11	nmod	_	start_char=1106|end_char=1112|SpaceAfter=No
+14	)	)	PUNCT	-RRB-	_	9	punct	_	start_char=1112|end_char=1113|SpaceAfter=No
+15	,	,	PUNCT	,	_	17	punct	_	start_char=1113|end_char=1114|SpacesAfter=\s\s
+16	there	there	PRON	EX	_	17	expl	_	start_char=1116|end_char=1121
+17	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1122|end_char=1125
+18	a	a	DET	DT	Definite=Ind|PronType=Art	19	det	_	start_char=1126|end_char=1127
+19	lot	lot	NOUN	NN	Number=Sing	17	nsubj	_	start_char=1128|end_char=1131
+20	of	of	ADP	IN	_	21	case	_	start_char=1132|end_char=1134
+21	youths	youth	NOUN	NNS	Number=Plur	19	nmod	_	start_char=1135|end_char=1141
+22	providing	provide	VERB	VBG	VerbForm=Ger	21	acl	_	start_char=1142|end_char=1151
+23	dates	date	NOUN	NNS	Number=Plur	22	obj	_	start_char=1152|end_char=1157
+24	and	and	CCONJ	CC	_	25	cc	_	start_char=1158|end_char=1161
+25	water	water	NOUN	NN	Number=Sing	23	conj	_	start_char=1162|end_char=1167
+26	to	to	ADP	IN	_	28	case	_	start_char=1168|end_char=1170
+27	the	the	DET	DT	Definite=Def|PronType=Art	28	det	_	start_char=1171|end_char=1174
+28	drivers	driver	NOUN	NNS	Number=Plur	22	obl	_	start_char=1175|end_char=1182
+29	in	in	ADP	IN	_	32	case	_	start_char=1183|end_char=1185
+30	the	the	DET	DT	Definite=Def|PronType=Art	32	det	_	start_char=1186|end_char=1189
+31	traffic	traffic	NOUN	NN	Number=Sing	32	compound	_	start_char=1190|end_char=1197
+32	signs	sign	NOUN	NNS	Number=Plur	28	nmod	_	start_char=1198|end_char=1203
+33	in	in	ADP	IN	_	36	mark	_	start_char=1204|end_char=1206
+34	order	order	NOUN	NN	Number=Sing	33	fixed	_	start_char=1207|end_char=1212
+35	to	to	PART	TO	_	36	mark	_	start_char=1213|end_char=1215
+36	break	break	VERB	VB	VerbForm=Inf	22	advcl	_	start_char=1216|end_char=1221
+37	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	36	obj	_	start_char=1222|end_char=1227
+38	fast	fast	ADV	RB	Degree=Pos	36	advmod	_	start_char=1228|end_char=1232|SpaceAfter=No
+39	.	.	PUNCT	.	_	17	punct	_	start_char=1232|end_char=1233|SpacesAfter=\n\n\s\s\s\s\s\s
+
+# text = In conclusion, generally speaking , this statement is true although it cannot be applied on each individual young person.
+# sent_id = 15
+1	In	in	ADP	IN	_	2	case	_	start_char=1241|end_char=1243
+2	conclusion	conclusion	NOUN	NN	Number=Sing	10	obl	_	start_char=1244|end_char=1254|SpaceAfter=No
+3	,	,	PUNCT	,	_	10	punct	_	start_char=1254|end_char=1255
+4	generally	generally	ADV	RB	Degree=Pos	5	advmod	_	start_char=1256|end_char=1265
+5	speaking	speak	VERB	VBG	VerbForm=Ger	10	advcl	_	start_char=1266|end_char=1274
+6	,	,	PUNCT	,	_	10	punct	_	start_char=1275|end_char=1276
+7	this	this	DET	DT	Number=Sing|PronType=Dem	8	det	_	start_char=1277|end_char=1281
+8	statement	statement	NOUN	NN	Number=Sing	10	nsubj	_	start_char=1282|end_char=1291
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=1292|end_char=1294
+10	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=1295|end_char=1299
+11	although	although	SCONJ	IN	_	16	mark	_	start_char=1300|end_char=1308
+12	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	16	nsubj:pass	_	start_char=1309|end_char=1311
+13-14	cannot	_	_	_	_	_	_	_	start_char=1312|end_char=1318
+13	can	can	AUX	MD	VerbForm=Fin	16	aux	_	start_char=1312|end_char=1315
+14	not	not	PART	RB	_	16	advmod	_	start_char=1315|end_char=1318
+15	be	be	AUX	VB	VerbForm=Inf	16	aux:pass	_	start_char=1319|end_char=1321
+16	applied	apply	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	10	advcl	_	start_char=1322|end_char=1329
+17	on	on	ADP	IN	_	21	case	_	start_char=1330|end_char=1332
+18	each	each	DET	DT	_	21	det	_	start_char=1333|end_char=1337
+19	individual	individual	ADJ	JJ	Degree=Pos	21	amod	_	start_char=1338|end_char=1348
+20	young	young	ADJ	JJ	Degree=Pos	21	amod	_	start_char=1349|end_char=1354
+21	person	person	NOUN	NN	Number=Sing	16	obl	_	start_char=1355|end_char=1361|SpaceAfter=No
+22	.	.	PUNCT	.	_	10	punct	_	start_char=1361|end_char=1362|SpaceAfter=No
+

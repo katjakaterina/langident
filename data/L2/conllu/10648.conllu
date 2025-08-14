@@ -1,0 +1,234 @@
+# text = I agree with this statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=5|end_char=6|SpacesBefore=\s\s\s\s\s
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=7|end_char=12
+3	with	with	ADP	IN	_	5	case	_	start_char=13|end_char=17
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=18|end_char=22
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=23|end_char=32|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=32|end_char=33
+
+# text = I don't like alone.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=34|end_char=35|SpacesAfter=\s\s
+2-3	don't	_	_	_	_	_	_	_	start_char=37|end_char=42
+2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=37|end_char=39
+3	n't	not	PART	RB	_	4	advmod	_	start_char=39|end_char=42
+4	like	like	VERB	VB	VerbForm=Inf	0	root	_	start_char=43|end_char=47
+5	alone	alone	ADV	RB	_	4	advmod	_	start_char=48|end_char=53|SpaceAfter=No
+6	.	.	PUNCT	.	_	4	punct	_	start_char=53|end_char=54|SpacesAfter=\s\s
+
+# text = When I go to travel, I want to go together with my sister.
+# sent_id = 2
+1	When	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=56|end_char=60
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=61|end_char=62
+3	go	go	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	advcl	_	start_char=63|end_char=65
+4	to	to	PART	TO	_	5	mark	_	start_char=66|end_char=68
+5	travel	travel	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=69|end_char=75|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=75|end_char=76
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=77|end_char=78
+8	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=79|end_char=83
+9	to	to	PART	TO	_	10	mark	_	start_char=84|end_char=86
+10	go	go	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=87|end_char=89
+11	together	together	ADV	RB	_	10	advmod	_	start_char=90|end_char=98
+12	with	with	ADP	IN	_	14	case	_	start_char=99|end_char=103
+13	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=104|end_char=106
+14	sister	sister	NOUN	NN	Number=Sing	10	obl	_	start_char=107|end_char=113|SpaceAfter=No
+15	.	.	PUNCT	.	_	8	punct	_	start_char=113|end_char=114
+
+# text = And at that time, I want to use a tour guide.
+# sent_id = 3
+1	And	and	CCONJ	CC	_	7	cc	_	start_char=115|end_char=118
+2	at	at	ADP	IN	_	4	case	_	start_char=119|end_char=121
+3	that	that	DET	DT	Number=Sing|PronType=Dem	4	det	_	start_char=122|end_char=126
+4	time	time	NOUN	NN	Number=Sing	7	obl	_	start_char=127|end_char=131|SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	start_char=131|end_char=132
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=133|end_char=134|SpacesAfter=\s\s
+7	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=136|end_char=140
+8	to	to	PART	TO	_	9	mark	_	start_char=141|end_char=143
+9	use	use	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=144|end_char=147
+10	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=148|end_char=149
+11	tour	tour	NOUN	NN	Number=Sing	12	compound	_	start_char=150|end_char=154
+12	guide	guide	NOUN	NN	Number=Sing	9	obj	_	start_char=155|end_char=160|SpaceAfter=No
+13	.	.	PUNCT	.	_	7	punct	_	start_char=160|end_char=161|SpaceAfter=No
+
+# text = Because, I don't like reserch about visite place before I go to travel.
+# sent_id = 4
+1	Because	because	SCONJ	IN	_	6	mark	_	start_char=161|end_char=168|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=168|end_char=169
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=170|end_char=171
+4-5	don't	_	_	_	_	_	_	_	start_char=172|end_char=177
+4	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=172|end_char=174
+5	n't	not	PART	RB	_	6	advmod	_	start_char=174|end_char=177
+6	like	like	VERB	VB	VerbForm=Inf	0	root	_	start_char=178|end_char=182
+7	reserch	reserch	NOUN	NN	Number=Sing	6	obj	_	start_char=183|end_char=190
+8	about	about	ADP	IN	_	10	case	_	start_char=191|end_char=196
+9	visite	visite	NOUN	NN	Number=Sing	10	compound	_	start_char=197|end_char=203
+10	place	place	NOUN	NN	Number=Sing	7	nmod	_	start_char=204|end_char=209
+11	before	before	SCONJ	IN	_	13	mark	_	start_char=210|end_char=216
+12	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	start_char=217|end_char=218
+13	go	go	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	advcl	_	start_char=219|end_char=221
+14	to	to	PART	TO	_	15	mark	_	start_char=222|end_char=224
+15	travel	travel	VERB	VB	VerbForm=Inf	13	advcl	_	start_char=225|end_char=231|SpaceAfter=No
+16	.	.	PUNCT	.	_	6	punct	_	start_char=231|end_char=232|SpacesAfter=\n\s\s\s\s\s\s
+
+# text = In my opinion, a group led tour is confortable for me.
+# sent_id = 5
+1	In	in	ADP	IN	_	3	case	_	start_char=239|end_char=241
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=242|end_char=244
+3	opinion	opinion	NOUN	NN	Number=Sing	10	obl	_	start_char=245|end_char=252|SpaceAfter=No
+4	,	,	PUNCT	,	_	10	punct	_	start_char=252|end_char=253
+5	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=254|end_char=255
+6	group	group	NOUN	NN	Number=Sing	7	compound	_	start_char=256|end_char=261
+7	led	lead	VERB	VBN	Tense=Past|VerbForm=Part	8	amod	_	start_char=262|end_char=265
+8	tour	tour	NOUN	NN	Number=Sing	10	nsubj	_	start_char=266|end_char=270
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=271|end_char=273
+10	confortable	confortable	ADJ	JJ	Degree=Pos	0	root	_	start_char=274|end_char=285
+11	for	for	ADP	IN	_	12	case	_	start_char=286|end_char=289
+12	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	10	obl	_	start_char=290|end_char=292|SpaceAfter=No
+13	.	.	PUNCT	.	_	10	punct	_	start_char=292|end_char=293
+
+# text = I can make friend in the group.
+# sent_id = 6
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=294|end_char=295
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=296|end_char=299
+3	make	make	VERB	VB	VerbForm=Inf	0	root	_	start_char=300|end_char=304
+4	friend	friend	NOUN	NN	Number=Sing	3	obj	_	start_char=305|end_char=311
+5	in	in	ADP	IN	_	7	case	_	start_char=312|end_char=314
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=315|end_char=318
+7	group	group	NOUN	NN	Number=Sing	3	obl	_	start_char=319|end_char=324|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=324|end_char=325
+
+# text = I can talk a lot people.
+# sent_id = 7
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=326|end_char=327
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=328|end_char=331
+3	talk	talk	VERB	VB	VerbForm=Inf	0	root	_	start_char=332|end_char=336
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=337|end_char=338
+5	lot	lot	NOUN	NN	Number=Sing	6	nmod:npmod	_	start_char=339|end_char=342
+6	people	person	NOUN	NNS	Number=Plur	3	obj	_	start_char=343|end_char=349|SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	start_char=349|end_char=350
+
+# text = When I go to travel, I want to have new experience.
+# sent_id = 8
+1	When	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=351|end_char=355
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=356|end_char=357
+3	go	go	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	advcl	_	start_char=358|end_char=360
+4	to	to	PART	TO	_	5	mark	_	start_char=361|end_char=363
+5	travel	travel	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=364|end_char=370|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=370|end_char=371
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=372|end_char=373
+8	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=374|end_char=378
+9	to	to	PART	TO	_	10	mark	_	start_char=379|end_char=381
+10	have	have	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=382|end_char=386
+11	new	new	ADJ	JJ	Degree=Pos	12	amod	_	start_char=387|end_char=390
+12	experience	experience	NOUN	NN	Number=Sing	10	obj	_	start_char=391|end_char=401|SpaceAfter=No
+13	.	.	PUNCT	.	_	8	punct	_	start_char=401|end_char=402
+
+# text = To talk with member of group is good experience.
+# sent_id = 9
+1	To	to	PART	TO	_	2	mark	_	start_char=403|end_char=405
+2	talk	talk	VERB	VB	VerbForm=Inf	9	csubj	_	start_char=406|end_char=410
+3	with	with	ADP	IN	_	4	case	_	start_char=411|end_char=415|SpacesAfter=\s\s
+4	member	member	NOUN	NN	Number=Sing	2	obl	_	start_char=417|end_char=423
+5	of	of	ADP	IN	_	6	case	_	start_char=424|end_char=426
+6	group	group	NOUN	NN	Number=Sing	4	nmod	_	start_char=427|end_char=432
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=433|end_char=435
+8	good	good	ADJ	JJ	Degree=Pos	9	amod	_	start_char=436|end_char=440
+9	experience	experience	NOUN	NN	Number=Sing	0	root	_	start_char=441|end_char=451|SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	start_char=451|end_char=452|SpacesAfter=\s\s
+
+# text = Sometime happen we live same city.
+# sent_id = 10
+1	Sometime	sometime	ADV	RB	_	2	advmod	_	start_char=454|end_char=462
+2	happen	happen	VERB	VB	Mood=Imp|VerbForm=Fin	4	advcl	_	start_char=463|end_char=469
+3	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=470|end_char=472
+4	live	live	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=473|end_char=477
+5	same	same	ADJ	JJ	Degree=Pos	6	amod	_	start_char=478|end_char=482
+6	city	city	NOUN	NN	Number=Sing	4	obj	_	start_char=483|end_char=487|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=487|end_char=488
+
+# text = After travel we will meet together nearby my house.
+# sent_id = 11
+1	After	after	ADP	IN	_	2	case	_	start_char=489|end_char=494
+2	travel	travel	NOUN	NN	Number=Sing	5	obl	_	start_char=495|end_char=501
+3	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	start_char=502|end_char=504
+4	will	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=505|end_char=509
+5	meet	meet	VERB	VB	VerbForm=Inf	0	root	_	start_char=510|end_char=514
+6	together	together	ADV	RB	_	5	advmod	_	start_char=515|end_char=523
+7	nearby	nearby	ADP	IN	_	9	case	_	start_char=524|end_char=530|SpacesAfter=\s\s
+8	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=532|end_char=534
+9	house	house	NOUN	NN	Number=Sing	5	obl	_	start_char=535|end_char=540|SpaceAfter=No
+10	.	.	PUNCT	.	_	5	punct	_	start_char=540|end_char=541|SpacesAfter=\n\s\s\s\s\s\s
+
+# text = Another reason is I need help someone.
+# sent_id = 12
+1	Another	another	DET	DT	_	2	det	_	start_char=548|end_char=555
+2	reason	reason	NOUN	NN	Number=Sing	5	nsubj:outer	_	start_char=556|end_char=562
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=563|end_char=565
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=566|end_char=567
+5	need	need	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=568|end_char=572
+6	help	help	NOUN	NN	Number=Sing	5	obj	_	start_char=573|end_char=577
+7	someone	someone	PRON	NN	Number=Sing|PronType=Ind	6	appos	_	start_char=578|end_char=585|SpaceAfter=No
+8	.	.	PUNCT	.	_	5	punct	_	start_char=585|end_char=586|SpacesAfter=\s\s
+
+# text = I am usually lost way.
+# sent_id = 13
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj:pass	_	start_char=588|end_char=589
+2	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux:pass	_	start_char=590|end_char=592
+3	usually	usually	ADV	RB	_	4	advmod	_	start_char=593|end_char=600
+4	lost	lose	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=601|end_char=605
+5	way	way	NOUN	NN	Number=Sing	4	obj	_	start_char=606|end_char=609|SpaceAfter=No
+6	.	.	PUNCT	.	_	4	punct	_	start_char=609|end_char=610
+
+# text = If I go to travel Alone, I will be lost way.
+# sent_id = 14
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=611|end_char=613
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=614|end_char=615
+3	go	go	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	11	advcl	_	start_char=616|end_char=618
+4	to	to	PART	TO	_	5	mark	_	start_char=619|end_char=621
+5	travel	travel	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=622|end_char=628
+6	Alone	Alone	ADV	RB	_	5	advmod	_	start_char=629|end_char=634|SpaceAfter=No
+7	,	,	PUNCT	,	_	11	punct	_	start_char=634|end_char=635
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	11	nsubj:pass	_	start_char=636|end_char=637|SpacesAfter=\s\s
+9	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=639|end_char=643
+10	be	be	AUX	VB	VerbForm=Inf	11	aux:pass	_	start_char=644|end_char=646
+11	lost	lose	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=647|end_char=651
+12	way	way	NOUN	NN	Number=Sing	11	obj	_	start_char=652|end_char=655|SpaceAfter=No
+13	.	.	PUNCT	.	_	11	punct	_	start_char=655|end_char=656|SpaceAfter=No
+
+# text = I won't come back hotel.
+# sent_id = 15
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=656|end_char=657|SpacesAfter=\s\s
+2-3	won't	_	_	_	_	_	_	_	start_char=659|end_char=664
+2	wo	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=659|end_char=661
+3	n't	not	PART	RB	_	4	advmod	_	start_char=661|end_char=664
+4	come	come	VERB	VB	VerbForm=Inf	0	root	_	start_char=665|end_char=669
+5	back	back	ADV	RB	_	6	advmod	_	start_char=670|end_char=674
+6	hotel	hotel	NOUN	NN	Number=Sing	4	obj	_	start_char=675|end_char=680|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=680|end_char=681|SpacesAfter=\s\n\s\s\s\s\s
+
+# text = I really agreey with this statement.
+# sent_id = 16
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=688|end_char=689
+2	really	really	ADV	RB	_	3	advmod	_	start_char=690|end_char=696
+3	agreey	agreey	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=697|end_char=703
+4	with	with	ADP	IN	_	6	case	_	start_char=704|end_char=708
+5	this	this	DET	DT	Number=Sing|PronType=Dem	6	det	_	start_char=709|end_char=713
+6	statement	statement	NOUN	NN	Number=Sing	3	obl	_	start_char=714|end_char=723|SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	start_char=723|end_char=724
+
+# text = A group led by a tour guide give me dreams that .
+# sent_id = 17
+1	A	a	DET	DT	Definite=Ind|PronType=Art	2	det	_	start_char=725|end_char=726
+2	group	group	NOUN	NN	Number=Sing	8	nsubj	_	start_char=727|end_char=732
+3	led	lead	VERB	VBN	Tense=Past|VerbForm=Part	2	acl	_	start_char=733|end_char=736
+4	by	by	ADP	IN	_	7	case	_	start_char=737|end_char=739
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=740|end_char=741
+6	tour	tour	NOUN	NN	Number=Sing	7	compound	_	start_char=742|end_char=746
+7	guide	guide	NOUN	NN	Number=Sing	3	obl	_	start_char=747|end_char=752
+8	give	give	VERB	VBP	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=753|end_char=757
+9	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	8	iobj	_	start_char=758|end_char=760
+10	dreams	dream	NOUN	NNS	Number=Plur	8	obj	_	start_char=761|end_char=767
+11	that	that	PRON	DT	Number=Sing|PronType=Dem	8	obj	_	start_char=768|end_char=772
+12	.	.	PUNCT	.	_	8	punct	_	start_char=773|end_char=774|SpaceAfter=No
+

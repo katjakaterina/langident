@@ -1,0 +1,387 @@
+# text = "Education is what remains with you after you finish schooling"
+# sent_id = 0
+1	"	"	PUNCT	``	_	4	punct	_	start_char=0|end_char=1|SpaceAfter=No
+2	Education	education	NOUN	NN	Number=Sing	4	nsubj	_	start_char=1|end_char=10
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=11|end_char=13
+4	what	what	PRON	WP	PronType=Rel	0	root	_	start_char=14|end_char=18
+5	remains	remain	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=19|end_char=26
+6	with	with	ADP	IN	_	7	case	_	start_char=27|end_char=31
+7	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	5	obl	_	start_char=32|end_char=35
+8	after	after	SCONJ	IN	_	10	mark	_	start_char=36|end_char=41
+9	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	10	nsubj	_	start_char=42|end_char=45
+10	finish	finish	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	5	advcl	_	start_char=46|end_char=52
+11	schooling	schooling	NOUN	NN	Number=Sing	10	obj	_	start_char=53|end_char=62|SpaceAfter=No
+12	"	"	PUNCT	''	_	4	punct	_	start_char=62|end_char=63|SpacesAfter=\n
+
+# text = The statement explains that it is the knowledge you learn that remains with you than the facts.
+# sent_id = 1
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=64|end_char=67
+2	statement	statement	NOUN	NN	Number=Sing	3	nsubj	_	start_char=68|end_char=77
+3	explains	explain	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=78|end_char=86
+4	that	that	SCONJ	IN	_	8	mark	_	start_char=87|end_char=91
+5	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	start_char=92|end_char=94
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=95|end_char=97
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=98|end_char=101
+8	knowledge	knowledge	NOUN	NN	Number=Sing	3	ccomp	_	start_char=102|end_char=111
+9	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	10	nsubj	_	start_char=112|end_char=115
+10	learn	learn	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	start_char=116|end_char=121
+11	that	that	PRON	WDT	PronType=Rel	12	nsubj	_	start_char=122|end_char=126
+12	remains	remain	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	start_char=127|end_char=134
+13	with	with	ADP	IN	_	14	case	_	start_char=135|end_char=139
+14	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	12	obl	_	start_char=140|end_char=143
+15	than	than	ADP	IN	_	17	case	_	start_char=144|end_char=148
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=149|end_char=152
+17	facts	fact	NOUN	NNS	Number=Plur	12	obl	_	start_char=153|end_char=158|SpaceAfter=No
+18	.	.	PUNCT	.	_	3	punct	_	start_char=158|end_char=159|SpacesAfter=\n\n
+
+# text = While at school students learn a number of facts and ideas.
+# sent_id = 2
+1	While	while	SCONJ	IN	_	5	mark	_	start_char=161|end_char=166
+2	at	at	ADP	IN	_	3	case	_	start_char=167|end_char=169
+3	school	school	NOUN	NN	Number=Sing	4	compound	_	start_char=170|end_char=176
+4	students	student	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=177|end_char=185
+5	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=186|end_char=191
+6	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=192|end_char=193
+7	number	number	NOUN	NN	Number=Sing	5	obj	_	start_char=194|end_char=200
+8	of	of	ADP	IN	_	9	case	_	start_char=201|end_char=203
+9	facts	fact	NOUN	NNS	Number=Plur	7	nmod	_	start_char=204|end_char=209
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=210|end_char=213
+11	ideas	idea	NOUN	NNS	Number=Plur	9	conj	_	start_char=214|end_char=219|SpaceAfter=No
+12	.	.	PUNCT	.	_	5	punct	_	start_char=219|end_char=220
+
+# text = The huge academic syllabus is a combination of both facts and ideas.
+# sent_id = 3
+1	The	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=221|end_char=224
+2	huge	huge	ADJ	JJ	Degree=Pos	4	amod	_	start_char=225|end_char=229
+3	academic	academic	ADJ	JJ	Degree=Pos	4	amod	_	start_char=230|end_char=238
+4	syllabus	syllabus	NOUN	NN	Number=Sing	7	nsubj	_	start_char=239|end_char=247
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=248|end_char=250
+6	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=251|end_char=252
+7	combination	combination	NOUN	NN	Number=Sing	0	root	_	start_char=253|end_char=264
+8	of	of	ADP	IN	_	10	case	_	start_char=265|end_char=267
+9	both	both	DET	DT	_	10	det	_	start_char=268|end_char=272
+10	facts	fact	NOUN	NNS	Number=Plur	7	nmod	_	start_char=273|end_char=278
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=279|end_char=282
+12	ideas	idea	NOUN	NNS	Number=Plur	10	conj	_	start_char=283|end_char=288|SpaceAfter=No
+13	.	.	PUNCT	.	_	7	punct	_	start_char=288|end_char=289|SpacesAfter=\n
+
+# text = However the point that needs to be focussed on here is,"How much do students remember afterall?"
+# sent_id = 4
+1	However	however	ADV	RB	_	18	advmod	_	start_char=290|end_char=297
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=298|end_char=301
+3	point	point	NOUN	NN	Number=Sing	18	nsubj:outer	_	start_char=302|end_char=307
+4	that	that	PRON	WDT	PronType=Rel	5	nsubj	_	start_char=308|end_char=312
+5	needs	need	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	start_char=313|end_char=318
+6	to	to	PART	TO	_	8	mark	_	start_char=319|end_char=321
+7	be	be	AUX	VB	VerbForm=Inf	8	aux:pass	_	start_char=322|end_char=324
+8	focussed	focuss	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	5	xcomp	_	start_char=325|end_char=333
+9	on	on	ADP	IN	_	10	case	_	start_char=334|end_char=336
+10	here	here	ADV	RB	PronType=Dem	8	obl	_	start_char=337|end_char=341
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	start_char=342|end_char=344|SpaceAfter=No
+12	,	,	PUNCT	,	_	18	punct	_	start_char=344|end_char=345|SpaceAfter=No
+13	"	"	PUNCT	``	_	18	punct	_	start_char=345|end_char=346|SpaceAfter=No
+14	How	how	ADV	WRB	PronType=Int	15	advmod	_	start_char=346|end_char=349
+15	much	much	ADJ	JJ	Degree=Pos	18	advmod	_	start_char=350|end_char=354
+16	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	aux	_	start_char=355|end_char=357
+17	students	student	NOUN	NNS	Number=Plur	18	nsubj	_	start_char=358|end_char=366
+18	remember	remember	VERB	VB	VerbForm=Inf	0	root	_	start_char=367|end_char=375
+19	afterall	afterall	ADV	RB	_	18	advmod	_	start_char=376|end_char=384|SpaceAfter=No
+20	?	?	PUNCT	.	_	18	punct	_	start_char=384|end_char=385|SpaceAfter=No
+21	"	"	PUNCT	''	_	18	punct	_	start_char=385|end_char=386
+
+# text = They remember only what they learn and not what they mug up.
+# sent_id = 5
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=387|end_char=391
+2	remember	remember	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=392|end_char=400
+3	only	only	ADV	RB	_	4	advmod	_	start_char=401|end_char=405
+4	what	what	PRON	WP	PronType=Rel	2	obj	_	start_char=406|end_char=410
+5	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=411|end_char=415
+6	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=416|end_char=421
+7	and	and	CCONJ	CC	_	9	cc	_	start_char=422|end_char=425
+8	not	not	PART	RB	_	9	advmod	_	start_char=426|end_char=429
+9	what	what	PRON	WP	PronType=Rel	4	conj	_	start_char=430|end_char=434
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=435|end_char=439
+11	mug	mug	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	start_char=440|end_char=443
+12	up	up	ADP	RP	_	11	compound:prt	_	start_char=444|end_char=446|SpaceAfter=No
+13	.	.	PUNCT	.	_	2	punct	_	start_char=446|end_char=447
+
+# text = Therefore we can sum up as it is important to grasp concepts while at school than merely registering facts and forgetting them later on.
+# sent_id = 6
+1	Therefore	therefore	ADV	RB	_	4	advmod	_	start_char=448|end_char=457
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=458|end_char=460
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=461|end_char=464
+4	sum	sum	VERB	VB	VerbForm=Inf	0	root	_	start_char=465|end_char=468
+5	up	up	ADP	RP	_	4	compound:prt	_	start_char=469|end_char=471
+6	as	as	SCONJ	IN	_	9	mark	_	start_char=472|end_char=474
+7	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	9	expl	_	start_char=475|end_char=477
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=478|end_char=480
+9	important	important	ADJ	JJ	Degree=Pos	4	advcl	_	start_char=481|end_char=490
+10	to	to	PART	TO	_	11	mark	_	start_char=491|end_char=493
+11	grasp	grasp	VERB	VB	VerbForm=Inf	9	csubj	_	start_char=494|end_char=499
+12	concepts	concept	NOUN	NNS	Number=Plur	11	obj	_	start_char=500|end_char=508
+13	while	while	SCONJ	IN	_	15	mark	_	start_char=509|end_char=514
+14	at	at	ADP	IN	_	15	case	_	start_char=515|end_char=517
+15	school	school	NOUN	NN	Number=Sing	11	advcl	_	start_char=518|end_char=524
+16	than	than	SCONJ	IN	_	18	mark	_	start_char=525|end_char=529
+17	merely	merely	ADV	RB	_	18	advmod	_	start_char=530|end_char=536
+18	registering	register	VERB	VBG	VerbForm=Ger	11	advcl	_	start_char=537|end_char=548
+19	facts	fact	NOUN	NNS	Number=Plur	18	obj	_	start_char=549|end_char=554
+20	and	and	CCONJ	CC	_	21	cc	_	start_char=555|end_char=558
+21	forgetting	forget	VERB	VBG	VerbForm=Ger	18	conj	_	start_char=559|end_char=569
+22	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	21	obj	_	start_char=570|end_char=574
+23	later	late	ADV	RBR	Degree=Cmp	24	advmod	_	start_char=575|end_char=580
+24	on	on	ADV	RB	_	21	advmod	_	start_char=581|end_char=583|SpaceAfter=No
+25	.	.	PUNCT	.	_	4	punct	_	start_char=583|end_char=584|SpacesAfter=\n\n
+
+# text = The endless chapters on history often fail to teach us what we are supposed to 'learn'.
+# sent_id = 7
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=586|end_char=589
+2	endless	endless	ADJ	JJ	Degree=Pos	3	amod	_	start_char=590|end_char=597
+3	chapters	chapter	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=598|end_char=606
+4	on	on	ADP	IN	_	5	case	_	start_char=607|end_char=609
+5	history	history	NOUN	NN	Number=Sing	3	nmod	_	start_char=610|end_char=617
+6	often	often	ADV	RB	_	7	advmod	_	start_char=618|end_char=623
+7	fail	fail	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=624|end_char=628
+8	to	to	PART	TO	_	9	mark	_	start_char=629|end_char=631
+9	teach	teach	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=632|end_char=637
+10	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	9	iobj	_	start_char=638|end_char=640
+11	what	what	PRON	WP	PronType=Rel	14	obj	_	start_char=641|end_char=645
+12	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	14	nsubj	_	start_char=646|end_char=648
+13	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=649|end_char=652
+14	supposed	suppose	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	9	ccomp	_	start_char=653|end_char=661
+15	to	to	PART	TO	_	17	mark	_	start_char=662|end_char=664
+16	'	'	PUNCT	``	_	17	punct	_	start_char=665|end_char=666|SpaceAfter=No
+17	learn	learn	VERB	VB	VerbForm=Inf	14	xcomp	_	start_char=666|end_char=671|SpaceAfter=No
+18	'	'	PUNCT	''	_	17	punct	_	start_char=671|end_char=672|SpaceAfter=No
+19	.	.	PUNCT	.	_	7	punct	_	start_char=672|end_char=673
+
+# text = For example, Alexander the great was a great conquerer.
+# sent_id = 8
+1	For	for	ADP	IN	_	2	case	_	start_char=674|end_char=677
+2	example	example	NOUN	NN	Number=Sing	10	obl	_	start_char=678|end_char=685|SpaceAfter=No
+3	,	,	PUNCT	,	_	10	punct	_	start_char=685|end_char=686
+4	Alexander	Alexander	PROPN	NNP	Number=Sing	10	nsubj	_	start_char=687|end_char=696
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=697|end_char=700
+6	great	great	ADJ	JJ	Degree=Pos	4	appos	_	start_char=701|end_char=706
+7	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	cop	_	start_char=707|end_char=710
+8	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=711|end_char=712
+9	great	great	ADJ	JJ	Degree=Pos	10	amod	_	start_char=713|end_char=718
+10	conquerer	conquerer	NOUN	NN	Number=Sing	0	root	_	start_char=719|end_char=728|SpaceAfter=No
+11	.	.	PUNCT	.	_	10	punct	_	start_char=728|end_char=729
+
+# text = He conqured emdlessly.
+# sent_id = 9
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=730|end_char=732
+2	conqured	conqure	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=733|end_char=741
+3	emdlessly	emdlessly	ADV	RB	_	2	advmod	_	start_char=742|end_char=751|SpaceAfter=No
+4	.	.	PUNCT	.	_	2	punct	_	start_char=751|end_char=752
+
+# text = However being murdered and left was what reached him to the almighty.
+# sent_id = 10
+1	However	however	ADV	RB	_	3	advmod	_	start_char=753|end_char=760
+2	being	be	AUX	VBG	VerbForm=Ger	3	aux:pass	_	start_char=761|end_char=766
+3	murdered	murder	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	7	csubj	_	start_char=767|end_char=775
+4	and	and	CCONJ	CC	_	5	cc	_	start_char=776|end_char=779
+5	left	leave	VERB	VBN	Tense=Past|VerbForm=Part	3	conj	_	start_char=780|end_char=784
+6	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	cop	_	start_char=785|end_char=788
+7	what	what	PRON	WP	PronType=Rel	0	root	_	start_char=789|end_char=793
+8	reached	reach	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	acl:relcl	_	start_char=794|end_char=801
+9	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	obj	_	start_char=802|end_char=805
+10	to	to	ADP	IN	_	12	case	_	start_char=806|end_char=808
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=809|end_char=812
+12	almighty	almighty	NOUN	NN	Number=Sing	8	obl	_	start_char=813|end_char=821|SpaceAfter=No
+13	.	.	PUNCT	.	_	7	punct	_	start_char=821|end_char=822
+
+# text = Here we need to appreciate his dynamism and heroism, not failing to see the other side of the coin that is, he was over confident and was consumated by his own avarice to conquer.
+# sent_id = 11
+1	Here	here	ADV	RB	PronType=Dem	3	advmod	_	start_char=823|end_char=827
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=828|end_char=830
+3	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=831|end_char=835
+4	to	to	PART	TO	_	5	mark	_	start_char=836|end_char=838
+5	appreciate	appreciate	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=839|end_char=849
+6	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=850|end_char=853
+7	dynamism	dynamism	NOUN	NN	Number=Sing	5	obj	_	start_char=854|end_char=862
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=863|end_char=866
+9	heroism	heroism	NOUN	NN	Number=Sing	7	conj	_	start_char=867|end_char=874|SpaceAfter=No
+10	,	,	PUNCT	,	_	12	punct	_	start_char=874|end_char=875
+11	not	not	PART	RB	_	12	advmod	_	start_char=876|end_char=879
+12	failing	fail	VERB	VBG	VerbForm=Ger	5	advcl	_	start_char=880|end_char=887
+13	to	to	PART	TO	_	14	mark	_	start_char=888|end_char=890
+14	see	see	VERB	VB	VerbForm=Inf	12	xcomp	_	start_char=891|end_char=894
+15	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=895|end_char=898
+16	other	other	ADJ	JJ	Degree=Pos	17	amod	_	start_char=899|end_char=904
+17	side	side	NOUN	NN	Number=Sing	14	obj	_	start_char=905|end_char=909
+18	of	of	ADP	IN	_	20	case	_	start_char=910|end_char=912
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=913|end_char=916
+20	coin	coin	NOUN	NN	Number=Sing	17	nmod	_	start_char=917|end_char=921
+21	that	that	PRON	WDT	PronType=Rel	27	nsubj:outer	_	start_char=922|end_char=926
+22	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	fixed	_	start_char=927|end_char=929|SpaceAfter=No
+23	,	,	PUNCT	,	_	27	punct	_	start_char=929|end_char=930
+24	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	27	nsubj	_	start_char=931|end_char=933
+25	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	27	cop	_	start_char=934|end_char=937
+26	over	over	ADV	RB	_	27	advmod	_	start_char=938|end_char=942
+27	confident	confident	ADJ	JJ	Degree=Pos	3	parataxis	_	start_char=943|end_char=952
+28	and	and	CCONJ	CC	_	30	cc	_	start_char=953|end_char=956
+29	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	30	aux:pass	_	start_char=957|end_char=960
+30	consumated	consumate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	27	conj	_	start_char=961|end_char=971
+31	by	by	ADP	IN	_	34	case	_	start_char=972|end_char=974
+32	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	34	nmod:poss	_	start_char=975|end_char=978
+33	own	own	ADJ	JJ	Degree=Pos	34	amod	_	start_char=979|end_char=982
+34	avarice	avarice	NOUN	NN	Number=Sing	30	obl	_	start_char=983|end_char=990
+35	to	to	PART	TO	_	36	mark	_	start_char=991|end_char=993
+36	conquer	conquer	VERB	VB	VerbForm=Inf	34	acl	_	start_char=994|end_char=1001|SpaceAfter=No
+37	.	.	PUNCT	.	_	3	punct	_	start_char=1001|end_char=1002|SpacesAfter=\n\n
+
+# text = We need to formulate our education system where students can develop there mental capacity .
+# sent_id = 12
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	start_char=1004|end_char=1006
+2	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1007|end_char=1011
+3	to	to	PART	TO	_	4	mark	_	start_char=1012|end_char=1014
+4	formulate	formulate	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=1015|end_char=1024
+5	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=1025|end_char=1028
+6	education	education	NOUN	NN	Number=Sing	7	compound	_	start_char=1029|end_char=1038
+7	system	system	NOUN	NN	Number=Sing	4	obj	_	start_char=1039|end_char=1045
+8	where	where	ADV	WRB	PronType=Rel	11	advmod	_	start_char=1046|end_char=1051
+9	students	student	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=1052|end_char=1060
+10	can	can	AUX	MD	VerbForm=Fin	11	aux	_	start_char=1061|end_char=1064
+11	develop	develop	VERB	VB	VerbForm=Inf	7	acl:relcl	_	start_char=1065|end_char=1072
+12	there	there	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=1073|end_char=1078
+13	mental	mental	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1079|end_char=1085
+14	capacity	capacity	NOUN	NN	Number=Sing	11	obj	_	start_char=1086|end_char=1094
+15	.	.	PUNCT	.	_	2	punct	_	start_char=1095|end_char=1096
+
+# text = A developed individual would be self confident, reliable and a good human being.
+# sent_id = 13
+1	A	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=1097|end_char=1098
+2	developed	developed	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1099|end_char=1108
+3	individual	individual	NOUN	NN	Number=Sing	7	nsubj	_	start_char=1109|end_char=1119
+4	would	would	AUX	MD	VerbForm=Fin	7	aux	_	start_char=1120|end_char=1125
+5	be	be	AUX	VB	VerbForm=Inf	7	cop	_	start_char=1126|end_char=1128
+6	self	self	NOUN	NN	Number=Sing	7	obl:npmod	_	start_char=1129|end_char=1133
+7	confident	confident	ADJ	JJ	Degree=Pos	0	root	_	start_char=1134|end_char=1143|SpaceAfter=No
+8	,	,	PUNCT	,	_	9	punct	_	start_char=1143|end_char=1144
+9	reliable	reliable	ADJ	JJ	Degree=Pos	7	conj	_	start_char=1145|end_char=1153
+10	and	and	CCONJ	CC	_	14	cc	_	start_char=1154|end_char=1157
+11	a	a	DET	DT	Definite=Ind|PronType=Art	14	det	_	start_char=1158|end_char=1159
+12	good	good	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1160|end_char=1164
+13	human	human	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1165|end_char=1170
+14	being	being	NOUN	NN	Number=Sing	7	conj	_	start_char=1171|end_char=1176|SpaceAfter=No
+15	.	.	PUNCT	.	_	7	punct	_	start_char=1176|end_char=1177
+
+# text = In this context, the ealier system of education in India is worth having a look at.
+# sent_id = 14
+1	In	in	ADP	IN	_	3	case	_	start_char=1178|end_char=1180
+2	this	this	DET	DT	Number=Sing|PronType=Dem	3	det	_	start_char=1181|end_char=1185
+3	context	context	NOUN	NN	Number=Sing	13	obl	_	start_char=1186|end_char=1193|SpaceAfter=No
+4	,	,	PUNCT	,	_	13	punct	_	start_char=1193|end_char=1194
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1195|end_char=1198
+6	ealier	ealy	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1199|end_char=1205
+7	system	system	NOUN	NN	Number=Sing	13	nsubj	_	start_char=1206|end_char=1212
+8	of	of	ADP	IN	_	9	case	_	start_char=1213|end_char=1215
+9	education	education	NOUN	NN	Number=Sing	7	nmod	_	start_char=1216|end_char=1225
+10	in	in	ADP	IN	_	11	case	_	start_char=1226|end_char=1228
+11	India	India	PROPN	NNP	Number=Sing	9	nmod	_	start_char=1229|end_char=1234
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=1235|end_char=1237
+13	worth	worth	ADJ	JJ	Degree=Pos	0	root	_	start_char=1238|end_char=1243
+14	having	have	VERB	VBG	VerbForm=Ger	13	xcomp	_	start_char=1244|end_char=1250
+15	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=1251|end_char=1252
+16	look	look	NOUN	NN	Number=Sing	14	obj	_	start_char=1253|end_char=1257
+17	at	at	ADP	IN	_	16	nmod	_	start_char=1258|end_char=1260|SpaceAfter=No
+18	.	.	PUNCT	.	_	13	punct	_	start_char=1260|end_char=1261
+
+# text = The then schools, called "gurukuls", meaning house of the teacher, were considered sacred and holy.
+# sent_id = 15
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1262|end_char=1265
+2	then	then	ADV	RB	PronType=Dem	3	amod	_	start_char=1266|end_char=1270
+3	schools	school	NOUN	NNS	Number=Plur	17	nsubj:pass	_	start_char=1271|end_char=1278|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=1278|end_char=1279
+5	called	call	VERB	VBN	Tense=Past|VerbForm=Part	3	acl	_	start_char=1280|end_char=1286
+6	"	"	PUNCT	``	_	7	punct	_	start_char=1287|end_char=1288|SpaceAfter=No
+7	gurukuls	gurukul	NOUN	NNS	Number=Plur	5	xcomp	_	start_char=1288|end_char=1296|SpaceAfter=No
+8	"	"	PUNCT	''	_	7	punct	_	start_char=1296|end_char=1297|SpaceAfter=No
+9	,	,	PUNCT	,	_	10	punct	_	start_char=1297|end_char=1298
+10	meaning	mean	VERB	VBG	VerbForm=Ger	3	acl	_	start_char=1299|end_char=1306
+11	house	house	NOUN	NN	Number=Sing	10	obj	_	start_char=1307|end_char=1312
+12	of	of	ADP	IN	_	14	case	_	start_char=1313|end_char=1315
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=1316|end_char=1319
+14	teacher	teacher	NOUN	NN	Number=Sing	11	nmod	_	start_char=1320|end_char=1327|SpaceAfter=No
+15	,	,	PUNCT	,	_	3	punct	_	start_char=1327|end_char=1328
+16	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	17	aux:pass	_	start_char=1329|end_char=1333
+17	considered	consider	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1334|end_char=1344
+18	sacred	sacred	ADJ	JJ	Degree=Pos	17	xcomp	_	start_char=1345|end_char=1351
+19	and	and	CCONJ	CC	_	20	cc	_	start_char=1352|end_char=1355
+20	holy	holy	ADJ	JJ	Degree=Pos	18	conj	_	start_char=1356|end_char=1360|SpaceAfter=No
+21	.	.	PUNCT	.	_	17	punct	_	start_char=1360|end_char=1361
+
+# text = Students would focus more on learning and understanding.
+# sent_id = 16
+1	Students	student	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=1362|end_char=1370
+2	would	would	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1371|end_char=1376
+3	focus	focus	VERB	VB	VerbForm=Inf	0	root	_	start_char=1377|end_char=1382
+4	more	more	ADJ	JJR	Degree=Cmp	3	obj	_	start_char=1383|end_char=1387
+5	on	on	ADP	IN	_	6	case	_	start_char=1388|end_char=1390
+6	learning	learning	NOUN	NN	Number=Sing	4	obl	_	start_char=1391|end_char=1399
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=1400|end_char=1403
+8	understanding	understanding	NOUN	NN	Number=Sing	6	conj	_	start_char=1404|end_char=1417|SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	start_char=1417|end_char=1418
+
+# text = Ofcourse they were taught facts, but they knew how to use them and gain knowledge as well, which is the ultimate aim of education.
+# sent_id = 17
+1	Ofcourse	ofcourse	ADV	RB	_	4	advmod	_	start_char=1419|end_char=1427
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj:pass	_	start_char=1428|end_char=1432
+3	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	4	aux:pass	_	start_char=1433|end_char=1437
+4	taught	teach	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1438|end_char=1444
+5	facts	fact	NOUN	NNS	Number=Plur	4	obj	_	start_char=1445|end_char=1450|SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	start_char=1450|end_char=1451
+7	but	but	CCONJ	CC	_	9	cc	_	start_char=1452|end_char=1455
+8	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	9	nsubj	_	start_char=1456|end_char=1460
+9	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	4	conj	_	start_char=1461|end_char=1465
+10	how	how	ADV	WRB	PronType=Int	9	obj	_	start_char=1466|end_char=1469
+11	to	to	PART	TO	_	12	mark	_	start_char=1470|end_char=1472
+12	use	use	VERB	VB	VerbForm=Inf	10	acl	_	start_char=1473|end_char=1476
+13	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	12	obj	_	start_char=1477|end_char=1481
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=1482|end_char=1485
+15	gain	gain	VERB	VB	VerbForm=Inf	12	conj	_	start_char=1486|end_char=1490
+16	knowledge	knowledge	NOUN	NN	Number=Sing	15	obj	_	start_char=1491|end_char=1500
+17	as	as	ADV	RB	_	15	advmod	_	start_char=1501|end_char=1503
+18	well	well	ADV	RB	Degree=Pos	17	fixed	_	start_char=1504|end_char=1508|SpaceAfter=No
+19	,	,	PUNCT	,	_	24	punct	_	start_char=1508|end_char=1509
+20	which	which	PRON	WDT	PronType=Rel	24	nsubj	_	start_char=1510|end_char=1515
+21	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	cop	_	start_char=1516|end_char=1518
+22	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=1519|end_char=1522
+23	ultimate	ultimate	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1523|end_char=1531
+24	aim	aim	NOUN	NN	Number=Sing	10	advcl:relcl	_	start_char=1532|end_char=1535
+25	of	of	ADP	IN	_	26	case	_	start_char=1536|end_char=1538
+26	education	education	NOUN	NN	Number=Sing	24	nmod	_	start_char=1539|end_char=1548|SpaceAfter=No
+27	.	.	PUNCT	.	_	4	punct	_	start_char=1548|end_char=1549
+
+# text = A confident student, with understanding of basic concepts would be more successful than one who has simply mugged up facts which he will ultimately forget.
+# sent_id = 18
+1	A	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=1550|end_char=1551
+2	confident	confident	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1552|end_char=1561
+3	student	student	NOUN	NN	Number=Sing	13	nsubj	_	start_char=1562|end_char=1569|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=1569|end_char=1570
+5	with	with	ADP	IN	_	6	case	_	start_char=1571|end_char=1575
+6	understanding	understanding	NOUN	NN	Number=Sing	3	nmod	_	start_char=1576|end_char=1589
+7	of	of	ADP	IN	_	9	case	_	start_char=1590|end_char=1592
+8	basic	basic	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1593|end_char=1598
+9	concepts	concept	NOUN	NNS	Number=Plur	6	nmod	_	start_char=1599|end_char=1607
+10	would	would	AUX	MD	VerbForm=Fin	13	aux	_	start_char=1608|end_char=1613
+11	be	be	AUX	VB	VerbForm=Inf	13	cop	_	start_char=1614|end_char=1616
+12	more	more	ADV	RBR	Degree=Cmp	13	advmod	_	start_char=1617|end_char=1621
+13	successful	successful	ADJ	JJ	Degree=Pos	0	root	_	start_char=1622|end_char=1632
+14	than	than	ADP	IN	_	15	case	_	start_char=1633|end_char=1637
+15	one	one	NUM	CD	NumForm=Word|NumType=Card	13	obl	_	start_char=1638|end_char=1641
+16	who	who	PRON	WP	PronType=Rel	19	nsubj	_	start_char=1642|end_char=1645
+17	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	aux	_	start_char=1646|end_char=1649
+18	simply	simply	ADV	RB	_	19	advmod	_	start_char=1650|end_char=1656
+19	mugged	mug	VERB	VBN	Tense=Past|VerbForm=Part	15	acl:relcl	_	start_char=1657|end_char=1663
+20	up	up	ADP	RP	_	19	compound:prt	_	start_char=1664|end_char=1666
+21	facts	fact	NOUN	NNS	Number=Plur	19	obj	_	start_char=1667|end_char=1672
+22	which	which	PRON	WDT	PronType=Rel	26	obj	_	start_char=1673|end_char=1678
+23	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	26	nsubj	_	start_char=1679|end_char=1681
+24	will	will	AUX	MD	VerbForm=Fin	26	aux	_	start_char=1682|end_char=1686
+25	ultimately	ultimately	ADV	RB	_	26	advmod	_	start_char=1687|end_char=1697
+26	forget	forget	VERB	VB	VerbForm=Inf	21	acl:relcl	_	start_char=1698|end_char=1704|SpaceAfter=No
+27	.	.	PUNCT	.	_	13	punct	_	start_char=1704|end_char=1705|SpaceAfter=No
+

@@ -1,0 +1,434 @@
+# text = First of all, i want to express that life is taking risks.
+# sent_id = 0
+1	First	first	ADV	RB	NumType=Ord	6	advmod	_	start_char=0|end_char=5
+2	of	of	ADP	IN	_	3	case	_	start_char=6|end_char=8
+3	all	all	DET	DT	_	1	obl	_	start_char=9|end_char=12|SpaceAfter=No
+4	,	,	PUNCT	,	_	6	punct	_	start_char=12|end_char=13
+5	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=14|end_char=15
+6	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=16|end_char=20
+7	to	to	PART	TO	_	8	mark	_	start_char=21|end_char=23
+8	express	express	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=24|end_char=31
+9	that	that	SCONJ	IN	_	12	mark	_	start_char=32|end_char=36
+10	life	life	NOUN	NN	Number=Sing	12	nsubj	_	start_char=37|end_char=41
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux	_	start_char=42|end_char=44
+12	taking	take	VERB	VBG	Tense=Pres|VerbForm=Part	8	ccomp	_	start_char=45|end_char=51
+13	risks	risk	NOUN	NNS	Number=Plur	12	obj	_	start_char=52|end_char=57|SpaceAfter=No
+14	.	.	PUNCT	.	_	6	punct	_	start_char=57|end_char=58
+
+# text = People born with risk, they improve or change their and other's lives with risk.
+# sent_id = 1
+1	People	person	NOUN	NNS	Number=Plur	7	vocative	_	start_char=59|end_char=65
+2	born	bear	VERB	VBN	Tense=Past|VerbForm=Part	1	acl	_	start_char=66|end_char=70
+3	with	with	ADP	IN	_	4	case	_	start_char=71|end_char=75
+4	risk	risk	NOUN	NN	Number=Sing	2	obl	_	start_char=76|end_char=80|SpaceAfter=No
+5	,	,	PUNCT	,	_	1	punct	_	start_char=80|end_char=81
+6	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	start_char=82|end_char=86
+7	improve	improve	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=87|end_char=94
+8	or	or	CCONJ	CC	_	9	cc	_	start_char=95|end_char=97
+9	change	change	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	start_char=98|end_char=104
+10	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=105|end_char=110
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=111|end_char=114
+12-13	other's	_	_	_	_	_	_	_	start_char=115|end_char=122
+12	other	other	ADJ	JJ	Degree=Pos	10	conj	_	start_char=115|end_char=120
+13	's	's	PART	POS	_	10	case	_	start_char=120|end_char=122
+14	lives	life	NOUN	NNS	Number=Plur	7	obj	_	start_char=123|end_char=128
+15	with	with	ADP	IN	_	16	case	_	start_char=129|end_char=133
+16	risk	risk	NOUN	NN	Number=Sing	7	obl	_	start_char=134|end_char=138|SpaceAfter=No
+17	.	.	PUNCT	.	_	7	punct	_	start_char=138|end_char=139|SpacesAfter=\n
+
+# text = Think that you are in an unknown forest that you don't know anything about.
+# sent_id = 2
+1	Think	think	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=140|end_char=145
+2	that	that	SCONJ	IN	_	8	mark	_	start_char=146|end_char=150
+3	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	8	nsubj	_	start_char=151|end_char=154
+4	are	be	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=155|end_char=158
+5	in	in	ADP	IN	_	8	case	_	start_char=159|end_char=161
+6	an	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=162|end_char=164
+7	unknown	unknown	ADJ	JJ	Degree=Pos	8	amod	_	start_char=165|end_char=172
+8	forest	forest	NOUN	NN	Number=Sing	1	ccomp	_	start_char=173|end_char=179
+9	that	that	PRON	WDT	PronType=Rel	14	nmod	_	start_char=180|end_char=184
+10	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	13	nsubj	_	start_char=185|end_char=188
+11-12	don't	_	_	_	_	_	_	_	start_char=189|end_char=194
+11	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=189|end_char=191
+12	n't	not	PART	RB	_	13	advmod	_	start_char=191|end_char=194
+13	know	know	VERB	VB	VerbForm=Inf	8	acl:relcl	_	start_char=195|end_char=199
+14	anything	anything	PRON	NN	Number=Sing|PronType=Ind	13	obj	_	start_char=200|end_char=208
+15	about	about	ADP	IN	_	9	case	_	start_char=209|end_char=214|SpaceAfter=No
+16	.	.	PUNCT	.	_	1	punct	_	start_char=214|end_char=215
+
+# text = You can stay and wait someone to come and escape you or you can start to move without knowing where you are going.
+# sent_id = 3
+1	You	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=216|end_char=219
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=220|end_char=223
+3	stay	stay	VERB	VB	VerbForm=Inf	0	root	_	start_char=224|end_char=228
+4	and	and	CCONJ	CC	_	5	cc	_	start_char=229|end_char=232
+5	wait	wait	VERB	VB	VerbForm=Inf	3	conj	_	start_char=233|end_char=237
+6	someone	someone	PRON	NN	Number=Sing|PronType=Ind	5	obj	_	start_char=238|end_char=245
+7	to	to	PART	TO	_	8	mark	_	start_char=246|end_char=248
+8	come	come	VERB	VB	VerbForm=Inf	5	advcl	_	start_char=249|end_char=253
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=254|end_char=257
+10	escape	escape	VERB	VB	VerbForm=Inf	8	conj	_	start_char=258|end_char=264
+11	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	10	obj	_	start_char=265|end_char=268
+12	or	or	CCONJ	CC	_	15	cc	_	start_char=269|end_char=271
+13	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	15	nsubj	_	start_char=272|end_char=275
+14	can	can	AUX	MD	VerbForm=Fin	15	aux	_	start_char=276|end_char=279
+15	start	start	VERB	VB	VerbForm=Inf	3	conj	_	start_char=280|end_char=285
+16	to	to	PART	TO	_	17	mark	_	start_char=286|end_char=288
+17	move	move	VERB	VB	VerbForm=Inf	15	xcomp	_	start_char=289|end_char=293
+18	without	without	SCONJ	IN	_	19	mark	_	start_char=294|end_char=301
+19	knowing	know	VERB	VBG	VerbForm=Ger	17	advcl	_	start_char=302|end_char=309
+20	where	where	ADV	WRB	PronType=Int	23	advmod	_	start_char=310|end_char=315
+21	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	23	nsubj	_	start_char=316|end_char=319
+22	are	be	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	23	aux	_	start_char=320|end_char=323
+23	going	go	VERB	VBG	Tense=Pres|VerbForm=Part	19	ccomp	_	start_char=324|end_char=329|SpaceAfter=No
+24	.	.	PUNCT	.	_	3	punct	_	start_char=329|end_char=330|SpacesAfter=\s\n
+
+# text = Maybe the first way is the secured one but also it is the closed one, it is closed to movement, finding, improvement or disappointment.
+# sent_id = 4
+1	Maybe	maybe	ADV	RB	_	8	advmod	_	start_char=332|end_char=337
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=338|end_char=341
+3	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	4	amod	_	start_char=342|end_char=347
+4	way	way	NOUN	NN	Number=Sing	8	nsubj	_	start_char=348|end_char=351
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=352|end_char=354
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=355|end_char=358
+7	secured	secure	VERB	VBN	Tense=Past|VerbForm=Part	8	amod	_	start_char=359|end_char=366
+8	one	one	NOUN	NN	Number=Sing	0	root	_	start_char=367|end_char=370
+9	but	but	CCONJ	CC	_	15	cc	_	start_char=371|end_char=374
+10	also	also	ADV	RB	_	15	advmod	_	start_char=375|end_char=379
+11	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	15	nsubj	_	start_char=380|end_char=382
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	start_char=383|end_char=385
+13	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=386|end_char=389
+14	closed	closed	ADJ	JJ	Degree=Pos	15	amod	_	start_char=390|end_char=396
+15	one	one	NOUN	NN	Number=Sing	8	conj	_	start_char=397|end_char=400|SpaceAfter=No
+16	,	,	PUNCT	,	_	19	punct	_	start_char=400|end_char=401
+17	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	start_char=402|end_char=404
+18	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	start_char=405|end_char=407
+19	closed	close	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	8	parataxis	_	start_char=408|end_char=414
+20	to	to	ADP	IN	_	21	case	_	start_char=415|end_char=417
+21	movement	movement	NOUN	NN	Number=Sing	19	obl	_	start_char=418|end_char=426|SpaceAfter=No
+22	,	,	PUNCT	,	_	23	punct	_	start_char=426|end_char=427
+23	finding	finding	NOUN	NN	Number=Sing	21	conj	_	start_char=428|end_char=435|SpaceAfter=No
+24	,	,	PUNCT	,	_	25	punct	_	start_char=435|end_char=436
+25	improvement	improvement	NOUN	NN	Number=Sing	21	conj	_	start_char=437|end_char=448
+26	or	or	CCONJ	CC	_	27	cc	_	start_char=449|end_char=451
+27	disappointment	disappointment	NOUN	NN	Number=Sing	21	conj	_	start_char=452|end_char=466|SpaceAfter=No
+28	.	.	PUNCT	.	_	8	punct	_	start_char=466|end_char=467
+
+# text = Some of you can think that it is not logical to choose the way that goes to disappointment but i don't think so because every acknowledge is reached by suffering and disappointments.
+# sent_id = 5
+1	Some	some	DET	DT	_	5	nsubj	_	start_char=468|end_char=472
+2	of	of	ADP	IN	_	3	case	_	start_char=473|end_char=475
+3	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	1	nmod	_	start_char=476|end_char=479
+4	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=480|end_char=483
+5	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=484|end_char=489
+6	that	that	SCONJ	IN	_	10	mark	_	start_char=490|end_char=494
+7	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	expl	_	start_char=495|end_char=497
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=498|end_char=500
+9	not	not	PART	RB	_	10	advmod	_	start_char=501|end_char=504
+10	logical	logical	ADJ	JJ	Degree=Pos	5	ccomp	_	start_char=505|end_char=512
+11	to	to	PART	TO	_	12	mark	_	start_char=513|end_char=515
+12	choose	choose	VERB	VB	VerbForm=Inf	10	csubj	_	start_char=516|end_char=522
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=523|end_char=526
+14	way	way	NOUN	NN	Number=Sing	12	obj	_	start_char=527|end_char=530
+15	that	that	PRON	WDT	PronType=Rel	16	nsubj	_	start_char=531|end_char=535
+16	goes	go	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	start_char=536|end_char=540
+17	to	to	ADP	IN	_	18	case	_	start_char=541|end_char=543
+18	disappointment	disappointment	NOUN	NN	Number=Sing	16	obl	_	start_char=544|end_char=558
+19	but	but	CCONJ	CC	_	23	cc	_	start_char=559|end_char=562
+20	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	23	nsubj	_	start_char=563|end_char=564
+21-22	don't	_	_	_	_	_	_	_	start_char=565|end_char=570
+21	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	23	aux	_	start_char=565|end_char=567
+22	n't	not	PART	RB	_	23	advmod	_	start_char=567|end_char=570
+23	think	think	VERB	VB	VerbForm=Inf	5	conj	_	start_char=571|end_char=576
+24	so	so	ADV	RB	_	23	advmod	_	start_char=577|end_char=579
+25	because	because	SCONJ	IN	_	29	mark	_	start_char=580|end_char=587
+26	every	every	DET	DT	_	27	det	_	start_char=588|end_char=593
+27	acknowledge	acknowledge	NOUN	NN	Number=Sing	29	nsubj:pass	_	start_char=594|end_char=605
+28	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	aux:pass	_	start_char=606|end_char=608
+29	reached	reach	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	23	advcl	_	start_char=609|end_char=616
+30	by	by	ADP	IN	_	31	case	_	start_char=617|end_char=619
+31	suffering	suffering	NOUN	NN	Number=Sing	29	obl	_	start_char=620|end_char=629
+32	and	and	CCONJ	CC	_	33	cc	_	start_char=630|end_char=633
+33	disappointments	disappointment	NOUN	NNS	Number=Plur	31	conj	_	start_char=634|end_char=649|SpaceAfter=No
+34	.	.	PUNCT	.	_	5	punct	_	start_char=649|end_char=650
+
+# text = Consider Van Gogh, Edison, Tresca and the others...
+# sent_id = 6
+1	Consider	consider	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=651|end_char=659
+2	Van	Van	PROPN	NNP	Number=Sing	1	obj	_	start_char=660|end_char=663
+3	Gogh	Gogh	PROPN	NNP	Number=Sing	2	flat	_	start_char=664|end_char=668|SpaceAfter=No
+4	,	,	PUNCT	,	_	5	punct	_	start_char=668|end_char=669
+5	Edison	Edison	PROPN	NNP	Number=Sing	2	conj	_	start_char=670|end_char=676|SpaceAfter=No
+6	,	,	PUNCT	,	_	7	punct	_	start_char=676|end_char=677
+7	Tresca	Tresca	PROPN	NNP	Number=Sing	2	conj	_	start_char=678|end_char=684
+8	and	and	CCONJ	CC	_	10	cc	_	start_char=685|end_char=688
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=689|end_char=692
+10	others	other	NOUN	NNS	Number=Plur	2	conj	_	start_char=693|end_char=699|SpaceAfter=No
+11	...	...	PUNCT	.	_	1	punct	_	start_char=699|end_char=702
+
+# text = How did they paint the incredible pictures or how did they create the complex physical formulas?
+# sent_id = 7
+1	How	how	ADV	WRB	PronType=Int	4	advmod	_	start_char=703|end_char=706
+2	did	do	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	4	aux	_	start_char=707|end_char=710
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=711|end_char=715
+4	paint	paint	VERB	VB	VerbForm=Inf	0	root	_	start_char=716|end_char=721
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=722|end_char=725
+6	incredible	incredible	ADJ	JJ	Degree=Pos	7	amod	_	start_char=726|end_char=736
+7	pictures	picture	NOUN	NNS	Number=Plur	4	obj	_	start_char=737|end_char=745
+8	or	or	CCONJ	CC	_	12	cc	_	start_char=746|end_char=748
+9	how	how	ADV	WRB	PronType=Int	12	advmod	_	start_char=749|end_char=752
+10	did	do	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	12	aux	_	start_char=753|end_char=756
+11	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=757|end_char=761
+12	create	create	VERB	VB	VerbForm=Inf	4	conj	_	start_char=762|end_char=768
+13	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=769|end_char=772
+14	complex	complex	ADJ	JJ	Degree=Pos	16	amod	_	start_char=773|end_char=780
+15	physical	physical	ADJ	JJ	Degree=Pos	16	amod	_	start_char=781|end_char=789
+16	formulas	formula	NOUN	NNS	Number=Plur	12	obj	_	start_char=790|end_char=798|SpaceAfter=No
+17	?	?	PUNCT	.	_	4	punct	_	start_char=798|end_char=799
+
+# text = How did the people go to the moon?
+# sent_id = 8
+1	How	how	ADV	WRB	PronType=Int	5	advmod	_	start_char=800|end_char=803
+2	did	do	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	5	aux	_	start_char=804|end_char=807
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=808|end_char=811
+4	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=812|end_char=818
+5	go	go	VERB	VB	VerbForm=Inf	0	root	_	start_char=819|end_char=821
+6	to	to	ADP	IN	_	8	case	_	start_char=822|end_char=824
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=825|end_char=828
+8	moon	moon	NOUN	NN	Number=Sing	5	obl	_	start_char=829|end_char=833|SpaceAfter=No
+9	?	?	PUNCT	.	_	5	punct	_	start_char=833|end_char=834
+
+# text = They all took risks to improve...
+# sent_id = 9
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=835|end_char=839
+2	all	all	DET	DT	_	1	det	_	start_char=840|end_char=843
+3	took	take	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=844|end_char=848
+4	risks	risk	NOUN	NNS	Number=Plur	3	obj	_	start_char=849|end_char=854
+5	to	to	PART	TO	_	6	mark	_	start_char=855|end_char=857
+6	improve	improve	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=858|end_char=865|SpaceAfter=No
+7	...	...	PUNCT	.	_	3	punct	_	start_char=865|end_char=868
+
+# text = Even we have born on this theory because falling in love is also a risk.
+# sent_id = 10
+1	Even	even	ADV	RB	_	2	advmod	_	start_char=869|end_char=873
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=874|end_char=876
+3	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=877|end_char=881
+4	born	bear	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=882|end_char=886
+5	on	on	ADP	IN	_	7	case	_	start_char=887|end_char=889
+6	this	this	DET	DT	Number=Sing|PronType=Dem	7	det	_	start_char=890|end_char=894
+7	theory	theory	NOUN	NN	Number=Sing	4	obl	_	start_char=895|end_char=901
+8	because	because	SCONJ	IN	_	15	mark	_	start_char=902|end_char=909
+9	falling	fall	VERB	VBG	VerbForm=Ger	15	csubj	_	start_char=910|end_char=917
+10	in	in	ADP	IN	_	11	case	_	start_char=918|end_char=920
+11	love	love	NOUN	NN	Number=Sing	9	obl	_	start_char=921|end_char=925
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	start_char=926|end_char=928
+13	also	also	ADV	RB	_	15	advmod	_	start_char=929|end_char=933
+14	a	a	DET	DT	Definite=Ind|PronType=Art	15	det	_	start_char=934|end_char=935
+15	risk	risk	NOUN	NN	Number=Sing	4	advcl	_	start_char=936|end_char=940|SpaceAfter=No
+16	.	.	PUNCT	.	_	4	punct	_	start_char=940|end_char=941
+
+# text = If our mothers and fathers have not taken that risk, we would not be on the Earth today....
+# sent_id = 11
+1	If	if	SCONJ	IN	_	8	mark	_	start_char=942|end_char=944
+2	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=945|end_char=948
+3	mothers	mother	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=949|end_char=956
+4	and	and	CCONJ	CC	_	5	cc	_	start_char=957|end_char=960
+5	fathers	father	NOUN	NNS	Number=Plur	3	conj	_	start_char=961|end_char=968
+6	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	aux	_	start_char=969|end_char=973
+7	not	not	PART	RB	_	8	advmod	_	start_char=974|end_char=977
+8	taken	take	VERB	VBN	Tense=Past|VerbForm=Part	18	advcl	_	start_char=978|end_char=983
+9	that	that	DET	DT	Number=Sing|PronType=Dem	10	det	_	start_char=984|end_char=988
+10	risk	risk	NOUN	NN	Number=Sing	8	obj	_	start_char=989|end_char=993|SpaceAfter=No
+11	,	,	PUNCT	,	_	18	punct	_	start_char=993|end_char=994
+12	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	18	nsubj	_	start_char=995|end_char=997
+13	would	would	AUX	MD	VerbForm=Fin	18	aux	_	start_char=998|end_char=1003
+14	not	not	PART	RB	_	18	advmod	_	start_char=1004|end_char=1007
+15	be	be	AUX	VB	VerbForm=Inf	18	cop	_	start_char=1008|end_char=1010
+16	on	on	ADP	IN	_	18	case	_	start_char=1011|end_char=1013
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1014|end_char=1017
+18	Earth	Earth	PROPN	NNP	Number=Sing	0	root	_	start_char=1018|end_char=1023
+19	today	today	NOUN	NN	Number=Sing	18	obl:tmod	_	start_char=1024|end_char=1029|SpaceAfter=No
+20	....	....	PUNCT	.	_	18	punct	_	start_char=1029|end_char=1033|SpacesAfter=\n\n
+
+# text = Let's think on an other hand...
+# sent_id = 12
+1-2	Let's	_	_	_	_	_	_	_	start_char=1035|end_char=1040
+1	Let	let	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=1035|end_char=1038
+2	's	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	1	obj	_	start_char=1038|end_char=1040
+3	think	think	VERB	VB	VerbForm=Inf	1	xcomp	_	start_char=1041|end_char=1046
+4	on	on	ADP	IN	_	7	case	_	start_char=1047|end_char=1049
+5	an	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=1050|end_char=1052
+6	other	other	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1053|end_char=1058
+7	hand	hand	NOUN	NN	Number=Sing	3	obl	_	start_char=1059|end_char=1063|SpaceAfter=No
+8	...	...	PUNCT	.	_	1	punct	_	start_char=1063|end_char=1066
+
+# text = While we are searching for something, in fact we learn very different things from we are trying to reach, different problems and views force us to think in different ways so we think more and more...
+# sent_id = 13
+1	While	while	SCONJ	IN	_	4	mark	_	start_char=1067|end_char=1072
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=1073|end_char=1075
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=1076|end_char=1079
+4	searching	search	VERB	VBG	Tense=Pres|VerbForm=Part	11	advcl	_	start_char=1080|end_char=1089
+5	for	for	ADP	IN	_	6	case	_	start_char=1090|end_char=1093
+6	something	something	PRON	NN	Number=Sing|PronType=Ind	4	obl	_	start_char=1094|end_char=1103|SpaceAfter=No
+7	,	,	PUNCT	,	_	11	punct	_	start_char=1103|end_char=1104
+8	in	in	ADP	IN	_	9	case	_	start_char=1105|end_char=1107
+9	fact	fact	NOUN	NN	Number=Sing	11	obl	_	start_char=1108|end_char=1112
+10	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	11	nsubj	_	start_char=1113|end_char=1115
+11	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1116|end_char=1121
+12	very	very	ADV	RB	_	13	advmod	_	start_char=1122|end_char=1126
+13	different	different	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1127|end_char=1136
+14	things	thing	NOUN	NNS	Number=Plur	11	obj	_	start_char=1137|end_char=1143
+15	from	from	ADP	IN	_	18	mark	_	start_char=1144|end_char=1148
+16	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	18	nsubj	_	start_char=1149|end_char=1151
+17	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	18	aux	_	start_char=1152|end_char=1155
+18	trying	try	VERB	VBG	Tense=Pres|VerbForm=Part	14	acl	_	start_char=1156|end_char=1162
+19	to	to	PART	TO	_	20	mark	_	start_char=1163|end_char=1165
+20	reach	reach	VERB	VB	VerbForm=Inf	18	xcomp	_	start_char=1166|end_char=1171|SpaceAfter=No
+21	,	,	PUNCT	,	_	26	punct	_	start_char=1171|end_char=1172
+22	different	different	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1173|end_char=1182
+23	problems	problem	NOUN	NNS	Number=Plur	26	nsubj	_	start_char=1183|end_char=1191
+24	and	and	CCONJ	CC	_	25	cc	_	start_char=1192|end_char=1195
+25	views	view	NOUN	NNS	Number=Plur	23	conj	_	start_char=1196|end_char=1201
+26	force	force	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	parataxis	_	start_char=1202|end_char=1207
+27	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	26	obj	_	start_char=1208|end_char=1210
+28	to	to	PART	TO	_	29	mark	_	start_char=1211|end_char=1213
+29	think	think	VERB	VB	VerbForm=Inf	26	xcomp	_	start_char=1214|end_char=1219
+30	in	in	ADP	IN	_	32	case	_	start_char=1220|end_char=1222
+31	different	different	ADJ	JJ	Degree=Pos	32	amod	_	start_char=1223|end_char=1232
+32	ways	way	NOUN	NNS	Number=Plur	29	obl	_	start_char=1233|end_char=1237
+33	so	so	ADV	RB	_	35	advmod	_	start_char=1238|end_char=1240
+34	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	35	nsubj	_	start_char=1241|end_char=1243
+35	think	think	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	26	parataxis	_	start_char=1244|end_char=1249
+36	more	more	ADJ	JJR	Degree=Cmp	35	obj	_	start_char=1250|end_char=1254
+37	and	and	CCONJ	CC	_	38	cc	_	start_char=1255|end_char=1258
+38	more	more	ADV	RBR	Degree=Cmp	36	conj	_	start_char=1259|end_char=1263|SpaceAfter=No
+39	...	...	PUNCT	.	_	11	punct	_	start_char=1263|end_char=1266
+
+# text = We find ourselves in a different field and we produce more problems and solutions.
+# sent_id = 14
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	start_char=1267|end_char=1269
+2	find	find	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1270|end_char=1274
+3	ourselves	ourselves	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs|Reflex=Yes	2	obj	_	start_char=1275|end_char=1284
+4	in	in	ADP	IN	_	7	case	_	start_char=1285|end_char=1287
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=1288|end_char=1289
+6	different	different	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1290|end_char=1299
+7	field	field	NOUN	NN	Number=Sing	2	obl	_	start_char=1300|end_char=1305
+8	and	and	CCONJ	CC	_	10	cc	_	start_char=1306|end_char=1309
+9	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	10	nsubj	_	start_char=1310|end_char=1312
+10	produce	produce	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=1313|end_char=1320
+11	more	more	ADJ	JJR	Degree=Cmp	12	amod	_	start_char=1321|end_char=1325
+12	problems	problem	NOUN	NNS	Number=Plur	10	obj	_	start_char=1326|end_char=1334
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=1335|end_char=1338
+14	solutions	solution	NOUN	NNS	Number=Plur	12	conj	_	start_char=1339|end_char=1348|SpaceAfter=No
+15	.	.	PUNCT	.	_	2	punct	_	start_char=1348|end_char=1349
+
+# text = It means we change and improve,,,, Yes, but what is the success?
+# sent_id = 15
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1350|end_char=1352
+2	means	mean	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1353|end_char=1358
+3	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=1359|end_char=1361
+4	change	change	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=1362|end_char=1368
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=1369|end_char=1372
+6	improve	improve	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	conj	_	start_char=1373|end_char=1380|SpaceAfter=No
+7	,	,	PUNCT	,	_	6	punct	_	start_char=1380|end_char=1381|SpaceAfter=No
+8	,	,	PUNCT	,	_	6	punct	_	start_char=1381|end_char=1382|SpaceAfter=No
+9	,	,	PUNCT	,	_	11	punct	_	start_char=1382|end_char=1383|SpaceAfter=No
+10	,	,	PUNCT	,	_	11	punct	_	start_char=1383|end_char=1384
+11	Yes	yes	INTJ	UH	_	4	discourse	_	start_char=1385|end_char=1388|SpaceAfter=No
+12	,	,	PUNCT	,	_	14	punct	_	start_char=1388|end_char=1389
+13	but	but	CCONJ	CC	_	14	cc	_	start_char=1390|end_char=1393
+14	what	what	PRON	WP	PronType=Int	4	conj	_	start_char=1394|end_char=1398
+15	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=1399|end_char=1401
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=1402|end_char=1405
+17	success	success	NOUN	NN	Number=Sing	14	nsubj	_	start_char=1406|end_char=1413|SpaceAfter=No
+18	?	?	PUNCT	.	_	2	punct	_	start_char=1413|end_char=1414
+
+# text = Is it to gain too much money or have everything?
+# sent_id = 16
+1	Is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=1415|end_char=1417
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=1418|end_char=1420
+3	to	to	PART	TO	_	4	mark	_	start_char=1421|end_char=1423
+4	gain	gain	VERB	VB	VerbForm=Inf	0	root	_	start_char=1424|end_char=1428
+5	too	too	ADV	RB	_	6	advmod	_	start_char=1429|end_char=1432
+6	much	much	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1433|end_char=1437
+7	money	money	NOUN	NN	Number=Sing	4	obj	_	start_char=1438|end_char=1443
+8	or	or	CCONJ	CC	_	9	cc	_	start_char=1444|end_char=1446
+9	have	have	VERB	VB	VerbForm=Inf	4	conj	_	start_char=1447|end_char=1451
+10	everything	everything	PRON	NN	Number=Sing|PronType=Tot	9	obj	_	start_char=1452|end_char=1462|SpaceAfter=No
+11	?	?	PUNCT	.	_	4	punct	_	start_char=1462|end_char=1463
+
+# text = Absolutely no.
+# sent_id = 17
+1	Absolutely	absolutely	ADV	RB	_	2	advmod	_	start_char=1464|end_char=1474
+2	no	no	INTJ	UH	Polarity=Neg	0	root	_	start_char=1475|end_char=1477|SpaceAfter=No
+3	.	.	PUNCT	.	_	2	punct	_	start_char=1477|end_char=1478
+
+# text = It is to change, not to step on the same land...
+# sent_id = 18
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj:outer	_	start_char=1479|end_char=1481
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=1482|end_char=1484
+3	to	to	PART	TO	_	4	mark	_	start_char=1485|end_char=1487
+4	change	change	VERB	VB	VerbForm=Inf	0	root	_	start_char=1488|end_char=1494|SpaceAfter=No
+5	,	,	PUNCT	,	_	8	punct	_	start_char=1494|end_char=1495
+6	not	not	PART	RB	_	8	advmod	_	start_char=1496|end_char=1499
+7	to	to	PART	TO	_	8	mark	_	start_char=1500|end_char=1502
+8	step	step	VERB	VB	VerbForm=Inf	4	conj	_	start_char=1503|end_char=1507
+9	on	on	ADP	IN	_	12	case	_	start_char=1508|end_char=1510
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1511|end_char=1514
+11	same	same	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1515|end_char=1519
+12	land	land	NOUN	NN	Number=Sing	8	obl	_	start_char=1520|end_char=1524|SpaceAfter=No
+13	...	...	PUNCT	.	_	4	punct	_	start_char=1524|end_char=1527|SpacesAfter=\s\n\n
+
+# text = We have borned to this beautiful World, we should try to change our World better and better.
+# sent_id = 19
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=1530|end_char=1532
+2	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=1533|end_char=1537
+3	borned	born	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=1538|end_char=1544
+4	to	to	ADP	IN	_	7	case	_	start_char=1545|end_char=1547
+5	this	this	DET	DT	Number=Sing|PronType=Dem	7	det	_	start_char=1548|end_char=1552
+6	beautiful	beautiful	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1553|end_char=1562
+7	World	World	PROPN	NNP	Number=Sing	3	obl	_	start_char=1563|end_char=1568|SpaceAfter=No
+8	,	,	PUNCT	,	_	3	punct	_	start_char=1568|end_char=1569
+9	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	11	nsubj	_	start_char=1570|end_char=1572
+10	should	should	AUX	MD	VerbForm=Fin	11	aux	_	start_char=1573|end_char=1579
+11	try	try	VERB	VB	VerbForm=Inf	3	parataxis	_	start_char=1580|end_char=1583
+12	to	to	PART	TO	_	13	mark	_	start_char=1584|end_char=1586
+13	change	change	VERB	VB	VerbForm=Inf	11	xcomp	_	start_char=1587|end_char=1593
+14	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=1594|end_char=1597
+15	World	World	PROPN	NNP	Number=Sing	13	obj	_	start_char=1598|end_char=1603
+16	better	good	ADJ	JJR	Degree=Cmp	13	xcomp	_	start_char=1604|end_char=1610
+17	and	and	CCONJ	CC	_	18	cc	_	start_char=1611|end_char=1614
+18	better	good	ADJ	JJR	Degree=Cmp	16	conj	_	start_char=1615|end_char=1621|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=1621|end_char=1622
+
+# text = For us, for others and for our children, we should courage to take risks....
+# sent_id = 20
+1	For	for	ADP	IN	_	2	case	_	start_char=1623|end_char=1626
+2	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	13	obl	_	start_char=1627|end_char=1629|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1629|end_char=1630
+4	for	for	ADP	IN	_	5	case	_	start_char=1631|end_char=1634
+5	others	other	NOUN	NNS	Number=Plur	13	obl	_	start_char=1635|end_char=1641
+6	and	and	CCONJ	CC	_	9	cc	_	start_char=1642|end_char=1645
+7	for	for	ADP	IN	_	9	case	_	start_char=1646|end_char=1649
+8	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=1650|end_char=1653
+9	children	child	NOUN	NNS	Number=Plur	5	conj	_	start_char=1654|end_char=1662|SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	start_char=1662|end_char=1663
+11	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	13	nsubj	_	start_char=1664|end_char=1666
+12	should	should	AUX	MD	VerbForm=Fin	13	aux	_	start_char=1667|end_char=1673
+13	courage	courage	VERB	VB	VerbForm=Inf	0	root	_	start_char=1674|end_char=1681
+14	to	to	PART	TO	_	15	mark	_	start_char=1682|end_char=1684
+15	take	take	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=1685|end_char=1689
+16	risks	risk	NOUN	NNS	Number=Plur	15	obj	_	start_char=1690|end_char=1695|SpaceAfter=No
+17	....	....	PUNCT	.	_	13	punct	_	start_char=1695|end_char=1699
+
+# text = For all the beautiful and peaceful things...
+# sent_id = 21
+1	For	for	ADP	IN	_	7	case	_	start_char=1700|end_char=1703
+2	all	all	DET	PDT	_	7	det:predet	_	start_char=1704|end_char=1707
+3	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1708|end_char=1711
+4	beautiful	beautiful	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1712|end_char=1721
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=1722|end_char=1725
+6	peaceful	peaceful	ADJ	JJ	Degree=Pos	4	conj	_	start_char=1726|end_char=1734
+7	things	thing	NOUN	NNS	Number=Plur	0	root	_	start_char=1735|end_char=1741|SpaceAfter=No
+8	...	...	PUNCT	.	_	7	punct	_	start_char=1741|end_char=1744|SpaceAfter=No
+

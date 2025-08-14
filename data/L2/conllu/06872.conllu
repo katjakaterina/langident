@@ -1,0 +1,664 @@
+# text = Personally, I do not think that fewer cars will be used in twenty years than today.
+# sent_id = 0
+1	Personally	personally	ADV	RB	_	6	advmod	_	start_char=0|end_char=10|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=10|end_char=11
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=12|end_char=13
+4	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=14|end_char=16
+5	not	not	PART	RB	_	6	advmod	_	start_char=17|end_char=20
+6	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=21|end_char=26
+7	that	that	SCONJ	IN	_	12	mark	_	start_char=27|end_char=31
+8	fewer	few	ADJ	JJR	Degree=Cmp	9	amod	_	start_char=32|end_char=37
+9	cars	car	NOUN	NNS	Number=Plur	12	nsubj:pass	_	start_char=38|end_char=42
+10	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=43|end_char=47
+11	be	be	AUX	VB	VerbForm=Inf	12	aux:pass	_	start_char=48|end_char=50
+12	used	use	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	6	ccomp	_	start_char=51|end_char=55
+13	in	in	ADP	IN	_	15	case	_	start_char=56|end_char=58
+14	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	15	nummod	_	start_char=59|end_char=65
+15	years	year	NOUN	NNS	Number=Plur	12	obl	_	start_char=66|end_char=71
+16	than	than	ADP	IN	_	17	case	_	start_char=72|end_char=76
+17	today	today	NOUN	NN	Number=Sing	12	obl	_	start_char=77|end_char=82|SpaceAfter=No
+18	.	.	PUNCT	.	_	6	punct	_	start_char=82|end_char=83|SpacesAfter=\n\n
+
+# text = Probably, the author of the statement bases his view on the fact that the increase of the used number of cars has been decreasing for the last 25 years.
+# sent_id = 1
+1	Probably	probably	ADV	RB	_	8	advmod	_	start_char=85|end_char=93|SpaceAfter=No
+2	,	,	PUNCT	,	_	8	punct	_	start_char=93|end_char=94
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=95|end_char=98
+4	author	author	NOUN	NN	Number=Sing	8	nsubj	_	start_char=99|end_char=105
+5	of	of	ADP	IN	_	7	case	_	start_char=106|end_char=108
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=109|end_char=112
+7	statement	statement	NOUN	NN	Number=Sing	4	nmod	_	start_char=113|end_char=122
+8	bases	base	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=123|end_char=128
+9	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=129|end_char=132
+10	view	view	NOUN	NN	Number=Sing	8	obj	_	start_char=133|end_char=137
+11	on	on	ADP	IN	_	13	case	_	start_char=138|end_char=140
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=141|end_char=144
+13	fact	fact	NOUN	NN	Number=Sing	10	nmod	_	start_char=145|end_char=149
+14	that	that	SCONJ	IN	_	25	mark	_	start_char=150|end_char=154
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=155|end_char=158
+16	increase	increase	NOUN	NN	Number=Sing	25	nsubj	_	start_char=159|end_char=167
+17	of	of	ADP	IN	_	20	case	_	start_char=168|end_char=170
+18	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=171|end_char=174
+19	used	use	VERB	VBN	Tense=Past|VerbForm=Part	20	amod	_	start_char=175|end_char=179
+20	number	number	NOUN	NN	Number=Sing	16	nmod	_	start_char=180|end_char=186
+21	of	of	ADP	IN	_	22	case	_	start_char=187|end_char=189
+22	cars	car	NOUN	NNS	Number=Plur	20	nmod	_	start_char=190|end_char=194
+23	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	aux	_	start_char=195|end_char=198
+24	been	be	AUX	VBN	Tense=Past|VerbForm=Part	25	aux	_	start_char=199|end_char=203
+25	decreasing	decrease	VERB	VBG	Tense=Pres|VerbForm=Part	13	acl	_	start_char=204|end_char=214
+26	for	for	ADP	IN	_	30	case	_	start_char=215|end_char=218
+27	the	the	DET	DT	Definite=Def|PronType=Art	30	det	_	start_char=219|end_char=222
+28	last	last	ADJ	JJ	Degree=Pos	30	amod	_	start_char=223|end_char=227
+29	25	25	NUM	CD	NumForm=Digit|NumType=Card	30	nummod	_	start_char=228|end_char=230
+30	years	year	NOUN	NNS	Number=Plur	25	obl	_	start_char=231|end_char=236|SpaceAfter=No
+31	.	.	PUNCT	.	_	8	punct	_	start_char=236|end_char=237
+
+# text = Furthermore, another thesis supporting his view might be that public transport will become not only more accessible but also less expensive.
+# sent_id = 2
+1	Furthermore	furthermore	ADV	RB	_	14	advmod	_	start_char=238|end_char=249|SpaceAfter=No
+2	,	,	PUNCT	,	_	14	punct	_	start_char=249|end_char=250
+3	another	another	DET	DT	_	4	det	_	start_char=251|end_char=258
+4	thesis	thesis	NOUN	NN	Number=Sing	14	nsubj:outer	_	start_char=259|end_char=265
+5	supporting	support	VERB	VBG	VerbForm=Ger	4	acl	_	start_char=266|end_char=276
+6	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=277|end_char=280
+7	view	view	NOUN	NN	Number=Sing	5	obj	_	start_char=281|end_char=285
+8	might	might	AUX	MD	VerbForm=Fin	14	aux	_	start_char=286|end_char=291
+9	be	be	AUX	VB	VerbForm=Inf	14	cop	_	start_char=292|end_char=294
+10	that	that	SCONJ	IN	_	14	mark	_	start_char=295|end_char=299
+11	public	public	ADJ	JJ	Degree=Pos	12	amod	_	start_char=300|end_char=306
+12	transport	transport	NOUN	NN	Number=Sing	14	nsubj	_	start_char=307|end_char=316
+13	will	will	AUX	MD	VerbForm=Fin	14	aux	_	start_char=317|end_char=321
+14	become	become	VERB	VB	VerbForm=Inf	0	root	_	start_char=322|end_char=328
+15	not	not	PART	RB	_	18	advmod	_	start_char=329|end_char=332
+16	only	only	ADV	RB	_	18	advmod	_	start_char=333|end_char=337
+17	more	more	ADV	RBR	Degree=Cmp	18	advmod	_	start_char=338|end_char=342
+18	accessible	accessible	ADJ	JJ	Degree=Pos	14	xcomp	_	start_char=343|end_char=353
+19	but	but	CCONJ	CC	_	22	cc	_	start_char=354|end_char=357
+20	also	also	ADV	RB	_	22	advmod	_	start_char=358|end_char=362
+21	less	less	ADV	RBR	Degree=Cmp	22	advmod	_	start_char=363|end_char=367
+22	expensive	expensive	ADJ	JJ	Degree=Pos	18	conj	_	start_char=368|end_char=377|SpaceAfter=No
+23	.	.	PUNCT	.	_	14	punct	_	start_char=377|end_char=378
+
+# text = The invention of a new form of transportation might as well contribute to a reducing number of cars.
+# sent_id = 3
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=379|end_char=382
+2	invention	invention	NOUN	NN	Number=Sing	12	nsubj	_	start_char=383|end_char=392
+3	of	of	ADP	IN	_	6	case	_	start_char=393|end_char=395
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=396|end_char=397
+5	new	new	ADJ	JJ	Degree=Pos	6	amod	_	start_char=398|end_char=401
+6	form	form	NOUN	NN	Number=Sing	2	nmod	_	start_char=402|end_char=406
+7	of	of	ADP	IN	_	8	case	_	start_char=407|end_char=409
+8	transportation	transportation	NOUN	NN	Number=Sing	6	nmod	_	start_char=410|end_char=424
+9	might	might	AUX	MD	VerbForm=Fin	12	aux	_	start_char=425|end_char=430
+10	as	as	ADV	RB	_	12	advmod	_	start_char=431|end_char=433
+11	well	well	ADV	RB	Degree=Pos	10	fixed	_	start_char=434|end_char=438
+12	contribute	contribute	VERB	VB	VerbForm=Inf	0	root	_	start_char=439|end_char=449
+13	to	to	ADP	IN	_	16	case	_	start_char=450|end_char=452
+14	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=453|end_char=454
+15	reducing	reduce	VERB	VBG	VerbForm=Ger	16	amod	_	start_char=455|end_char=463
+16	number	number	NOUN	NN	Number=Sing	12	obl	_	start_char=464|end_char=470
+17	of	of	ADP	IN	_	18	case	_	start_char=471|end_char=473
+18	cars	car	NOUN	NNS	Number=Plur	16	nmod	_	start_char=474|end_char=478|SpaceAfter=No
+19	.	.	PUNCT	.	_	12	punct	_	start_char=478|end_char=479
+
+# text = Another very important point is, that the streets are overwhelmed by the number of cars and simply cannot provide space to even more vehicles.
+# sent_id = 4
+1	Another	another	DET	DT	_	4	det	_	start_char=480|end_char=487
+2	very	very	ADV	RB	_	3	advmod	_	start_char=488|end_char=492
+3	important	important	ADJ	JJ	Degree=Pos	4	amod	_	start_char=493|end_char=502
+4	point	point	NOUN	NN	Number=Sing	11	nsubj:outer	_	start_char=503|end_char=508
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=509|end_char=511|SpaceAfter=No
+6	,	,	PUNCT	,	_	11	punct	_	start_char=511|end_char=512
+7	that	that	SCONJ	IN	_	11	mark	_	start_char=513|end_char=517
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=518|end_char=521
+9	streets	street	NOUN	NNS	Number=Plur	11	nsubj:pass	_	start_char=522|end_char=529
+10	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	aux:pass	_	start_char=530|end_char=533
+11	overwhelmed	overwhelm	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=534|end_char=545
+12	by	by	ADP	IN	_	14	case	_	start_char=546|end_char=548
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=549|end_char=552
+14	number	number	NOUN	NN	Number=Sing	11	obl	_	start_char=553|end_char=559
+15	of	of	ADP	IN	_	16	case	_	start_char=560|end_char=562
+16	cars	car	NOUN	NNS	Number=Plur	14	nmod	_	start_char=563|end_char=567
+17	and	and	CCONJ	CC	_	21	cc	_	start_char=568|end_char=571
+18	simply	simply	ADV	RB	_	21	advmod	_	start_char=572|end_char=578
+19-20	cannot	_	_	_	_	_	_	_	start_char=579|end_char=585
+19	can	can	AUX	MD	VerbForm=Fin	21	aux	_	start_char=579|end_char=582
+20	not	not	PART	RB	_	21	advmod	_	start_char=582|end_char=585
+21	provide	provide	VERB	VB	VerbForm=Inf	11	conj	_	start_char=586|end_char=593
+22	space	space	NOUN	NN	Number=Sing	21	obj	_	start_char=594|end_char=599
+23	to	to	ADP	IN	_	26	case	_	start_char=600|end_char=602
+24	even	even	ADV	RB	_	25	advmod	_	start_char=603|end_char=607
+25	more	more	ADJ	JJR	Degree=Cmp	26	amod	_	start_char=608|end_char=612
+26	vehicles	vehicle	NOUN	NNS	Number=Plur	21	obl	_	start_char=613|end_char=621|SpaceAfter=No
+27	.	.	PUNCT	.	_	11	punct	_	start_char=621|end_char=622|SpacesAfter=\n\n
+
+# text = The last point seems to be pretty evident, especially in a country like Germany.
+# sent_id = 5
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=624|end_char=627
+2	last	last	ADJ	JJ	Degree=Pos	3	amod	_	start_char=628|end_char=632
+3	point	point	NOUN	NN	Number=Sing	4	nsubj	_	start_char=633|end_char=638
+4	seems	seem	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=639|end_char=644
+5	to	to	PART	TO	_	8	mark	_	start_char=645|end_char=647
+6	be	be	AUX	VB	VerbForm=Inf	8	cop	_	start_char=648|end_char=650
+7	pretty	pretty	ADV	RB	_	8	advmod	_	start_char=651|end_char=657
+8	evident	evident	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=658|end_char=665|SpaceAfter=No
+9	,	,	PUNCT	,	_	13	punct	_	start_char=665|end_char=666
+10	especially	especially	ADV	RB	_	13	advmod	_	start_char=667|end_char=677
+11	in	in	ADP	IN	_	13	case	_	start_char=678|end_char=680
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=681|end_char=682
+13	country	country	NOUN	NN	Number=Sing	8	obl	_	start_char=683|end_char=690
+14	like	like	ADP	IN	_	15	case	_	start_char=691|end_char=695
+15	Germany	Germany	PROPN	NNP	Number=Sing	13	nmod	_	start_char=696|end_char=703|SpaceAfter=No
+16	.	.	PUNCT	.	_	4	punct	_	start_char=703|end_char=704
+
+# text = However, in countries like China or in other third-world countries, space is not a restricting factor.
+# sent_id = 6
+1	However	however	ADV	RB	_	20	advmod	_	start_char=705|end_char=712|SpaceAfter=No
+2	,	,	PUNCT	,	_	20	punct	_	start_char=712|end_char=713
+3	in	in	ADP	IN	_	4	case	_	start_char=714|end_char=716
+4	countries	country	NOUN	NNS	Number=Plur	20	obl	_	start_char=717|end_char=726
+5	like	like	ADP	IN	_	6	case	_	start_char=727|end_char=731
+6	China	China	PROPN	NNP	Number=Sing	4	nmod	_	start_char=732|end_char=737
+7	or	or	CCONJ	CC	_	13	cc	_	start_char=738|end_char=740
+8	in	in	ADP	IN	_	13	case	_	start_char=741|end_char=743
+9	other	other	ADJ	JJ	Degree=Pos	13	amod	_	start_char=744|end_char=749
+10	third	third	ADJ	JJ	Degree=Pos|NumType=Ord	12	amod	_	start_char=750|end_char=755|SpaceAfter=No
+11	-	-	PUNCT	HYPH	_	12	punct	_	start_char=755|end_char=756|SpaceAfter=No
+12	world	world	NOUN	NN	Number=Sing	13	compound	_	start_char=756|end_char=761
+13	countries	country	NOUN	NNS	Number=Plur	6	conj	_	start_char=762|end_char=771|SpaceAfter=No
+14	,	,	PUNCT	,	_	4	punct	_	start_char=771|end_char=772
+15	space	space	NOUN	NN	Number=Sing	20	nsubj	_	start_char=773|end_char=778
+16	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	start_char=779|end_char=781
+17	not	not	PART	RB	_	20	advmod	_	start_char=782|end_char=785
+18	a	a	DET	DT	Definite=Ind|PronType=Art	20	det	_	start_char=786|end_char=787
+19	restricting	restrict	VERB	VBG	VerbForm=Ger	20	amod	_	start_char=788|end_char=799
+20	factor	factor	NOUN	NN	Number=Sing	0	root	_	start_char=800|end_char=806|SpaceAfter=No
+21	.	.	PUNCT	.	_	20	punct	_	start_char=806|end_char=807
+
+# text = In opposite, the development of those countries will even increase the demand for high-priced technologies as is the car.
+# sent_id = 7
+1	In	in	ADP	IN	_	2	case	_	start_char=808|end_char=810
+2	opposite	opposite	NOUN	NN	Number=Sing	11	obl	_	start_char=811|end_char=819|SpaceAfter=No
+3	,	,	PUNCT	,	_	11	punct	_	start_char=819|end_char=820
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=821|end_char=824
+5	development	development	NOUN	NN	Number=Sing	11	nsubj	_	start_char=825|end_char=836
+6	of	of	ADP	IN	_	8	case	_	start_char=837|end_char=839
+7	those	that	DET	DT	Number=Plur|PronType=Dem	8	det	_	start_char=840|end_char=845
+8	countries	country	NOUN	NNS	Number=Plur	5	nmod	_	start_char=846|end_char=855
+9	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=856|end_char=860
+10	even	even	ADV	RB	_	11	advmod	_	start_char=861|end_char=865
+11	increase	increase	VERB	VB	VerbForm=Inf	0	root	_	start_char=866|end_char=874
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=875|end_char=878
+13	demand	demand	NOUN	NN	Number=Sing	11	obj	_	start_char=879|end_char=885
+14	for	for	ADP	IN	_	18	case	_	start_char=886|end_char=889
+15	high	high	ADJ	JJ	Degree=Pos	17	amod	_	start_char=890|end_char=894|SpaceAfter=No
+16	-	-	PUNCT	HYPH	_	17	punct	_	start_char=894|end_char=895|SpaceAfter=No
+17	priced	price	VERB	VBN	Tense=Past|VerbForm=Part	18	amod	_	start_char=895|end_char=901
+18	technologies	technology	NOUN	NNS	Number=Plur	13	nmod	_	start_char=902|end_char=914
+19	as	as	SCONJ	IN	_	22	mark	_	start_char=915|end_char=917
+20	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	start_char=918|end_char=920
+21	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=921|end_char=924
+22	car	car	NOUN	NN	Number=Sing	11	advcl	_	start_char=925|end_char=928|SpaceAfter=No
+23	.	.	PUNCT	.	_	11	punct	_	start_char=928|end_char=929
+
+# text = Development happens rapidly and the chance that countries like India or South Africa join the club of the developed countries within the next twenty years is more than realistic.
+# sent_id = 8
+1	Development	development	NOUN	NN	Number=Sing	2	nsubj	_	start_char=930|end_char=941
+2	happens	happen	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=942|end_char=949
+3	rapidly	rapidly	ADV	RB	_	2	advmod	_	start_char=950|end_char=957
+4	and	and	CCONJ	CC	_	27	cc	_	start_char=958|end_char=961
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=962|end_char=965
+6	chance	chance	NOUN	NN	Number=Sing	27	nsubj	_	start_char=966|end_char=972
+7	that	that	SCONJ	IN	_	14	mark	_	start_char=973|end_char=977
+8	countries	country	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=978|end_char=987
+9	like	like	ADP	IN	_	10	case	_	start_char=988|end_char=992
+10	India	India	PROPN	NNP	Number=Sing	8	nmod	_	start_char=993|end_char=998
+11	or	or	CCONJ	CC	_	13	cc	_	start_char=999|end_char=1001
+12	South	South	PROPN	NNP	Number=Sing	13	compound	_	start_char=1002|end_char=1007
+13	Africa	Africa	PROPN	NNP	Number=Sing	10	conj	_	start_char=1008|end_char=1014
+14	join	join	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	acl	_	start_char=1015|end_char=1019
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1020|end_char=1023
+16	club	club	NOUN	NN	Number=Sing	14	obj	_	start_char=1024|end_char=1028
+17	of	of	ADP	IN	_	20	case	_	start_char=1029|end_char=1031
+18	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=1032|end_char=1035
+19	developed	developed	ADJ	JJ	Degree=Pos	20	amod	_	start_char=1036|end_char=1045
+20	countries	country	NOUN	NNS	Number=Plur	16	nmod	_	start_char=1046|end_char=1055
+21	within	within	ADP	IN	_	25	case	_	start_char=1056|end_char=1062
+22	the	the	DET	DT	Definite=Def|PronType=Art	25	det	_	start_char=1063|end_char=1066
+23	next	next	ADJ	JJ	Degree=Pos	25	amod	_	start_char=1067|end_char=1071
+24	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	25	nummod	_	start_char=1072|end_char=1078
+25	years	year	NOUN	NNS	Number=Plur	14	obl	_	start_char=1079|end_char=1084
+26	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	cop	_	start_char=1085|end_char=1087
+27	more	more	ADJ	JJR	Degree=Cmp	2	conj	_	start_char=1088|end_char=1092
+28	than	than	ADP	IN	_	29	case	_	start_char=1093|end_char=1097
+29	realistic	realistic	ADJ	JJ	Degree=Pos	27	obl	_	start_char=1098|end_char=1107|SpaceAfter=No
+30	.	.	PUNCT	.	_	2	punct	_	start_char=1107|end_char=1108|SpacesAfter=\n\n
+
+# text = Also the invention of a new form of transportation might not be absolutely out of space but it is nowhere in sight and it would take much longer to gain general acceptance than the given 20 years to have any impact on the number of cars in use.
+# sent_id = 9
+1	Also	also	ADV	RB	_	16	advmod	_	start_char=1110|end_char=1114
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1115|end_char=1118
+3	invention	invention	NOUN	NN	Number=Sing	16	nsubj	_	start_char=1119|end_char=1128
+4	of	of	ADP	IN	_	7	case	_	start_char=1129|end_char=1131
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=1132|end_char=1133
+6	new	new	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1134|end_char=1137
+7	form	form	NOUN	NN	Number=Sing	3	nmod	_	start_char=1138|end_char=1142
+8	of	of	ADP	IN	_	9	case	_	start_char=1143|end_char=1145
+9	transportation	transportation	NOUN	NN	Number=Sing	7	nmod	_	start_char=1146|end_char=1160
+10	might	might	AUX	MD	VerbForm=Fin	16	aux	_	start_char=1161|end_char=1166
+11	not	not	PART	RB	_	16	advmod	_	start_char=1167|end_char=1170
+12	be	be	AUX	VB	VerbForm=Inf	16	cop	_	start_char=1171|end_char=1173
+13	absolutely	absolutely	ADV	RB	_	16	advmod	_	start_char=1174|end_char=1184
+14	out	out	ADP	IN	_	16	case	_	start_char=1185|end_char=1188
+15	of	of	ADP	IN	_	16	case	_	start_char=1189|end_char=1191
+16	space	space	NOUN	NN	Number=Sing	0	root	_	start_char=1192|end_char=1197
+17	but	but	CCONJ	CC	_	20	cc	_	start_char=1198|end_char=1201
+18	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	20	nsubj	_	start_char=1202|end_char=1204
+19	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	start_char=1205|end_char=1207
+20	nowhere	nowhere	ADV	RB	_	16	conj	_	start_char=1208|end_char=1215
+21	in	in	ADP	IN	_	22	case	_	start_char=1216|end_char=1218
+22	sight	sight	NOUN	NN	Number=Sing	20	obl	_	start_char=1219|end_char=1224
+23	and	and	CCONJ	CC	_	26	cc	_	start_char=1225|end_char=1228
+24	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	26	expl	_	start_char=1229|end_char=1231
+25	would	would	AUX	MD	VerbForm=Fin	26	aux	_	start_char=1232|end_char=1237
+26	take	take	VERB	VB	VerbForm=Inf	16	conj	_	start_char=1238|end_char=1242
+27	much	much	ADV	RB	_	28	advmod	_	start_char=1243|end_char=1247
+28	longer	long	ADV	RBR	Degree=Cmp	26	advmod	_	start_char=1248|end_char=1254
+29	to	to	PART	TO	_	30	mark	_	start_char=1255|end_char=1257
+30	gain	gain	VERB	VB	VerbForm=Inf	26	csubj	_	start_char=1258|end_char=1262
+31	general	general	ADJ	JJ	Degree=Pos	32	amod	_	start_char=1263|end_char=1270
+32	acceptance	acceptance	NOUN	NN	Number=Sing	30	obj	_	start_char=1271|end_char=1281
+33	than	than	ADP	IN	_	37	case	_	start_char=1282|end_char=1286
+34	the	the	DET	DT	Definite=Def|PronType=Art	37	det	_	start_char=1287|end_char=1290
+35	given	give	VERB	VBN	Tense=Past|VerbForm=Part	37	amod	_	start_char=1291|end_char=1296
+36	20	20	NUM	CD	NumForm=Digit|NumType=Card	37	nummod	_	start_char=1297|end_char=1299
+37	years	year	NOUN	NNS	Number=Plur	30	obl	_	start_char=1300|end_char=1305
+38	to	to	PART	TO	_	39	mark	_	start_char=1306|end_char=1308
+39	have	have	VERB	VB	VerbForm=Inf	37	acl	_	start_char=1309|end_char=1313
+40	any	any	DET	DT	_	41	det	_	start_char=1314|end_char=1317
+41	impact	impact	NOUN	NN	Number=Sing	39	obj	_	start_char=1318|end_char=1324
+42	on	on	ADP	IN	_	44	case	_	start_char=1325|end_char=1327
+43	the	the	DET	DT	Definite=Def|PronType=Art	44	det	_	start_char=1328|end_char=1331
+44	number	number	NOUN	NN	Number=Sing	41	nmod	_	start_char=1332|end_char=1338
+45	of	of	ADP	IN	_	46	case	_	start_char=1339|end_char=1341
+46	cars	car	NOUN	NNS	Number=Plur	44	nmod	_	start_char=1342|end_char=1346
+47	in	in	ADP	IN	_	48	case	_	start_char=1347|end_char=1349
+48	use	use	NOUN	NN	Number=Sing	46	nmod	_	start_char=1350|end_char=1353|SpaceAfter=No
+49	.	.	PUNCT	.	_	16	punct	_	start_char=1353|end_char=1354|SpacesAfter=\n\n
+
+# text = What I definitely hope and as well believe is the fall of prices for public transport and its spread over the world - even in countries where it is not established yet.
+# sent_id = 10
+1	What	what	PRON	WP	PronType=Rel	11	nsubj	_	start_char=1356|end_char=1360
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1361|end_char=1362
+3	definitely	definitely	ADV	RB	_	4	advmod	_	start_char=1363|end_char=1373
+4	hope	hope	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	start_char=1374|end_char=1378
+5	and	and	CCONJ	CC	_	8	cc	_	start_char=1379|end_char=1382
+6	as	as	ADV	RB	_	8	advmod	_	start_char=1383|end_char=1385
+7	well	well	ADV	RB	Degree=Pos	6	fixed	_	start_char=1386|end_char=1390
+8	believe	believe	VERB	VB	VerbForm=Fin	4	conj	_	start_char=1391|end_char=1398
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=1399|end_char=1401
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1402|end_char=1405
+11	fall	fall	NOUN	NN	Number=Sing	0	root	_	start_char=1406|end_char=1410
+12	of	of	ADP	IN	_	13	case	_	start_char=1411|end_char=1413
+13	prices	price	NOUN	NNS	Number=Plur	11	nmod	_	start_char=1414|end_char=1420
+14	for	for	ADP	IN	_	16	case	_	start_char=1421|end_char=1424
+15	public	public	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1425|end_char=1431
+16	transport	transport	NOUN	NN	Number=Sing	13	nmod	_	start_char=1432|end_char=1441
+17	and	and	CCONJ	CC	_	19	cc	_	start_char=1442|end_char=1445
+18	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	19	nmod:poss	_	start_char=1446|end_char=1449
+19	spread	spread	NOUN	NN	Number=Sing	16	conj	_	start_char=1450|end_char=1456
+20	over	over	ADP	IN	_	22	case	_	start_char=1457|end_char=1461
+21	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=1462|end_char=1465
+22	world	world	NOUN	NN	Number=Sing	19	nmod	_	start_char=1466|end_char=1471
+23	-	-	PUNCT	,	_	26	punct	_	start_char=1472|end_char=1473
+24	even	even	ADV	RB	_	26	advmod	_	start_char=1474|end_char=1478
+25	in	in	ADP	IN	_	26	case	_	start_char=1479|end_char=1481
+26	countries	country	NOUN	NNS	Number=Plur	11	nmod	_	start_char=1482|end_char=1491
+27	where	where	ADV	WRB	PronType=Rel	31	advmod	_	start_char=1492|end_char=1497
+28	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	31	nsubj:pass	_	start_char=1498|end_char=1500
+29	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	aux:pass	_	start_char=1501|end_char=1503
+30	not	not	PART	RB	_	31	advmod	_	start_char=1504|end_char=1507
+31	established	establish	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	26	acl:relcl	_	start_char=1508|end_char=1519
+32	yet	yet	ADV	RB	_	31	advmod	_	start_char=1520|end_char=1523|SpaceAfter=No
+33	.	.	PUNCT	.	_	11	punct	_	start_char=1523|end_char=1524
+
+# text = However, I am afraid that the car as much more comfortable choice will always attract humans enough to convince people to take it.
+# sent_id = 11
+1	However	however	ADV	RB	_	5	advmod	_	start_char=1525|end_char=1532|SpaceAfter=No
+2	,	,	PUNCT	,	_	5	punct	_	start_char=1532|end_char=1533
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1534|end_char=1535
+4	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1536|end_char=1538
+5	afraid	afraid	ADJ	JJ	Degree=Pos	0	root	_	start_char=1539|end_char=1545
+6	that	that	SCONJ	IN	_	16	mark	_	start_char=1546|end_char=1550
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1551|end_char=1554
+8	car	car	NOUN	NN	Number=Sing	16	nsubj	_	start_char=1555|end_char=1558
+9	as	as	ADV	RB	_	10	advmod	_	start_char=1559|end_char=1561
+10	much	much	ADV	RB	_	11	advmod	_	start_char=1562|end_char=1566
+11	more	more	ADV	RBR	Degree=Cmp	12	advmod	_	start_char=1567|end_char=1571
+12	comfortable	comfortable	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1572|end_char=1583
+13	choice	choice	NOUN	NN	Number=Sing	8	nmod	_	start_char=1584|end_char=1590
+14	will	will	AUX	MD	VerbForm=Fin	16	aux	_	start_char=1591|end_char=1595
+15	always	always	ADV	RB	_	16	advmod	_	start_char=1596|end_char=1602
+16	attract	attract	VERB	VB	VerbForm=Inf	5	ccomp	_	start_char=1603|end_char=1610
+17	humans	human	NOUN	NNS	Number=Plur	16	obj	_	start_char=1611|end_char=1617
+18	enough	enough	ADV	RB	_	16	advmod	_	start_char=1618|end_char=1624
+19	to	to	PART	TO	_	20	mark	_	start_char=1625|end_char=1627
+20	convince	convince	VERB	VB	VerbForm=Inf	16	advcl	_	start_char=1628|end_char=1636
+21	people	person	NOUN	NNS	Number=Plur	20	iobj	_	start_char=1637|end_char=1643
+22	to	to	PART	TO	_	23	mark	_	start_char=1644|end_char=1646
+23	take	take	VERB	VB	VerbForm=Inf	20	xcomp	_	start_char=1647|end_char=1651
+24	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	23	obj	_	start_char=1652|end_char=1654|SpaceAfter=No
+25	.	.	PUNCT	.	_	5	punct	_	start_char=1654|end_char=1655
+
+# text = I myself used the car for my way to this TOEFL center instead of taking bus or train.
+# sent_id = 12
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=1656|end_char=1657
+2	myself	myself	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	3	nsubj	_	start_char=1658|end_char=1664
+3	used	use	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1665|end_char=1669
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1670|end_char=1673
+5	car	car	NOUN	NN	Number=Sing	3	obj	_	start_char=1674|end_char=1677
+6	for	for	ADP	IN	_	8	case	_	start_char=1678|end_char=1681
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=1682|end_char=1684
+8	way	way	NOUN	NN	Number=Sing	3	obl	_	start_char=1685|end_char=1688
+9	to	to	ADP	IN	_	12	case	_	start_char=1689|end_char=1691
+10	this	this	DET	DT	Number=Sing|PronType=Dem	12	det	_	start_char=1692|end_char=1696
+11	TOEFL	toefl	NOUN	NN	Number=Sing	12	compound	_	start_char=1697|end_char=1702
+12	center	center	NOUN	NN	Number=Sing	3	obl	_	start_char=1703|end_char=1709
+13	instead	instead	ADV	RB	_	15	mark	_	start_char=1710|end_char=1717
+14	of	of	SCONJ	IN	_	13	fixed	_	start_char=1718|end_char=1720
+15	taking	take	VERB	VBG	VerbForm=Ger	3	advcl	_	start_char=1721|end_char=1727
+16	bus	bus	NOUN	NN	Number=Sing	15	obj	_	start_char=1728|end_char=1731
+17	or	or	CCONJ	CC	_	18	cc	_	start_char=1732|end_char=1734
+18	train	train	NOUN	NN	Number=Sing	16	conj	_	start_char=1735|end_char=1740|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=1740|end_char=1741
+
+# text = Germany again serves as a good example.
+# sent_id = 13
+1	Germany	Germany	PROPN	NNP	Number=Sing	3	nsubj	_	start_char=1742|end_char=1749
+2	again	again	ADV	RB	_	3	advmod	_	start_char=1750|end_char=1755
+3	serves	serve	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1756|end_char=1762
+4	as	as	ADP	IN	_	7	case	_	start_char=1763|end_char=1765
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=1766|end_char=1767
+6	good	good	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1768|end_char=1772
+7	example	example	NOUN	NN	Number=Sing	3	obl	_	start_char=1773|end_char=1780|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=1780|end_char=1781
+
+# text = While the public transport system surely is one of the best in the world, streets are filled with cars.
+# sent_id = 14
+1	While	while	SCONJ	IN	_	8	mark	_	start_char=1782|end_char=1787
+2	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1788|end_char=1791
+3	public	public	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1792|end_char=1798
+4	transport	transport	NOUN	NN	Number=Sing	5	compound	_	start_char=1799|end_char=1808
+5	system	system	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1809|end_char=1815
+6	surely	surely	ADV	RB	_	8	advmod	_	start_char=1816|end_char=1822
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=1823|end_char=1825
+8	one	one	NUM	CD	NumForm=Word|NumType=Card	18	advcl	_	start_char=1826|end_char=1829
+9	of	of	ADP	IN	_	11	case	_	start_char=1830|end_char=1832
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1833|end_char=1836
+11	best	good	ADJ	JJS	Degree=Sup	8	nmod	_	start_char=1837|end_char=1841
+12	in	in	ADP	IN	_	14	case	_	start_char=1842|end_char=1844
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=1845|end_char=1848
+14	world	world	NOUN	NN	Number=Sing	11	obl	_	start_char=1849|end_char=1854|SpaceAfter=No
+15	,	,	PUNCT	,	_	8	punct	_	start_char=1854|end_char=1855
+16	streets	street	NOUN	NNS	Number=Plur	18	nsubj:pass	_	start_char=1856|end_char=1863
+17	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	aux:pass	_	start_char=1864|end_char=1867
+18	filled	fill	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1868|end_char=1874
+19	with	with	ADP	IN	_	20	case	_	start_char=1875|end_char=1879
+20	cars	car	NOUN	NNS	Number=Plur	18	obl	_	start_char=1880|end_char=1884|SpaceAfter=No
+21	.	.	PUNCT	.	_	18	punct	_	start_char=1884|end_char=1885
+
+# text = This demonstrates that even the existence of a public transport system does not have great effects on the number of cars used.
+# sent_id = 15
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	2	nsubj	_	start_char=1886|end_char=1890
+2	demonstrates	demonstrate	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1891|end_char=1903
+3	that	that	SCONJ	IN	_	14	mark	_	start_char=1904|end_char=1908
+4	even	even	ADV	RB	_	6	advmod	_	start_char=1909|end_char=1913
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1914|end_char=1917
+6	existence	existence	NOUN	NN	Number=Sing	14	nsubj	_	start_char=1918|end_char=1927
+7	of	of	ADP	IN	_	11	case	_	start_char=1928|end_char=1930
+8	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=1931|end_char=1932
+9	public	public	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1933|end_char=1939
+10	transport	transport	NOUN	NN	Number=Sing	11	compound	_	start_char=1940|end_char=1949
+11	system	system	NOUN	NN	Number=Sing	6	nmod	_	start_char=1950|end_char=1956
+12	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=1957|end_char=1961
+13	not	not	PART	RB	_	14	advmod	_	start_char=1962|end_char=1965
+14	have	have	VERB	VB	VerbForm=Inf	2	ccomp	_	start_char=1966|end_char=1970
+15	great	great	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1971|end_char=1976
+16	effects	effect	NOUN	NNS	Number=Plur	14	obj	_	start_char=1977|end_char=1984
+17	on	on	ADP	IN	_	19	case	_	start_char=1985|end_char=1987
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=1988|end_char=1991
+19	number	number	NOUN	NN	Number=Sing	16	nmod	_	start_char=1992|end_char=1998
+20	of	of	ADP	IN	_	21	case	_	start_char=1999|end_char=2001
+21	cars	car	NOUN	NNS	Number=Plur	19	nmod	_	start_char=2002|end_char=2006
+22	used	use	VERB	VBN	Tense=Past|VerbForm=Part	21	acl	_	start_char=2007|end_char=2011|SpaceAfter=No
+23	.	.	PUNCT	.	_	2	punct	_	start_char=2011|end_char=2012
+
+# text = Furthermore, outside Europe, countries are much more rural than here.
+# sent_id = 16
+1	Furthermore	furthermore	ADV	RB	_	10	advmod	_	start_char=2013|end_char=2024|SpaceAfter=No
+2	,	,	PUNCT	,	_	10	punct	_	start_char=2024|end_char=2025
+3	outside	outside	ADP	IN	_	4	case	_	start_char=2026|end_char=2033
+4	Europe	Europe	PROPN	NNP	Number=Sing	10	obl	_	start_char=2034|end_char=2040|SpaceAfter=No
+5	,	,	PUNCT	,	_	10	punct	_	start_char=2040|end_char=2041
+6	countries	country	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=2042|end_char=2051
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=2052|end_char=2055
+8	much	much	ADV	RB	_	9	advmod	_	start_char=2056|end_char=2060
+9	more	more	ADV	RBR	Degree=Cmp	10	advmod	_	start_char=2061|end_char=2065
+10	rural	rural	ADJ	JJ	Degree=Pos	0	root	_	start_char=2066|end_char=2071
+11	than	than	ADP	IN	_	12	case	_	start_char=2072|end_char=2076
+12	here	here	ADV	RB	PronType=Dem	10	obl	_	start_char=2077|end_char=2081|SpaceAfter=No
+13	.	.	PUNCT	.	_	10	punct	_	start_char=2081|end_char=2082
+
+# text = The establishment of a public transport system is by far more expensive than the building of roads.
+# sent_id = 17
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=2083|end_char=2086
+2	establishment	establishment	NOUN	NN	Number=Sing	12	nsubj	_	start_char=2087|end_char=2100
+3	of	of	ADP	IN	_	7	case	_	start_char=2101|end_char=2103
+4	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=2104|end_char=2105
+5	public	public	ADJ	JJ	Degree=Pos	7	amod	_	start_char=2106|end_char=2112
+6	transport	transport	NOUN	NN	Number=Sing	7	compound	_	start_char=2113|end_char=2122
+7	system	system	NOUN	NN	Number=Sing	2	nmod	_	start_char=2123|end_char=2129
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=2130|end_char=2132
+9	by	by	ADP	IN	_	10	case	_	start_char=2133|end_char=2135
+10	far	far	ADV	RB	Degree=Pos	11	advmod	_	start_char=2136|end_char=2139
+11	more	more	ADV	RBR	Degree=Cmp	12	advmod	_	start_char=2140|end_char=2144
+12	expensive	expensive	ADJ	JJ	Degree=Pos	0	root	_	start_char=2145|end_char=2154
+13	than	than	ADP	IN	_	15	case	_	start_char=2155|end_char=2159
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=2160|end_char=2163
+15	building	building	NOUN	NN	Number=Sing	12	obl	_	start_char=2164|end_char=2172
+16	of	of	ADP	IN	_	17	case	_	start_char=2173|end_char=2175
+17	roads	road	NOUN	NNS	Number=Plur	15	nmod	_	start_char=2176|end_char=2181|SpaceAfter=No
+18	.	.	PUNCT	.	_	12	punct	_	start_char=2181|end_char=2182|SpacesAfter=\s\n\n
+
+# text = The statement that the increase in the number of cars decreases is definitly true but this does not necessarily mean the end of an increasing number of cars is close.
+# sent_id = 18
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=2185|end_char=2188
+2	statement	statement	NOUN	NN	Number=Sing	14	nsubj	_	start_char=2189|end_char=2198
+3	that	that	SCONJ	IN	_	14	mark	_	start_char=2199|end_char=2203
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=2204|end_char=2207
+5	increase	increase	NOUN	NN	Number=Sing	14	nsubj	_	start_char=2208|end_char=2216
+6	in	in	ADP	IN	_	8	case	_	start_char=2217|end_char=2219
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=2220|end_char=2223
+8	number	number	NOUN	NN	Number=Sing	5	nmod	_	start_char=2224|end_char=2230
+9	of	of	ADP	IN	_	10	case	_	start_char=2231|end_char=2233
+10	cars	car	NOUN	NNS	Number=Plur	8	nmod	_	start_char=2234|end_char=2238
+11	decreases	decrease	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	start_char=2239|end_char=2248
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=2249|end_char=2251
+13	definitly	definitly	ADV	RB	_	14	advmod	_	start_char=2252|end_char=2261
+14	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=2262|end_char=2266
+15	but	but	CCONJ	CC	_	20	cc	_	start_char=2267|end_char=2270
+16	this	this	PRON	DT	Number=Sing|PronType=Dem	20	nsubj	_	start_char=2271|end_char=2275
+17	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux	_	start_char=2276|end_char=2280
+18	not	not	PART	RB	_	20	advmod	_	start_char=2281|end_char=2284
+19	necessarily	necessarily	ADV	RB	_	20	advmod	_	start_char=2285|end_char=2296
+20	mean	mean	VERB	VB	VerbForm=Inf	14	conj	_	start_char=2297|end_char=2301
+21	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=2302|end_char=2305
+22	end	end	NOUN	NN	Number=Sing	30	nsubj	_	start_char=2306|end_char=2309
+23	of	of	ADP	IN	_	26	case	_	start_char=2310|end_char=2312
+24	an	a	DET	DT	Definite=Ind|PronType=Art	26	det	_	start_char=2313|end_char=2315
+25	increasing	increase	VERB	VBG	VerbForm=Ger	26	amod	_	start_char=2316|end_char=2326
+26	number	number	NOUN	NN	Number=Sing	22	nmod	_	start_char=2327|end_char=2333
+27	of	of	ADP	IN	_	28	case	_	start_char=2334|end_char=2336
+28	cars	car	NOUN	NNS	Number=Plur	26	nmod	_	start_char=2337|end_char=2341
+29	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	30	cop	_	start_char=2342|end_char=2344
+30	close	close	ADJ	JJ	Degree=Pos	20	ccomp	_	start_char=2345|end_char=2350|SpaceAfter=No
+31	.	.	PUNCT	.	_	14	punct	_	start_char=2350|end_char=2351
+
+# text = As stated before, though Europe reached a peak which can hardly be increased, in other countries the demand will rise during the following years and outnumber potential decreases in Europe.
+# sent_id = 19
+1	As	as	SCONJ	IN	_	2	mark	_	start_char=2352|end_char=2354
+2	stated	state	VERB	VBN	Tense=Past|VerbForm=Part	22	advcl	_	start_char=2355|end_char=2361
+3	before	before	ADV	RB	_	2	advmod	_	start_char=2362|end_char=2368|SpaceAfter=No
+4	,	,	PUNCT	,	_	22	punct	_	start_char=2368|end_char=2369
+5	though	though	SCONJ	IN	_	7	mark	_	start_char=2370|end_char=2376
+6	Europe	Europe	PROPN	NNP	Number=Sing	7	nsubj	_	start_char=2377|end_char=2383
+7	reached	reach	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	22	advcl	_	start_char=2384|end_char=2391
+8	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=2392|end_char=2393
+9	peak	peak	NOUN	NN	Number=Sing	7	obj	_	start_char=2394|end_char=2398
+10	which	which	PRON	WDT	PronType=Rel	14	nsubj:pass	_	start_char=2399|end_char=2404
+11	can	can	AUX	MD	VerbForm=Fin	14	aux	_	start_char=2405|end_char=2408
+12	hardly	hardly	ADV	RB	_	14	advmod	_	start_char=2409|end_char=2415
+13	be	be	AUX	VB	VerbForm=Inf	14	aux:pass	_	start_char=2416|end_char=2418
+14	increased	increase	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	9	acl:relcl	_	start_char=2419|end_char=2428|SpaceAfter=No
+15	,	,	PUNCT	,	_	7	punct	_	start_char=2428|end_char=2429
+16	in	in	ADP	IN	_	18	case	_	start_char=2430|end_char=2432
+17	other	other	ADJ	JJ	Degree=Pos	18	amod	_	start_char=2433|end_char=2438
+18	countries	country	NOUN	NNS	Number=Plur	22	obl	_	start_char=2439|end_char=2448
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=2449|end_char=2452
+20	demand	demand	NOUN	NN	Number=Sing	22	nsubj	_	start_char=2453|end_char=2459
+21	will	will	AUX	MD	VerbForm=Fin	22	aux	_	start_char=2460|end_char=2464
+22	rise	rise	VERB	VB	VerbForm=Inf	0	root	_	start_char=2465|end_char=2469
+23	during	during	ADP	IN	_	26	case	_	start_char=2470|end_char=2476
+24	the	the	DET	DT	Definite=Def|PronType=Art	26	det	_	start_char=2477|end_char=2480
+25	following	follow	VERB	VBG	VerbForm=Ger	26	amod	_	start_char=2481|end_char=2490
+26	years	year	NOUN	NNS	Number=Plur	22	obl	_	start_char=2491|end_char=2496
+27	and	and	CCONJ	CC	_	28	cc	_	start_char=2497|end_char=2500
+28	outnumber	outnumber	VERB	VB	VerbForm=Inf	22	conj	_	start_char=2501|end_char=2510
+29	potential	potential	ADJ	JJ	Degree=Pos	30	amod	_	start_char=2511|end_char=2520
+30	decreases	decrease	NOUN	NNS	Number=Plur	28	obj	_	start_char=2521|end_char=2530
+31	in	in	ADP	IN	_	32	case	_	start_char=2531|end_char=2533
+32	Europe	Europe	PROPN	NNP	Number=Sing	30	nmod	_	start_char=2534|end_char=2540|SpaceAfter=No
+33	.	.	PUNCT	.	_	22	punct	_	start_char=2540|end_char=2541|SpacesAfter=\n\n
+
+# text = This effect is even promoted by a rising population on the world.
+# sent_id = 20
+1	This	this	DET	DT	Number=Sing|PronType=Dem	2	det	_	start_char=2543|end_char=2547
+2	effect	effect	NOUN	NN	Number=Sing	5	nsubj:pass	_	start_char=2548|end_char=2554
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	start_char=2555|end_char=2557
+4	even	even	ADV	RB	_	5	advmod	_	start_char=2558|end_char=2562
+5	promoted	promote	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=2563|end_char=2571
+6	by	by	ADP	IN	_	9	case	_	start_char=2572|end_char=2574
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=2575|end_char=2576
+8	rising	rise	VERB	VBG	VerbForm=Ger	9	amod	_	start_char=2577|end_char=2583
+9	population	population	NOUN	NN	Number=Sing	5	obl:agent	_	start_char=2584|end_char=2594
+10	on	on	ADP	IN	_	12	case	_	start_char=2595|end_char=2597
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=2598|end_char=2601
+12	world	world	NOUN	NN	Number=Sing	9	nmod	_	start_char=2602|end_char=2607|SpaceAfter=No
+13	.	.	PUNCT	.	_	5	punct	_	start_char=2607|end_char=2608
+
+# text = Though in Germany and in other highly developed countries, the number of inhabitants decreases slightly, the total number of people still increases fastly.
+# sent_id = 21
+1	Though	though	ADP	IN	_	3	case	_	start_char=2609|end_char=2615
+2	in	in	ADP	IN	_	3	case	_	start_char=2616|end_char=2618
+3	Germany	Germany	PROPN	NNP	Number=Sing	15	obl	_	start_char=2619|end_char=2626
+4	and	and	CCONJ	CC	_	9	cc	_	start_char=2627|end_char=2630
+5	in	in	ADP	IN	_	9	case	_	start_char=2631|end_char=2633
+6	other	other	ADJ	JJ	Degree=Pos	9	amod	_	start_char=2634|end_char=2639
+7	highly	highly	ADV	RB	_	8	advmod	_	start_char=2640|end_char=2646
+8	developed	develop	VERB	VBN	Tense=Past|VerbForm=Part	9	amod	_	start_char=2647|end_char=2656
+9	countries	country	NOUN	NNS	Number=Plur	3	conj	_	start_char=2657|end_char=2666|SpaceAfter=No
+10	,	,	PUNCT	,	_	3	punct	_	start_char=2666|end_char=2667
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=2668|end_char=2671
+12	number	number	NOUN	NN	Number=Sing	15	nsubj	_	start_char=2672|end_char=2678
+13	of	of	ADP	IN	_	14	case	_	start_char=2679|end_char=2681
+14	inhabitants	inhabitant	NOUN	NNS	Number=Plur	12	nmod	_	start_char=2682|end_char=2693
+15	decreases	decrease	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2694|end_char=2703
+16	slightly	slightly	ADV	RB	_	15	advmod	_	start_char=2704|end_char=2712|SpaceAfter=No
+17	,	,	PUNCT	,	_	24	punct	_	start_char=2712|end_char=2713
+18	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=2714|end_char=2717
+19	total	total	ADJ	JJ	Degree=Pos	20	amod	_	start_char=2718|end_char=2723
+20	number	number	NOUN	NN	Number=Sing	24	nsubj	_	start_char=2724|end_char=2730
+21	of	of	ADP	IN	_	22	case	_	start_char=2731|end_char=2733
+22	people	person	NOUN	NNS	Number=Plur	20	nmod	_	start_char=2734|end_char=2740
+23	still	still	ADV	RB	_	24	advmod	_	start_char=2741|end_char=2746
+24	increases	increase	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	parataxis	_	start_char=2747|end_char=2756
+25	fastly	fastly	ADV	RB	_	24	advmod	_	start_char=2757|end_char=2763|SpaceAfter=No
+26	.	.	PUNCT	.	_	15	punct	_	start_char=2763|end_char=2764
+
+# text = This will not change during the following 20 summers.
+# sent_id = 22
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=2765|end_char=2769
+2	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=2770|end_char=2774
+3	not	not	PART	RB	_	4	advmod	_	start_char=2775|end_char=2778
+4	change	change	VERB	VB	VerbForm=Inf	0	root	_	start_char=2779|end_char=2785
+5	during	during	ADP	IN	_	9	case	_	start_char=2786|end_char=2792
+6	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=2793|end_char=2796
+7	following	follow	VERB	VBG	VerbForm=Ger	9	amod	_	start_char=2797|end_char=2806
+8	20	20	NUM	CD	NumForm=Digit|NumType=Card	9	nummod	_	start_char=2807|end_char=2809
+9	summers	summer	NOUN	NNS	Number=Plur	4	obl	_	start_char=2810|end_char=2817|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=2817|end_char=2818|SpacesAfter=\n\n
+
+# text = Conclusively, I cannot see any convenient reason why the number of cars might decrease during the next two decades - maybe an atomic war or a meteor - but nothing realistic to happen.
+# sent_id = 23
+1	Conclusively	conclusively	ADV	RB	_	6	advmod	_	start_char=2820|end_char=2832|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=2832|end_char=2833
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=2834|end_char=2835
+4-5	cannot	_	_	_	_	_	_	_	start_char=2836|end_char=2842
+4	can	can	AUX	MD	VerbForm=Fin	6	aux	_	start_char=2836|end_char=2839
+5	not	not	PART	RB	_	6	advmod	_	start_char=2839|end_char=2842
+6	see	see	VERB	VB	VerbForm=Inf	0	root	_	start_char=2843|end_char=2846
+7	any	any	DET	DT	_	9	det	_	start_char=2847|end_char=2850
+8	convenient	convenient	ADJ	JJ	Degree=Pos	9	amod	_	start_char=2851|end_char=2861
+9	reason	reason	NOUN	NN	Number=Sing	6	obj	_	start_char=2862|end_char=2868
+10	why	why	ADV	WRB	PronType=Rel	16	advmod	_	start_char=2869|end_char=2872
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=2873|end_char=2876
+12	number	number	NOUN	NN	Number=Sing	16	nsubj	_	start_char=2877|end_char=2883
+13	of	of	ADP	IN	_	14	case	_	start_char=2884|end_char=2886
+14	cars	car	NOUN	NNS	Number=Plur	12	nmod	_	start_char=2887|end_char=2891
+15	might	might	AUX	MD	VerbForm=Fin	16	aux	_	start_char=2892|end_char=2897
+16	decrease	decrease	VERB	VB	VerbForm=Inf	9	acl:relcl	_	start_char=2898|end_char=2906
+17	during	during	ADP	IN	_	21	case	_	start_char=2907|end_char=2913
+18	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=2914|end_char=2917
+19	next	next	ADJ	JJ	Degree=Pos	21	amod	_	start_char=2918|end_char=2922
+20	two	two	NUM	CD	NumForm=Word|NumType=Card	21	nummod	_	start_char=2923|end_char=2926
+21	decades	decade	NOUN	NNS	Number=Plur	16	obl	_	start_char=2927|end_char=2934
+22	-	-	PUNCT	,	_	21	punct	_	start_char=2935|end_char=2936
+23	maybe	maybe	ADV	RB	_	26	advmod	_	start_char=2937|end_char=2942
+24	an	a	DET	DT	Definite=Ind|PronType=Art	26	det	_	start_char=2943|end_char=2945
+25	atomic	atomic	ADJ	JJ	Degree=Pos	26	amod	_	start_char=2946|end_char=2952
+26	war	war	NOUN	NN	Number=Sing	21	appos	_	start_char=2953|end_char=2956
+27	or	or	CCONJ	CC	_	29	cc	_	start_char=2957|end_char=2959
+28	a	a	DET	DT	Definite=Ind|PronType=Art	29	det	_	start_char=2960|end_char=2961
+29	meteor	meteor	NOUN	NN	Number=Sing	26	conj	_	start_char=2962|end_char=2968
+30	-	-	PUNCT	,	_	26	punct	_	start_char=2969|end_char=2970
+31	but	but	CCONJ	CC	_	32	cc	_	start_char=2971|end_char=2974
+32	nothing	nothing	PRON	NN	Number=Sing|PronType=Neg	9	conj	_	start_char=2975|end_char=2982
+33	realistic	realistic	ADJ	JJ	Degree=Pos	32	amod	_	start_char=2983|end_char=2992
+34	to	to	PART	TO	_	35	mark	_	start_char=2993|end_char=2995
+35	happen	happen	VERB	VB	VerbForm=Inf	32	acl	_	start_char=2996|end_char=3002|SpaceAfter=No
+36	.	.	PUNCT	.	_	6	punct	_	start_char=3002|end_char=3003
+
+# text = Though I do not appreciate the trend of more cars, I am absolutely sure that it will hold on.
+# sent_id = 24
+1	Though	though	SCONJ	IN	_	5	mark	_	start_char=3004|end_char=3010
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=3011|end_char=3012
+3	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=3013|end_char=3015
+4	not	not	PART	RB	_	5	advmod	_	start_char=3016|end_char=3019
+5	appreciate	appreciate	VERB	VB	VerbForm=Inf	15	advcl	_	start_char=3020|end_char=3030
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=3031|end_char=3034
+7	trend	trend	NOUN	NN	Number=Sing	5	obj	_	start_char=3035|end_char=3040
+8	of	of	ADP	IN	_	10	case	_	start_char=3041|end_char=3043
+9	more	more	ADJ	JJR	Degree=Cmp	10	amod	_	start_char=3044|end_char=3048
+10	cars	car	NOUN	NNS	Number=Plur	7	nmod	_	start_char=3049|end_char=3053|SpaceAfter=No
+11	,	,	PUNCT	,	_	15	punct	_	start_char=3053|end_char=3054
+12	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	start_char=3055|end_char=3056
+13	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	15	cop	_	start_char=3057|end_char=3059
+14	absolutely	absolutely	ADV	RB	_	15	advmod	_	start_char=3060|end_char=3070
+15	sure	sure	ADJ	JJ	Degree=Pos	0	root	_	start_char=3071|end_char=3075
+16	that	that	SCONJ	IN	_	19	mark	_	start_char=3076|end_char=3080
+17	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	start_char=3081|end_char=3083
+18	will	will	AUX	MD	VerbForm=Fin	19	aux	_	start_char=3084|end_char=3088
+19	hold	hold	VERB	VB	VerbForm=Inf	15	ccomp	_	start_char=3089|end_char=3093
+20	on	on	ADP	RP	_	19	compound:prt	_	start_char=3094|end_char=3096|SpaceAfter=No
+21	.	.	PUNCT	.	_	15	punct	_	start_char=3096|end_char=3097|SpaceAfter=No
+

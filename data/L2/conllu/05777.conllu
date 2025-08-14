@@ -1,0 +1,117 @@
+# text = I disagree with this statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=10
+3	with	with	ADP	IN	_	5	case	_	start_char=11|end_char=15
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=16|end_char=20
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=21|end_char=30|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=30|end_char=31|SpacesAfter=\n
+
+# text = I think that car is very important for our life.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=32|end_char=33
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=34|end_char=39
+3	that	that	SCONJ	IN	_	7	mark	_	start_char=40|end_char=44
+4	car	car	NOUN	NN	Number=Sing	7	nsubj	_	start_char=45|end_char=48
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=49|end_char=51
+6	very	very	ADV	RB	_	7	advmod	_	start_char=52|end_char=56
+7	important	important	ADJ	JJ	Degree=Pos	2	ccomp	_	start_char=57|end_char=66
+8	for	for	ADP	IN	_	10	case	_	start_char=67|end_char=70
+9	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=71|end_char=74
+10	life	life	NOUN	NN	Number=Sing	7	obl	_	start_char=75|end_char=79|SpaceAfter=No
+11	.	.	PUNCT	.	_	2	punct	_	start_char=79|end_char=80|SpacesAfter=\s\n
+
+# text = Some people who live in convenient city don't care to nothing car but local people don't think so.
+# sent_id = 2
+1	Some	some	DET	DT	_	2	det	_	start_char=82|end_char=86
+2	people	person	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=87|end_char=93
+3	who	who	PRON	WP	PronType=Rel	4	nsubj	_	start_char=94|end_char=97
+4	live	live	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	start_char=98|end_char=102
+5	in	in	ADP	IN	_	7	case	_	start_char=103|end_char=105
+6	convenient	convenient	ADJ	JJ	Degree=Pos	7	amod	_	start_char=106|end_char=116
+7	city	city	NOUN	NN	Number=Sing	4	obl	_	start_char=117|end_char=121
+8-9	don't	_	_	_	_	_	_	_	start_char=122|end_char=127
+8	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux	_	start_char=122|end_char=124
+9	n't	not	PART	RB	_	10	advmod	_	start_char=124|end_char=127
+10	care	care	VERB	VB	VerbForm=Inf	0	root	_	start_char=128|end_char=132
+11	to	to	ADP	IN	_	13	case	_	start_char=133|end_char=135
+12	nothing	nothing	PRON	NN	Number=Sing|PronType=Neg	13	compound	_	start_char=136|end_char=143
+13	car	car	NOUN	NN	Number=Sing	10	obl	_	start_char=144|end_char=147
+14	but	but	CCONJ	CC	_	19	cc	_	start_char=148|end_char=151|SpacesAfter=\s\s
+15	local	local	ADJ	JJ	Degree=Pos	16	amod	_	start_char=153|end_char=158
+16	people	person	NOUN	NNS	Number=Plur	19	nsubj	_	start_char=159|end_char=165|SpacesAfter=\s\s
+17-18	don't	_	_	_	_	_	_	_	start_char=167|end_char=172|SpacesAfter=\s\s
+17	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	aux	_	start_char=167|end_char=169
+18	n't	not	PART	RB	_	19	advmod	_	start_char=169|end_char=172
+19	think	think	VERB	VB	VerbForm=Inf	10	conj	_	start_char=174|end_char=179|SpacesAfter=\s\s
+20	so	so	ADV	RB	_	19	advmod	_	start_char=181|end_char=183|SpaceAfter=No
+21	.	.	PUNCT	.	_	10	punct	_	start_char=183|end_char=184|SpacesAfter=\s\n
+
+# text = For example, "Shopping".
+# sent_id = 3
+1	For	for	ADP	IN	_	2	case	_	start_char=186|end_char=189
+2	example	example	NOUN	NN	Number=Sing	5	nmod	_	start_char=190|end_char=197|SpaceAfter=No
+3	,	,	PUNCT	,	_	5	punct	_	start_char=197|end_char=198|SpacesAfter=\s\s
+4	"	"	PUNCT	``	_	5	punct	_	start_char=200|end_char=201|SpaceAfter=No
+5	Shopping	Shopping	NOUN	NN	Number=Sing	0	root	_	start_char=201|end_char=209|SpaceAfter=No
+6	"	"	PUNCT	''	_	5	punct	_	start_char=209|end_char=210|SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	start_char=210|end_char=211
+
+# text = Recently, many shopping moals and big supermarket are located in the place where is far from city or inconvenient place .
+# sent_id = 4
+1	Recently	recently	ADV	RB	_	10	advmod	_	start_char=212|end_char=220|SpaceAfter=No
+2	,	,	PUNCT	,	_	10	punct	_	start_char=220|end_char=221
+3	many	many	ADJ	JJ	Degree=Pos	5	amod	_	start_char=222|end_char=226
+4	shopping	shopping	NOUN	NN	Number=Sing	5	compound	_	start_char=227|end_char=235
+5	moals	moal	NOUN	NNS	Number=Plur	10	nsubj:pass	_	start_char=236|end_char=241
+6	and	and	CCONJ	CC	_	8	cc	_	start_char=242|end_char=245
+7	big	big	ADJ	JJ	Degree=Pos	8	amod	_	start_char=246|end_char=249
+8	supermarket	supermarket	NOUN	NN	Number=Sing	5	conj	_	start_char=250|end_char=261
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux:pass	_	start_char=262|end_char=265
+10	located	locate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=266|end_char=273|SpacesAfter=\s\s
+11	in	in	ADP	IN	_	13	case	_	start_char=275|end_char=277
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=278|end_char=281
+13	place	place	NOUN	NN	Number=Sing	10	obl	_	start_char=282|end_char=287
+14	where	where	ADV	WRB	PronType=Rel	16	advmod	_	start_char=288|end_char=293
+15	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	start_char=294|end_char=296
+16	far	far	ADV	RB	Degree=Pos	13	acl:relcl	_	start_char=297|end_char=300
+17	from	from	ADP	IN	_	18	case	_	start_char=301|end_char=305
+18	city	city	NOUN	NN	Number=Sing	16	obl	_	start_char=306|end_char=310
+19	or	or	CCONJ	CC	_	21	cc	_	start_char=311|end_char=313
+20	inconvenient	inconvenient	ADJ	JJ	Degree=Pos	21	amod	_	start_char=314|end_char=326
+21	place	place	NOUN	NN	Number=Sing	18	conj	_	start_char=327|end_char=332
+22	.	.	PUNCT	.	_	10	punct	_	start_char=333|end_char=334|SpacesAfter=\s\s
+
+# text = If those people don't have a car , they can not go shopping anywhere.
+# sent_id = 5
+1	If	if	SCONJ	IN	_	6	mark	_	start_char=336|end_char=338|SpacesAfter=\s\s
+2	those	that	DET	DT	Number=Plur|PronType=Dem	3	det	_	start_char=340|end_char=345
+3	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=346|end_char=352|SpacesAfter=\s\s
+4-5	don't	_	_	_	_	_	_	_	start_char=354|end_char=359|SpacesAfter=\s\s
+4	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=354|end_char=356
+5	n't	not	PART	RB	_	6	advmod	_	start_char=356|end_char=359
+6	have	have	VERB	VB	VerbForm=Inf	13	advcl	_	start_char=361|end_char=365|SpacesAfter=\s\s
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=367|end_char=368
+8	car	car	NOUN	NN	Number=Sing	6	obj	_	start_char=369|end_char=372
+9	,	,	PUNCT	,	_	13	punct	_	start_char=373|end_char=374
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=375|end_char=379
+11	can	can	AUX	MD	VerbForm=Fin	13	aux	_	start_char=380|end_char=383
+12	not	not	PART	RB	_	13	advmod	_	start_char=384|end_char=387
+13	go	go	VERB	VB	VerbForm=Inf	0	root	_	start_char=388|end_char=390
+14	shopping	shop	VERB	VBG	VerbForm=Ger	13	xcomp	_	start_char=391|end_char=399
+15	anywhere	anywhere	ADV	RB	_	14	advmod	_	start_char=400|end_char=408|SpaceAfter=No
+16	.	.	PUNCT	.	_	13	punct	_	start_char=408|end_char=409|SpacesAfter=\s\s
+
+# text = And local place dosen't have many trains.
+# sent_id = 6
+1	And	and	CCONJ	CC	_	6	cc	_	start_char=411|end_char=414
+2	local	local	ADJ	JJ	Degree=Pos	3	amod	_	start_char=415|end_char=420
+3	place	place	NOUN	NN	Number=Sing	6	nsubj	_	start_char=421|end_char=426
+4-5	dosen't	_	_	_	_	_	_	_	start_char=427|end_char=434
+4	dose	do	AUX	VBP	Mood=Ind|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=427|end_char=431
+5	n't	not	PART	RB	_	6	advmod	_	start_char=431|end_char=434
+6	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=435|end_char=439
+7	many	many	ADJ	JJ	Degree=Pos	8	amod	_	start_char=440|end_char=444
+8	trains	train	NOUN	NNS	Number=Plur	6	obj	_	start_char=445|end_char=451|SpaceAfter=No
+9	.	.	PUNCT	.	_	6	punct	_	start_char=451|end_char=452|SpaceAfter=No
+

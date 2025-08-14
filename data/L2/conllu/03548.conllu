@@ -1,0 +1,319 @@
+# text = I agree with what the article says.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1|end_char=2|SpacesBefore=\s
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=8
+3	with	with	ADP	IN	_	4	case	_	start_char=9|end_char=13
+4	what	what	PRON	WP	PronType=Rel	2	obl	_	start_char=14|end_char=18
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=19|end_char=22
+6	article	article	NOUN	NN	Number=Sing	7	nsubj	_	start_char=23|end_char=30
+7	says	say	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=31|end_char=35|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=35|end_char=36
+
+# text = Some people think understand ideas and concepts is important for students, and some people think lern facts is important for students.
+# sent_id = 1
+1	Some	some	DET	DT	_	2	det	_	start_char=37|end_char=41
+2	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=42|end_char=48|SpacesAfter=\s\s
+3	think	think	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=50|end_char=55
+4	understand	understand	VERB	VB	VerbForm=Inf	9	csubj	_	start_char=56|end_char=66
+5	ideas	idea	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=67|end_char=72
+6	and	and	CCONJ	CC	_	7	cc	_	start_char=73|end_char=76
+7	concepts	concept	NOUN	NNS	Number=Plur	5	conj	_	start_char=77|end_char=85
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=86|end_char=88
+9	important	important	ADJ	JJ	Degree=Pos	3	ccomp	_	start_char=89|end_char=98
+10	for	for	ADP	IN	_	11	case	_	start_char=99|end_char=102
+11	students	student	NOUN	NNS	Number=Plur	9	obl	_	start_char=103|end_char=111|SpaceAfter=No
+12	,	,	PUNCT	,	_	16	punct	_	start_char=111|end_char=112
+13	and	and	CCONJ	CC	_	16	cc	_	start_char=113|end_char=116
+14	some	some	DET	DT	_	15	det	_	start_char=117|end_char=121
+15	people	person	NOUN	NNS	Number=Plur	16	nsubj	_	start_char=122|end_char=128|SpacesAfter=\s\s
+16	think	think	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=130|end_char=135
+17	lern	lern	NOUN	NN	Number=Sing	18	compound	_	start_char=136|end_char=140
+18	facts	fact	NOUN	NNS	Number=Plur	20	nsubj	_	start_char=141|end_char=146
+19	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	start_char=147|end_char=149
+20	important	important	ADJ	JJ	Degree=Pos	16	ccomp	_	start_char=150|end_char=159
+21	for	for	ADP	IN	_	22	case	_	start_char=160|end_char=163
+22	students	student	NOUN	NNS	Number=Plur	20	obl	_	start_char=164|end_char=172|SpaceAfter=No
+23	.	.	PUNCT	.	_	3	punct	_	start_char=172|end_char=173
+
+# text = However, from the fact of national survey and my own experience, I think understand ideas and concepts is more important for students.
+# sent_id = 2
+1	However	however	ADV	RB	_	15	advmod	_	start_char=174|end_char=181|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=181|end_char=182
+3	from	from	ADP	IN	_	5	case	_	start_char=183|end_char=187
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=188|end_char=191
+5	fact	fact	NOUN	NN	Number=Sing	15	obl	_	start_char=192|end_char=196
+6	of	of	ADP	IN	_	8	case	_	start_char=197|end_char=199
+7	national	national	ADJ	JJ	Degree=Pos	8	amod	_	start_char=200|end_char=208
+8	survey	survey	NOUN	NN	Number=Sing	5	nmod	_	start_char=209|end_char=215
+9	and	and	CCONJ	CC	_	12	cc	_	start_char=216|end_char=219
+10	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=220|end_char=222
+11	own	own	ADJ	JJ	Degree=Pos	12	amod	_	start_char=223|end_char=226
+12	experience	experience	NOUN	NN	Number=Sing	8	conj	_	start_char=227|end_char=237|SpaceAfter=No
+13	,	,	PUNCT	,	_	5	punct	_	start_char=237|end_char=238
+14	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	start_char=239|end_char=240
+15	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=241|end_char=246
+16	understand	understand	VERB	VB	VerbForm=Inf	22	csubj	_	start_char=247|end_char=257
+17	ideas	idea	NOUN	NNS	Number=Plur	22	nsubj	_	start_char=258|end_char=263
+18	and	and	CCONJ	CC	_	19	cc	_	start_char=264|end_char=267
+19	concepts	concept	NOUN	NNS	Number=Plur	17	conj	_	start_char=268|end_char=276
+20	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	start_char=277|end_char=279
+21	more	more	ADV	RBR	Degree=Cmp	22	advmod	_	start_char=280|end_char=284
+22	important	important	ADJ	JJ	Degree=Pos	15	ccomp	_	start_char=285|end_char=294
+23	for	for	ADP	IN	_	24	case	_	start_char=295|end_char=298
+24	students	student	NOUN	NNS	Number=Plur	22	obl	_	start_char=299|end_char=307|SpaceAfter=No
+25	.	.	PUNCT	.	_	15	punct	_	start_char=307|end_char=308|SpacesAfter=\n\s
+
+# text = First off, I agree with the article because national survey says some countries which teach ideas and concepts to students in math, and history class usually have ranked in high educated countries in the wold.
+# sent_id = 3
+1	First	first	ADV	RB	NumType=Ord	2	advmod	_	start_char=310|end_char=315
+2	off	off	ADV	RB	_	5	advmod	_	start_char=316|end_char=319|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=319|end_char=320
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=321|end_char=322
+5	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=323|end_char=328
+6	with	with	ADP	IN	_	8	case	_	start_char=329|end_char=333
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=334|end_char=337
+8	article	article	NOUN	NN	Number=Sing	5	obl	_	start_char=338|end_char=345
+9	because	because	SCONJ	IN	_	12	mark	_	start_char=346|end_char=353
+10	national	national	ADJ	JJ	Degree=Pos	11	amod	_	start_char=354|end_char=362
+11	survey	survey	NOUN	NN	Number=Sing	12	nsubj	_	start_char=363|end_char=369
+12	says	say	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	advcl	_	start_char=370|end_char=374
+13	some	some	DET	DT	_	14	det	_	start_char=375|end_char=379
+14	countries	country	NOUN	NNS	Number=Plur	12	obj	_	start_char=380|end_char=389
+15	which	which	PRON	WDT	PronType=Rel	16	nsubj	_	start_char=390|end_char=395
+16	teach	teach	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	start_char=396|end_char=401
+17	ideas	idea	NOUN	NNS	Number=Plur	16	obj	_	start_char=402|end_char=407
+18	and	and	CCONJ	CC	_	19	cc	_	start_char=408|end_char=411
+19	concepts	concept	NOUN	NNS	Number=Plur	17	conj	_	start_char=412|end_char=420
+20	to	to	ADP	IN	_	21	case	_	start_char=421|end_char=423
+21	students	student	NOUN	NNS	Number=Plur	16	obl	_	start_char=424|end_char=432
+22	in	in	ADP	IN	_	23	case	_	start_char=433|end_char=435
+23	math	math	NOUN	NN	Number=Sing	21	nmod	_	start_char=436|end_char=440|SpaceAfter=No
+24	,	,	PUNCT	,	_	30	punct	_	start_char=440|end_char=441
+25	and	and	CCONJ	CC	_	30	cc	_	start_char=442|end_char=445
+26	history	history	NOUN	NN	Number=Sing	27	compound	_	start_char=446|end_char=453
+27	class	class	NOUN	NN	Number=Sing	30	nsubj	_	start_char=454|end_char=459
+28	usually	usually	ADV	RB	_	30	advmod	_	start_char=460|end_char=467
+29	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	30	aux	_	start_char=468|end_char=472
+30	ranked	rank	VERB	VBN	Tense=Past|VerbForm=Part	12	conj	_	start_char=473|end_char=479
+31	in	in	ADP	IN	_	34	case	_	start_char=480|end_char=482
+32	high	high	ADJ	JJ	Degree=Pos	33	compound	_	start_char=483|end_char=487
+33	educated	educate	VERB	VBN	Tense=Past|VerbForm=Part	34	amod	_	start_char=488|end_char=496
+34	countries	country	NOUN	NNS	Number=Plur	30	obl	_	start_char=497|end_char=506
+35	in	in	ADP	IN	_	37	case	_	start_char=507|end_char=509
+36	the	the	DET	DT	Definite=Def|PronType=Art	37	det	_	start_char=510|end_char=513
+37	wold	wold	NOUN	NN	Number=Sing	34	nmod	_	start_char=514|end_char=518|SpaceAfter=No
+38	.	.	PUNCT	.	_	5	punct	_	start_char=518|end_char=519|SpacesAfter=\s\s
+
+# text = According to the article, in some countries, such as Greenland and Honkong , which teach students ideas and concepts, adults usually have great insight and memory about what they studied when they were in high schools.
+# sent_id = 4
+1	According	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	4	case	_	start_char=521|end_char=530
+2	to	to	ADP	IN	_	1	fixed	_	start_char=531|end_char=533
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=534|end_char=537
+4	article	article	NOUN	NN	Number=Sing	25	obl	_	start_char=538|end_char=545|SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	start_char=545|end_char=546
+6	in	in	ADP	IN	_	8	case	_	start_char=547|end_char=549
+7	some	some	DET	DT	_	8	det	_	start_char=550|end_char=554
+8	countries	country	NOUN	NNS	Number=Plur	25	obl	_	start_char=555|end_char=564|SpaceAfter=No
+9	,	,	PUNCT	,	_	12	punct	_	start_char=564|end_char=565
+10	such	such	ADJ	JJ	Degree=Pos	12	case	_	start_char=566|end_char=570
+11	as	as	ADP	IN	_	10	fixed	_	start_char=571|end_char=573
+12	Greenland	Greenland	PROPN	NNP	Number=Sing	8	nmod	_	start_char=574|end_char=583
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=584|end_char=587
+14	Honkong	Honkong	PROPN	NNP	Number=Sing	12	conj	_	start_char=588|end_char=595
+15	,	,	PUNCT	,	_	17	punct	_	start_char=596|end_char=597
+16	which	which	PRON	WDT	PronType=Rel	17	nsubj	_	start_char=598|end_char=603
+17	teach	teach	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	start_char=604|end_char=609
+18	students	student	NOUN	NNS	Number=Plur	19	compound	_	start_char=610|end_char=618
+19	ideas	idea	NOUN	NNS	Number=Plur	17	obj	_	start_char=619|end_char=624
+20	and	and	CCONJ	CC	_	21	cc	_	start_char=625|end_char=628
+21	concepts	concept	NOUN	NNS	Number=Plur	19	conj	_	start_char=629|end_char=637|SpaceAfter=No
+22	,	,	PUNCT	,	_	8	punct	_	start_char=637|end_char=638
+23	adults	adult	NOUN	NNS	Number=Plur	25	nsubj	_	start_char=639|end_char=645
+24	usually	usually	ADV	RB	_	25	advmod	_	start_char=646|end_char=653
+25	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=654|end_char=658
+26	great	great	ADJ	JJ	Degree=Pos	27	amod	_	start_char=659|end_char=664
+27	insight	insight	NOUN	NN	Number=Sing	25	obj	_	start_char=665|end_char=672
+28	and	and	CCONJ	CC	_	29	cc	_	start_char=673|end_char=676
+29	memory	memory	NOUN	NN	Number=Sing	27	conj	_	start_char=677|end_char=683
+30	about	about	ADP	IN	_	33	mark	_	start_char=684|end_char=689
+31	what	what	PRON	WP	PronType=Rel	33	obj	_	start_char=690|end_char=694
+32	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	33	nsubj	_	start_char=695|end_char=699
+33	studied	study	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	27	acl	_	start_char=700|end_char=707
+34	when	when	ADV	WRB	PronType=Int	39	advmod	_	start_char=708|end_char=712
+35	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	39	nsubj	_	start_char=713|end_char=717
+36	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	39	cop	_	start_char=718|end_char=722
+37	in	in	ADP	IN	_	39	case	_	start_char=723|end_char=725
+38	high	high	ADJ	JJ	Degree=Pos	39	amod	_	start_char=726|end_char=730
+39	schools	school	NOUN	NNS	Number=Plur	33	advcl	_	start_char=731|end_char=738|SpaceAfter=No
+40	.	.	PUNCT	.	_	25	punct	_	start_char=738|end_char=739
+
+# text = However, some countries, which tend to teach student just fact, adults usually don't remember what they studied when they were in high schools.
+# sent_id = 5
+1	However	however	ADV	RB	_	18	advmod	_	start_char=740|end_char=747|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=747|end_char=748
+3	some	some	DET	DT	_	4	det	_	start_char=749|end_char=753
+4	countries	country	NOUN	NNS	Number=Plur	18	nsubj	_	start_char=754|end_char=763|SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	start_char=763|end_char=764
+6	which	which	PRON	WDT	PronType=Rel	7	nsubj	_	start_char=765|end_char=770
+7	tend	tend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=771|end_char=775
+8	to	to	PART	TO	_	9	mark	_	start_char=776|end_char=778
+9	teach	teach	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=779|end_char=784
+10	student	student	NOUN	NN	Number=Sing	9	iobj	_	start_char=785|end_char=792
+11	just	just	ADV	RB	_	12	advmod	_	start_char=793|end_char=797
+12	fact	fact	NOUN	NN	Number=Sing	9	obj	_	start_char=798|end_char=802|SpaceAfter=No
+13	,	,	PUNCT	,	_	4	punct	_	start_char=802|end_char=803
+14	adults	adult	NOUN	NNS	Number=Plur	18	nsubj	_	start_char=804|end_char=810
+15	usually	usually	ADV	RB	_	18	advmod	_	start_char=811|end_char=818
+16-17	don't	_	_	_	_	_	_	_	start_char=819|end_char=824
+16	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	aux	_	start_char=819|end_char=821
+17	n't	not	PART	RB	_	18	advmod	_	start_char=821|end_char=824
+18	remember	remember	VERB	VB	VerbForm=Inf	0	root	_	start_char=825|end_char=833
+19	what	what	PRON	WP	PronType=Rel	18	obj	_	start_char=834|end_char=838
+20	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	21	nsubj	_	start_char=839|end_char=843
+21	studied	study	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	19	acl:relcl	_	start_char=844|end_char=851
+22	when	when	ADV	WRB	PronType=Int	27	advmod	_	start_char=852|end_char=856
+23	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	27	nsubj	_	start_char=857|end_char=861
+24	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	27	cop	_	start_char=862|end_char=866
+25	in	in	ADP	IN	_	27	case	_	start_char=867|end_char=869
+26	high	high	ADJ	JJ	Degree=Pos	27	amod	_	start_char=870|end_char=874
+27	schools	school	NOUN	NNS	Number=Plur	21	advcl	_	start_char=875|end_char=882|SpaceAfter=No
+28	.	.	PUNCT	.	_	18	punct	_	start_char=882|end_char=883|SpacesAfter=\n\s\s
+
+# text = Second, I agree with what the article says because if people study just facts, they can't apply what they studied in daily life.
+# sent_id = 6
+1	Second	second	ADV	RB	NumType=Ord	4	advmod	_	start_char=886|end_char=892|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=892|end_char=893
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=894|end_char=895
+4	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=896|end_char=901
+5	with	with	ADP	IN	_	6	case	_	start_char=902|end_char=906
+6	what	what	PRON	WP	PronType=Rel	4	obl	_	start_char=907|end_char=911
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=912|end_char=915
+8	article	article	NOUN	NN	Number=Sing	9	nsubj	_	start_char=916|end_char=923
+9	says	say	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	start_char=924|end_char=928
+10	because	because	SCONJ	IN	_	20	mark	_	start_char=929|end_char=936
+11	if	if	SCONJ	IN	_	13	mark	_	start_char=937|end_char=939
+12	people	person	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=940|end_char=946
+13	study	study	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	advcl	_	start_char=947|end_char=952
+14	just	just	ADV	RB	_	15	advmod	_	start_char=953|end_char=957
+15	facts	fact	NOUN	NNS	Number=Plur	13	obj	_	start_char=958|end_char=963|SpaceAfter=No
+16	,	,	PUNCT	,	_	13	punct	_	start_char=963|end_char=964
+17	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	20	nsubj	_	start_char=965|end_char=969
+18-19	can't	_	_	_	_	_	_	_	start_char=970|end_char=975
+18	ca	can	AUX	MD	VerbForm=Fin	20	aux	_	start_char=970|end_char=972
+19	n't	not	PART	RB	_	20	advmod	_	start_char=972|end_char=975
+20	apply	apply	VERB	VB	VerbForm=Inf	4	advcl	_	start_char=976|end_char=981
+21	what	what	PRON	WP	PronType=Rel	20	obj	_	start_char=982|end_char=986
+22	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	23	nsubj	_	start_char=987|end_char=991
+23	studied	study	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	21	acl:relcl	_	start_char=992|end_char=999
+24	in	in	ADP	IN	_	26	case	_	start_char=1000|end_char=1002
+25	daily	daily	ADJ	JJ	Degree=Pos	26	amod	_	start_char=1003|end_char=1008
+26	life	life	NOUN	NN	Number=Sing	23	obl	_	start_char=1009|end_char=1013|SpaceAfter=No
+27	.	.	PUNCT	.	_	4	punct	_	start_char=1013|end_char=1014
+
+# text = People are studyng to make them knowledgble.
+# sent_id = 7
+1	People	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=1015|end_char=1021
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=1022|end_char=1025
+3	studyng	studyng	ADJ	JJ	Degree=Pos	0	root	_	start_char=1026|end_char=1033
+4	to	to	PART	TO	_	5	mark	_	start_char=1034|end_char=1036
+5	make	make	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=1037|end_char=1041
+6	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	5	obj	_	start_char=1042|end_char=1046
+7	knowledgble	knowledgble	ADJ	JJ	Degree=Pos	5	xcomp	_	start_char=1047|end_char=1058|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=1058|end_char=1059
+
+# text = Since, I'm from Japan, I had an experience to support my opinion.
+# sent_id = 8
+1	Since	since	ADP	IN	_	6	advmod	_	start_char=1060|end_char=1065|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=1065|end_char=1066
+3-4	I'm	_	_	_	_	_	_	_	start_char=1067|end_char=1070
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=1067|end_char=1068
+4	'm	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=1068|end_char=1070
+5	from	from	ADP	IN	_	6	case	_	start_char=1071|end_char=1075
+6	Japan	Japan	PROPN	NNP	Number=Sing	0	root	_	start_char=1076|end_char=1081|SpaceAfter=No
+7	,	,	PUNCT	,	_	6	punct	_	start_char=1081|end_char=1082
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=1083|end_char=1084
+9	had	have	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	6	parataxis	_	start_char=1085|end_char=1088
+10	an	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=1089|end_char=1091
+11	experience	experience	NOUN	NN	Number=Sing	9	obj	_	start_char=1092|end_char=1102
+12	to	to	PART	TO	_	13	mark	_	start_char=1103|end_char=1105
+13	support	support	VERB	VB	VerbForm=Inf	11	acl	_	start_char=1106|end_char=1113
+14	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=1114|end_char=1116
+15	opinion	opinion	NOUN	NN	Number=Sing	13	obj	_	start_char=1117|end_char=1124|SpaceAfter=No
+16	.	.	PUNCT	.	_	6	punct	_	start_char=1124|end_char=1125
+
+# text = When I"m taking a math class in Hong Kong, people usually asked me many question about math.
+# sent_id = 9
+1	When	when	ADV	WRB	PronType=Int	4	advmod	_	start_char=1126|end_char=1130
+2-3	I"m	_	_	_	_	_	_	_	start_char=1131|end_char=1134
+2	I"	i"	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1131|end_char=1133
+3	m	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=1133|end_char=1134
+4	taking	take	VERB	VBG	Tense=Pres|VerbForm=Part	14	advcl	_	start_char=1135|end_char=1141
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=1142|end_char=1143
+6	math	math	NOUN	NN	Number=Sing	7	compound	_	start_char=1144|end_char=1148
+7	class	class	NOUN	NN	Number=Sing	4	obj	_	start_char=1149|end_char=1154
+8	in	in	ADP	IN	_	10	case	_	start_char=1155|end_char=1157
+9	Hong	Hong	PROPN	NNP	Number=Sing	10	compound	_	start_char=1158|end_char=1162
+10	Kong	Kong	PROPN	NNP	Number=Sing	4	obl	_	start_char=1163|end_char=1167|SpaceAfter=No
+11	,	,	PUNCT	,	_	4	punct	_	start_char=1167|end_char=1168
+12	people	person	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=1169|end_char=1175
+13	usually	usually	ADV	RB	_	14	advmod	_	start_char=1176|end_char=1183
+14	asked	ask	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1184|end_char=1189
+15	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	14	iobj	_	start_char=1190|end_char=1192
+16	many	many	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1193|end_char=1197
+17	question	question	NOUN	NN	Number=Sing	14	obj	_	start_char=1198|end_char=1206
+18	about	about	ADP	IN	_	19	case	_	start_char=1207|end_char=1212
+19	math	math	NOUN	NN	Number=Sing	17	nmod	_	start_char=1213|end_char=1217|SpaceAfter=No
+20	.	.	PUNCT	.	_	14	punct	_	start_char=1217|end_char=1218
+
+# text = Even though, i was really good on my math, I couldn't answer futher questions of them and they considered I'm cheating.
+# sent_id = 10
+1	Even	even	ADV	RB	_	2	advmod	_	start_char=1219|end_char=1223
+2	though	though	SCONJ	IN	_	7	advmod	_	start_char=1224|end_char=1230|SpaceAfter=No
+3	,	,	PUNCT	,	_	7	punct	_	start_char=1230|end_char=1231
+4	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=1232|end_char=1233
+5	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	cop	_	start_char=1234|end_char=1237
+6	really	really	ADV	RB	_	7	advmod	_	start_char=1238|end_char=1244
+7	good	good	ADJ	JJ	Degree=Pos	0	root	_	start_char=1245|end_char=1249
+8	on	on	ADP	IN	_	10	case	_	start_char=1250|end_char=1252
+9	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=1253|end_char=1255
+10	math	math	NOUN	NN	Number=Sing	7	obl	_	start_char=1256|end_char=1260|SpaceAfter=No
+11	,	,	PUNCT	,	_	7	punct	_	start_char=1260|end_char=1261
+12	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	start_char=1262|end_char=1263
+13-14	couldn't	_	_	_	_	_	_	_	start_char=1264|end_char=1272
+13	could	could	AUX	MD	VerbForm=Fin	15	aux	_	start_char=1264|end_char=1269
+14	n't	not	PART	RB	_	15	advmod	_	start_char=1269|end_char=1272
+15	answer	answer	VERB	VB	VerbForm=Inf	7	parataxis	_	start_char=1273|end_char=1279
+16	futher	futher	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1280|end_char=1286
+17	questions	question	NOUN	NNS	Number=Plur	15	obj	_	start_char=1287|end_char=1296
+18	of	of	ADP	IN	_	19	case	_	start_char=1297|end_char=1299
+19	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	17	nmod	_	start_char=1300|end_char=1304
+20	and	and	CCONJ	CC	_	22	cc	_	start_char=1305|end_char=1308
+21	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	22	nsubj	_	start_char=1309|end_char=1313
+22	considered	consider	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	7	conj	_	start_char=1314|end_char=1324
+23-24	I'm	_	_	_	_	_	_	_	start_char=1325|end_char=1328
+23	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	25	nsubj	_	start_char=1325|end_char=1326
+24	'm	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	25	aux	_	start_char=1326|end_char=1328
+25	cheating	cheating	VERB	VBG	Tense=Pres|VerbForm=Part	22	ccomp	_	start_char=1329|end_char=1337|SpaceAfter=No
+26	.	.	PUNCT	.	_	7	punct	_	start_char=1337|end_char=1338|SpacesAfter=\s\n\s\s
+
+# text = In conclusion.
+# sent_id = 11
+1	In	in	ADP	IN	_	2	case	_	start_char=1342|end_char=1344
+2	conclusion	conclusion	NOUN	NN	Number=Sing	0	root	_	start_char=1345|end_char=1355|SpaceAfter=No
+3	.	.	PUNCT	.	_	2	punct	_	start_char=1355|end_char=1356
+
+# text = i agree with what the article says because of these reasons.
+# sent_id = 12
+1	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1357|end_char=1358
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1359|end_char=1364
+3	with	with	ADP	IN	_	4	case	_	start_char=1365|end_char=1369
+4	what	what	PRON	WP	PronType=Rel	2	obl	_	start_char=1370|end_char=1374
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1375|end_char=1378
+6	article	article	NOUN	NN	Number=Sing	7	nsubj	_	start_char=1379|end_char=1386
+7	says	say	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=1387|end_char=1391
+8	because	because	ADP	IN	_	11	case	_	start_char=1392|end_char=1399
+9	of	of	ADP	IN	_	8	fixed	_	start_char=1400|end_char=1402
+10	these	this	DET	DT	Number=Plur|PronType=Dem	11	det	_	start_char=1403|end_char=1408
+11	reasons	reason	NOUN	NNS	Number=Plur	7	obl	_	start_char=1409|end_char=1416|SpaceAfter=No
+12	.	.	PUNCT	.	_	2	punct	_	start_char=1416|end_char=1417|SpaceAfter=No
+

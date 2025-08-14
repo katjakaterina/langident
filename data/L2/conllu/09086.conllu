@@ -1,0 +1,250 @@
+# text = Some peple trust the advertisment that is real .
+# sent_id = 0
+1	Some	some	DET	DT	_	2	det	_	start_char=1|end_char=5|SpacesBefore=\s
+2	peple	peple	NOUN	NN	Number=Sing	3	nsubj	_	start_char=6|end_char=11
+3	trust	trust	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=12|end_char=17
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=18|end_char=21
+5	advertisment	advertisment	NOUN	NN	Number=Sing	3	obj	_	start_char=22|end_char=34
+6	that	that	PRON	WDT	PronType=Rel	8	nsubj	_	start_char=35|end_char=39
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=40|end_char=42
+8	real	real	ADJ	JJ	Degree=Pos	5	acl:relcl	_	start_char=43|end_char=47
+9	.	.	PUNCT	.	_	3	punct	_	start_char=48|end_char=49|SpacesAfter=\s\s
+
+# text = Sometimes it's not ture
+# sent_id = 1
+1	Sometimes	sometimes	ADV	RB	_	5	advmod	_	start_char=51|end_char=60
+2-3	it's	_	_	_	_	_	_	_	start_char=61|end_char=65
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=61|end_char=63
+3	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=63|end_char=65
+4	not	not	PART	RB	_	5	advmod	_	start_char=66|end_char=69
+5	ture	ture	ADJ	JJ	Degree=Pos	0	root	_	start_char=70|end_char=74
+
+# text = In my opinion.
+# sent_id = 2
+1	In	in	ADP	IN	_	3	case	_	start_char=75|end_char=77
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=78|end_char=80
+3	opinion	opinion	NOUN	NN	Number=Sing	0	root	_	start_char=81|end_char=88|SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	start_char=88|end_char=89|SpaceAfter=No
+
+# text = SoI agree that most advertisements make poducuts seem much better than they really are.
+# sent_id = 3
+1	SoI	SoI	PROPN	NNP	Number=Sing	2	nsubj	_	start_char=89|end_char=92
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=93|end_char=98
+3	that	that	SCONJ	IN	_	6	mark	_	start_char=99|end_char=103
+4	most	most	ADJ	JJS	Degree=Sup	5	amod	_	start_char=104|end_char=108
+5	advertisements	advertisement	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=109|end_char=123
+6	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=124|end_char=128
+7	poducuts	poducut	NOUN	NNS	Number=Plur	6	obj	_	start_char=129|end_char=137
+8	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	xcomp	_	start_char=138|end_char=142
+9	much	much	ADV	RB	_	10	advmod	_	start_char=143|end_char=147
+10	better	good	ADJ	JJR	Degree=Cmp	8	xcomp	_	start_char=148|end_char=154
+11	than	than	SCONJ	IN	_	14	mark	_	start_char=155|end_char=159
+12	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	14	nsubj	_	start_char=160|end_char=164
+13	really	really	ADV	RB	_	14	advmod	_	start_char=165|end_char=171
+14	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=172|end_char=175|SpaceAfter=No
+15	.	.	PUNCT	.	_	2	punct	_	start_char=175|end_char=176
+
+# text = I have tow reasons .
+# sent_id = 4
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=177|end_char=178
+2	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=179|end_char=183
+3	tow	tow	NOUN	NN	Number=Sing	4	compound	_	start_char=184|end_char=187
+4	reasons	reason	NOUN	NNS	Number=Plur	2	obj	_	start_char=188|end_char=195
+5	.	.	PUNCT	.	_	2	punct	_	start_char=196|end_char=197|SpacesAfter=\n\s
+
+# text = The first reason why is I don't belive the comercial on TV .
+# sent_id = 5
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=199|end_char=202
+2	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	3	amod	_	start_char=203|end_char=208
+3	reason	reason	NOUN	NN	Number=Sing	9	nsubj:outer	_	start_char=209|end_char=215
+4	why	why	ADV	WRB	PronType=Int	5	advmod	_	start_char=216|end_char=219
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=220|end_char=222
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=223|end_char=224
+7-8	don't	_	_	_	_	_	_	_	start_char=225|end_char=230
+7	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=225|end_char=227
+8	n't	not	PART	RB	_	9	advmod	_	start_char=227|end_char=230
+9	belive	belive	VERB	VB	VerbForm=Inf	0	root	_	start_char=231|end_char=237
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=238|end_char=241
+11	comercial	comercial	NOUN	NN	Number=Sing	9	obj	_	start_char=242|end_char=251
+12	on	on	ADP	IN	_	13	case	_	start_char=252|end_char=254
+13	TV	TV	NOUN	NN	Number=Sing	9	obl	_	start_char=255|end_char=257
+14	.	.	PUNCT	.	_	9	punct	_	start_char=258|end_char=259
+
+# text = I think some comercial said make a story that it's not ture.
+# sent_id = 6
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=260|end_char=261
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=262|end_char=267
+3	some	some	DET	DT	_	4	det	_	start_char=268|end_char=272
+4	comercial	comercial	NOUN	NN	Number=Sing	5	nsubj	_	start_char=273|end_char=282
+5	said	say	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	ccomp	_	start_char=283|end_char=287
+6	make	make	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=288|end_char=292
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=293|end_char=294
+8	story	story	NOUN	NN	Number=Sing	6	obj	_	start_char=295|end_char=300
+9	that	that	SCONJ	IN	_	13	mark	_	start_char=301|end_char=305
+10-11	it's	_	_	_	_	_	_	_	start_char=306|end_char=310
+10	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	start_char=306|end_char=308
+11	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=308|end_char=310
+12	not	not	PART	RB	_	13	advmod	_	start_char=311|end_char=314
+13	ture	ture	ADJ	JJ	Degree=Pos	8	acl	_	start_char=315|end_char=319|SpaceAfter=No
+14	.	.	PUNCT	.	_	2	punct	_	start_char=319|end_char=320
+
+# text = For example , I watch the seans about first food .
+# sent_id = 7
+1	For	for	ADP	IN	_	2	case	_	start_char=321|end_char=324
+2	example	example	NOUN	NN	Number=Sing	5	obl	_	start_char=325|end_char=332
+3	,	,	PUNCT	,	_	2	punct	_	start_char=333|end_char=334
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=335|end_char=336
+5	watch	watch	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=337|end_char=342
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=343|end_char=346
+7	seans	seans	NOUN	NNS	Number=Plur	5	obj	_	start_char=347|end_char=352
+8	about	about	ADP	IN	_	10	case	_	start_char=353|end_char=358
+9	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	10	amod	_	start_char=359|end_char=364
+10	food	food	NOUN	NN	Number=Sing	7	nmod	_	start_char=365|end_char=369
+11	.	.	PUNCT	.	_	5	punct	_	start_char=370|end_char=371
+
+# text = They said that is fresh vegetable and showing big meat .
+# sent_id = 8
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=372|end_char=376
+2	said	say	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=377|end_char=381
+3	that	that	PRON	DT	Number=Sing|PronType=Dem	6	nsubj	_	start_char=382|end_char=386
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=387|end_char=389
+5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	start_char=390|end_char=395
+6	vegetable	vegetable	NOUN	NN	Number=Sing	2	ccomp	_	start_char=396|end_char=405
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=406|end_char=409
+8	showing	show	VERB	VBG	VerbForm=Ger	6	conj	_	start_char=410|end_char=417
+9	big	big	ADJ	JJ	Degree=Pos	10	amod	_	start_char=418|end_char=421
+10	meat	meat	NOUN	NN	Number=Sing	8	obj	_	start_char=422|end_char=426
+11	.	.	PUNCT	.	_	2	punct	_	start_char=427|end_char=428
+
+# text = It seems not like a junkfoods.
+# sent_id = 9
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=429|end_char=431
+2	seems	seem	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=432|end_char=437|SpacesAfter=\s\s
+3	not	not	PART	RB	_	6	advmod	_	start_char=439|end_char=442
+4	like	like	ADP	IN	_	6	case	_	start_char=443|end_char=447
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=448|end_char=449
+6	junkfoods	junkfood	NOUN	NNS	Number=Plur	2	obl	_	start_char=450|end_char=459|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=459|end_char=460
+
+# text = It seems really good apatize.
+# sent_id = 10
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=461|end_char=463
+2	seems	seem	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=464|end_char=469
+3	really	really	ADV	RB	_	4	advmod	_	start_char=470|end_char=476
+4	good	good	ADJ	JJ	Degree=Pos	5	amod	_	start_char=477|end_char=481
+5	apatize	apatize	NOUN	NN	Number=Sing	2	xcomp	_	start_char=482|end_char=489|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=489|end_char=490
+
+# text = Though someday I visited there to eat .
+# sent_id = 11
+1	Though	though	SCONJ	IN	_	2	mark	_	start_char=491|end_char=497
+2	someday	someday	ADV	RB	_	4	advcl	_	start_char=498|end_char=505
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=506|end_char=507
+4	visited	visit	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=508|end_char=515
+5	there	there	ADV	RB	PronType=Dem	4	advmod	_	start_char=516|end_char=521
+6	to	to	PART	TO	_	7	mark	_	start_char=522|end_char=524
+7	eat	eat	VERB	VB	VerbForm=Inf	4	advcl	_	start_char=525|end_char=528
+8	.	.	PUNCT	.	_	4	punct	_	start_char=529|end_char=530
+
+# text = Unfortunantry,
+# sent_id = 12
+1	Unfortunantry	unfortunantry	NOUN	NN	Number=Sing	0	root	_	start_char=531|end_char=544|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=544|end_char=545
+
+# text = It was not like on TV.
+# sent_id = 13
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=546|end_char=548
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	6	cop	_	start_char=549|end_char=552
+3	not	not	PART	RB	_	6	advmod	_	start_char=553|end_char=556
+4	like	like	ADP	IN	_	6	case	_	start_char=557|end_char=561
+5	on	on	ADP	IN	_	6	case	_	start_char=562|end_char=564
+6	TV	TV	NOUN	NN	Number=Sing	0	root	_	start_char=565|end_char=567|SpaceAfter=No
+7	.	.	PUNCT	.	_	6	punct	_	start_char=567|end_char=568
+
+# text = It was just humberger.
+# sent_id = 14
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=569|end_char=571
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	cop	_	start_char=572|end_char=575
+3	just	just	ADV	RB	_	4	advmod	_	start_char=576|end_char=580
+4	humberger	humberger	NOUN	NN	Number=Sing	0	root	_	start_char=581|end_char=590|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=590|end_char=591
+
+# text = They don't have a big meat like on TV.
+# sent_id = 15
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=592|end_char=596
+2-3	don't	_	_	_	_	_	_	_	start_char=597|end_char=602
+2	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=597|end_char=599
+3	n't	not	PART	RB	_	4	advmod	_	start_char=599|end_char=602
+4	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=603|end_char=607
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=608|end_char=609
+6	big	big	ADJ	JJ	Degree=Pos	7	amod	_	start_char=610|end_char=613
+7	meat	meat	NOUN	NN	Number=Sing	4	obj	_	start_char=614|end_char=618
+8	like	like	ADP	IN	_	10	case	_	start_char=619|end_char=623
+9	on	on	ADP	IN	_	10	case	_	start_char=624|end_char=626
+10	TV	TV	NOUN	NN	Number=Sing	7	nmod	_	start_char=627|end_char=629|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=629|end_char=630
+
+# text = Moreovre it was not fresh vegetable .
+# sent_id = 16
+1	Moreovre	moreovre	INTJ	UH	_	6	discourse	_	start_char=631|end_char=639
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=640|end_char=642
+3	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	6	cop	_	start_char=643|end_char=646
+4	not	not	PART	RB	_	6	advmod	_	start_char=647|end_char=650
+5	fresh	fresh	ADJ	JJ	Degree=Pos	6	amod	_	start_char=651|end_char=656
+6	vegetable	vegetable	NOUN	NN	Number=Sing	0	root	_	start_char=657|end_char=666
+7	.	.	PUNCT	.	_	6	punct	_	start_char=667|end_char=668
+
+# text = I was very frustrated .
+# sent_id = 17
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=669|end_char=670
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	cop	_	start_char=671|end_char=674
+3	very	very	ADV	RB	_	4	advmod	_	start_char=675|end_char=679
+4	frustrated	frustrated	ADJ	JJ	Degree=Pos	0	root	_	start_char=680|end_char=690
+5	.	.	PUNCT	.	_	4	punct	_	start_char=691|end_char=692
+
+# text = Thus, I don't want to tust the kind of advertisement.
+# sent_id = 18
+1	Thus	thus	ADV	RB	_	6	advmod	_	start_char=693|end_char=697|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=697|end_char=698
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=699|end_char=700
+4-5	don't	_	_	_	_	_	_	_	start_char=701|end_char=706|SpacesAfter=\s\s
+4	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=701|end_char=703
+5	n't	not	PART	RB	_	6	advmod	_	start_char=703|end_char=706
+6	want	want	VERB	VB	VerbForm=Inf	0	root	_	start_char=708|end_char=712
+7	to	to	PART	TO	_	8	mark	_	start_char=713|end_char=715
+8	tust	tust	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=716|end_char=720
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=721|end_char=724
+10	kind	kind	NOUN	NN	Number=Sing	8	obj	_	start_char=725|end_char=729
+11	of	of	ADP	IN	_	12	case	_	start_char=730|end_char=732
+12	advertisement	advertisement	NOUN	NN	Number=Sing	10	nmod	_	start_char=733|end_char=746|SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	start_char=746|end_char=747
+
+# text = I belive that we need to see before to try some fistfood.
+# sent_id = 19
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=748|end_char=749
+2	belive	belive	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=750|end_char=756
+3	that	that	SCONJ	IN	_	5	mark	_	start_char=757|end_char=761
+4	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	start_char=762|end_char=764
+5	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=765|end_char=769
+6	to	to	PART	TO	_	7	mark	_	start_char=770|end_char=772
+7	see	see	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=773|end_char=776
+8	before	before	ADV	RB	_	7	advmod	_	start_char=777|end_char=783
+9	to	to	PART	TO	_	10	mark	_	start_char=784|end_char=786
+10	try	try	VERB	VB	VerbForm=Inf	7	advcl	_	start_char=787|end_char=790
+11	some	some	DET	DT	_	12	det	_	start_char=791|end_char=795
+12	fistfood	fistfood	NOUN	NN	Number=Sing	10	obj	_	start_char=796|end_char=804|SpaceAfter=No
+13	.	.	PUNCT	.	_	2	punct	_	start_char=804|end_char=805|SpaceAfter=No
+
+# text = And we are supoused to hear a suggestion from before
+# sent_id = 20
+1	And	and	CCONJ	CC	_	4	cc	_	start_char=805|end_char=808
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj:pass	_	start_char=809|end_char=811
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	aux:pass	_	start_char=812|end_char=815
+4	supoused	supouse	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=816|end_char=824
+5	to	to	PART	TO	_	6	mark	_	start_char=825|end_char=827
+6	hear	hear	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=828|end_char=832
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=833|end_char=834
+8	suggestion	suggestion	NOUN	NN	Number=Sing	6	obj	_	start_char=835|end_char=845|SpacesAfter=\s\s
+9	from	from	ADP	IN	_	10	case	_	start_char=847|end_char=851
+10	before	before	ADV	RB	_	8	nmod	_	start_char=852|end_char=858|SpaceAfter=No
+

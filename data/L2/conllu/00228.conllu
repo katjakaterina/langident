@@ -1,0 +1,356 @@
+# text = I think that this statement is true.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1|end_char=2|SpacesBefore=\t
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=8
+3	that	that	SCONJ	IN	_	7	mark	_	start_char=9|end_char=13
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=14|end_char=18
+5	statement	statement	NOUN	NN	Number=Sing	7	nsubj	_	start_char=19|end_char=28
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=29|end_char=31
+7	true	true	ADJ	JJ	Degree=Pos	2	ccomp	_	start_char=32|end_char=36|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=36|end_char=37
+
+# text = Indeed, successful people try new things and take risks rather than only doing what they allready know how to do well.
+# sent_id = 1
+1	Indeed	indeed	ADV	RB	_	5	advmod	_	start_char=38|end_char=44|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=44|end_char=45
+3	successful	successful	ADJ	JJ	Degree=Pos	4	amod	_	start_char=46|end_char=56
+4	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=57|end_char=63
+5	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=64|end_char=67
+6	new	new	ADJ	JJ	Degree=Pos	7	amod	_	start_char=68|end_char=71
+7	things	thing	NOUN	NNS	Number=Plur	5	obj	_	start_char=72|end_char=78
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=79|end_char=82
+9	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	start_char=83|end_char=87
+10	risks	risk	NOUN	NNS	Number=Plur	9	obj	_	start_char=88|end_char=93
+11	rather	rather	ADV	RB	_	14	cc	_	start_char=94|end_char=100
+12	than	than	SCONJ	IN	_	11	fixed	_	start_char=101|end_char=105
+13	only	only	ADV	RB	_	14	advmod	_	start_char=106|end_char=110
+14	doing	do	VERB	VBG	VerbForm=Ger	9	conj	_	start_char=111|end_char=116
+15	what	what	PRON	WP	PronType=Rel	14	obj	_	start_char=117|end_char=121
+16	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	18	nsubj	_	start_char=122|end_char=126
+17	allready	allready	ADV	RB	_	18	advmod	_	start_char=127|end_char=135
+18	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	acl:relcl	_	start_char=136|end_char=140
+19	how	how	ADV	WRB	PronType=Int	21	advmod	_	start_char=141|end_char=144
+20	to	to	PART	TO	_	21	mark	_	start_char=145|end_char=147
+21	do	do	VERB	VB	VerbForm=Inf	18	ccomp	_	start_char=148|end_char=150
+22	well	well	ADV	RB	Degree=Pos	21	advmod	_	start_char=151|end_char=155|SpaceAfter=No
+23	.	.	PUNCT	.	_	5	punct	_	start_char=155|end_char=156|SpacesAfter=\n\t
+
+# text = First, trying something new can only be positive.
+# sent_id = 2
+1	First	first	ADV	RB	NumType=Ord	9	advmod	_	start_char=158|end_char=163|SpaceAfter=No
+2	,	,	PUNCT	,	_	9	punct	_	start_char=163|end_char=164
+3	trying	try	VERB	VBG	VerbForm=Ger	9	csubj	_	start_char=165|end_char=171
+4	something	something	PRON	NN	Number=Sing|PronType=Ind	3	obj	_	start_char=172|end_char=181
+5	new	new	ADJ	JJ	Degree=Pos	4	amod	_	start_char=182|end_char=185
+6	can	can	AUX	MD	VerbForm=Fin	9	aux	_	start_char=186|end_char=189
+7	only	only	ADV	RB	_	9	advmod	_	start_char=190|end_char=194
+8	be	be	AUX	VB	VerbForm=Inf	9	cop	_	start_char=195|end_char=197
+9	positive	positive	ADJ	JJ	Degree=Pos	0	root	_	start_char=198|end_char=206|SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	start_char=206|end_char=207
+
+# text = Humans base their thoughts on their experience.
+# sent_id = 3
+1	Humans	human	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=208|end_char=214
+2	base	base	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=215|end_char=219
+3	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=220|end_char=225
+4	thoughts	thought	NOUN	NNS	Number=Plur	2	obj	_	start_char=226|end_char=234
+5	on	on	ADP	IN	_	7	case	_	start_char=235|end_char=237
+6	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=238|end_char=243
+7	experience	experience	NOUN	NN	Number=Sing	4	nmod	_	start_char=244|end_char=254|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=254|end_char=255
+
+# text = However, if this experience is repetitive the lessons to learn from it are always the same ones.
+# sent_id = 4
+1	However	however	ADV	RB	_	18	advmod	_	start_char=256|end_char=263|SpaceAfter=No
+2	,	,	PUNCT	,	_	18	punct	_	start_char=263|end_char=264
+3	if	if	SCONJ	IN	_	7	mark	_	start_char=265|end_char=267
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=268|end_char=272
+5	experience	experience	NOUN	NN	Number=Sing	7	nsubj	_	start_char=273|end_char=283
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=284|end_char=286
+7	repetitive	repetitive	ADJ	JJ	Degree=Pos	18	advcl	_	start_char=287|end_char=297
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=298|end_char=301
+9	lessons	lesson	NOUN	NNS	Number=Plur	18	nsubj	_	start_char=302|end_char=309
+10	to	to	PART	TO	_	11	mark	_	start_char=310|end_char=312
+11	learn	learn	VERB	VB	VerbForm=Inf	9	acl	_	start_char=313|end_char=318
+12	from	from	ADP	IN	_	13	case	_	start_char=319|end_char=323
+13	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	11	obl	_	start_char=324|end_char=326
+14	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	start_char=327|end_char=330
+15	always	always	ADV	RB	_	18	advmod	_	start_char=331|end_char=337
+16	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=338|end_char=341
+17	same	same	ADJ	JJ	Degree=Pos	18	amod	_	start_char=342|end_char=346
+18	ones	one	NOUN	NNS	Number=Plur	0	root	_	start_char=347|end_char=351|SpaceAfter=No
+19	.	.	PUNCT	.	_	18	punct	_	start_char=351|end_char=352
+
+# text = Experience needs diversity to be usefull as situations that we come across in life are always different.
+# sent_id = 5
+1	Experience	experience	NOUN	NN	Number=Sing	2	nsubj	_	start_char=353|end_char=363
+2	needs	need	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=364|end_char=369
+3	diversity	diversity	NOUN	NN	Number=Sing	2	obj	_	start_char=370|end_char=379
+4	to	to	PART	TO	_	6	mark	_	start_char=380|end_char=382
+5	be	be	AUX	VB	VerbForm=Inf	6	cop	_	start_char=383|end_char=385
+6	usefull	usefull	ADJ	JJ	Degree=Pos	2	xcomp	_	start_char=386|end_char=393
+7	as	as	ADP	IN	_	8	case	_	start_char=394|end_char=396
+8	situations	situation	NOUN	NNS	Number=Plur	17	obl	_	start_char=397|end_char=407
+9	that	that	PRON	WDT	PronType=Rel	11	obl	_	start_char=408|end_char=412
+10	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	11	nsubj	_	start_char=413|end_char=415
+11	come	come	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	start_char=416|end_char=420
+12	across	across	ADV	RB	_	11	advmod	_	start_char=421|end_char=427
+13	in	in	ADP	IN	_	14	case	_	start_char=428|end_char=430
+14	life	life	NOUN	NN	Number=Sing	11	obl	_	start_char=431|end_char=435
+15	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	start_char=436|end_char=439
+16	always	always	ADV	RB	_	17	advmod	_	start_char=440|end_char=446
+17	different	different	ADJ	JJ	Degree=Pos	2	advcl	_	start_char=447|end_char=456|SpaceAfter=No
+18	.	.	PUNCT	.	_	2	punct	_	start_char=456|end_char=457
+
+# text = Doing something different from what we are used to can therefore be considered as an investment and every investment has risks and returns.
+# sent_id = 6
+1	Doing	do	VERB	VBG	VerbForm=Ger	13	csubj:pass	_	start_char=458|end_char=463
+2	something	something	PRON	NN	Number=Sing|PronType=Ind	1	obj	_	start_char=464|end_char=473
+3	different	different	ADJ	JJ	Degree=Pos	2	amod	_	start_char=474|end_char=483
+4	from	from	ADP	IN	_	5	case	_	start_char=484|end_char=488
+5	what	what	PRON	WP	PronType=Rel	3	obl	_	start_char=489|end_char=493
+6	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	8	nsubj	_	start_char=494|end_char=496
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	8	aux	_	start_char=497|end_char=500
+8	used	use	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	5	acl:relcl	_	start_char=501|end_char=505
+9	to	to	ADP	IN	_	8	obl	_	start_char=506|end_char=508
+10	can	can	AUX	MD	VerbForm=Fin	13	aux	_	start_char=509|end_char=512
+11	therefore	therefore	ADV	RB	_	13	advmod	_	start_char=513|end_char=522
+12	be	be	AUX	VB	VerbForm=Inf	13	aux:pass	_	start_char=523|end_char=525
+13	considered	consider	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=526|end_char=536
+14	as	as	ADP	IN	_	16	case	_	start_char=537|end_char=539
+15	an	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=540|end_char=542
+16	investment	investment	NOUN	NN	Number=Sing	13	obl	_	start_char=543|end_char=553
+17	and	and	CCONJ	CC	_	20	cc	_	start_char=554|end_char=557
+18	every	every	DET	DT	_	19	det	_	start_char=558|end_char=563
+19	investment	investment	NOUN	NN	Number=Sing	20	nsubj	_	start_char=564|end_char=574
+20	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	conj	_	start_char=575|end_char=578
+21	risks	risk	NOUN	NNS	Number=Plur	20	obj	_	start_char=579|end_char=584
+22	and	and	CCONJ	CC	_	23	cc	_	start_char=585|end_char=588
+23	returns	return	NOUN	NNS	Number=Plur	21	conj	_	start_char=589|end_char=596|SpaceAfter=No
+24	.	.	PUNCT	.	_	13	punct	_	start_char=596|end_char=597
+
+# text = For example, a painter who uses a new painting technique has more risks to fail in its tasks than if he sticks to his old technique.
+# sent_id = 7
+1	For	for	ADP	IN	_	2	case	_	start_char=598|end_char=601
+2	example	example	NOUN	NN	Number=Sing	12	obl	_	start_char=602|end_char=609|SpaceAfter=No
+3	,	,	PUNCT	,	_	12	punct	_	start_char=609|end_char=610
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=611|end_char=612
+5	painter	painter	NOUN	NN	Number=Sing	12	nsubj	_	start_char=613|end_char=620
+6	who	who	PRON	WP	PronType=Rel	7	nsubj	_	start_char=621|end_char=624
+7	uses	use	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	start_char=625|end_char=629
+8	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=630|end_char=631
+9	new	new	ADJ	JJ	Degree=Pos	11	amod	_	start_char=632|end_char=635
+10	painting	painting	NOUN	NN	Number=Sing	11	compound	_	start_char=636|end_char=644
+11	technique	technique	NOUN	NN	Number=Sing	7	obj	_	start_char=645|end_char=654
+12	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=655|end_char=658
+13	more	more	ADJ	JJR	Degree=Cmp	14	amod	_	start_char=659|end_char=663
+14	risks	risk	NOUN	NNS	Number=Plur	12	obj	_	start_char=664|end_char=669
+15	to	to	PART	TO	_	16	mark	_	start_char=670|end_char=672
+16	fail	fail	VERB	VB	VerbForm=Inf	14	acl	_	start_char=673|end_char=677
+17	in	in	ADP	IN	_	19	case	_	start_char=678|end_char=680
+18	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	19	nmod:poss	_	start_char=681|end_char=684
+19	tasks	task	NOUN	NNS	Number=Plur	16	obl	_	start_char=685|end_char=690
+20	than	than	SCONJ	IN	_	23	mark	_	start_char=691|end_char=695
+21	if	if	SCONJ	IN	_	23	mark	_	start_char=696|end_char=698
+22	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	23	nsubj	_	start_char=699|end_char=701
+23	sticks	stick	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	advcl	_	start_char=702|end_char=708
+24	to	to	ADP	IN	_	27	case	_	start_char=709|end_char=711
+25	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	27	nmod:poss	_	start_char=712|end_char=715
+26	old	old	ADJ	JJ	Degree=Pos	27	amod	_	start_char=716|end_char=719
+27	technique	technique	NOUN	NN	Number=Sing	23	obl	_	start_char=720|end_char=729|SpaceAfter=No
+28	.	.	PUNCT	.	_	12	punct	_	start_char=729|end_char=730
+
+# text = However, he will learn a new way to paint that will probably pay off one day.
+# sent_id = 8
+1	However	however	ADV	RB	_	5	advmod	_	start_char=731|end_char=738|SpaceAfter=No
+2	,	,	PUNCT	,	_	5	punct	_	start_char=738|end_char=739
+3	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=740|end_char=742
+4	will	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=743|end_char=747
+5	learn	learn	VERB	VB	VerbForm=Inf	0	root	_	start_char=748|end_char=753
+6	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=754|end_char=755
+7	new	new	ADJ	JJ	Degree=Pos	8	amod	_	start_char=756|end_char=759
+8	way	way	NOUN	NN	Number=Sing	5	obj	_	start_char=760|end_char=763
+9	to	to	PART	TO	_	10	mark	_	start_char=764|end_char=766
+10	paint	paint	VERB	VB	VerbForm=Inf	8	acl	_	start_char=767|end_char=772
+11	that	that	PRON	DT	Number=Sing|PronType=Dem	14	nsubj	_	start_char=773|end_char=777
+12	will	will	AUX	MD	VerbForm=Fin	14	aux	_	start_char=778|end_char=782
+13	probably	probably	ADV	RB	_	14	advmod	_	start_char=783|end_char=791
+14	pay	pay	VERB	VB	VerbForm=Inf	10	ccomp	_	start_char=792|end_char=795
+15	off	off	ADP	RP	_	14	compound:prt	_	start_char=796|end_char=799
+16	one	one	NUM	CD	NumForm=Word|NumType=Card	17	nummod	_	start_char=800|end_char=803
+17	day	day	NOUN	NN	Number=Sing	14	obl:tmod	_	start_char=804|end_char=807|SpaceAfter=No
+18	.	.	PUNCT	.	_	5	punct	_	start_char=807|end_char=808|SpacesAfter=\n\t
+
+# text = Another angle for this question is human nature.
+# sent_id = 9
+1	Another	another	DET	DT	_	2	det	_	start_char=810|end_char=817
+2	angle	angle	NOUN	NN	Number=Sing	8	nsubj	_	start_char=818|end_char=823
+3	for	for	ADP	IN	_	5	case	_	start_char=824|end_char=827
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=828|end_char=832
+5	question	question	NOUN	NN	Number=Sing	2	nmod	_	start_char=833|end_char=841
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=842|end_char=844
+7	human	human	ADJ	JJ	Degree=Pos	8	amod	_	start_char=845|end_char=850
+8	nature	nature	NOUN	NN	Number=Sing	0	root	_	start_char=851|end_char=857|SpaceAfter=No
+9	.	.	PUNCT	.	_	8	punct	_	start_char=857|end_char=858
+
+# text = Indeed it is in human's nature to always take risks to improve.
+# sent_id = 10
+1	Indeed	indeed	ADV	RB	_	7	advmod	_	start_char=859|end_char=865
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	expl	_	start_char=866|end_char=868
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=869|end_char=871
+4	in	in	ADP	IN	_	7	case	_	start_char=872|end_char=874
+5-6	human's	_	_	_	_	_	_	_	start_char=875|end_char=882
+5	human	human	NOUN	NN	Number=Sing	7	nmod:poss	_	start_char=875|end_char=880
+6	's	's	PART	POS	_	5	case	_	start_char=880|end_char=882
+7	nature	nature	NOUN	NN	Number=Sing	0	root	_	start_char=883|end_char=889
+8	to	to	PART	TO	_	10	mark	_	start_char=890|end_char=892
+9	always	always	ADV	RB	_	10	advmod	_	start_char=893|end_char=899
+10	take	take	VERB	VB	VerbForm=Inf	7	csubj	_	start_char=900|end_char=904
+11	risks	risk	NOUN	NNS	Number=Plur	10	obj	_	start_char=905|end_char=910
+12	to	to	PART	TO	_	13	mark	_	start_char=911|end_char=913
+13	improve	improve	VERB	VB	VerbForm=Inf	10	advcl	_	start_char=914|end_char=921|SpaceAfter=No
+14	.	.	PUNCT	.	_	7	punct	_	start_char=921|end_char=922
+
+# text = People improve their way of doing things by doing them more efficiently and success can be defined as achieving one's goal.
+# sent_id = 11
+1	People	person	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=923|end_char=929
+2	improve	improve	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=930|end_char=937
+3	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=938|end_char=943
+4	way	way	NOUN	NN	Number=Sing	2	obj	_	start_char=944|end_char=947
+5	of	of	SCONJ	IN	_	6	mark	_	start_char=948|end_char=950
+6	doing	do	VERB	VBG	VerbForm=Ger	4	acl	_	start_char=951|end_char=956
+7	things	thing	NOUN	NNS	Number=Plur	6	obj	_	start_char=957|end_char=963
+8	by	by	SCONJ	IN	_	9	mark	_	start_char=964|end_char=966
+9	doing	do	VERB	VBG	VerbForm=Ger	6	advcl	_	start_char=967|end_char=972
+10	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	9	obj	_	start_char=973|end_char=977
+11	more	more	ADV	RBR	Degree=Cmp	12	advmod	_	start_char=978|end_char=982
+12	efficiently	efficiently	ADV	RB	_	9	advmod	_	start_char=983|end_char=994
+13	and	and	CCONJ	CC	_	17	cc	_	start_char=995|end_char=998
+14	success	success	NOUN	NN	Number=Sing	17	nsubj:pass	_	start_char=999|end_char=1006
+15	can	can	AUX	MD	VerbForm=Fin	17	aux	_	start_char=1007|end_char=1010
+16	be	be	AUX	VB	VerbForm=Inf	17	aux:pass	_	start_char=1011|end_char=1013
+17	defined	define	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	2	conj	_	start_char=1014|end_char=1021
+18	as	as	SCONJ	IN	_	19	mark	_	start_char=1022|end_char=1024
+19	achieving	achieve	VERB	VBG	VerbForm=Ger	17	advcl	_	start_char=1025|end_char=1034
+20-21	one's	_	_	_	_	_	_	_	start_char=1035|end_char=1040
+20	one	one	PRON	PRP	Number=Sing|Person=3|PronType=Prs	22	nmod:poss	_	start_char=1035|end_char=1038
+21	's	's	PART	POS	_	20	case	_	start_char=1038|end_char=1040
+22	goal	goal	NOUN	NN	Number=Sing	19	obj	_	start_char=1041|end_char=1045|SpaceAfter=No
+23	.	.	PUNCT	.	_	2	punct	_	start_char=1045|end_char=1046
+
+# text = People tend to perpetually improve.
+# sent_id = 12
+1	People	person	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=1047|end_char=1053
+2	tend	tend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1054|end_char=1058
+3	to	to	PART	TO	_	5	mark	_	start_char=1059|end_char=1061
+4	perpetually	perpetually	ADV	RB	_	5	advmod	_	start_char=1062|end_char=1073
+5	improve	improve	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=1074|end_char=1081|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=1081|end_char=1082
+
+# text = They find new ways to achieve their goals more efficiently.
+# sent_id = 13
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=1083|end_char=1087
+2	find	find	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1088|end_char=1092
+3	new	new	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1093|end_char=1096
+4	ways	way	NOUN	NNS	Number=Plur	2	obj	_	start_char=1097|end_char=1101
+5	to	to	PART	TO	_	6	mark	_	start_char=1102|end_char=1104
+6	achieve	achieve	VERB	VB	VerbForm=Inf	4	acl	_	start_char=1105|end_char=1112
+7	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=1113|end_char=1118
+8	goals	goal	NOUN	NNS	Number=Plur	6	obj	_	start_char=1119|end_char=1124
+9	more	more	ADV	RBR	Degree=Cmp	10	advmod	_	start_char=1125|end_char=1129
+10	efficiently	efficiently	ADV	RB	_	6	advmod	_	start_char=1130|end_char=1141|SpaceAfter=No
+11	.	.	PUNCT	.	_	2	punct	_	start_char=1141|end_char=1142
+
+# text = They are considered successfull by their peers.
+# sent_id = 14
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj:pass	_	start_char=1143|end_char=1147
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux:pass	_	start_char=1148|end_char=1151
+3	considered	consider	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1152|end_char=1162
+4	successfull	successfull	ADJ	JJ	Degree=Pos	3	xcomp	_	start_char=1163|end_char=1174
+5	by	by	ADP	IN	_	7	case	_	start_char=1175|end_char=1177
+6	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=1178|end_char=1183
+7	peers	peer	NOUN	NNS	Number=Plur	3	obl	_	start_char=1184|end_char=1189|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=1189|end_char=1190
+
+# text = So trying new things and taking risk are in fact main factors of success.
+# sent_id = 15
+1	So	so	ADV	RB	_	12	advmod	_	start_char=1191|end_char=1193
+2	trying	try	VERB	VBG	VerbForm=Ger	12	csubj	_	start_char=1194|end_char=1200
+3	new	new	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1201|end_char=1204
+4	things	thing	NOUN	NNS	Number=Plur	2	obj	_	start_char=1205|end_char=1211
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=1212|end_char=1215
+6	taking	take	VERB	VBG	VerbForm=Ger	2	conj	_	start_char=1216|end_char=1222
+7	risk	risk	NOUN	NN	Number=Sing	6	obj	_	start_char=1223|end_char=1227
+8	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=1228|end_char=1231
+9	in	in	ADP	IN	_	10	case	_	start_char=1232|end_char=1234
+10	fact	fact	NOUN	NN	Number=Sing	12	obl	_	start_char=1235|end_char=1239
+11	main	main	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1240|end_char=1244
+12	factors	factor	NOUN	NNS	Number=Plur	0	root	_	start_char=1245|end_char=1252
+13	of	of	ADP	IN	_	14	case	_	start_char=1253|end_char=1255
+14	success	success	NOUN	NN	Number=Sing	12	nmod	_	start_char=1256|end_char=1263|SpaceAfter=No
+15	.	.	PUNCT	.	_	12	punct	_	start_char=1263|end_char=1264|SpacesAfter=\n\t
+
+# text = It is even truer today.
+# sent_id = 16
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=1266|end_char=1268
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=1269|end_char=1271
+3	even	even	ADV	RB	_	4	advmod	_	start_char=1272|end_char=1276
+4	truer	truer	ADJ	JJR	Degree=Cmp	0	root	_	start_char=1277|end_char=1282
+5	today	today	NOUN	NN	Number=Sing	4	obl:tmod	_	start_char=1283|end_char=1288|SpaceAfter=No
+6	.	.	PUNCT	.	_	4	punct	_	start_char=1288|end_char=1289
+
+# text = In our society, everyone has to have the latest electronic gadget.
+# sent_id = 17
+1	In	in	ADP	IN	_	3	case	_	start_char=1290|end_char=1292
+2	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=1293|end_char=1296
+3	society	society	NOUN	NN	Number=Sing	6	obl	_	start_char=1297|end_char=1304|SpaceAfter=No
+4	,	,	PUNCT	,	_	6	punct	_	start_char=1304|end_char=1305
+5	everyone	everyone	PRON	NN	Number=Sing|PronType=Tot	6	nsubj	_	start_char=1306|end_char=1314
+6	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1315|end_char=1318
+7	to	to	PART	TO	_	8	mark	_	start_char=1319|end_char=1321
+8	have	have	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=1322|end_char=1326
+9	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1327|end_char=1330
+10	latest	late	ADJ	JJS	Degree=Sup	12	amod	_	start_char=1331|end_char=1337
+11	electronic	electronic	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1338|end_char=1348
+12	gadget	gadget	NOUN	NN	Number=Sing	8	obj	_	start_char=1349|end_char=1355|SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	start_char=1355|end_char=1356
+
+# text = So being new is actually becoming part of the definition of success.
+# sent_id = 18
+1	So	so	ADV	RB	_	6	advmod	_	start_char=1357|end_char=1359
+2	being	be	AUX	VBG	VerbForm=Ger	3	cop	_	start_char=1360|end_char=1365
+3	new	new	ADJ	JJ	Degree=Pos	6	csubj	_	start_char=1366|end_char=1369
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=1370|end_char=1372
+5	actually	actually	ADV	RB	_	6	advmod	_	start_char=1373|end_char=1381
+6	becoming	become	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1382|end_char=1390
+7	part	part	NOUN	NN	Number=Sing	6	xcomp	_	start_char=1391|end_char=1395
+8	of	of	ADP	IN	_	10	case	_	start_char=1396|end_char=1398
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=1399|end_char=1402
+10	definition	definition	NOUN	NN	Number=Sing	7	nmod	_	start_char=1403|end_char=1413
+11	of	of	ADP	IN	_	12	case	_	start_char=1414|end_char=1416
+12	success	success	NOUN	NN	Number=Sing	10	nmod	_	start_char=1417|end_char=1424|SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	start_char=1424|end_char=1425|SpacesAfter=\n\t
+
+# text = In a word, successfull people take risks and try new procedure to improve their way of doing things.
+# sent_id = 19
+1	In	in	ADP	IN	_	3	case	_	start_char=1427|end_char=1429
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=1430|end_char=1431
+3	word	word	NOUN	NN	Number=Sing	7	obl	_	start_char=1432|end_char=1436|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=1436|end_char=1437
+5	successfull	successfull	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1438|end_char=1449
+6	people	person	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=1450|end_char=1456
+7	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1457|end_char=1461
+8	risks	risk	NOUN	NNS	Number=Plur	7	obj	_	start_char=1462|end_char=1467
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=1468|end_char=1471
+10	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	start_char=1472|end_char=1475
+11	new	new	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1476|end_char=1479
+12	procedure	procedure	NOUN	NN	Number=Sing	10	obj	_	start_char=1480|end_char=1489
+13	to	to	PART	TO	_	14	mark	_	start_char=1490|end_char=1492
+14	improve	improve	VERB	VB	VerbForm=Inf	10	advcl	_	start_char=1493|end_char=1500
+15	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	16	nmod:poss	_	start_char=1501|end_char=1506
+16	way	way	NOUN	NN	Number=Sing	14	obj	_	start_char=1507|end_char=1510
+17	of	of	SCONJ	IN	_	18	mark	_	start_char=1511|end_char=1513
+18	doing	do	VERB	VBG	VerbForm=Ger	16	acl	_	start_char=1514|end_char=1519
+19	things	thing	NOUN	NNS	Number=Plur	18	obj	_	start_char=1520|end_char=1526|SpaceAfter=No
+20	.	.	PUNCT	.	_	7	punct	_	start_char=1526|end_char=1527|SpaceAfter=No
+

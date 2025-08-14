@@ -1,0 +1,144 @@
+# text = Many people today use cars for transporting, going shopping and etc.
+# sent_id = 0
+1	Many	many	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1|end_char=5|SpacesBefore=\t
+2	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=6|end_char=12
+3	today	today	NOUN	NN	Number=Sing	4	obl:tmod	_	start_char=13|end_char=18
+4	use	use	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=19|end_char=22
+5	cars	car	NOUN	NNS	Number=Plur	4	obj	_	start_char=23|end_char=27
+6	for	for	SCONJ	IN	_	7	mark	_	start_char=28|end_char=31
+7	transporting	transport	VERB	VBG	VerbForm=Ger	4	advcl	_	start_char=32|end_char=44|SpaceAfter=No
+8	,	,	PUNCT	,	_	9	punct	_	start_char=44|end_char=45
+9	going	go	VERB	VBG	VerbForm=Ger	7	conj	_	start_char=46|end_char=51
+10	shopping	shopping	NOUN	NN	Number=Sing	7	obj	_	start_char=52|end_char=60
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=61|end_char=64
+12	etc	etc.	NOUN	FW	Abbr=Yes|Number=Plur	7	conj	_	start_char=65|end_char=68|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=68|end_char=69
+
+# text = As the society is developed, people use car more and more.
+# sent_id = 1
+1	As	as	SCONJ	IN	_	5	mark	_	start_char=70|end_char=72
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=73|end_char=76
+3	society	society	NOUN	NN	Number=Sing	5	nsubj:pass	_	start_char=77|end_char=84
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	start_char=85|end_char=87
+5	developed	develop	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	8	advcl	_	start_char=88|end_char=97|SpaceAfter=No
+6	,	,	PUNCT	,	_	5	punct	_	start_char=97|end_char=98
+7	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=99|end_char=105
+8	use	use	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=106|end_char=109
+9	car	car	NOUN	NN	Number=Sing	8	obj	_	start_char=110|end_char=113
+10	more	more	ADV	RBR	Degree=Cmp	8	advmod	_	start_char=114|end_char=118
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=119|end_char=122
+12	more	more	ADJ	JJR	Degree=Cmp	10	conj	_	start_char=123|end_char=127|SpaceAfter=No
+13	.	.	PUNCT	.	_	8	punct	_	start_char=127|end_char=128
+
+# text = So I do not agree that In twenty years there will be fewer cars in use than today.
+# sent_id = 2
+1	So	so	ADV	RB	_	5	advmod	_	start_char=129|end_char=131
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=132|end_char=133
+3	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=134|end_char=136
+4	not	not	PART	RB	_	5	advmod	_	start_char=137|end_char=140
+5	agree	agree	VERB	VB	VerbForm=Inf	0	root	_	start_char=141|end_char=146
+6	that	that	SCONJ	IN	_	12	mark	_	start_char=147|end_char=151
+7	In	in	ADP	IN	_	9	case	_	start_char=152|end_char=154
+8	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	9	nummod	_	start_char=155|end_char=161
+9	years	year	NOUN	NNS	Number=Plur	12	obl	_	start_char=162|end_char=167
+10	there	there	PRON	EX	_	12	expl	_	start_char=168|end_char=173
+11	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=174|end_char=178
+12	be	be	VERB	VB	VerbForm=Inf	5	ccomp	_	start_char=179|end_char=181
+13	fewer	few	ADJ	JJR	Degree=Cmp	14	amod	_	start_char=182|end_char=187
+14	cars	car	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=188|end_char=192
+15	in	in	ADP	IN	_	16	case	_	start_char=193|end_char=195
+16	use	use	NOUN	NN	Number=Sing	14	nmod	_	start_char=196|end_char=199
+17	than	than	ADP	IN	_	18	case	_	start_char=200|end_char=204
+18	today	today	NOUN	NN	Number=Sing	12	obl	_	start_char=205|end_char=210|SpaceAfter=No
+19	.	.	PUNCT	.	_	5	punct	_	start_char=210|end_char=211|SpacesAfter=\n\n\t
+
+# text = First, many people who have not car will buy a car when they earn a lot of money.
+# sent_id = 3
+1	First	first	ADV	RB	NumType=Ord	10	advmod	_	start_char=214|end_char=219|SpaceAfter=No
+2	,	,	PUNCT	,	_	10	punct	_	start_char=219|end_char=220
+3	many	many	ADJ	JJ	Degree=Pos	4	amod	_	start_char=221|end_char=225
+4	people	person	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=226|end_char=232
+5	who	who	PRON	WP	PronType=Rel	8	nsubj	_	start_char=233|end_char=236
+6	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	aux	_	start_char=237|end_char=241
+7	not	not	PART	RB	_	8	advmod	_	start_char=242|end_char=245
+8	car	car	NOUN	NN	Number=Sing	4	acl:relcl	_	start_char=246|end_char=249
+9	will	will	AUX	MD	VerbForm=Fin	10	aux	_	start_char=250|end_char=254
+10	buy	buy	VERB	VB	VerbForm=Inf	0	root	_	start_char=255|end_char=258
+11	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=259|end_char=260
+12	car	car	NOUN	NN	Number=Sing	10	obj	_	start_char=261|end_char=264
+13	when	when	ADV	WRB	PronType=Int	15	advmod	_	start_char=265|end_char=269
+14	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	15	nsubj	_	start_char=270|end_char=274
+15	earn	earn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=275|end_char=279
+16	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	_	start_char=280|end_char=281
+17	lot	lot	NOUN	NN	Number=Sing	15	obj	_	start_char=282|end_char=285
+18	of	of	ADP	IN	_	19	case	_	start_char=286|end_char=288
+19	money	money	NOUN	NN	Number=Sing	17	nmod	_	start_char=289|end_char=294|SpaceAfter=No
+20	.	.	PUNCT	.	_	10	punct	_	start_char=294|end_char=295
+
+# text = As world economy is increasing, many people will have money which could be used to buy a car.
+# sent_id = 4
+1	As	as	SCONJ	IN	_	5	mark	_	start_char=296|end_char=298
+2	world	world	NOUN	NN	Number=Sing	3	compound	_	start_char=299|end_char=304
+3	economy	economy	NOUN	NN	Number=Sing	5	nsubj	_	start_char=305|end_char=312
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=313|end_char=315
+5	increasing	increase	VERB	VBG	Tense=Pres|VerbForm=Part	10	advcl	_	start_char=316|end_char=326|SpaceAfter=No
+6	,	,	PUNCT	,	_	10	punct	_	start_char=326|end_char=327
+7	many	many	ADJ	JJ	Degree=Pos	8	amod	_	start_char=328|end_char=332
+8	people	person	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=333|end_char=339
+9	will	will	AUX	MD	VerbForm=Fin	10	aux	_	start_char=340|end_char=344
+10	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=345|end_char=349
+11	money	money	NOUN	NN	Number=Sing	10	obj	_	start_char=350|end_char=355
+12	which	which	PRON	WDT	PronType=Rel	15	nsubj:pass	_	start_char=356|end_char=361
+13	could	could	AUX	MD	VerbForm=Fin	15	aux	_	start_char=362|end_char=367
+14	be	be	AUX	VB	VerbForm=Inf	15	aux:pass	_	start_char=368|end_char=370
+15	used	use	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	11	acl:relcl	_	start_char=371|end_char=375
+16	to	to	PART	TO	_	17	mark	_	start_char=376|end_char=378
+17	buy	buy	VERB	VB	VerbForm=Inf	15	advcl	_	start_char=379|end_char=382
+18	a	a	DET	DT	Definite=Ind|PronType=Art	19	det	_	start_char=383|end_char=384
+19	car	car	NOUN	NN	Number=Sing	17	obj	_	start_char=385|end_char=388|SpaceAfter=No
+20	.	.	PUNCT	.	_	10	punct	_	start_char=388|end_char=389|SpacesAfter=\n\n\t
+
+# text = Secondly, in the future people will like traveling more than these days.
+# sent_id = 5
+1	Secondly	secondly	ADV	RB	_	8	advmod	_	start_char=392|end_char=400|SpaceAfter=No
+2	,	,	PUNCT	,	_	8	punct	_	start_char=400|end_char=401
+3	in	in	ADP	IN	_	5	case	_	start_char=402|end_char=404
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=405|end_char=408
+5	future	future	NOUN	NN	Number=Sing	8	obl	_	start_char=409|end_char=415
+6	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=416|end_char=422
+7	will	will	AUX	MD	VerbForm=Fin	8	aux	_	start_char=423|end_char=427
+8	like	like	VERB	VB	VerbForm=Inf	0	root	_	start_char=428|end_char=432
+9	traveling	travel	VERB	VBG	VerbForm=Ger	8	xcomp	_	start_char=433|end_char=442
+10	more	more	ADJ	JJR	Degree=Cmp	9	obj	_	start_char=443|end_char=447
+11	than	than	ADP	IN	_	13	case	_	start_char=448|end_char=452
+12	these	this	DET	DT	Number=Plur|PronType=Dem	13	det	_	start_char=453|end_char=458
+13	days	day	NOUN	NNS	Number=Plur	10	obl	_	start_char=459|end_char=463|SpaceAfter=No
+14	.	.	PUNCT	.	_	8	punct	_	start_char=463|end_char=464
+
+# text = Then, people need a car.
+# sent_id = 6
+1	Then	then	ADV	RB	PronType=Dem	4	advmod	_	start_char=465|end_char=469|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=469|end_char=470
+3	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=471|end_char=477
+4	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=478|end_char=482
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=483|end_char=484
+6	car	car	NOUN	NN	Number=Sing	4	obj	_	start_char=485|end_char=488|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=488|end_char=489|SpacesAfter=\n\n\t
+
+# text = In conclusion, I believe that there are many cars in the future.
+# sent_id = 7
+1	In	in	ADP	IN	_	2	case	_	start_char=492|end_char=494
+2	conclusion	conclusion	NOUN	NN	Number=Sing	5	obl	_	start_char=495|end_char=505|SpaceAfter=No
+3	,	,	PUNCT	,	_	5	punct	_	start_char=505|end_char=506
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=507|end_char=508
+5	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=509|end_char=516
+6	that	that	SCONJ	IN	_	8	mark	_	start_char=517|end_char=521
+7	there	there	PRON	EX	_	8	expl	_	start_char=522|end_char=527
+8	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	ccomp	_	start_char=528|end_char=531
+9	many	many	ADJ	JJ	Degree=Pos	10	amod	_	start_char=532|end_char=536
+10	cars	car	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=537|end_char=541
+11	in	in	ADP	IN	_	13	case	_	start_char=542|end_char=544
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=545|end_char=548
+13	future	future	NOUN	NN	Number=Sing	8	obl	_	start_char=549|end_char=555|SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	start_char=555|end_char=556|SpaceAfter=No
+

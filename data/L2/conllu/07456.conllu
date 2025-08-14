@@ -1,0 +1,234 @@
+# text = Today, many advertisements are in the world.
+# sent_id = 0
+1	Today	today	NOUN	NN	Number=Sing	8	obl:tmod	_	start_char=4|end_char=9|SpaceAfter=No|SpacesBefore=\s\s\s\s
+2	,	,	PUNCT	,	_	1	punct	_	start_char=9|end_char=10
+3	many	many	ADJ	JJ	Degree=Pos	4	amod	_	start_char=11|end_char=15
+4	advertisements	advertisement	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=16|end_char=30
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=31|end_char=34
+6	in	in	ADP	IN	_	8	case	_	start_char=35|end_char=37
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=38|end_char=41
+8	world	world	NOUN	NN	Number=Sing	0	root	_	start_char=42|end_char=47|SpaceAfter=No
+9	.	.	PUNCT	.	_	8	punct	_	start_char=47|end_char=48
+
+# text = Therefore, I agrree that most advertisements make products seem better than they really are.
+# sent_id = 1
+1	Therefore	therefore	ADV	RB	_	4	advmod	_	start_char=49|end_char=58|SpaceAfter=No
+2	,	,	PUNCT	,	_	4	punct	_	start_char=58|end_char=59
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=60|end_char=61
+4	agrree	agrree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=62|end_char=68
+5	that	that	SCONJ	IN	_	8	mark	_	start_char=69|end_char=73
+6	most	most	ADJ	JJS	Degree=Sup	7	amod	_	start_char=74|end_char=78
+7	advertisements	advertisement	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=79|end_char=93
+8	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	start_char=94|end_char=98
+9	products	product	NOUN	NNS	Number=Plur	8	obj	_	start_char=99|end_char=107
+10	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	xcomp	_	start_char=108|end_char=112
+11	better	good	ADJ	JJR	Degree=Cmp	10	xcomp	_	start_char=113|end_char=119
+12	than	than	SCONJ	IN	_	15	mark	_	start_char=120|end_char=124
+13	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	15	nsubj	_	start_char=125|end_char=129
+14	really	really	ADV	RB	_	15	advmod	_	start_char=130|end_char=136
+15	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	advcl	_	start_char=137|end_char=140|SpaceAfter=No
+16	.	.	PUNCT	.	_	4	punct	_	start_char=140|end_char=141
+
+# text = I have two reasons.
+# sent_id = 2
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=142|end_char=143
+2	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=144|end_char=148
+3	two	two	NUM	CD	NumForm=Word|NumType=Card	4	nummod	_	start_char=149|end_char=152
+4	reasons	reason	NOUN	NNS	Number=Plur	2	obj	_	start_char=153|end_char=160|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	start_char=160|end_char=161|SpacesAfter=\n\s\s\s\s\s
+
+# text = First, advertisements are cheaper than real products.
+# sent_id = 3
+1	First	first	ADV	RB	NumType=Ord	5	advmod	_	start_char=167|end_char=172|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=172|end_char=173
+3	advertisements	advertisement	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=174|end_char=188
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=189|end_char=192
+5	cheaper	cheap	ADJ	JJR	Degree=Cmp	0	root	_	start_char=193|end_char=200
+6	than	than	ADP	IN	_	8	case	_	start_char=201|end_char=205
+7	real	real	ADJ	JJ	Degree=Pos	8	amod	_	start_char=206|end_char=210
+8	products	product	NOUN	NNS	Number=Plur	5	obl	_	start_char=211|end_char=219|SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	start_char=219|end_char=220
+
+# text = It is because they are not real.
+# sent_id = 4
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	nsubj:outer	_	start_char=221|end_char=223
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=224|end_char=226
+3	because	because	SCONJ	IN	_	7	mark	_	start_char=227|end_char=234
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	start_char=235|end_char=239
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=240|end_char=243
+6	not	not	PART	RB	_	7	advmod	_	start_char=244|end_char=247
+7	real	real	ADJ	JJ	Degree=Pos	0	root	_	start_char=248|end_char=252|SpaceAfter=No
+8	.	.	PUNCT	.	_	7	punct	_	start_char=252|end_char=253
+
+# text = In addition, they are easily to make them.
+# sent_id = 5
+1	In	in	ADP	IN	_	2	case	_	start_char=254|end_char=256
+2	addition	addition	NOUN	NN	Number=Sing	8	obl	_	start_char=257|end_char=265|SpaceAfter=No
+3	,	,	PUNCT	,	_	8	punct	_	start_char=265|end_char=266
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	8	nsubj:outer	_	start_char=267|end_char=271
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=272|end_char=275
+6	easily	easily	ADV	RB	_	8	advmod	_	start_char=276|end_char=282
+7	to	to	PART	TO	_	8	mark	_	start_char=283|end_char=285
+8	make	make	VERB	VB	VerbForm=Inf	0	root	_	start_char=286|end_char=290
+9	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	8	obj	_	start_char=291|end_char=295|SpaceAfter=No
+10	.	.	PUNCT	.	_	8	punct	_	start_char=295|end_char=296
+
+# text = If I could not buy real product because of money, I could buy advertisements product.
+# sent_id = 6
+1	If	if	SCONJ	IN	_	5	mark	_	start_char=297|end_char=299
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=300|end_char=301
+3	could	could	AUX	MD	VerbForm=Fin	5	aux	_	start_char=302|end_char=307
+4	not	not	PART	RB	_	5	advmod	_	start_char=308|end_char=311
+5	buy	buy	VERB	VB	VerbForm=Inf	14	advcl	_	start_char=312|end_char=315
+6	real	real	ADJ	JJ	Degree=Pos	7	amod	_	start_char=316|end_char=320
+7	product	product	NOUN	NN	Number=Sing	5	obj	_	start_char=321|end_char=328
+8	because	because	ADP	IN	_	10	case	_	start_char=329|end_char=336
+9	of	of	ADP	IN	_	8	fixed	_	start_char=337|end_char=339
+10	money	money	NOUN	NN	Number=Sing	5	obl	_	start_char=340|end_char=345|SpaceAfter=No
+11	,	,	PUNCT	,	_	14	punct	_	start_char=345|end_char=346
+12	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	14	nsubj	_	start_char=347|end_char=348
+13	could	could	AUX	MD	VerbForm=Fin	14	aux	_	start_char=349|end_char=354
+14	buy	buy	VERB	VB	VerbForm=Inf	0	root	_	start_char=355|end_char=358
+15	advertisements	advertisement	NOUN	NNS	Number=Plur	16	compound	_	start_char=359|end_char=373
+16	product	product	NOUN	NN	Number=Sing	14	obj	_	start_char=374|end_char=381|SpaceAfter=No
+17	.	.	PUNCT	.	_	14	punct	_	start_char=381|end_char=382
+
+# text = In China and Korea have a lot of them.
+# sent_id = 7
+1	In	in	ADP	IN	_	2	case	_	start_char=383|end_char=385
+2	China	China	PROPN	NNP	Number=Sing	5	obl	_	start_char=386|end_char=391
+3	and	and	CCONJ	CC	_	4	cc	_	start_char=392|end_char=395
+4	Korea	Korea	PROPN	NNP	Number=Sing	2	conj	_	start_char=396|end_char=401
+5	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=402|end_char=406
+6	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=407|end_char=408
+7	lot	lot	NOUN	NN	Number=Sing	5	obj	_	start_char=409|end_char=412
+8	of	of	ADP	IN	_	9	case	_	start_char=413|end_char=415
+9	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	7	nmod	_	start_char=416|end_char=420|SpaceAfter=No
+10	.	.	PUNCT	.	_	5	punct	_	start_char=420|end_char=421
+
+# text = Therefore, many visitor to Asia think that they can buy many of them with low costs.
+# sent_id = 8
+1	Therefore	therefore	ADV	RB	_	7	advmod	_	start_char=422|end_char=431|SpaceAfter=No
+2	,	,	PUNCT	,	_	7	punct	_	start_char=431|end_char=432
+3	many	many	ADJ	JJ	Degree=Pos	4	amod	_	start_char=433|end_char=437
+4	visitor	visitor	NOUN	NN	Number=Sing	7	nsubj	_	start_char=438|end_char=445
+5	to	to	ADP	IN	_	6	case	_	start_char=446|end_char=448
+6	Asia	Asia	PROPN	NNP	Number=Sing	4	nmod	_	start_char=449|end_char=453
+7	think	think	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=454|end_char=459
+8	that	that	SCONJ	IN	_	11	mark	_	start_char=460|end_char=464
+9	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=465|end_char=469
+10	can	can	AUX	MD	VerbForm=Fin	11	aux	_	start_char=470|end_char=473
+11	buy	buy	VERB	VB	VerbForm=Inf	7	ccomp	_	start_char=474|end_char=477
+12	many	many	ADJ	JJ	Degree=Pos	11	obj	_	start_char=478|end_char=482
+13	of	of	ADP	IN	_	14	case	_	start_char=483|end_char=485
+14	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	12	nmod	_	start_char=486|end_char=490
+15	with	with	ADP	IN	_	17	case	_	start_char=491|end_char=495
+16	low	low	ADJ	JJ	Degree=Pos	17	amod	_	start_char=496|end_char=499
+17	costs	cost	NOUN	NNS	Number=Plur	11	obl	_	start_char=500|end_char=505|SpaceAfter=No
+18	.	.	PUNCT	.	_	7	punct	_	start_char=505|end_char=506|SpacesAfter=\n\s\s\s\s\s
+
+# text = Second, they look like similar to real product because they mimic real products.
+# sent_id = 9
+1	Second	second	ADV	RB	NumType=Ord	4	advmod	_	start_char=512|end_char=518|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=518|end_char=519
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=520|end_char=524
+4	look	look	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=525|end_char=529
+5	like	like	ADP	IN	_	6	case	_	start_char=530|end_char=534
+6	similar	similar	ADJ	JJ	Degree=Pos	4	obl	_	start_char=535|end_char=542
+7	to	to	ADP	IN	_	9	case	_	start_char=543|end_char=545
+8	real	real	ADJ	JJ	Degree=Pos	9	amod	_	start_char=546|end_char=550
+9	product	product	NOUN	NN	Number=Sing	6	obl	_	start_char=551|end_char=558
+10	because	because	SCONJ	IN	_	12	mark	_	start_char=559|end_char=566
+11	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=567|end_char=571
+12	mimic	mimic	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	start_char=572|end_char=577
+13	real	real	ADJ	JJ	Degree=Pos	14	amod	_	start_char=578|end_char=582
+14	products	product	NOUN	NNS	Number=Plur	12	obj	_	start_char=583|end_char=591|SpaceAfter=No
+15	.	.	PUNCT	.	_	4	punct	_	start_char=591|end_char=592
+
+# text = For example, when I have a advertisement product, nobody notice.
+# sent_id = 10
+1	For	for	ADP	IN	_	2	case	_	start_char=593|end_char=596
+2	example	example	NOUN	NN	Number=Sing	12	obl	_	start_char=597|end_char=604|SpaceAfter=No
+3	,	,	PUNCT	,	_	12	punct	_	start_char=604|end_char=605
+4	when	when	ADV	WRB	PronType=Int	6	advmod	_	start_char=606|end_char=610
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=611|end_char=612
+6	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	advcl	_	start_char=613|end_char=617
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=618|end_char=619
+8	advertisement	advertisement	NOUN	NN	Number=Sing	9	compound	_	start_char=620|end_char=633
+9	product	product	NOUN	NN	Number=Sing	6	obj	_	start_char=634|end_char=641|SpaceAfter=No
+10	,	,	PUNCT	,	_	12	punct	_	start_char=641|end_char=642
+11	nobody	nobody	PRON	NN	Number=Sing|PronType=Neg	12	nsubj	_	start_char=643|end_char=649
+12	notice	notice	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=650|end_char=656|SpaceAfter=No
+13	.	.	PUNCT	.	_	12	punct	_	start_char=656|end_char=657
+
+# text = Paticular, young people in Japan want real brand goods, but they are very expensive, so Japanese young people buy mimiced products.
+# sent_id = 11
+1	Paticular	Paticular	PROPN	NNP	Number=Sing	7	vocative	_	start_char=658|end_char=667|SpaceAfter=No
+2	,	,	PUNCT	,	_	7	punct	_	start_char=667|end_char=668
+3	young	young	ADJ	JJ	Degree=Pos	4	amod	_	start_char=669|end_char=674
+4	people	person	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=675|end_char=681
+5	in	in	ADP	IN	_	6	case	_	start_char=682|end_char=684
+6	Japan	Japan	PROPN	NNP	Number=Sing	4	nmod	_	start_char=685|end_char=690
+7	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=691|end_char=695
+8	real	real	ADJ	JJ	Degree=Pos	10	amod	_	start_char=696|end_char=700
+9	brand	brand	NOUN	NN	Number=Sing	10	compound	_	start_char=701|end_char=706
+10	goods	goods	NOUN	NNS	Number=Plur	7	obj	_	start_char=707|end_char=712|SpaceAfter=No
+11	,	,	PUNCT	,	_	16	punct	_	start_char=712|end_char=713
+12	but	but	CCONJ	CC	_	16	cc	_	start_char=714|end_char=717
+13	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	16	nsubj	_	start_char=718|end_char=722
+14	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	start_char=723|end_char=726
+15	very	very	ADV	RB	_	16	advmod	_	start_char=727|end_char=731
+16	expensive	expensive	ADJ	JJ	Degree=Pos	7	conj	_	start_char=732|end_char=741|SpaceAfter=No
+17	,	,	PUNCT	,	_	22	punct	_	start_char=741|end_char=742
+18	so	so	ADV	RB	_	22	advmod	_	start_char=743|end_char=745
+19	Japanese	Japanese	ADJ	JJ	Degree=Pos	21	amod	_	start_char=746|end_char=754
+20	young	young	ADJ	JJ	Degree=Pos	21	amod	_	start_char=755|end_char=760
+21	people	person	NOUN	NNS	Number=Plur	22	nsubj	_	start_char=761|end_char=767
+22	buy	buy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	parataxis	_	start_char=768|end_char=771|SpacesAfter=\s\n
+23	mimiced	mimiced	ADJ	JJ	Degree=Pos	24	amod	_	start_char=773|end_char=780
+24	products	product	NOUN	NNS	Number=Plur	22	obj	_	start_char=781|end_char=789|SpaceAfter=No
+25	.	.	PUNCT	.	_	7	punct	_	start_char=789|end_char=790
+
+# text = They do not care about using them,and they thik only visual.
+# sent_id = 12
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=791|end_char=795
+2	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=796|end_char=798
+3	not	not	PART	RB	_	4	advmod	_	start_char=799|end_char=802
+4	care	care	VERB	VB	VerbForm=Inf	0	root	_	start_char=803|end_char=807
+5	about	about	SCONJ	IN	_	6	mark	_	start_char=808|end_char=813
+6	using	use	VERB	VBG	VerbForm=Ger	4	advcl	_	start_char=814|end_char=819
+7	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	6	obj	_	start_char=820|end_char=824|SpaceAfter=No
+8	,	,	PUNCT	,	_	13	punct	_	start_char=824|end_char=825|SpaceAfter=No
+9	and	and	CCONJ	CC	_	13	cc	_	start_char=825|end_char=828
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=829|end_char=833|SpacesAfter=\s\s
+11	thik	thik	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=835|end_char=839|SpacesAfter=\s\s
+12	only	only	ADV	RB	_	13	advmod	_	start_char=841|end_char=845
+13	visual	visual	ADJ	JJ	Degree=Pos	4	conj	_	start_char=846|end_char=852|SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	start_char=852|end_char=853|SpacesAfter=\n\s\s\s\s\s
+
+# text = For these reasons, I think that it is good that most advertisements make products seem much better than they really are.
+# sent_id = 13
+1	For	for	ADP	IN	_	3	case	_	start_char=859|end_char=862
+2	these	this	DET	DT	Number=Plur|PronType=Dem	3	det	_	start_char=863|end_char=868
+3	reasons	reason	NOUN	NNS	Number=Plur	6	obl	_	start_char=869|end_char=876|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=876|end_char=877
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=878|end_char=879
+6	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=880|end_char=885
+7	that	that	SCONJ	IN	_	10	mark	_	start_char=886|end_char=890
+8	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	expl	_	start_char=891|end_char=893
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=894|end_char=896
+10	good	good	ADJ	JJ	Degree=Pos	6	ccomp	_	start_char=897|end_char=901|SpacesAfter=\s\s
+11	that	that	SCONJ	IN	_	14	mark	_	start_char=903|end_char=907
+12	most	most	ADJ	JJS	Degree=Sup	13	amod	_	start_char=908|end_char=912
+13	advertisements	advertisement	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=913|end_char=927
+14	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	csubj	_	start_char=928|end_char=932
+15	products	product	NOUN	NNS	Number=Plur	14	obj	_	start_char=933|end_char=941
+16	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	xcomp	_	start_char=942|end_char=946
+17	much	much	ADV	RB	_	18	advmod	_	start_char=947|end_char=951
+18	better	good	ADJ	JJR	Degree=Cmp	16	xcomp	_	start_char=952|end_char=958
+19	than	than	SCONJ	IN	_	22	mark	_	start_char=959|end_char=963
+20	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	22	nsubj	_	start_char=964|end_char=968
+21	really	really	ADV	RB	_	22	advmod	_	start_char=969|end_char=975
+22	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	advcl	_	start_char=976|end_char=979|SpaceAfter=No
+23	.	.	PUNCT	.	_	6	punct	_	start_char=979|end_char=980|SpaceAfter=No
+

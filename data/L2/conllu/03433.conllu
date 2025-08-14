@@ -1,0 +1,365 @@
+# text = The most important time
+# sent_id = 0
+1	The	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=0|end_char=3
+2	most	most	ADV	RBS	Degree=Sup	3	advmod	_	start_char=4|end_char=8
+3	important	important	ADJ	JJ	Degree=Pos	4	amod	_	start_char=9|end_char=18
+4	time	time	NOUN	NN	Number=Sing	0	root	_	start_char=19|end_char=23|SpacesAfter=\n\n\s
+
+# text = Nowadays, most of young people do not have enough time to have their own time.
+# sent_id = 1
+1	Nowadays	nowadays	ADV	RB	_	9	advmod	_	start_char=26|end_char=34|SpaceAfter=No
+2	,	,	PUNCT	,	_	9	punct	_	start_char=34|end_char=35
+3	most	most	ADJ	JJS	Degree=Sup	9	nsubj	_	start_char=36|end_char=40
+4	of	of	ADP	IN	_	6	case	_	start_char=41|end_char=43
+5	young	young	ADJ	JJ	Degree=Pos	6	amod	_	start_char=44|end_char=49
+6	people	person	NOUN	NNS	Number=Plur	3	nmod	_	start_char=50|end_char=56
+7	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=57|end_char=59
+8	not	not	PART	RB	_	9	advmod	_	start_char=60|end_char=63
+9	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=64|end_char=68
+10	enough	enough	ADJ	JJ	Degree=Pos	11	amod	_	start_char=69|end_char=75
+11	time	time	NOUN	NN	Number=Sing	9	obj	_	start_char=76|end_char=80
+12	to	to	PART	TO	_	13	mark	_	start_char=81|end_char=83
+13	have	have	VERB	VB	VerbForm=Inf	11	acl	_	start_char=84|end_char=88
+14	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	16	nmod:poss	_	start_char=89|end_char=94
+15	own	own	ADJ	JJ	Degree=Pos	16	amod	_	start_char=95|end_char=98
+16	time	time	NOUN	NN	Number=Sing	13	obj	_	start_char=99|end_char=103|SpaceAfter=No
+17	.	.	PUNCT	.	_	9	punct	_	start_char=103|end_char=104
+
+# text = Some students can not have time for their own work or rest as their parents does not allowed or they have really busy schedule for study.
+# sent_id = 2
+1	Some	some	DET	DT	_	2	det	_	start_char=105|end_char=109
+2	students	student	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=110|end_char=118
+3	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=119|end_char=122
+4	not	not	PART	RB	_	5	advmod	_	start_char=123|end_char=126
+5	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=127|end_char=131
+6	time	time	NOUN	NN	Number=Sing	5	obj	_	start_char=132|end_char=136
+7	for	for	ADP	IN	_	10	case	_	start_char=137|end_char=140
+8	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=141|end_char=146
+9	own	own	ADJ	JJ	Degree=Pos	10	amod	_	start_char=147|end_char=150
+10	work	work	NOUN	NN	Number=Sing	6	nmod	_	start_char=151|end_char=155
+11	or	or	CCONJ	CC	_	12	cc	_	start_char=156|end_char=158
+12	rest	rest	NOUN	NN	Number=Sing	10	conj	_	start_char=159|end_char=163
+13	as	as	SCONJ	IN	_	18	mark	_	start_char=164|end_char=166
+14	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=167|end_char=172
+15	parents	parent	NOUN	NNS	Number=Plur	18	nsubj	_	start_char=173|end_char=180
+16	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	aux	_	start_char=181|end_char=185
+17	not	not	PART	RB	_	18	advmod	_	start_char=186|end_char=189
+18	allowed	allow	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	5	advcl	_	start_char=190|end_char=197
+19	or	or	CCONJ	CC	_	21	cc	_	start_char=198|end_char=200
+20	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	21	nsubj	_	start_char=201|end_char=205
+21	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	conj	_	start_char=206|end_char=210
+22	really	really	ADV	RB	_	23	advmod	_	start_char=211|end_char=217
+23	busy	busy	ADJ	JJ	Degree=Pos	24	amod	_	start_char=218|end_char=222
+24	schedule	schedule	NOUN	NN	Number=Sing	21	obj	_	start_char=223|end_char=231
+25	for	for	ADP	IN	_	26	case	_	start_char=232|end_char=235
+26	study	study	NOUN	NN	Number=Sing	21	obl	_	start_char=236|end_char=241|SpaceAfter=No
+27	.	.	PUNCT	.	_	5	punct	_	start_char=241|end_char=242
+
+# text = So I think young people does not have enough time to help their communities.
+# sent_id = 3
+1	So	so	ADV	RB	_	3	advmod	_	start_char=243|end_char=245
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=246|end_char=247
+3	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=248|end_char=253
+4	young	young	ADJ	JJ	Degree=Pos	5	amod	_	start_char=254|end_char=259
+5	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=260|end_char=266
+6	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux	_	start_char=267|end_char=271
+7	not	not	PART	RB	_	8	advmod	_	start_char=272|end_char=275
+8	have	have	VERB	VB	VerbForm=Inf	3	ccomp	_	start_char=276|end_char=280
+9	enough	enough	ADJ	JJ	Degree=Pos	10	amod	_	start_char=281|end_char=287
+10	time	time	NOUN	NN	Number=Sing	8	obj	_	start_char=288|end_char=292
+11	to	to	PART	TO	_	12	mark	_	start_char=293|end_char=295
+12	help	help	VERB	VB	VerbForm=Inf	10	acl	_	start_char=296|end_char=300
+13	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=301|end_char=306
+14	communities	community	NOUN	NNS	Number=Plur	12	obj	_	start_char=307|end_char=318|SpaceAfter=No
+15	.	.	PUNCT	.	_	3	punct	_	start_char=318|end_char=319
+
+# text = Now I want to talk about the time as they have and the reason why I think young people do not have time.
+# sent_id = 4
+1	Now	now	ADV	RB	_	3	advmod	_	start_char=320|end_char=323
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=324|end_char=325
+3	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=326|end_char=330
+4	to	to	PART	TO	_	5	mark	_	start_char=331|end_char=333
+5	talk	talk	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=334|end_char=338
+6	about	about	ADP	IN	_	8	case	_	start_char=339|end_char=344
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=345|end_char=348
+8	time	time	NOUN	NN	Number=Sing	5	obl	_	start_char=349|end_char=353
+9	as	as	SCONJ	IN	_	11	mark	_	start_char=354|end_char=356
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=357|end_char=361
+11	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl	_	start_char=362|end_char=366
+12	and	and	CCONJ	CC	_	14	cc	_	start_char=367|end_char=370
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=371|end_char=374
+14	reason	reason	NOUN	NN	Number=Sing	8	conj	_	start_char=375|end_char=381
+15	why	why	ADV	WRB	PronType=Rel	17	advmod	_	start_char=382|end_char=385
+16	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	17	nsubj	_	start_char=386|end_char=387
+17	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	start_char=388|end_char=393
+18	young	young	ADJ	JJ	Degree=Pos	19	amod	_	start_char=394|end_char=399
+19	people	person	NOUN	NNS	Number=Plur	22	nsubj	_	start_char=400|end_char=406
+20	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	aux	_	start_char=407|end_char=409
+21	not	not	PART	RB	_	22	advmod	_	start_char=410|end_char=413
+22	have	have	VERB	VB	VerbForm=Inf	17	ccomp	_	start_char=414|end_char=418
+23	time	time	NOUN	NN	Number=Sing	22	obj	_	start_char=419|end_char=423|SpaceAfter=No
+24	.	.	PUNCT	.	_	3	punct	_	start_char=423|end_char=424|SpacesAfter=\n\n\s
+
+# text = I have seen many students who spend hard time to study their school work and keep their busy schedules.
+# sent_id = 5
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=427|end_char=428
+2	have	have	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=429|end_char=433
+3	seen	see	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=434|end_char=438
+4	many	many	ADJ	JJ	Degree=Pos	5	amod	_	start_char=439|end_char=443
+5	students	student	NOUN	NNS	Number=Plur	3	obj	_	start_char=444|end_char=452
+6	who	who	PRON	WP	PronType=Rel	7	nsubj	_	start_char=453|end_char=456
+7	spend	spend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	start_char=457|end_char=462
+8	hard	hard	ADJ	JJ	Degree=Pos	9	amod	_	start_char=463|end_char=467
+9	time	time	NOUN	NN	Number=Sing	7	obj	_	start_char=468|end_char=472
+10	to	to	PART	TO	_	11	mark	_	start_char=473|end_char=475
+11	study	study	VERB	VB	VerbForm=Inf	7	advcl	_	start_char=476|end_char=481
+12	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=482|end_char=487
+13	school	school	NOUN	NN	Number=Sing	14	compound	_	start_char=488|end_char=494
+14	work	work	NOUN	NN	Number=Sing	11	obj	_	start_char=495|end_char=499
+15	and	and	CCONJ	CC	_	16	cc	_	start_char=500|end_char=503
+16	keep	keep	VERB	VB	Mood=Ind|Number=Plur|Person=3|VerbForm=Fin	11	conj	_	start_char=504|end_char=508
+17	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	19	nmod:poss	_	start_char=509|end_char=514
+18	busy	busy	ADJ	JJ	Degree=Pos	19	amod	_	start_char=515|end_char=519
+19	schedules	schedule	NOUN	NNS	Number=Plur	16	obj	_	start_char=520|end_char=529|SpaceAfter=No
+20	.	.	PUNCT	.	_	3	punct	_	start_char=529|end_char=530
+
+# text = I think the students have to have enough time to help their communities.
+# sent_id = 6
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=531|end_char=532
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=533|end_char=538
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=539|end_char=542
+4	students	student	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=543|end_char=551
+5	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=552|end_char=556
+6	to	to	PART	TO	_	7	mark	_	start_char=557|end_char=559
+7	have	have	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=560|end_char=564
+8	enough	enough	ADJ	JJ	Degree=Pos	9	amod	_	start_char=565|end_char=571
+9	time	time	NOUN	NN	Number=Sing	7	obj	_	start_char=572|end_char=576
+10	to	to	PART	TO	_	11	mark	_	start_char=577|end_char=579
+11	help	help	VERB	VB	VerbForm=Inf	7	advcl	_	start_char=580|end_char=584
+12	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=585|end_char=590
+13	communities	community	NOUN	NNS	Number=Plur	11	obj	_	start_char=591|end_char=602|SpaceAfter=No
+14	.	.	PUNCT	.	_	2	punct	_	start_char=602|end_char=603
+
+# text = It is because during they are helping their communities, they can get lots of life experiences which give them more important knowledge than the study in their school.
+# sent_id = 7
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	nsubj:outer	_	start_char=604|end_char=606
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=607|end_char=609
+3	because	because	SCONJ	IN	_	13	mark	_	start_char=610|end_char=617
+4	during	during	SCONJ	IN	_	7	mark	_	start_char=618|end_char=624
+5	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	start_char=625|end_char=629
+6	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=630|end_char=633
+7	helping	help	VERB	VBG	Tense=Pres|VerbForm=Part	13	advcl	_	start_char=634|end_char=641
+8	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=642|end_char=647
+9	communities	community	NOUN	NNS	Number=Plur	7	obj	_	start_char=648|end_char=659|SpaceAfter=No
+10	,	,	PUNCT	,	_	7	punct	_	start_char=659|end_char=660
+11	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=661|end_char=665
+12	can	can	AUX	MD	VerbForm=Fin	13	aux	_	start_char=666|end_char=669
+13	get	get	VERB	VB	VerbForm=Inf	0	root	_	start_char=670|end_char=673
+14	lots	lot	NOUN	NNS	Number=Plur	13	obj	_	start_char=674|end_char=678
+15	of	of	ADP	IN	_	17	case	_	start_char=679|end_char=681
+16	life	life	NOUN	NN	Number=Sing	17	compound	_	start_char=682|end_char=686
+17	experiences	experience	NOUN	NNS	Number=Plur	14	nmod	_	start_char=687|end_char=698
+18	which	which	PRON	WDT	PronType=Rel	19	nsubj	_	start_char=699|end_char=704
+19	give	give	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	acl:relcl	_	start_char=705|end_char=709
+20	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	19	iobj	_	start_char=710|end_char=714
+21	more	more	ADV	RBR	Degree=Cmp	22	advmod	_	start_char=715|end_char=719
+22	important	important	ADJ	JJ	Degree=Pos	23	amod	_	start_char=720|end_char=729
+23	knowledge	knowledge	NOUN	NN	Number=Sing	19	obj	_	start_char=730|end_char=739
+24	than	than	ADP	IN	_	26	case	_	start_char=740|end_char=744
+25	the	the	DET	DT	Definite=Def|PronType=Art	26	det	_	start_char=745|end_char=748
+26	study	study	NOUN	NN	Number=Sing	23	nmod	_	start_char=749|end_char=754
+27	in	in	ADP	IN	_	29	case	_	start_char=755|end_char=757
+28	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	29	nmod:poss	_	start_char=758|end_char=763
+29	school	school	NOUN	NN	Number=Sing	26	nmod	_	start_char=764|end_char=770|SpaceAfter=No
+30	.	.	PUNCT	.	_	13	punct	_	start_char=770|end_char=771
+
+# text = Some times life experiences bring really important things to people to know for their life.
+# sent_id = 8
+1	Some	some	DET	DT	_	2	det	_	start_char=772|end_char=776
+2	times	time	NOUN	NNS	Number=Plur	5	obl:tmod	_	start_char=777|end_char=782
+3	life	life	NOUN	NN	Number=Sing	4	compound	_	start_char=783|end_char=787
+4	experiences	experience	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=788|end_char=799
+5	bring	bring	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=800|end_char=805
+6	really	really	ADV	RB	Degree=Pos	7	advmod	_	start_char=806|end_char=812
+7	important	important	ADJ	JJ	Degree=Pos	8	amod	_	start_char=813|end_char=822
+8	things	thing	NOUN	NNS	Number=Plur	5	obj	_	start_char=823|end_char=829
+9	to	to	ADP	IN	_	10	case	_	start_char=830|end_char=832
+10	people	person	NOUN	NNS	Number=Plur	5	obl	_	start_char=833|end_char=839
+11	to	to	PART	TO	_	12	mark	_	start_char=840|end_char=842
+12	know	know	VERB	VB	VerbForm=Inf	5	advcl	_	start_char=843|end_char=847
+13	for	for	ADP	IN	_	15	case	_	start_char=848|end_char=851
+14	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=852|end_char=857
+15	life	life	NOUN	NN	Number=Sing	12	obl	_	start_char=858|end_char=862|SpaceAfter=No
+16	.	.	PUNCT	.	_	5	punct	_	start_char=862|end_char=863
+
+# text = Also the communities are important just like life experience.
+# sent_id = 9
+1	Also	also	ADV	RB	_	5	advmod	_	start_char=864|end_char=868
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=869|end_char=872
+3	communities	community	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=873|end_char=884
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=885|end_char=888
+5	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=889|end_char=898
+6	just	just	ADV	RB	_	9	advmod	_	start_char=899|end_char=903
+7	like	like	ADP	IN	_	9	case	_	start_char=904|end_char=908
+8	life	life	NOUN	NN	Number=Sing	9	compound	_	start_char=909|end_char=913
+9	experience	experience	NOUN	NN	Number=Sing	5	obl	_	start_char=914|end_char=924|SpaceAfter=No
+10	.	.	PUNCT	.	_	5	punct	_	start_char=924|end_char=925
+
+# text = They will get many thing which they want to know, when they are talking or chetting with others and friends.
+# sent_id = 10
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=926|end_char=930|SpacesAfter=\s\s
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=932|end_char=936
+3	get	get	VERB	VB	VerbForm=Inf	0	root	_	start_char=937|end_char=940
+4	many	many	ADJ	JJ	Degree=Pos	5	amod	_	start_char=941|end_char=945
+5	thing	thing	NOUN	NN	Number=Sing	3	obj	_	start_char=946|end_char=951
+6	which	which	PRON	WDT	PronType=Rel	10	obj	_	start_char=952|end_char=957
+7	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	8	nsubj	_	start_char=958|end_char=962
+8	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	start_char=963|end_char=967
+9	to	to	PART	TO	_	10	mark	_	start_char=968|end_char=970
+10	know	know	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=971|end_char=975|SpaceAfter=No
+11	,	,	PUNCT	,	_	15	punct	_	start_char=975|end_char=976
+12	when	when	ADV	WRB	PronType=Int	15	advmod	_	start_char=977|end_char=981
+13	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	15	nsubj	_	start_char=982|end_char=986
+14	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	aux	_	start_char=987|end_char=990
+15	talking	talk	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	_	start_char=991|end_char=998
+16	or	or	CCONJ	CC	_	17	cc	_	start_char=999|end_char=1001
+17	chetting	chet	VERB	VBG	Tense=Pres|VerbForm=Part	15	conj	_	start_char=1002|end_char=1010
+18	with	with	ADP	IN	_	19	case	_	start_char=1011|end_char=1015
+19	others	other	NOUN	NNS	Number=Plur	15	obl	_	start_char=1016|end_char=1022
+20	and	and	CCONJ	CC	_	21	cc	_	start_char=1023|end_char=1026
+21	friends	friend	NOUN	NNS	Number=Plur	19	conj	_	start_char=1027|end_char=1034|SpaceAfter=No
+22	.	.	PUNCT	.	_	3	punct	_	start_char=1034|end_char=1035
+
+# text = For example, if we study with others, we can get much imformations which very useful than studying by our selves.
+# sent_id = 11
+1	For	for	ADP	IN	_	2	case	_	start_char=1036|end_char=1039
+2	example	example	NOUN	NN	Number=Sing	12	obl	_	start_char=1040|end_char=1047|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1047|end_char=1048
+4	if	if	SCONJ	IN	_	6	mark	_	start_char=1049|end_char=1051
+5	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	start_char=1052|end_char=1054
+6	study	study	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	12	advcl	_	start_char=1055|end_char=1060
+7	with	with	ADP	IN	_	8	case	_	start_char=1061|end_char=1065
+8	others	other	NOUN	NNS	Number=Plur	6	obl	_	start_char=1066|end_char=1072|SpaceAfter=No
+9	,	,	PUNCT	,	_	6	punct	_	start_char=1072|end_char=1073
+10	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	12	nsubj	_	start_char=1074|end_char=1076
+11	can	can	AUX	MD	VerbForm=Fin	12	aux	_	start_char=1077|end_char=1080
+12	get	get	VERB	VB	VerbForm=Inf	0	root	_	start_char=1081|end_char=1084
+13	much	much	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1085|end_char=1089
+14	imformations	imformation	NOUN	NNS	Number=Plur	12	obj	_	start_char=1090|end_char=1102
+15	which	which	PRON	WDT	PronType=Rel	17	nsubj	_	start_char=1103|end_char=1108
+16	very	very	ADV	RB	_	17	advmod	_	start_char=1109|end_char=1113
+17	useful	useful	ADJ	JJ	Degree=Pos	14	acl:relcl	_	start_char=1114|end_char=1120
+18	than	than	SCONJ	IN	_	19	mark	_	start_char=1121|end_char=1125
+19	studying	study	VERB	VBG	VerbForm=Ger	17	advcl	_	start_char=1126|end_char=1134
+20	by	by	ADP	IN	_	22	case	_	start_char=1135|end_char=1137
+21	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	22	nmod:poss	_	start_char=1138|end_char=1141
+22	selves	selve	NOUN	NNS	Number=Plur	19	obl	_	start_char=1142|end_char=1148|SpaceAfter=No
+23	.	.	PUNCT	.	_	12	punct	_	start_char=1148|end_char=1149
+
+# text = Nowadays, our life is changing and people can not get their own time anymore.
+# sent_id = 12
+1	Nowadays	nowadays	ADV	RB	_	6	advmod	_	start_char=1150|end_char=1158|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=1158|end_char=1159
+3	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=1160|end_char=1163
+4	life	life	NOUN	NN	Number=Sing	6	nsubj	_	start_char=1164|end_char=1168
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=1169|end_char=1171
+6	changing	change	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1172|end_char=1180
+7	and	and	CCONJ	CC	_	11	cc	_	start_char=1181|end_char=1184
+8	people	person	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=1185|end_char=1191
+9	can	can	AUX	MD	VerbForm=Fin	11	aux	_	start_char=1192|end_char=1195
+10	not	not	PART	RB	_	11	advmod	_	start_char=1196|end_char=1199
+11	get	get	VERB	VB	VerbForm=Inf	6	conj	_	start_char=1200|end_char=1203
+12	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=1204|end_char=1209
+13	own	own	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1210|end_char=1213
+14	time	time	NOUN	NN	Number=Sing	11	obj	_	start_char=1214|end_char=1218
+15	anymore	anymore	ADV	RB	_	11	advmod	_	start_char=1219|end_char=1226|SpaceAfter=No
+16	.	.	PUNCT	.	_	6	punct	_	start_char=1226|end_char=1227
+
+# text = Also young people are busy to live in these days and it is same happening to students.
+# sent_id = 13
+1	Also	also	ADV	RB	_	5	advmod	_	start_char=1228|end_char=1232
+2	young	young	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1233|end_char=1238
+3	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1239|end_char=1245
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1246|end_char=1249
+5	busy	busy	ADJ	JJ	Degree=Pos	0	root	_	start_char=1250|end_char=1254
+6	to	to	PART	TO	_	7	mark	_	start_char=1255|end_char=1257
+7	live	live	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=1258|end_char=1262
+8	in	in	ADP	IN	_	7	obl	_	start_char=1263|end_char=1265
+9	these	this	DET	DT	Number=Plur|PronType=Dem	10	det	_	start_char=1266|end_char=1271
+10	days	day	NOUN	NNS	Number=Plur	7	obl:tmod	_	start_char=1272|end_char=1276
+11	and	and	CCONJ	CC	_	14	cc	_	start_char=1277|end_char=1280
+12	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	14	expl	_	start_char=1281|end_char=1283
+13	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=1284|end_char=1286
+14	same	same	ADJ	JJ	Degree=Pos	5	conj	_	start_char=1287|end_char=1291
+15	happening	happen	VERB	VBG	VerbForm=Ger	14	csubj	_	start_char=1292|end_char=1301
+16	to	to	ADP	IN	_	17	case	_	start_char=1302|end_char=1304
+17	students	student	NOUN	NNS	Number=Plur	15	obl	_	start_char=1305|end_char=1313|SpaceAfter=No
+18	.	.	PUNCT	.	_	5	punct	_	start_char=1313|end_char=1314|SpacesAfter=\s\n\n\s
+
+# text = In my opinion, if we have free time to communicate with people and have some rest time, even if we have busy schedule, it will bring better conditions and results to them.
+# sent_id = 14
+1	In	in	ADP	IN	_	3	case	_	start_char=1318|end_char=1320
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=1321|end_char=1323
+3	opinion	opinion	NOUN	NN	Number=Sing	29	obl	_	start_char=1324|end_char=1331|SpaceAfter=No
+4	,	,	PUNCT	,	_	29	punct	_	start_char=1331|end_char=1332
+5	if	if	SCONJ	IN	_	7	mark	_	start_char=1333|end_char=1335
+6	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	start_char=1336|end_char=1338
+7	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	29	advcl	_	start_char=1339|end_char=1343
+8	free	free	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1344|end_char=1348
+9	time	time	NOUN	NN	Number=Sing	7	obj	_	start_char=1349|end_char=1353
+10	to	to	PART	TO	_	11	mark	_	start_char=1354|end_char=1356
+11	communicate	communicate	VERB	VB	VerbForm=Inf	9	acl	_	start_char=1357|end_char=1368
+12	with	with	ADP	IN	_	13	case	_	start_char=1369|end_char=1373
+13	people	person	NOUN	NNS	Number=Plur	11	obl	_	start_char=1374|end_char=1380
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=1381|end_char=1384
+15	have	have	VERB	VB	VerbForm=Inf	11	conj	_	start_char=1385|end_char=1389
+16	some	some	DET	DT	_	18	det	_	start_char=1390|end_char=1394
+17	rest	rest	NOUN	NN	Number=Sing	18	compound	_	start_char=1395|end_char=1399
+18	time	time	NOUN	NN	Number=Sing	15	obj	_	start_char=1400|end_char=1404|SpaceAfter=No
+19	,	,	PUNCT	,	_	7	punct	_	start_char=1404|end_char=1405
+20	even	even	ADV	RB	_	23	advmod	_	start_char=1406|end_char=1410
+21	if	if	SCONJ	IN	_	23	mark	_	start_char=1411|end_char=1413
+22	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	23	nsubj	_	start_char=1414|end_char=1416
+23	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	29	advcl	_	start_char=1417|end_char=1421
+24	busy	busy	ADJ	JJ	Degree=Pos	25	amod	_	start_char=1422|end_char=1426
+25	schedule	schedule	NOUN	NN	Number=Sing	23	obj	_	start_char=1427|end_char=1435|SpaceAfter=No
+26	,	,	PUNCT	,	_	7	punct	_	start_char=1435|end_char=1436
+27	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	29	nsubj	_	start_char=1437|end_char=1439
+28	will	will	AUX	MD	VerbForm=Fin	29	aux	_	start_char=1440|end_char=1444
+29	bring	bring	VERB	VB	VerbForm=Inf	0	root	_	start_char=1445|end_char=1450
+30	better	good	ADJ	JJR	Degree=Cmp	31	amod	_	start_char=1451|end_char=1457
+31	conditions	condition	NOUN	NNS	Number=Plur	29	obj	_	start_char=1458|end_char=1468
+32	and	and	CCONJ	CC	_	33	cc	_	start_char=1469|end_char=1472
+33	results	result	NOUN	NNS	Number=Plur	31	conj	_	start_char=1473|end_char=1480
+34	to	to	ADP	IN	_	35	case	_	start_char=1481|end_char=1483
+35	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	29	obl	_	start_char=1484|end_char=1488|SpaceAfter=No
+36	.	.	PUNCT	.	_	29	punct	_	start_char=1488|end_char=1489
+
+# text = I believe that if they have time to help their communications, they will get clear idea to study more effectively with better conditions.
+# sent_id = 15
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1490|end_char=1491
+2	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1492|end_char=1499
+3	that	that	SCONJ	IN	_	15	mark	_	start_char=1500|end_char=1504|SpacesAfter=\s\s
+4	if	if	SCONJ	IN	_	6	mark	_	start_char=1506|end_char=1508
+5	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=1509|end_char=1513
+6	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	start_char=1514|end_char=1518
+7	time	time	NOUN	NN	Number=Sing	6	obj	_	start_char=1519|end_char=1523
+8	to	to	PART	TO	_	9	mark	_	start_char=1524|end_char=1526
+9	help	help	VERB	VB	VerbForm=Inf	7	acl	_	start_char=1527|end_char=1531
+10	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	11	nmod:poss	_	start_char=1532|end_char=1537
+11	communications	communication	NOUN	NNS	Number=Plur	9	obj	_	start_char=1538|end_char=1552|SpaceAfter=No
+12	,	,	PUNCT	,	_	6	punct	_	start_char=1552|end_char=1553
+13	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	15	nsubj	_	start_char=1554|end_char=1558
+14	will	will	AUX	MD	VerbForm=Fin	15	aux	_	start_char=1559|end_char=1563
+15	get	get	VERB	VB	VerbForm=Inf	2	ccomp	_	start_char=1564|end_char=1567|SpacesAfter=\s\s
+16	clear	clear	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1569|end_char=1574
+17	idea	idea	NOUN	NN	Number=Sing	15	obj	_	start_char=1575|end_char=1579
+18	to	to	PART	TO	_	19	mark	_	start_char=1580|end_char=1582
+19	study	study	VERB	VB	VerbForm=Inf	17	acl	_	start_char=1583|end_char=1588
+20	more	more	ADV	RBR	Degree=Cmp	21	advmod	_	start_char=1589|end_char=1593
+21	effectively	effectively	ADV	RB	_	19	advmod	_	start_char=1594|end_char=1605
+22	with	with	ADP	IN	_	24	case	_	start_char=1606|end_char=1610
+23	better	good	ADJ	JJR	Degree=Cmp	24	amod	_	start_char=1611|end_char=1617
+24	conditions	condition	NOUN	NNS	Number=Plur	19	obl	_	start_char=1618|end_char=1628|SpaceAfter=No
+25	.	.	PUNCT	.	_	2	punct	_	start_char=1628|end_char=1629|SpaceAfter=No
+

@@ -1,0 +1,389 @@
+# text = In my opinion, understanding ideas and concepts are more important than just learn facts.
+# sent_id = 0
+1	In	in	ADP	IN	_	3	case	_	start_char=1|end_char=3|SpacesBefore=\t
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=4|end_char=6
+3	opinion	opinion	NOUN	NN	Number=Sing	11	obl	_	start_char=7|end_char=14|SpaceAfter=No
+4	,	,	PUNCT	,	_	11	punct	_	start_char=14|end_char=15
+5	understanding	understanding	NOUN	NN	Number=Sing	6	amod	_	start_char=16|end_char=29
+6	ideas	idea	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=30|end_char=35
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=36|end_char=39
+8	concepts	concept	NOUN	NNS	Number=Plur	6	conj	_	start_char=40|end_char=48
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=49|end_char=52
+10	more	more	ADV	RBR	Degree=Cmp	11	advmod	_	start_char=53|end_char=57
+11	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=58|end_char=67
+12	than	than	ADP	IN	_	14	mark	_	start_char=68|end_char=72
+13	just	just	ADV	RB	_	14	advmod	_	start_char=73|end_char=77
+14	learn	learn	VERB	VB	VerbForm=Inf	11	advcl	_	start_char=78|end_char=83
+15	facts	fact	NOUN	NNS	Number=Plur	14	obj	_	start_char=84|end_char=89|SpaceAfter=No
+16	.	.	PUNCT	.	_	11	punct	_	start_char=89|end_char=90
+
+# text = Just learning facts could bring few problems to students.
+# sent_id = 1
+1	Just	just	ADV	RB	_	3	advmod	_	start_char=91|end_char=95
+2	learning	learning	NOUN	NN	Number=Sing	3	compound	_	start_char=96|end_char=104
+3	facts	fact	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=105|end_char=110
+4	could	could	AUX	MD	VerbForm=Fin	5	aux	_	start_char=111|end_char=116
+5	bring	bring	VERB	VB	VerbForm=Inf	0	root	_	start_char=117|end_char=122
+6	few	few	ADJ	JJ	Degree=Pos	7	amod	_	start_char=123|end_char=126
+7	problems	problem	NOUN	NNS	Number=Plur	5	obj	_	start_char=127|end_char=135
+8	to	to	ADP	IN	_	9	case	_	start_char=136|end_char=138
+9	students	student	NOUN	NNS	Number=Plur	5	obl	_	start_char=139|end_char=147|SpaceAfter=No
+10	.	.	PUNCT	.	_	5	punct	_	start_char=147|end_char=148|SpacesAfter=\n\t
+
+# text = First, if students just learn about the facts of any topics, they might forget them very easily, some students might not forget, because not every body has same style.
+# sent_id = 2
+1	First	first	ADV	RB	NumType=Ord	16	advmod	_	start_char=150|end_char=155|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=155|end_char=156
+3	if	if	SCONJ	IN	_	6	mark	_	start_char=157|end_char=159
+4	students	student	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=160|end_char=168
+5	just	just	ADV	RB	_	6	advmod	_	start_char=169|end_char=173
+6	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	advcl	_	start_char=174|end_char=179
+7	about	about	ADP	IN	_	9	case	_	start_char=180|end_char=185
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=186|end_char=189
+9	facts	fact	NOUN	NNS	Number=Plur	6	obl	_	start_char=190|end_char=195
+10	of	of	ADP	IN	_	12	case	_	start_char=196|end_char=198
+11	any	any	DET	DT	_	12	det	_	start_char=199|end_char=202
+12	topics	topic	NOUN	NNS	Number=Plur	9	nmod	_	start_char=203|end_char=209|SpaceAfter=No
+13	,	,	PUNCT	,	_	6	punct	_	start_char=209|end_char=210
+14	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	16	nsubj	_	start_char=211|end_char=215
+15	might	might	AUX	MD	VerbForm=Fin	16	aux	_	start_char=216|end_char=221
+16	forget	forget	VERB	VB	VerbForm=Inf	0	root	_	start_char=222|end_char=228
+17	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	16	obj	_	start_char=229|end_char=233
+18	very	very	ADV	RB	_	19	advmod	_	start_char=234|end_char=238
+19	easily	easily	ADV	RB	_	16	advmod	_	start_char=239|end_char=245|SpaceAfter=No
+20	,	,	PUNCT	,	_	25	punct	_	start_char=245|end_char=246
+21	some	some	DET	DT	_	22	det	_	start_char=247|end_char=251
+22	students	student	NOUN	NNS	Number=Plur	25	nsubj	_	start_char=252|end_char=260
+23	might	might	AUX	MD	VerbForm=Fin	25	aux	_	start_char=261|end_char=266
+24	not	not	PART	RB	_	25	advmod	_	start_char=267|end_char=270
+25	forget	forget	VERB	VB	VerbForm=Inf	16	parataxis	_	start_char=271|end_char=277|SpaceAfter=No
+26	,	,	PUNCT	,	_	31	punct	_	start_char=277|end_char=278
+27	because	because	SCONJ	IN	_	31	mark	_	start_char=279|end_char=286
+28	not	not	PART	RB	_	30	advmod	_	start_char=287|end_char=290
+29	every	every	DET	DT	_	30	det	_	start_char=291|end_char=296
+30	body	body	NOUN	NN	Number=Sing	31	nsubj	_	start_char=297|end_char=301
+31	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	advcl	_	start_char=302|end_char=305
+32	same	same	ADJ	JJ	Degree=Pos	33	amod	_	start_char=306|end_char=310
+33	style	style	NOUN	NN	Number=Sing	31	obj	_	start_char=311|end_char=316|SpaceAfter=No
+34	.	.	PUNCT	.	_	16	punct	_	start_char=316|end_char=317
+
+# text = However, if they don't understatnd ideas or concepts, they will forget when they don't study facts for a while and try to study again.
+# sent_id = 3
+1	However	however	ADV	RB	_	14	advmod	_	start_char=318|end_char=325|SpaceAfter=No
+2	,	,	PUNCT	,	_	14	punct	_	start_char=325|end_char=326
+3	if	if	SCONJ	IN	_	7	mark	_	start_char=327|end_char=329
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	start_char=330|end_char=334
+5-6	don't	_	_	_	_	_	_	_	start_char=335|end_char=340
+5	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=335|end_char=337
+6	n't	not	PART	RB	_	7	advmod	_	start_char=337|end_char=340
+7	understatnd	understatnd	VERB	VB	VerbForm=Inf	14	advcl	_	start_char=341|end_char=352
+8	ideas	idea	NOUN	NNS	Number=Plur	7	obj	_	start_char=353|end_char=358
+9	or	or	CCONJ	CC	_	10	cc	_	start_char=359|end_char=361
+10	concepts	concept	NOUN	NNS	Number=Plur	8	conj	_	start_char=362|end_char=370|SpaceAfter=No
+11	,	,	PUNCT	,	_	7	punct	_	start_char=370|end_char=371
+12	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	14	nsubj	_	start_char=372|end_char=376
+13	will	will	AUX	MD	VerbForm=Fin	14	aux	_	start_char=377|end_char=381
+14	forget	forget	VERB	VB	VerbForm=Inf	0	root	_	start_char=382|end_char=388
+15	when	when	ADV	WRB	PronType=Int	19	advmod	_	start_char=389|end_char=393
+16	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	19	nsubj	_	start_char=394|end_char=398
+17-18	don't	_	_	_	_	_	_	_	start_char=399|end_char=404
+17	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	aux	_	start_char=399|end_char=401
+18	n't	not	PART	RB	_	19	advmod	_	start_char=401|end_char=404
+19	study	study	VERB	VB	VerbForm=Inf	14	advcl	_	start_char=405|end_char=410
+20	facts	fact	NOUN	NNS	Number=Plur	19	obj	_	start_char=411|end_char=416
+21	for	for	ADP	IN	_	23	case	_	start_char=417|end_char=420
+22	a	a	DET	DT	Definite=Ind|PronType=Art	23	det	_	start_char=421|end_char=422
+23	while	while	NOUN	NN	Number=Sing	19	obl	_	start_char=423|end_char=428
+24	and	and	CCONJ	CC	_	25	cc	_	start_char=429|end_char=432
+25	try	try	VERB	VB	VerbForm=Inf	19	conj	_	start_char=433|end_char=436
+26	to	to	PART	TO	_	27	mark	_	start_char=437|end_char=439
+27	study	study	VERB	VB	VerbForm=Inf	25	xcomp	_	start_char=440|end_char=445
+28	again	again	ADV	RB	_	27	advmod	_	start_char=446|end_char=451|SpaceAfter=No
+29	.	.	PUNCT	.	_	14	punct	_	start_char=451|end_char=452
+
+# text = It is why understanding ideas is important, if they understand ideas and concepts, they won't forget them easily.
+# sent_id = 4
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=453|end_char=455
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=456|end_char=458
+3	why	why	ADV	WRB	PronType=Rel	0	root	_	start_char=459|end_char=462
+4	understanding	understand	VERB	VBG	VerbForm=Ger	7	csubj	_	start_char=463|end_char=476
+5	ideas	idea	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=477|end_char=482
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=483|end_char=485
+7	important	important	ADJ	JJ	Degree=Pos	3	advcl:relcl	_	start_char=486|end_char=495|SpaceAfter=No
+8	,	,	PUNCT	,	_	3	punct	_	start_char=495|end_char=496
+9	if	if	SCONJ	IN	_	11	mark	_	start_char=497|end_char=499
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=500|end_char=504
+11	understand	understand	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	advcl	_	start_char=505|end_char=515
+12	ideas	idea	NOUN	NNS	Number=Plur	11	obj	_	start_char=516|end_char=521
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=522|end_char=525
+14	concepts	concept	NOUN	NNS	Number=Plur	12	conj	_	start_char=526|end_char=534|SpaceAfter=No
+15	,	,	PUNCT	,	_	19	punct	_	start_char=534|end_char=535
+16	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	19	nsubj	_	start_char=536|end_char=540
+17-18	won't	_	_	_	_	_	_	_	start_char=541|end_char=546
+17	wo	will	AUX	MD	VerbForm=Fin	19	aux	_	start_char=541|end_char=543
+18	n't	not	PART	RB	_	19	advmod	_	start_char=543|end_char=546
+19	forget	forget	VERB	VB	VerbForm=Inf	3	advcl:relcl	_	start_char=547|end_char=553
+20	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	19	obj	_	start_char=554|end_char=558
+21	easily	easily	ADV	RB	_	19	advmod	_	start_char=559|end_char=565|SpaceAfter=No
+22	.	.	PUNCT	.	_	3	punct	_	start_char=565|end_char=566|SpacesAfter=\n\t
+
+# text = Second, it is very hard to learn facts without understanding ideas or concepts.
+# sent_id = 5
+1	Second	second	ADV	RB	NumType=Ord	6	advmod	_	start_char=568|end_char=574|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=574|end_char=575
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	expl	_	start_char=576|end_char=578
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=579|end_char=581
+5	very	very	ADV	RB	_	6	advmod	_	start_char=582|end_char=586
+6	hard	hard	ADJ	JJ	Degree=Pos	0	root	_	start_char=587|end_char=591
+7	to	to	PART	TO	_	8	mark	_	start_char=592|end_char=594
+8	learn	learn	VERB	VB	VerbForm=Inf	6	csubj	_	start_char=595|end_char=600
+9	facts	fact	NOUN	NNS	Number=Plur	8	obj	_	start_char=601|end_char=606
+10	without	without	SCONJ	IN	_	11	mark	_	start_char=607|end_char=614
+11	understanding	understand	VERB	VBG	VerbForm=Ger	8	advcl	_	start_char=615|end_char=628
+12	ideas	idea	NOUN	NNS	Number=Plur	11	obj	_	start_char=629|end_char=634
+13	or	or	CCONJ	CC	_	14	cc	_	start_char=635|end_char=637
+14	concepts	concept	NOUN	NNS	Number=Plur	12	conj	_	start_char=638|end_char=646|SpaceAfter=No
+15	.	.	PUNCT	.	_	6	punct	_	start_char=646|end_char=647
+
+# text = Especially, for young students like elementray to middle school, they need to understand ideas before they learn facts, because most of thing they learn in school for example are the stuffs that they never heard about.
+# sent_id = 6
+1	Especially	especially	ADV	RB	_	13	advmod	_	start_char=648|end_char=658|SpaceAfter=No
+2	,	,	PUNCT	,	_	13	punct	_	start_char=658|end_char=659
+3	for	for	ADP	IN	_	5	case	_	start_char=660|end_char=663
+4	young	young	ADJ	JJ	Degree=Pos	5	amod	_	start_char=664|end_char=669
+5	students	student	NOUN	NNS	Number=Plur	13	obl	_	start_char=670|end_char=678
+6	like	like	ADP	IN	_	7	case	_	start_char=679|end_char=683
+7	elementray	elementray	NOUN	NN	Number=Sing	5	nmod	_	start_char=684|end_char=694
+8	to	to	ADP	IN	_	10	case	_	start_char=695|end_char=697
+9	middle	middle	ADJ	JJ	Degree=Pos	10	amod	_	start_char=698|end_char=704
+10	school	school	NOUN	NN	Number=Sing	7	nmod	_	start_char=705|end_char=711|SpaceAfter=No
+11	,	,	PUNCT	,	_	13	punct	_	start_char=711|end_char=712
+12	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=713|end_char=717
+13	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=718|end_char=722
+14	to	to	PART	TO	_	15	mark	_	start_char=723|end_char=725
+15	understand	understand	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=726|end_char=736
+16	ideas	idea	NOUN	NNS	Number=Plur	15	obj	_	start_char=737|end_char=742
+17	before	before	SCONJ	IN	_	19	mark	_	start_char=743|end_char=749
+18	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	19	nsubj	_	start_char=750|end_char=754
+19	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	start_char=755|end_char=760
+20	facts	fact	NOUN	NNS	Number=Plur	19	obj	_	start_char=761|end_char=766|SpaceAfter=No
+21	,	,	PUNCT	,	_	34	punct	_	start_char=766|end_char=767
+22	because	because	SCONJ	IN	_	34	mark	_	start_char=768|end_char=775
+23	most	most	ADJ	JJS	Degree=Sup	34	nsubj	_	start_char=776|end_char=780
+24	of	of	ADP	IN	_	25	case	_	start_char=781|end_char=783
+25	thing	thing	NOUN	NN	Number=Sing	23	nmod	_	start_char=784|end_char=789
+26	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	27	nsubj	_	start_char=790|end_char=794
+27	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	acl:relcl	_	start_char=795|end_char=800
+28	in	in	ADP	IN	_	29	case	_	start_char=801|end_char=803
+29	school	school	NOUN	NN	Number=Sing	27	obl	_	start_char=804|end_char=810
+30	for	for	ADP	IN	_	31	case	_	start_char=811|end_char=814
+31	example	example	NOUN	NN	Number=Sing	27	obl	_	start_char=815|end_char=822
+32	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	34	cop	_	start_char=823|end_char=826
+33	the	the	DET	DT	Definite=Def|PronType=Art	34	det	_	start_char=827|end_char=830
+34	stuffs	stuff	NOUN	NNS	Number=Plur	15	advcl	_	start_char=831|end_char=837
+35	that	that	PRON	WDT	PronType=Rel	38	obl	_	start_char=838|end_char=842
+36	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	38	nsubj	_	start_char=843|end_char=847
+37	never	never	ADV	RB	_	38	advmod	_	start_char=848|end_char=853
+38	heard	hear	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	34	acl:relcl	_	start_char=854|end_char=859
+39	about	about	ADP	IN	_	35	case	_	start_char=860|end_char=865|SpaceAfter=No
+40	.	.	PUNCT	.	_	13	punct	_	start_char=865|end_char=866
+
+# text = Therefore, if they just learn facts and not understanding ideas and concepts, they will get hard time in later like high school or college, even they still remember the facts.
+# sent_id = 7
+1	Therefore	therefore	ADV	RB	_	17	advmod	_	start_char=867|end_char=876|SpaceAfter=No
+2	,	,	PUNCT	,	_	17	punct	_	start_char=876|end_char=877
+3	if	if	SCONJ	IN	_	6	mark	_	start_char=878|end_char=880
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=881|end_char=885
+5	just	just	ADV	RB	_	6	advmod	_	start_char=886|end_char=890
+6	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	_	start_char=891|end_char=896
+7	facts	fact	NOUN	NNS	Number=Plur	6	obj	_	start_char=897|end_char=902
+8	and	and	CCONJ	CC	_	10	cc	_	start_char=903|end_char=906
+9	not	not	PART	RB	_	10	advmod	_	start_char=907|end_char=910
+10	understanding	understand	VERB	VBG	VerbForm=Ger	6	conj	_	start_char=911|end_char=924
+11	ideas	idea	NOUN	NNS	Number=Plur	10	obj	_	start_char=925|end_char=930
+12	and	and	CCONJ	CC	_	13	cc	_	start_char=931|end_char=934
+13	concepts	concept	NOUN	NNS	Number=Plur	11	conj	_	start_char=935|end_char=943|SpaceAfter=No
+14	,	,	PUNCT	,	_	6	punct	_	start_char=943|end_char=944
+15	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	17	nsubj	_	start_char=945|end_char=949
+16	will	will	AUX	MD	VerbForm=Fin	17	aux	_	start_char=950|end_char=954
+17	get	get	VERB	VB	VerbForm=Inf	0	root	_	start_char=955|end_char=958
+18	hard	hard	ADJ	JJ	Degree=Pos	19	amod	_	start_char=959|end_char=963
+19	time	time	NOUN	NN	Number=Sing	17	obj	_	start_char=964|end_char=968
+20	in	in	ADP	IN	_	21	case	_	start_char=969|end_char=971
+21	later	late	ADV	RBR	Degree=Cmp	17	obl	_	start_char=972|end_char=977
+22	like	like	ADP	IN	_	24	case	_	start_char=978|end_char=982
+23	high	high	ADJ	JJ	Degree=Pos	24	amod	_	start_char=983|end_char=987
+24	school	school	NOUN	NN	Number=Sing	17	obl	_	start_char=988|end_char=994
+25	or	or	CCONJ	CC	_	26	cc	_	start_char=995|end_char=997
+26	college	college	NOUN	NN	Number=Sing	24	conj	_	start_char=998|end_char=1005|SpaceAfter=No
+27	,	,	PUNCT	,	_	31	punct	_	start_char=1005|end_char=1006
+28	even	even	ADV	RB	_	31	advmod	_	start_char=1007|end_char=1011
+29	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	31	nsubj	_	start_char=1012|end_char=1016
+30	still	still	ADV	RB	_	31	advmod	_	start_char=1017|end_char=1022
+31	remember	remember	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	parataxis	_	start_char=1023|end_char=1031
+32	the	the	DET	DT	Definite=Def|PronType=Art	33	det	_	start_char=1032|end_char=1035
+33	facts	fact	NOUN	NNS	Number=Plur	31	obj	_	start_char=1036|end_char=1041|SpaceAfter=No
+34	.	.	PUNCT	.	_	17	punct	_	start_char=1041|end_char=1042|SpacesAfter=\n\t
+
+# text = Third, they cannot discuss about the thing that they learned, if they only know about the facts, because they wouldn't know what they should discuss about, for example, students learn about the facts of soda, they can't discuss what are the pros of soda and what are the cons of soda.
+# sent_id = 8
+1	Third	third	ADV	RB	NumType=Ord	6	advmod	_	start_char=1044|end_char=1049|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1049|end_char=1050
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=1051|end_char=1055
+4-5	cannot	_	_	_	_	_	_	_	start_char=1056|end_char=1062
+4	can	can	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1056|end_char=1059
+5	not	not	PART	RB	_	6	advmod	_	start_char=1059|end_char=1062
+6	discuss	discuss	VERB	VB	VerbForm=Inf	0	root	_	start_char=1063|end_char=1070
+7	about	about	ADP	IN	_	9	case	_	start_char=1071|end_char=1076
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1077|end_char=1080
+9	thing	thing	NOUN	NN	Number=Sing	6	obl	_	start_char=1081|end_char=1086
+10	that	that	PRON	WDT	PronType=Rel	12	obj	_	start_char=1087|end_char=1091
+11	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=1092|end_char=1096
+12	learned	learn	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	9	acl:relcl	_	start_char=1097|end_char=1104|SpaceAfter=No
+13	,	,	PUNCT	,	_	17	punct	_	start_char=1104|end_char=1105
+14	if	if	SCONJ	IN	_	17	mark	_	start_char=1106|end_char=1108
+15	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	17	nsubj	_	start_char=1109|end_char=1113
+16	only	only	ADV	RB	_	17	advmod	_	start_char=1114|end_char=1118
+17	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	_	start_char=1119|end_char=1123
+18	about	about	ADP	IN	_	20	case	_	start_char=1124|end_char=1129
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=1130|end_char=1133
+20	facts	fact	NOUN	NNS	Number=Plur	17	obl	_	start_char=1134|end_char=1139|SpaceAfter=No
+21	,	,	PUNCT	,	_	26	punct	_	start_char=1139|end_char=1140
+22	because	because	SCONJ	IN	_	26	mark	_	start_char=1141|end_char=1148
+23	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	26	nsubj	_	start_char=1149|end_char=1153
+24-25	wouldn't	_	_	_	_	_	_	_	start_char=1154|end_char=1162
+24	would	would	AUX	MD	VerbForm=Fin	26	aux	_	start_char=1154|end_char=1159
+25	n't	not	PART	RB	_	26	advmod	_	start_char=1159|end_char=1162
+26	know	know	VERB	VB	VerbForm=Inf	17	advcl	_	start_char=1163|end_char=1167
+27	what	what	PRON	WP	PronType=Rel	30	obl	_	start_char=1168|end_char=1172
+28	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	30	nsubj	_	start_char=1173|end_char=1177
+29	should	should	AUX	MD	VerbForm=Fin	30	aux	_	start_char=1178|end_char=1184
+30	discuss	discuss	VERB	VB	VerbForm=Inf	26	ccomp	_	start_char=1185|end_char=1192
+31	about	about	ADP	IN	_	27	case	_	start_char=1193|end_char=1198|SpaceAfter=No
+32	,	,	PUNCT	,	_	37	punct	_	start_char=1198|end_char=1199
+33	for	for	ADP	IN	_	34	case	_	start_char=1200|end_char=1203
+34	example	example	NOUN	NN	Number=Sing	37	obl	_	start_char=1204|end_char=1211|SpaceAfter=No
+35	,	,	PUNCT	,	_	34	punct	_	start_char=1211|end_char=1212
+36	students	student	NOUN	NNS	Number=Plur	37	nsubj	_	start_char=1213|end_char=1221
+37	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	parataxis	_	start_char=1222|end_char=1227
+38	about	about	ADP	IN	_	40	case	_	start_char=1228|end_char=1233
+39	the	the	DET	DT	Definite=Def|PronType=Art	40	det	_	start_char=1234|end_char=1237
+40	facts	fact	NOUN	NNS	Number=Plur	37	obl	_	start_char=1238|end_char=1243
+41	of	of	ADP	IN	_	42	case	_	start_char=1244|end_char=1246
+42	soda	soda	NOUN	NN	Number=Sing	40	nmod	_	start_char=1247|end_char=1251|SpaceAfter=No
+43	,	,	PUNCT	,	_	6	punct	_	start_char=1251|end_char=1252
+44	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	47	nsubj	_	start_char=1253|end_char=1257
+45-46	can't	_	_	_	_	_	_	_	start_char=1258|end_char=1263
+45	ca	can	AUX	MD	VerbForm=Fin	47	aux	_	start_char=1258|end_char=1260
+46	n't	not	PART	RB	_	47	advmod	_	start_char=1260|end_char=1263
+47	discuss	discuss	VERB	VB	VerbForm=Inf	6	parataxis	_	start_char=1264|end_char=1271
+48	what	what	PRON	WP	PronType=Rel	47	obj	_	start_char=1272|end_char=1276
+49	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	51	cop	_	start_char=1277|end_char=1280
+50	the	the	DET	DT	Definite=Def|PronType=Art	51	det	_	start_char=1281|end_char=1284
+51	pros	pro	NOUN	NNS	Number=Plur	48	acl:relcl	_	start_char=1285|end_char=1289
+52	of	of	ADP	IN	_	53	case	_	start_char=1290|end_char=1292
+53	soda	soda	NOUN	NN	Number=Sing	51	nmod	_	start_char=1293|end_char=1297
+54	and	and	CCONJ	CC	_	55	cc	_	start_char=1298|end_char=1301
+55	what	what	PRON	WP	PronType=Rel	48	conj	_	start_char=1302|end_char=1306
+56	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	55	cop	_	start_char=1307|end_char=1310
+57	the	the	DET	DT	Definite=Def|PronType=Art	58	det	_	start_char=1311|end_char=1314
+58	cons	con	NOUN	NNS	Number=Plur	55	nsubj	_	start_char=1315|end_char=1319
+59	of	of	ADP	IN	_	60	case	_	start_char=1320|end_char=1322
+60	soda	soda	NOUN	NN	Number=Sing	58	nmod	_	start_char=1323|end_char=1327|SpaceAfter=No
+61	.	.	PUNCT	.	_	6	punct	_	start_char=1327|end_char=1328
+
+# text = They only know that what is the soda.
+# sent_id = 9
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=1329|end_char=1333
+2	only	only	ADV	RB	_	3	advmod	_	start_char=1334|end_char=1338
+3	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1339|end_char=1343
+4	that	that	SCONJ	IN	_	5	mark	_	start_char=1344|end_char=1348
+5	what	what	PRON	WP	PronType=Int	3	ccomp	_	start_char=1349|end_char=1353
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1354|end_char=1356
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1357|end_char=1360
+8	soda	soda	NOUN	NN	Number=Sing	5	nsubj	_	start_char=1361|end_char=1365|SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	start_char=1365|end_char=1366|SpacesAfter=\n\t
+
+# text = To get better knolwedge, those are the why they should understand ideas and concepts of the topic they learn.
+# sent_id = 10
+1	To	to	PART	TO	_	2	mark	_	start_char=1368|end_char=1370
+2	get	get	VERB	VB	VerbForm=Inf	9	advcl	_	start_char=1371|end_char=1374
+3	better	good	ADJ	JJR	Degree=Cmp	4	amod	_	start_char=1375|end_char=1381
+4	knolwedge	knolwedge	NOUN	NN	Number=Sing	2	obj	_	start_char=1382|end_char=1391|SpaceAfter=No
+5	,	,	PUNCT	,	_	2	punct	_	start_char=1391|end_char=1392
+6	those	that	PRON	DT	Number=Plur|PronType=Dem	9	nsubj	_	start_char=1393|end_char=1398
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1399|end_char=1402
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1403|end_char=1406
+9	why	why	ADV	WRB	PronType=Rel	0	root	_	start_char=1407|end_char=1410
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=1411|end_char=1415
+11	should	should	AUX	MD	VerbForm=Fin	12	aux	_	start_char=1416|end_char=1422
+12	understand	understand	VERB	VB	VerbForm=Inf	9	advcl:relcl	_	start_char=1423|end_char=1433
+13	ideas	idea	NOUN	NNS	Number=Plur	12	obj	_	start_char=1434|end_char=1439
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=1440|end_char=1443
+15	concepts	concept	NOUN	NNS	Number=Plur	13	conj	_	start_char=1444|end_char=1452
+16	of	of	ADP	IN	_	18	case	_	start_char=1453|end_char=1455
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1456|end_char=1459
+18	topic	topic	NOUN	NN	Number=Sing	13	nmod	_	start_char=1460|end_char=1465
+19	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	20	nsubj	_	start_char=1466|end_char=1470
+20	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	acl:relcl	_	start_char=1471|end_char=1476|SpaceAfter=No
+21	.	.	PUNCT	.	_	9	punct	_	start_char=1476|end_char=1477
+
+# text = However, I would like to say the facts are very important too to know things, because students could know specificaly about the thing they learn with facts.
+# sent_id = 11
+1	However	however	ADV	RB	_	5	advmod	_	start_char=1478|end_char=1485|SpaceAfter=No
+2	,	,	PUNCT	,	_	5	punct	_	start_char=1485|end_char=1486
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1487|end_char=1488
+4	would	would	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1489|end_char=1494
+5	like	like	VERB	VB	VerbForm=Inf	0	root	_	start_char=1495|end_char=1499
+6	to	to	PART	TO	_	7	mark	_	start_char=1500|end_char=1502
+7	say	say	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=1503|end_char=1506
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1507|end_char=1510
+9	facts	fact	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=1511|end_char=1516
+10	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=1517|end_char=1520
+11	very	very	ADV	RB	_	12	advmod	_	start_char=1521|end_char=1525
+12	important	important	ADJ	JJ	Degree=Pos	7	ccomp	_	start_char=1526|end_char=1535
+13	too	too	ADV	RB	_	12	advmod	_	start_char=1536|end_char=1539
+14	to	to	PART	TO	_	15	mark	_	start_char=1540|end_char=1542
+15	know	know	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=1543|end_char=1547
+16	things	thing	NOUN	NNS	Number=Plur	15	obj	_	start_char=1548|end_char=1554|SpaceAfter=No
+17	,	,	PUNCT	,	_	21	punct	_	start_char=1554|end_char=1555
+18	because	because	SCONJ	IN	_	21	mark	_	start_char=1556|end_char=1563
+19	students	student	NOUN	NNS	Number=Plur	21	nsubj	_	start_char=1564|end_char=1572
+20	could	could	AUX	MD	VerbForm=Fin	21	aux	_	start_char=1573|end_char=1578
+21	know	know	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=1579|end_char=1583
+22	specificaly	specificaly	ADV	RB	_	21	advmod	_	start_char=1584|end_char=1595
+23	about	about	ADP	IN	_	25	case	_	start_char=1596|end_char=1601
+24	the	the	DET	DT	Definite=Def|PronType=Art	25	det	_	start_char=1602|end_char=1605
+25	thing	thing	NOUN	NN	Number=Sing	21	obl	_	start_char=1606|end_char=1611
+26	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	27	nsubj	_	start_char=1612|end_char=1616
+27	learn	learn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	acl:relcl	_	start_char=1617|end_char=1622
+28	with	with	ADP	IN	_	29	case	_	start_char=1623|end_char=1627
+29	facts	fact	NOUN	NNS	Number=Plur	27	obl	_	start_char=1628|end_char=1633|SpaceAfter=No
+30	.	.	PUNCT	.	_	5	punct	_	start_char=1633|end_char=1634
+
+# text = Therefore, My opinion is understand ideas and concepts are more important and the first thing to get before learn the facts.
+# sent_id = 12
+1	Therefore	therefore	ADV	RB	_	6	advmod	_	start_char=1635|end_char=1644|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1644|end_char=1645
+3	My	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=1646|end_char=1648
+4	opinion	opinion	NOUN	NN	Number=Sing	6	nsubj:outer	_	start_char=1649|end_char=1656
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=1657|end_char=1659
+6	understand	understand	VERB	VB	VerbForm=Inf	0	root	_	start_char=1660|end_char=1670
+7	ideas	idea	NOUN	NNS	Number=Plur	6	obj	_	start_char=1671|end_char=1676
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=1677|end_char=1680
+9	concepts	concept	NOUN	NNS	Number=Plur	7	conj	_	start_char=1681|end_char=1689
+10	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=1690|end_char=1693
+11	more	more	ADV	RBR	Degree=Cmp	12	advmod	_	start_char=1694|end_char=1698
+12	important	important	ADJ	JJ	Degree=Pos	6	ccomp	_	start_char=1699|end_char=1708
+13	and	and	CCONJ	CC	_	16	cc	_	start_char=1709|end_char=1712
+14	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1713|end_char=1716
+15	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	16	amod	_	start_char=1717|end_char=1722
+16	thing	thing	NOUN	NN	Number=Sing	12	conj	_	start_char=1723|end_char=1728
+17	to	to	PART	TO	_	18	mark	_	start_char=1729|end_char=1731
+18	get	get	VERB	VB	VerbForm=Inf	16	acl	_	start_char=1732|end_char=1735
+19	before	before	ADV	RB	_	18	advmod	_	start_char=1736|end_char=1742
+20	learn	learn	VERB	VB	VerbForm=Inf	18	advcl	_	start_char=1743|end_char=1748
+21	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=1749|end_char=1752
+22	facts	fact	NOUN	NNS	Number=Plur	20	obj	_	start_char=1753|end_char=1758|SpaceAfter=No
+23	.	.	PUNCT	.	_	6	punct	_	start_char=1758|end_char=1759|SpaceAfter=No
+

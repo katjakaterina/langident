@@ -1,0 +1,431 @@
+# text = It is now the year 2006.
+# sent_id = 0
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=0|end_char=2
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=3|end_char=5
+3	now	now	ADV	RB	_	5	advmod	_	start_char=6|end_char=9|SpacesAfter=\s\s
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=11|end_char=14
+5	year	year	NOUN	NN	Number=Sing	0	root	_	start_char=15|end_char=19
+6	2006	2006	NUM	CD	NumForm=Digit|NumType=Card	5	nummod	_	start_char=20|end_char=24|SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	start_char=24|end_char=25|SpaceAfter=No
+
+# text = When today is compared with 20 years ago,it is easily seen that things have changed a lot.
+# sent_id = 1
+1	When	when	ADV	WRB	PronType=Int	4	advmod	_	start_char=25|end_char=29
+2	today	today	NOUN	NN	Number=Sing	4	nsubj	_	start_char=30|end_char=35
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=36|end_char=38
+4	compared	compare	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	13	advcl	_	start_char=39|end_char=47
+5	with	with	ADP	IN	_	8	case	_	start_char=48|end_char=52
+6	20	20	NUM	CD	NumForm=Digit|NumType=Card	7	nummod	_	start_char=53|end_char=55
+7	years	year	NOUN	NNS	Number=Plur	8	obl:tmod	_	start_char=56|end_char=61
+8	ago	ago	ADV	RB	_	4	advmod	_	start_char=62|end_char=65|SpaceAfter=No
+9	,	,	PUNCT	,	_	4	punct	_	start_char=65|end_char=66|SpaceAfter=No
+10	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	expl	_	start_char=66|end_char=68
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux:pass	_	start_char=69|end_char=71
+12	easily	easily	ADV	RB	_	13	advmod	_	start_char=72|end_char=78
+13	seen	see	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=79|end_char=83
+14	that	that	SCONJ	IN	_	17	mark	_	start_char=84|end_char=88
+15	things	thing	NOUN	NNS	Number=Plur	17	nsubj	_	start_char=89|end_char=95
+16	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux	_	start_char=96|end_char=100
+17	changed	change	VERB	VBN	Tense=Past|VerbForm=Part	13	ccomp	_	start_char=101|end_char=108
+18	a	a	DET	DT	Definite=Ind|PronType=Art	19	det	_	start_char=109|end_char=110
+19	lot	lot	NOUN	NN	Number=Sing	17	obl:npmod	_	start_char=111|end_char=114|SpaceAfter=No
+20	.	.	PUNCT	.	_	13	punct	_	start_char=114|end_char=115|SpaceAfter=No
+
+# text = Nothing remained the same but technology changed more than anything else.
+# sent_id = 2
+1	Nothing	nothing	PRON	NN	Number=Sing|PronType=Neg	2	nsubj	_	start_char=115|end_char=122
+2	remained	remain	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=123|end_char=131
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=132|end_char=135
+4	same	same	ADJ	JJ	Degree=Pos	2	xcomp	_	start_char=136|end_char=140
+5	but	but	CCONJ	CC	_	7	cc	_	start_char=141|end_char=144
+6	technology	technology	NOUN	NN	Number=Sing	7	nsubj	_	start_char=145|end_char=155
+7	changed	change	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	conj	_	start_char=156|end_char=163
+8	more	more	ADJ	JJR	Degree=Cmp	7	obj	_	start_char=164|end_char=168
+9	than	than	ADP	IN	_	10	case	_	start_char=169|end_char=173
+10	anything	anything	PRON	NN	Number=Sing|PronType=Ind	8	obl	_	start_char=174|end_char=182
+11	else	else	ADJ	JJ	Degree=Pos	10	amod	_	start_char=183|end_char=187|SpaceAfter=No
+12	.	.	PUNCT	.	_	2	punct	_	start_char=187|end_char=188|SpacesAfter=\n
+
+# text = When car was first invented,a developed countries president made a comment about the cars.
+# sent_id = 3
+1	When	when	ADV	WRB	PronType=Int	5	advmod	_	start_char=189|end_char=193
+2	car	car	NOUN	NN	Number=Sing	5	nsubj:pass	_	start_char=194|end_char=197
+3	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	aux:pass	_	start_char=198|end_char=201
+4	first	first	ADV	RB	NumType=Ord	5	advmod	_	start_char=202|end_char=207
+5	invented	invent	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	11	advcl	_	start_char=208|end_char=216|SpaceAfter=No
+6	,	,	PUNCT	,	_	11	punct	_	start_char=216|end_char=217|SpaceAfter=No
+7	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=217|end_char=218
+8	developed	developed	ADJ	JJ	Degree=Pos	9	amod	_	start_char=219|end_char=228
+9	countries	country	NOUN	NNS	Number=Plur	10	compound	_	start_char=229|end_char=238
+10	president	president	NOUN	NN	Number=Sing	11	nsubj	_	start_char=239|end_char=248
+11	made	make	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=249|end_char=253
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=254|end_char=255
+13	comment	comment	NOUN	NN	Number=Sing	11	obj	_	start_char=256|end_char=263
+14	about	about	ADP	IN	_	16	case	_	start_char=264|end_char=269
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=270|end_char=273
+16	cars	car	NOUN	NNS	Number=Plur	13	nmod	_	start_char=274|end_char=278|SpaceAfter=No
+17	.	.	PUNCT	.	_	11	punct	_	start_char=278|end_char=279|SpaceAfter=No
+
+# text = He said that it was an unnecessary invention and people would not like travelling in it.
+# sent_id = 4
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=279|end_char=281
+2	said	say	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=282|end_char=286
+3	that	that	SCONJ	IN	_	8	mark	_	start_char=287|end_char=291
+4	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	start_char=292|end_char=294
+5	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	8	cop	_	start_char=295|end_char=298
+6	an	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=299|end_char=301
+7	unnecessary	unnecessary	ADJ	JJ	Degree=Pos	8	amod	_	start_char=302|end_char=313
+8	invention	invention	NOUN	NN	Number=Sing	2	ccomp	_	start_char=314|end_char=323
+9	and	and	CCONJ	CC	_	13	cc	_	start_char=324|end_char=327
+10	people	person	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=328|end_char=334
+11	would	would	AUX	MD	VerbForm=Fin	13	aux	_	start_char=335|end_char=340
+12	not	not	PART	RB	_	13	advmod	_	start_char=341|end_char=344
+13	like	like	VERB	VB	VerbForm=Inf	8	conj	_	start_char=345|end_char=349
+14	travelling	travel	VERB	VBG	VerbForm=Ger	13	xcomp	_	start_char=350|end_char=360
+15	in	in	ADP	IN	_	16	case	_	start_char=361|end_char=363
+16	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	14	obl	_	start_char=364|end_char=366|SpaceAfter=No
+17	.	.	PUNCT	.	_	2	punct	_	start_char=366|end_char=367|SpaceAfter=No
+
+# text = They would surely be bored of driving it one day and would return back to the horses they were riding before.
+# sent_id = 5
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=367|end_char=371
+2	would	would	AUX	MD	VerbForm=Fin	5	aux	_	start_char=372|end_char=377
+3	surely	surely	ADV	RB	_	5	advmod	_	start_char=378|end_char=384
+4	be	be	AUX	VB	VerbForm=Inf	5	cop	_	start_char=385|end_char=387
+5	bored	bored	ADJ	JJ	Degree=Pos	0	root	_	start_char=388|end_char=393
+6	of	of	SCONJ	IN	_	7	mark	_	start_char=394|end_char=396
+7	driving	drive	VERB	VBG	VerbForm=Ger	5	advcl	_	start_char=397|end_char=404
+8	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	obj	_	start_char=405|end_char=407
+9	one	one	NUM	CD	NumForm=Word|NumType=Card	10	nummod	_	start_char=408|end_char=411
+10	day	day	NOUN	NN	Number=Sing	7	obl:tmod	_	start_char=412|end_char=415
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=416|end_char=419
+12	would	would	AUX	MD	VerbForm=Fin	13	aux	_	start_char=420|end_char=425
+13	return	return	VERB	VB	VerbForm=Inf	5	conj	_	start_char=426|end_char=432
+14	back	back	ADV	RB	_	13	advmod	_	start_char=433|end_char=437
+15	to	to	ADP	IN	_	17	case	_	start_char=438|end_char=440
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=441|end_char=444
+17	horses	horse	NOUN	NNS	Number=Plur	14	obl	_	start_char=445|end_char=451
+18	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	20	nsubj	_	start_char=452|end_char=456
+19	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	20	aux	_	start_char=457|end_char=461
+20	riding	ride	VERB	VBG	Tense=Pres|VerbForm=Part	17	acl:relcl	_	start_char=462|end_char=468
+21	before	before	ADV	RB	_	20	advmod	_	start_char=469|end_char=475|SpaceAfter=No
+22	.	.	PUNCT	.	_	5	punct	_	start_char=475|end_char=476|SpaceAfter=No
+
+# text = But his comment never come true.
+# sent_id = 6
+1	But	but	CCONJ	CC	_	5	cc	_	start_char=476|end_char=479
+2	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=480|end_char=483
+3	comment	comment	NOUN	NN	Number=Sing	5	nsubj	_	start_char=484|end_char=491
+4	never	never	ADV	RB	_	5	advmod	_	start_char=492|end_char=497
+5	come	come	VERB	VB	VerbForm=Fin	0	root	_	start_char=498|end_char=502
+6	true	true	ADJ	JJ	Degree=Pos	5	xcomp	_	start_char=503|end_char=507|SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	start_char=507|end_char=508|SpaceAfter=No
+
+# text = It is clear that he does not like inventions but most people like.
+# sent_id = 7
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	expl	_	start_char=508|end_char=510
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=511|end_char=513
+3	clear	clear	ADJ	JJ	Degree=Pos	0	root	_	start_char=514|end_char=519
+4	that	that	SCONJ	IN	_	8	mark	_	start_char=520|end_char=524
+5	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	start_char=525|end_char=527
+6	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux	_	start_char=528|end_char=532
+7	not	not	PART	RB	_	8	advmod	_	start_char=533|end_char=536
+8	like	like	VERB	VB	VerbForm=Inf	3	csubj	_	start_char=537|end_char=541
+9	inventions	invention	NOUN	NNS	Number=Plur	8	obj	_	start_char=542|end_char=552
+10	but	but	CCONJ	CC	_	13	cc	_	start_char=553|end_char=556
+11	most	most	ADJ	JJS	Degree=Sup	12	amod	_	start_char=557|end_char=561
+12	people	person	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=562|end_char=568
+13	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	conj	_	start_char=569|end_char=573|SpaceAfter=No
+14	.	.	PUNCT	.	_	3	punct	_	start_char=573|end_char=574|SpacesAfter=\n
+
+# text = Since technology is getting more advanced day by day,it is not hard to guess that something that will be more useful than the cars will be invented soon.
+# sent_id = 8
+1	Since	since	SCONJ	IN	_	4	mark	_	start_char=575|end_char=580
+2	technology	technology	NOUN	NN	Number=Sing	4	nsubj	_	start_char=581|end_char=591
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=592|end_char=594
+4	getting	get	VERB	VBG	Tense=Pres|VerbForm=Part	14	advcl	_	start_char=595|end_char=602
+5	more	more	ADV	RBR	Degree=Cmp	6	advmod	_	start_char=603|end_char=607
+6	advanced	advanced	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=608|end_char=616
+7	day	day	NOUN	NN	Number=Sing	4	obl:tmod	_	start_char=617|end_char=620
+8	by	by	ADP	IN	_	9	case	_	start_char=621|end_char=623
+9	day	day	NOUN	NN	Number=Sing	4	obl	_	start_char=624|end_char=627|SpaceAfter=No
+10	,	,	PUNCT	,	_	14	punct	_	start_char=627|end_char=628|SpaceAfter=No
+11	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	14	expl	_	start_char=628|end_char=630
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=631|end_char=633
+13	not	not	PART	RB	_	14	advmod	_	start_char=634|end_char=637
+14	hard	hard	ADJ	JJ	Degree=Pos	0	root	_	start_char=638|end_char=642
+15	to	to	PART	TO	_	16	mark	_	start_char=643|end_char=645
+16	guess	guess	VERB	VB	VerbForm=Inf	14	csubj	_	start_char=646|end_char=651
+17	that	that	SCONJ	IN	_	29	mark	_	start_char=652|end_char=656
+18	something	something	PRON	NN	Number=Sing|PronType=Ind	29	nsubj:pass	_	start_char=657|end_char=666
+19	that	that	PRON	WDT	PronType=Rel	23	nsubj	_	start_char=667|end_char=671
+20	will	will	AUX	MD	VerbForm=Fin	23	aux	_	start_char=672|end_char=676
+21	be	be	AUX	VB	VerbForm=Inf	23	cop	_	start_char=677|end_char=679
+22	more	more	ADV	RBR	Degree=Cmp	23	advmod	_	start_char=680|end_char=684
+23	useful	useful	ADJ	JJ	Degree=Pos	18	acl:relcl	_	start_char=685|end_char=691
+24	than	than	ADP	IN	_	26	case	_	start_char=692|end_char=696
+25	the	the	DET	DT	Definite=Def|PronType=Art	26	det	_	start_char=697|end_char=700
+26	cars	car	NOUN	NNS	Number=Plur	23	obl	_	start_char=701|end_char=705
+27	will	will	AUX	MD	VerbForm=Fin	29	aux	_	start_char=706|end_char=710
+28	be	be	AUX	VB	VerbForm=Inf	29	aux:pass	_	start_char=711|end_char=713
+29	invented	invent	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	16	ccomp	_	start_char=714|end_char=722
+30	soon	soon	ADV	RB	Degree=Pos	29	advmod	_	start_char=723|end_char=727|SpaceAfter=No
+31	.	.	PUNCT	.	_	14	punct	_	start_char=727|end_char=728|SpaceAfter=No
+
+# text = Maybe in 20 years people will not be driving cars.
+# sent_id = 9
+1	Maybe	maybe	ADV	RB	_	9	advmod	_	start_char=728|end_char=733
+2	in	in	ADP	IN	_	4	case	_	start_char=734|end_char=736
+3	20	20	NUM	CD	NumForm=Digit|NumType=Card	4	nummod	_	start_char=737|end_char=739
+4	years	year	NOUN	NNS	Number=Plur	9	obl	_	start_char=740|end_char=745
+5	people	person	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=746|end_char=752
+6	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=753|end_char=757
+7	not	not	PART	RB	_	9	advmod	_	start_char=758|end_char=761
+8	be	be	AUX	VB	VerbForm=Inf	9	aux	_	start_char=762|end_char=764
+9	driving	drive	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=765|end_char=772
+10	cars	car	NOUN	NNS	Number=Plur	9	obj	_	start_char=773|end_char=777|SpaceAfter=No
+11	.	.	PUNCT	.	_	9	punct	_	start_char=777|end_char=778|SpaceAfter=No
+
+# text = I strongly believe that in 20 years a mixture of a plane and car will be produced.
+# sent_id = 10
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=778|end_char=779
+2	strongly	strongly	ADV	RB	_	3	advmod	_	start_char=780|end_char=788
+3	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=789|end_char=796
+4	that	that	SCONJ	IN	_	17	mark	_	start_char=797|end_char=801
+5	in	in	ADP	IN	_	7	case	_	start_char=802|end_char=804
+6	20	20	NUM	CD	NumForm=Digit|NumType=Card	7	nummod	_	start_char=805|end_char=807
+7	years	year	NOUN	NNS	Number=Plur	17	obl	_	start_char=808|end_char=813
+8	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=814|end_char=815
+9	mixture	mixture	NOUN	NN	Number=Sing	17	nsubj:pass	_	start_char=816|end_char=823
+10	of	of	ADP	IN	_	12	case	_	start_char=824|end_char=826
+11	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=827|end_char=828
+12	plane	plane	NOUN	NN	Number=Sing	9	nmod	_	start_char=829|end_char=834
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=835|end_char=838
+14	car	car	NOUN	NN	Number=Sing	12	conj	_	start_char=839|end_char=842
+15	will	will	AUX	MD	VerbForm=Fin	17	aux	_	start_char=843|end_char=847
+16	be	be	AUX	VB	VerbForm=Inf	17	aux:pass	_	start_char=848|end_char=850
+17	produced	produce	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	3	ccomp	_	start_char=851|end_char=859|SpaceAfter=No
+18	.	.	PUNCT	.	_	3	punct	_	start_char=859|end_char=860|SpaceAfter=No
+
+# text = So people will not drive on the earth anymore.
+# sent_id = 11
+1	So	so	ADV	RB	_	5	advmod	_	start_char=860|end_char=862
+2	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=863|end_char=869
+3	will	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=870|end_char=874
+4	not	not	PART	RB	_	5	advmod	_	start_char=875|end_char=878
+5	drive	drive	VERB	VB	VerbForm=Inf	0	root	_	start_char=879|end_char=884
+6	on	on	ADP	IN	_	8	case	_	start_char=885|end_char=887
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=888|end_char=891
+8	earth	earth	NOUN	NN	Number=Sing	5	obl	_	start_char=892|end_char=897
+9	anymore	anymore	ADV	RB	_	5	advmod	_	start_char=898|end_char=905|SpaceAfter=No
+10	.	.	PUNCT	.	_	5	punct	_	start_char=905|end_char=906|SpacesAfter=\n
+
+# text = This new invention will be good for everyone.
+# sent_id = 12
+1	This	this	DET	DT	Number=Sing|PronType=Dem	3	det	_	start_char=907|end_char=911
+2	new	new	ADJ	JJ	Degree=Pos	3	amod	_	start_char=912|end_char=915
+3	invention	invention	NOUN	NN	Number=Sing	6	nsubj	_	start_char=916|end_char=925
+4	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=926|end_char=930
+5	be	be	AUX	VB	VerbForm=Inf	6	cop	_	start_char=931|end_char=933
+6	good	good	ADJ	JJ	Degree=Pos	0	root	_	start_char=934|end_char=938
+7	for	for	ADP	IN	_	8	case	_	start_char=939|end_char=942
+8	everyone	everyone	PRON	NN	Number=Sing|PronType=Tot	6	obl	_	start_char=943|end_char=951|SpaceAfter=No
+9	.	.	PUNCT	.	_	6	punct	_	start_char=951|end_char=952|SpaceAfter=No
+
+# text = Since there will be no cars on the earth,there will be no traffic jam and since our "plane-cars" will be in the sky there won`t be any accidents because there will be plenty of emptiness in the sky.
+# sent_id = 13
+1	Since	since	SCONJ	IN	_	4	mark	_	start_char=952|end_char=957
+2	there	there	PRON	EX	_	4	expl	_	start_char=958|end_char=963
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=964|end_char=968
+4	be	be	VERB	VB	VerbForm=Inf	13	advcl	_	start_char=969|end_char=971
+5	no	no	DET	DT	_	6	det	_	start_char=972|end_char=974
+6	cars	car	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=975|end_char=979
+7	on	on	ADP	IN	_	9	case	_	start_char=980|end_char=982
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=983|end_char=986
+9	earth	earth	NOUN	NN	Number=Sing	4	obl	_	start_char=987|end_char=992|SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	start_char=992|end_char=993|SpaceAfter=No
+11	there	there	PRON	EX	_	13	expl	_	start_char=993|end_char=998
+12	will	will	AUX	MD	VerbForm=Fin	13	aux	_	start_char=999|end_char=1003
+13	be	be	VERB	VB	VerbForm=Inf	0	root	_	start_char=1004|end_char=1006
+14	no	no	DET	DT	_	16	det	_	start_char=1007|end_char=1009
+15	traffic	traffic	NOUN	NN	Number=Sing	16	compound	_	start_char=1010|end_char=1017
+16	jam	jam	NOUN	NN	Number=Sing	13	nsubj	_	start_char=1018|end_char=1021
+17	and	and	CCONJ	CC	_	33	cc	_	start_char=1022|end_char=1025
+18	since	since	SCONJ	IN	_	29	mark	_	start_char=1026|end_char=1031
+19	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	23	nmod:poss	_	start_char=1032|end_char=1035
+20	"	"	PUNCT	``	_	23	punct	_	start_char=1036|end_char=1037|SpaceAfter=No
+21	plane	plane	NOUN	NN	Number=Sing	23	compound	_	start_char=1037|end_char=1042|SpaceAfter=No
+22	-	-	PUNCT	HYPH	_	23	punct	_	start_char=1042|end_char=1043|SpaceAfter=No
+23	cars	car	NOUN	NNS	Number=Plur	29	nsubj	_	start_char=1043|end_char=1047|SpaceAfter=No
+24	"	"	PUNCT	''	_	23	punct	_	start_char=1047|end_char=1048
+25	will	will	AUX	MD	VerbForm=Fin	29	aux	_	start_char=1049|end_char=1053
+26	be	be	AUX	VB	VerbForm=Inf	29	cop	_	start_char=1054|end_char=1056
+27	in	in	ADP	IN	_	29	case	_	start_char=1057|end_char=1059
+28	the	the	DET	DT	Definite=Def|PronType=Art	29	det	_	start_char=1060|end_char=1063
+29	sky	sky	NOUN	NN	Number=Sing	33	advcl	_	start_char=1064|end_char=1067
+30	there	there	PRON	EX	_	33	expl	_	start_char=1068|end_char=1073
+31-32	won`t	_	_	_	_	_	_	_	start_char=1074|end_char=1079
+31	wo	will	AUX	MD	VerbForm=Fin	33	aux	_	start_char=1074|end_char=1076
+32	n`t	not	PART	RB	_	33	advmod	_	start_char=1076|end_char=1079
+33	be	be	AUX	VB	VerbForm=Inf	13	conj	_	start_char=1080|end_char=1082
+34	any	any	DET	DT	_	35	det	_	start_char=1083|end_char=1086
+35	accidents	accident	NOUN	NNS	Number=Plur	33	nsubj	_	start_char=1087|end_char=1096
+36	because	because	SCONJ	IN	_	39	mark	_	start_char=1097|end_char=1104
+37	there	there	PRON	EX	_	39	expl	_	start_char=1105|end_char=1110
+38	will	will	AUX	MD	VerbForm=Fin	39	aux	_	start_char=1111|end_char=1115
+39	be	be	VERB	VB	VerbForm=Inf	33	advcl	_	start_char=1116|end_char=1118
+40	plenty	plenty	NOUN	NN	Number=Sing	39	nsubj	_	start_char=1119|end_char=1125
+41	of	of	ADP	IN	_	42	case	_	start_char=1126|end_char=1128
+42	emptiness	emptiness	NOUN	NN	Number=Sing	40	nmod	_	start_char=1129|end_char=1138
+43	in	in	ADP	IN	_	45	case	_	start_char=1139|end_char=1141
+44	the	the	DET	DT	Definite=Def|PronType=Art	45	det	_	start_char=1142|end_char=1145
+45	sky	sky	NOUN	NN	Number=Sing	39	obl	_	start_char=1146|end_char=1149|SpaceAfter=No
+46	.	.	PUNCT	.	_	13	punct	_	start_char=1149|end_char=1150|SpaceAfter=No
+
+# text = Also this invention will be closer to the sun.
+# sent_id = 14
+1	Also	also	ADV	RB	_	6	advmod	_	start_char=1150|end_char=1154
+2	this	this	DET	DT	Number=Sing|PronType=Dem	3	det	_	start_char=1155|end_char=1159
+3	invention	invention	NOUN	NN	Number=Sing	6	nsubj	_	start_char=1160|end_char=1169
+4	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1170|end_char=1174
+5	be	be	AUX	VB	VerbForm=Inf	6	cop	_	start_char=1175|end_char=1177
+6	closer	close	ADJ	JJR	Degree=Cmp	0	root	_	start_char=1178|end_char=1184
+7	to	to	ADP	IN	_	9	case	_	start_char=1185|end_char=1187
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1188|end_char=1191
+9	sun	sun	NOUN	NN	Number=Sing	6	obl	_	start_char=1192|end_char=1195|SpaceAfter=No
+10	.	.	PUNCT	.	_	6	punct	_	start_char=1195|end_char=1196|SpaceAfter=No
+
+# text = So it will work with sun energy.
+# sent_id = 15
+1	So	so	ADV	RB	_	4	advmod	_	start_char=1196|end_char=1198
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=1199|end_char=1201
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1202|end_char=1206
+4	work	work	VERB	VB	VerbForm=Inf	0	root	_	start_char=1207|end_char=1211
+5	with	with	ADP	IN	_	7	case	_	start_char=1212|end_char=1216
+6	sun	sun	NOUN	NN	Number=Sing	7	compound	_	start_char=1217|end_char=1220
+7	energy	energy	NOUN	NN	Number=Sing	4	obl	_	start_char=1221|end_char=1227|SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	start_char=1227|end_char=1228|SpaceAfter=No
+
+# text = As you see there will be no need of gasoline.
+# sent_id = 16
+1	As	as	SCONJ	IN	_	3	mark	_	start_char=1228|end_char=1230
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=1231|end_char=1234
+3	see	see	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	6	advcl	_	start_char=1235|end_char=1238
+4	there	there	PRON	EX	_	6	expl	_	start_char=1239|end_char=1244
+5	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1245|end_char=1249
+6	be	be	VERB	VB	VerbForm=Inf	0	root	_	start_char=1250|end_char=1252
+7	no	no	DET	DT	_	8	det	_	start_char=1253|end_char=1255
+8	need	need	NOUN	NN	Number=Sing	6	nsubj	_	start_char=1256|end_char=1260
+9	of	of	ADP	IN	_	10	case	_	start_char=1261|end_char=1263
+10	gasoline	gasoline	NOUN	NN	Number=Sing	8	nmod	_	start_char=1264|end_char=1272|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=1272|end_char=1273|SpaceAfter=No
+
+# text = People will not have to have a budget for gasoline because their car will work with only sunlight and it will be free!
+# sent_id = 17
+1	People	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1273|end_char=1279
+2	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1280|end_char=1284
+3	not	not	PART	RB	_	4	advmod	_	start_char=1285|end_char=1288
+4	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=1289|end_char=1293
+5	to	to	PART	TO	_	6	mark	_	start_char=1294|end_char=1296
+6	have	have	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=1297|end_char=1301
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=1302|end_char=1303
+8	budget	budget	NOUN	NN	Number=Sing	6	obj	_	start_char=1304|end_char=1310
+9	for	for	ADP	IN	_	10	case	_	start_char=1311|end_char=1314
+10	gasoline	gasoline	NOUN	NN	Number=Sing	8	nmod	_	start_char=1315|end_char=1323
+11	because	because	SCONJ	IN	_	15	mark	_	start_char=1324|end_char=1331
+12	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=1332|end_char=1337
+13	car	car	NOUN	NN	Number=Sing	15	nsubj	_	start_char=1338|end_char=1341
+14	will	will	AUX	MD	VerbForm=Fin	15	aux	_	start_char=1342|end_char=1346
+15	work	work	VERB	VB	VerbForm=Inf	6	advcl	_	start_char=1347|end_char=1351
+16	with	with	ADP	IN	_	18	case	_	start_char=1352|end_char=1356
+17	only	only	ADV	RB	_	18	advmod	_	start_char=1357|end_char=1361
+18	sunlight	sunlight	NOUN	NN	Number=Sing	15	obl	_	start_char=1362|end_char=1370
+19	and	and	CCONJ	CC	_	23	cc	_	start_char=1371|end_char=1374
+20	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	23	nsubj	_	start_char=1375|end_char=1377
+21	will	will	AUX	MD	VerbForm=Fin	23	aux	_	start_char=1378|end_char=1382
+22	be	be	AUX	VB	VerbForm=Inf	23	cop	_	start_char=1383|end_char=1385
+23	free	free	ADJ	JJ	Degree=Pos	15	conj	_	start_char=1386|end_char=1390|SpaceAfter=No
+24	!	!	PUNCT	.	_	4	punct	_	start_char=1390|end_char=1391|SpaceAfter=No
+
+# text = Also if it is night and there is no sun,it will work with moon light.
+# sent_id = 18
+1	Also	also	ADV	RB	_	14	advmod	_	start_char=1391|end_char=1395
+2	if	if	SCONJ	IN	_	5	mark	_	start_char=1396|end_char=1398
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=1399|end_char=1401
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1402|end_char=1404
+5	night	night	NOUN	NN	Number=Sing	14	advcl	_	start_char=1405|end_char=1410
+6	and	and	CCONJ	CC	_	8	cc	_	start_char=1411|end_char=1414
+7	there	there	PRON	EX	_	8	expl	_	start_char=1415|end_char=1420
+8	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	start_char=1421|end_char=1423
+9	no	no	DET	DT	_	10	det	_	start_char=1424|end_char=1426
+10	sun	sun	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1427|end_char=1430|SpaceAfter=No
+11	,	,	PUNCT	,	_	5	punct	_	start_char=1430|end_char=1431|SpaceAfter=No
+12	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	14	nsubj	_	start_char=1431|end_char=1433
+13	will	will	AUX	MD	VerbForm=Fin	14	aux	_	start_char=1434|end_char=1438
+14	work	work	VERB	VB	VerbForm=Inf	0	root	_	start_char=1439|end_char=1443
+15	with	with	ADP	IN	_	17	case	_	start_char=1444|end_char=1448
+16	moon	moon	NOUN	NN	Number=Sing	17	compound	_	start_char=1449|end_char=1453
+17	light	light	NOUN	NN	Number=Sing	14	obl	_	start_char=1454|end_char=1459|SpaceAfter=No
+18	.	.	PUNCT	.	_	14	punct	_	start_char=1459|end_char=1460|SpacesAfter=\n
+
+# text = The idea of a "Plane-car" is just a dream for now but it sounds good.
+# sent_id = 19
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1461|end_char=1464
+2	idea	idea	NOUN	NN	Number=Sing	13	nsubj	_	start_char=1465|end_char=1469
+3	of	of	ADP	IN	_	8	case	_	start_char=1470|end_char=1472
+4	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=1473|end_char=1474
+5	"	"	PUNCT	``	_	8	punct	_	start_char=1475|end_char=1476|SpaceAfter=No
+6	Plane	plane	NOUN	NN	Number=Sing	8	compound	_	start_char=1476|end_char=1481|SpaceAfter=No
+7	-	-	PUNCT	HYPH	_	8	punct	_	start_char=1481|end_char=1482|SpaceAfter=No
+8	car	car	NOUN	NN	Number=Sing	2	nmod	_	start_char=1482|end_char=1485|SpaceAfter=No
+9	"	"	PUNCT	''	_	8	punct	_	start_char=1485|end_char=1486
+10	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=1487|end_char=1489
+11	just	just	ADV	RB	_	13	advmod	_	start_char=1490|end_char=1494
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=1495|end_char=1496
+13	dream	dream	NOUN	NN	Number=Sing	0	root	_	start_char=1497|end_char=1502
+14	for	for	ADP	IN	_	15	case	_	start_char=1503|end_char=1506
+15	now	now	ADV	RB	_	13	obl	_	start_char=1507|end_char=1510
+16	but	but	CCONJ	CC	_	18	cc	_	start_char=1511|end_char=1514
+17	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	18	nsubj	_	start_char=1515|end_char=1517
+18	sounds	sound	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	conj	_	start_char=1518|end_char=1524
+19	good	good	ADJ	JJ	Degree=Pos	18	xcomp	_	start_char=1525|end_char=1529|SpaceAfter=No
+20	.	.	PUNCT	.	_	13	punct	_	start_char=1529|end_char=1530|SpaceAfter=No
+
+# text = Maybe it looks like a real fantasy,which is impossible to occur but we should keep in mind that some time ago many technological devices that we use now looked impossible,too.
+# sent_id = 20
+1	Maybe	maybe	ADV	RB	_	3	advmod	_	start_char=1530|end_char=1535
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=1536|end_char=1538
+3	looks	look	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1539|end_char=1544
+4	like	like	ADP	IN	_	7	case	_	start_char=1545|end_char=1549
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=1550|end_char=1551
+6	real	real	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1552|end_char=1556
+7	fantasy	fantasy	NOUN	NN	Number=Sing	3	obl	_	start_char=1557|end_char=1564|SpaceAfter=No
+8	,	,	PUNCT	,	_	11	punct	_	start_char=1564|end_char=1565|SpaceAfter=No
+9	which	which	PRON	WDT	PronType=Rel	11	nsubj	_	start_char=1565|end_char=1570
+10	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=1571|end_char=1573
+11	impossible	impossible	ADJ	JJ	Degree=Pos	7	acl:relcl	_	start_char=1574|end_char=1584
+12	to	to	PART	TO	_	13	mark	_	start_char=1585|end_char=1587
+13	occur	occur	VERB	VB	VerbForm=Inf	11	xcomp	_	start_char=1588|end_char=1593
+14	but	but	CCONJ	CC	_	17	cc	_	start_char=1594|end_char=1597
+15	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	17	nsubj	_	start_char=1598|end_char=1600
+16	should	should	AUX	MD	VerbForm=Fin	17	aux	_	start_char=1601|end_char=1607
+17	keep	keep	VERB	VB	VerbForm=Inf	3	conj	_	start_char=1608|end_char=1612
+18	in	in	ADP	IN	_	19	case	_	start_char=1613|end_char=1615
+19	mind	mind	NOUN	NN	Number=Sing	17	obl	_	start_char=1616|end_char=1620
+20	that	that	SCONJ	IN	_	31	mark	_	start_char=1621|end_char=1625
+21	some	some	DET	DT	_	22	det	_	start_char=1626|end_char=1630
+22	time	time	NOUN	NN	Number=Sing	23	obl:tmod	_	start_char=1631|end_char=1635
+23	ago	ago	ADV	RB	_	31	advmod	_	start_char=1636|end_char=1639
+24	many	many	ADJ	JJ	Degree=Pos	26	amod	_	start_char=1640|end_char=1644
+25	technological	technological	ADJ	JJ	Degree=Pos	26	amod	_	start_char=1645|end_char=1658
+26	devices	device	NOUN	NNS	Number=Plur	31	nsubj	_	start_char=1659|end_char=1666
+27	that	that	PRON	WDT	PronType=Rel	29	obj	_	start_char=1667|end_char=1671
+28	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	29	nsubj	_	start_char=1672|end_char=1674
+29	use	use	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	26	acl:relcl	_	start_char=1675|end_char=1678
+30	now	now	ADV	RB	_	29	advmod	_	start_char=1679|end_char=1682
+31	looked	look	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	17	ccomp	_	start_char=1683|end_char=1689
+32	impossible	impossible	ADJ	JJ	Degree=Pos	31	xcomp	_	start_char=1690|end_char=1700|SpaceAfter=No
+33	,	,	PUNCT	,	_	31	punct	_	start_char=1700|end_char=1701|SpaceAfter=No
+34	too	too	ADV	RB	_	31	advmod	_	start_char=1701|end_char=1704|SpaceAfter=No
+35	.	.	PUNCT	.	_	3	punct	_	start_char=1704|end_char=1705|SpaceAfter=No
+

@@ -1,0 +1,149 @@
+# text = I am agree with this statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=0|end_char=1
+2	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=2|end_char=4
+3	agree	agree	VERB	VB	VerbForm=Inf	0	root	_	start_char=5|end_char=10
+4	with	with	ADP	IN	_	6	case	_	start_char=11|end_char=15
+5	this	this	DET	DT	Number=Sing|PronType=Dem	6	det	_	start_char=16|end_char=20
+6	statement	statement	NOUN	NN	Number=Sing	3	obl	_	start_char=21|end_char=30|SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	start_char=30|end_char=31|SpacesAfter=\n\n
+
+# text = People will use Traffic transortation such as train or bus or dike or go on foot instead of cars as possible as they can .
+# sent_id = 1
+1	People	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=33|end_char=39
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=40|end_char=44
+3	use	use	VERB	VB	VerbForm=Inf	0	root	_	start_char=45|end_char=48
+4	Traffic	traffic	NOUN	NN	Number=Sing	5	compound	_	start_char=49|end_char=56
+5	transortation	transortation	NOUN	NN	Number=Sing	3	obj	_	start_char=57|end_char=70
+6	such	such	ADJ	JJ	Degree=Pos	8	case	_	start_char=71|end_char=75
+7	as	as	ADP	IN	_	6	fixed	_	start_char=76|end_char=78
+8	train	train	NOUN	NN	Number=Sing	5	nmod	_	start_char=79|end_char=84
+9	or	or	CCONJ	CC	_	10	cc	_	start_char=85|end_char=87
+10	bus	bus	NOUN	NN	Number=Sing	8	conj	_	start_char=88|end_char=91
+11	or	or	CCONJ	CC	_	12	cc	_	start_char=92|end_char=94
+12	dike	dike	NOUN	NN	Number=Sing	8	conj	_	start_char=95|end_char=99
+13	or	or	CCONJ	CC	_	14	cc	_	start_char=100|end_char=102
+14	go	go	VERB	VB	VerbForm=Inf	3	conj	_	start_char=103|end_char=105
+15	on	on	ADP	IN	_	16	case	_	start_char=106|end_char=108
+16	foot	foot	NOUN	NN	Number=Sing	14	obl	_	start_char=109|end_char=113
+17	instead	instead	ADV	RB	_	19	case	_	start_char=114|end_char=121
+18	of	of	ADP	IN	_	17	fixed	_	start_char=122|end_char=124
+19	cars	car	NOUN	NNS	Number=Plur	14	obl	_	start_char=125|end_char=129
+20	as	as	SCONJ	IN	_	21	mark	_	start_char=130|end_char=132
+21	possible	possible	ADJ	JJ	Degree=Pos	14	advcl	_	start_char=133|end_char=141
+22	as	as	SCONJ	IN	_	24	mark	_	start_char=142|end_char=144
+23	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	24	nsubj	_	start_char=145|end_char=149
+24	can	can	AUX	MD	VerbForm=Fin	21	advcl	_	start_char=150|end_char=153
+25	.	.	PUNCT	.	_	3	punct	_	start_char=154|end_char=155|SpacesAfter=\n\n
+
+# text = I have two reasons.
+# sent_id = 2
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=157|end_char=158
+2	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=159|end_char=163
+3	two	two	NUM	CD	NumForm=Word|NumType=Card	4	nummod	_	start_char=164|end_char=167
+4	reasons	reason	NOUN	NNS	Number=Plur	2	obj	_	start_char=168|end_char=175|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	start_char=175|end_char=176|SpacesAfter=\n\n
+
+# text = First one is caused environmental issue.
+# sent_id = 3
+1	First	first	ADJ	JJ	Degree=Pos|NumType=Ord	2	amod	_	start_char=178|end_char=183
+2	one	one	NUM	CD	NumForm=Word|NumType=Card	4	nsubj:pass	_	start_char=184|end_char=187
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	start_char=188|end_char=190
+4	caused	cause	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=191|end_char=197
+5	environmental	environmental	ADJ	JJ	Degree=Pos	6	amod	_	start_char=198|end_char=211
+6	issue	issue	NOUN	NN	Number=Sing	4	obj	_	start_char=212|end_char=217|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=217|end_char=218|SpacesAfter=\n
+
+# text = Now, environmental issue caused cars such as global warming is really serious.
+# sent_id = 4
+1	Now	now	ADV	RB	_	5	advmod	_	start_char=219|end_char=222|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=222|end_char=223
+3	environmental	environmental	ADJ	JJ	Degree=Pos	4	amod	_	start_char=224|end_char=237
+4	issue	issue	NOUN	NN	Number=Sing	5	nsubj	_	start_char=238|end_char=243
+5	caused	cause	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=244|end_char=250
+6	cars	car	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=251|end_char=255
+7	such	such	ADJ	JJ	Degree=Pos	10	case	_	start_char=256|end_char=260
+8	as	as	ADP	IN	_	7	fixed	_	start_char=261|end_char=263
+9	global	global	ADJ	JJ	Degree=Pos	10	amod	_	start_char=264|end_char=270
+10	warming	warming	NOUN	NN	Number=Sing	6	nmod	_	start_char=271|end_char=278
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=279|end_char=281
+12	really	really	ADV	RB	_	13	advmod	_	start_char=282|end_char=288
+13	serious	serious	ADJ	JJ	Degree=Pos	5	ccomp	_	start_char=289|end_char=296|SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	start_char=296|end_char=297
+
+# text = People have already knew it.
+# sent_id = 5
+1	People	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=298|end_char=304
+2	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=305|end_char=309
+3	already	already	ADV	RB	_	4	advmod	_	start_char=310|end_char=317
+4	knew	know	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=318|end_char=322
+5	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	obj	_	start_char=323|end_char=325|SpaceAfter=No
+6	.	.	PUNCT	.	_	4	punct	_	start_char=325|end_char=326
+
+# text = Gradually,each person will have to having responsibility.
+# sent_id = 6
+1	Gradually	gradually	ADV	RB	_	6	advmod	_	start_char=327|end_char=336|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=336|end_char=337|SpaceAfter=No
+3	each	each	DET	DT	_	4	det	_	start_char=337|end_char=341
+4	person	person	NOUN	NN	Number=Sing	6	nsubj	_	start_char=342|end_char=348
+5	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=349|end_char=353|SpacesAfter=\s\s
+6	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=355|end_char=359
+7	to	to	PART	TO	_	8	mark	_	start_char=360|end_char=362
+8	having	have	VERB	VBG	VerbForm=Ger	6	xcomp	_	start_char=363|end_char=369
+9	responsibility	responsibility	NOUN	NN	Number=Sing	8	obj	_	start_char=370|end_char=384|SpaceAfter=No
+10	.	.	PUNCT	.	_	6	punct	_	start_char=384|end_char=385
+
+# text = People will think the issue more seriously.
+# sent_id = 7
+1	People	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=386|end_char=392
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=393|end_char=397
+3	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=398|end_char=403
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=404|end_char=407
+5	issue	issue	NOUN	NN	Number=Sing	3	obj	_	start_char=408|end_char=413
+6	more	more	ADV	RBR	Degree=Cmp	7	advmod	_	start_char=414|end_char=418
+7	seriously	seriously	ADV	RB	_	3	advmod	_	start_char=419|end_char=428|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=428|end_char=429
+
+# text = And people will not use cars a lot.
+# sent_id = 8
+1	And	and	CCONJ	CC	_	5	cc	_	start_char=430|end_char=433
+2	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=434|end_char=440
+3	will	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=441|end_char=445
+4	not	not	PART	RB	_	5	advmod	_	start_char=446|end_char=449
+5	use	use	VERB	VB	VerbForm=Inf	0	root	_	start_char=450|end_char=453
+6	cars	car	NOUN	NNS	Number=Plur	5	obj	_	start_char=454|end_char=458
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=459|end_char=460
+8	lot	lot	NOUN	NN	Number=Sing	5	obl:npmod	_	start_char=461|end_char=464|SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	start_char=464|end_char=465|SpacesAfter=\n\n
+
+# text = Second one is the price of gasolin.
+# sent_id = 9
+1	Second	second	ADJ	JJ	Degree=Pos|NumType=Ord	2	amod	_	start_char=467|end_char=473
+2	one	one	NUM	CD	NumForm=Word|NumType=Card	5	nsubj	_	start_char=474|end_char=477
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=478|end_char=480
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=481|end_char=484
+5	price	price	NOUN	NN	Number=Sing	0	root	_	start_char=485|end_char=490
+6	of	of	ADP	IN	_	7	case	_	start_char=491|end_char=493
+7	gasolin	gasolin	NOUN	NN	Number=Sing	5	nmod	_	start_char=494|end_char=501|SpaceAfter=No
+8	.	.	PUNCT	.	_	5	punct	_	start_char=501|end_char=502|SpacesAfter=\n
+
+# text = The price will raise.
+# sent_id = 10
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=503|end_char=506
+2	price	price	NOUN	NN	Number=Sing	4	nsubj	_	start_char=507|end_char=512
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=513|end_char=517
+4	raise	raise	VERB	VB	VerbForm=Inf	0	root	_	start_char=518|end_char=523|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=523|end_char=524|SpacesAfter=\s\n\n
+
+# text = That is why I agree with the statement.
+# sent_id = 11
+1	That	that	PRON	DT	Number=Sing|PronType=Dem	3	nsubj	_	start_char=527|end_char=531
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=532|end_char=534
+3	why	why	ADV	WRB	PronType=Rel	0	root	_	start_char=535|end_char=538
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=539|end_char=540
+5	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	advcl:relcl	_	start_char=541|end_char=546
+6	with	with	ADP	IN	_	8	case	_	start_char=547|end_char=551
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=552|end_char=555
+8	statement	statement	NOUN	NN	Number=Sing	5	obl	_	start_char=556|end_char=565|SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	start_char=565|end_char=566|SpaceAfter=No
+

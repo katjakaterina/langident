@@ -1,0 +1,392 @@
+# text = Yes, I Agree with the given Statement.
+# sent_id = 0
+1	Yes	yes	INTJ	UH	_	4	discourse	_	start_char=0|end_char=3|SpaceAfter=No
+2	,	,	PUNCT	,	_	4	punct	_	start_char=3|end_char=4|SpacesAfter=\s\s
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=6|end_char=7
+4	Agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=8|end_char=13
+5	with	with	ADP	IN	_	8	case	_	start_char=14|end_char=18
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=19|end_char=22
+7	given	give	VERB	VBN	Tense=Past|VerbForm=Part	8	amod	_	start_char=23|end_char=28
+8	Statement	statement	NOUN	NN	Number=Sing	4	obl	_	start_char=29|end_char=38|SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	start_char=38|end_char=39|SpaceAfter=No
+
+# text = Successful people try to do the new things rather than doing old things or repeated things.
+# sent_id = 1
+1	Successful	successful	ADJ	JJ	Degree=Pos	2	amod	_	start_char=39|end_char=49
+2	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=50|end_char=56
+3	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=57|end_char=60
+4	to	to	PART	TO	_	5	mark	_	start_char=61|end_char=63
+5	do	do	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=64|end_char=66
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=67|end_char=70
+7	new	new	ADJ	JJ	Degree=Pos	8	amod	_	start_char=71|end_char=74
+8	things	thing	NOUN	NNS	Number=Plur	5	obj	_	start_char=75|end_char=81
+9	rather	rather	ADV	RB	_	11	cc	_	start_char=82|end_char=88
+10	than	than	SCONJ	IN	_	9	fixed	_	start_char=89|end_char=93
+11	doing	do	VERB	VBG	VerbForm=Ger	5	conj	_	start_char=94|end_char=99
+12	old	old	ADJ	JJ	Degree=Pos	13	amod	_	start_char=100|end_char=103
+13	things	thing	NOUN	NNS	Number=Plur	11	obj	_	start_char=104|end_char=110
+14	or	or	CCONJ	CC	_	16	cc	_	start_char=111|end_char=113
+15	repeated	repeat	VERB	VBN	Mood=Ind|Tense=Past|VerbForm=Part	16	amod	_	start_char=114|end_char=122
+16	things	thing	NOUN	NNS	Number=Plur	13	conj	_	start_char=123|end_char=129|SpaceAfter=No
+17	.	.	PUNCT	.	_	3	punct	_	start_char=129|end_char=130|SpaceAfter=No
+
+# text = Here Successful people means the people
+# sent_id = 2
+1	Here	here	ADV	RB	PronType=Dem	4	advmod	_	start_char=130|end_char=134
+2	Successful	successful	ADJ	JJ	Degree=Pos	3	amod	_	start_char=135|end_char=145
+3	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=146|end_char=152
+4	means	mean	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=153|end_char=158
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=159|end_char=162
+6	people	person	NOUN	NNS	Number=Plur	4	obj	_	start_char=163|end_char=169
+
+# text = Who got a lot of experience in their job or in their personal problems.
+# sent_id = 3
+1	Who	who	PRON	WP	PronType=Int	2	nsubj	_	start_char=170|end_char=173
+2	got	get	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=174|end_char=177
+3	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=178|end_char=179
+4	lot	lot	NOUN	NN	Number=Sing	2	obj	_	start_char=180|end_char=183
+5	of	of	ADP	IN	_	6	case	_	start_char=184|end_char=186
+6	experience	experience	NOUN	NN	Number=Sing	4	nmod	_	start_char=187|end_char=197
+7	in	in	ADP	IN	_	9	case	_	start_char=198|end_char=200
+8	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=201|end_char=206
+9	job	job	NOUN	NN	Number=Sing	2	obl	_	start_char=207|end_char=210
+10	or	or	CCONJ	CC	_	14	cc	_	start_char=211|end_char=213
+11	in	in	ADP	IN	_	14	case	_	start_char=214|end_char=216
+12	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=217|end_char=222
+13	personal	personal	ADJ	JJ	Degree=Pos	14	amod	_	start_char=223|end_char=231
+14	problems	problem	NOUN	NNS	Number=Plur	9	conj	_	start_char=232|end_char=240|SpaceAfter=No
+15	.	.	PUNCT	.	_	2	punct	_	start_char=240|end_char=241|SpaceAfter=No
+
+# text = Doing the repeated things didnot give the new ideas and we also don't get new knowledge.
+# sent_id = 4
+1	Doing	do	VERB	VBG	VerbForm=Ger	7	csubj	_	start_char=241|end_char=246
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=247|end_char=250
+3	repeated	repeat	VERB	VBN	Tense=Past|VerbForm=Part	4	amod	_	start_char=251|end_char=259
+4	things	thing	NOUN	NNS	Number=Plur	1	obj	_	start_char=260|end_char=266
+5-6	didnot	_	_	_	_	_	_	_	start_char=267|end_char=273
+5	did	do	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	7	aux	_	start_char=267|end_char=270
+6	not	not	PART	RB	_	7	advmod	_	start_char=270|end_char=273
+7	give	give	VERB	VB	VerbForm=Inf	0	root	_	start_char=274|end_char=278
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=279|end_char=282
+9	new	new	ADJ	JJ	Degree=Pos	10	amod	_	start_char=283|end_char=286
+10	ideas	idea	NOUN	NNS	Number=Plur	7	obj	_	start_char=287|end_char=292
+11	and	and	CCONJ	CC	_	16	cc	_	start_char=293|end_char=296
+12	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	16	nsubj	_	start_char=297|end_char=299
+13	also	also	ADV	RB	_	16	advmod	_	start_char=300|end_char=304
+14-15	don't	_	_	_	_	_	_	_	start_char=305|end_char=310
+14	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	16	aux	_	start_char=305|end_char=307
+15	n't	not	PART	RB	_	16	advmod	_	start_char=307|end_char=310
+16	get	get	VERB	VB	VerbForm=Inf	7	conj	_	start_char=311|end_char=314
+17	new	new	ADJ	JJ	Degree=Pos	18	amod	_	start_char=315|end_char=318
+18	knowledge	knowledge	NOUN	NN	Number=Sing	16	obj	_	start_char=319|end_char=328|SpaceAfter=No
+19	.	.	PUNCT	.	_	7	punct	_	start_char=328|end_char=329|SpaceAfter=No
+
+# text = Rather doing the new things we get the many ideas and these ideas can be used in many of situations.
+# sent_id = 5
+1	Rather	rather	ADV	RB	_	2	mark	_	start_char=329|end_char=335
+2	doing	do	VERB	VBG	VerbForm=Ger	7	advcl	_	start_char=336|end_char=341
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=342|end_char=345
+4	new	new	ADJ	JJ	Degree=Pos	5	amod	_	start_char=346|end_char=349
+5	things	thing	NOUN	NNS	Number=Plur	2	obj	_	start_char=350|end_char=356
+6	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	start_char=357|end_char=359
+7	get	get	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=360|end_char=363
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=364|end_char=367
+9	many	many	ADJ	JJ	Degree=Pos	10	amod	_	start_char=368|end_char=372
+10	ideas	idea	NOUN	NNS	Number=Plur	7	obj	_	start_char=373|end_char=378
+11	and	and	CCONJ	CC	_	16	cc	_	start_char=379|end_char=382
+12	these	this	DET	DT	Number=Plur|PronType=Dem	13	det	_	start_char=383|end_char=388
+13	ideas	idea	NOUN	NNS	Number=Plur	16	nsubj:pass	_	start_char=389|end_char=394
+14	can	can	AUX	MD	VerbForm=Fin	16	aux	_	start_char=395|end_char=398
+15	be	be	AUX	VB	VerbForm=Inf	16	aux:pass	_	start_char=399|end_char=401
+16	used	use	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	7	conj	_	start_char=402|end_char=406
+17	in	in	ADP	IN	_	18	case	_	start_char=407|end_char=409
+18	many	many	ADJ	JJ	Degree=Pos	16	obl	_	start_char=410|end_char=414
+19	of	of	ADP	IN	_	20	case	_	start_char=415|end_char=417
+20	situations	situation	NOUN	NNS	Number=Plur	18	nmod	_	start_char=418|end_char=428|SpaceAfter=No
+21	.	.	PUNCT	.	_	7	punct	_	start_char=428|end_char=429|SpacesAfter=\t\n\n
+
+# text = But old things are also important for begining of a new thing.
+# sent_id = 6
+1	But	but	CCONJ	CC	_	6	cc	_	start_char=432|end_char=435
+2	old	old	ADJ	JJ	Degree=Pos	3	amod	_	start_char=436|end_char=439
+3	things	thing	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=440|end_char=446
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=447|end_char=450
+5	also	also	ADV	RB	_	6	advmod	_	start_char=451|end_char=455
+6	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=456|end_char=465
+7	for	for	SCONJ	IN	_	8	mark	_	start_char=466|end_char=469
+8	begining	begine	VERB	VBG	VerbForm=Ger	6	advcl	_	start_char=470|end_char=478
+9	of	of	ADP	IN	_	12	case	_	start_char=479|end_char=481
+10	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=482|end_char=483
+11	new	new	ADJ	JJ	Degree=Pos	12	amod	_	start_char=484|end_char=487
+12	thing	thing	NOUN	NN	Number=Sing	8	obl	_	start_char=488|end_char=493|SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	start_char=493|end_char=494|SpaceAfter=No
+
+# text = This means that Repeated things are fundamentals or basics of Begining new things.
+# sent_id = 7
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	2	nsubj	_	start_char=494|end_char=498
+2	means	mean	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=499|end_char=504
+3	that	that	SCONJ	IN	_	7	mark	_	start_char=505|end_char=509
+4	Repeated	repeat	VERB	VBN	Tense=Past|VerbForm=Part	5	amod	_	start_char=510|end_char=518
+5	things	thing	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=519|end_char=525
+6	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=526|end_char=529
+7	fundamentals	fundamental	NOUN	NNS	Number=Plur	2	ccomp	_	start_char=530|end_char=542
+8	or	or	CCONJ	CC	_	9	cc	_	start_char=543|end_char=545
+9	basics	basic	NOUN	NNS	Number=Plur	7	conj	_	start_char=546|end_char=552
+10	of	of	ADP	IN	_	13	case	_	start_char=553|end_char=555
+11	Begining	begine	VERB	VBG	VerbForm=Ger	13	amod	_	start_char=556|end_char=564
+12	new	new	ADJ	JJ	Degree=Pos	13	amod	_	start_char=565|end_char=568
+13	things	thing	NOUN	NNS	Number=Plur	7	nmod	_	start_char=569|end_char=575|SpaceAfter=No
+14	.	.	PUNCT	.	_	2	punct	_	start_char=575|end_char=576|SpaceAfter=No
+
+# text = So we ignore the old things in some cases not in all.
+# sent_id = 8
+1	So	so	ADV	RB	_	3	advmod	_	start_char=576|end_char=578
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=579|end_char=581
+3	ignore	ignore	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=582|end_char=588
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=589|end_char=592
+5	old	old	ADJ	JJ	Degree=Pos	6	amod	_	start_char=593|end_char=596
+6	things	thing	NOUN	NNS	Number=Plur	3	obj	_	start_char=597|end_char=603
+7	in	in	ADP	IN	_	9	case	_	start_char=604|end_char=606
+8	some	some	DET	DT	_	9	det	_	start_char=607|end_char=611
+9	cases	case	NOUN	NNS	Number=Plur	6	nmod	_	start_char=612|end_char=617
+10	not	not	PART	RB	_	12	advmod	_	start_char=618|end_char=621
+11	in	in	ADP	IN	_	12	case	_	start_char=622|end_char=624
+12	all	all	DET	DT	_	6	nmod	_	start_char=625|end_char=628|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=628|end_char=629|SpaceAfter=No
+
+# text = Suppose if we neglect the old ideas for starting a new one,some times new things becomes failed.
+# sent_id = 9
+1	Suppose	suppose	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=629|end_char=636
+2	if	if	SCONJ	IN	_	4	mark	_	start_char=637|end_char=639
+3	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=640|end_char=642
+4	neglect	neglect	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	18	advcl	_	start_char=643|end_char=650
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=651|end_char=654
+6	old	old	ADJ	JJ	Degree=Pos	7	amod	_	start_char=655|end_char=658
+7	ideas	idea	NOUN	NNS	Number=Plur	4	obj	_	start_char=659|end_char=664
+8	for	for	SCONJ	IN	_	9	mark	_	start_char=665|end_char=668
+9	starting	start	VERB	VBG	VerbForm=Ger	4	advcl	_	start_char=669|end_char=677
+10	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=678|end_char=679
+11	new	new	ADJ	JJ	Degree=Pos	12	amod	_	start_char=680|end_char=683
+12	one	one	NOUN	NN	Number=Sing	9	obj	_	start_char=684|end_char=687|SpaceAfter=No
+13	,	,	PUNCT	,	_	18	punct	_	start_char=687|end_char=688|SpaceAfter=No
+14	some	some	DET	DT	_	15	det	_	start_char=688|end_char=692
+15	times	time	NOUN	NNS	Number=Plur	18	obl:tmod	_	start_char=693|end_char=698
+16	new	new	ADJ	JJ	Degree=Pos	17	amod	_	start_char=699|end_char=702
+17	things	thing	NOUN	NNS	Number=Plur	18	nsubj	_	start_char=703|end_char=709
+18	becomes	become	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	ccomp	_	start_char=710|end_char=717
+19	failed	fail	VERB	VBN	Tense=Past|VerbForm=Part	18	xcomp	_	start_char=718|end_char=724|SpaceAfter=No
+20	.	.	PUNCT	.	_	1	punct	_	start_char=724|end_char=725|SpaceAfter=No
+
+# text = So we have to take care
+# sent_id = 10
+1	So	so	ADV	RB	_	3	advmod	_	start_char=725|end_char=727
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=728|end_char=730
+3	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=731|end_char=735
+4	to	to	PART	TO	_	5	mark	_	start_char=736|end_char=738
+5	take	take	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=739|end_char=743
+6	care	care	NOUN	NN	Number=Sing	5	obj	_	start_char=744|end_char=748
+
+# text = While doing new things.
+# sent_id = 11
+1	While	while	SCONJ	IN	_	2	mark	_	start_char=749|end_char=754
+2	doing	do	VERB	VBG	VerbForm=Ger	0	root	_	start_char=755|end_char=760
+3	new	new	ADJ	JJ	Degree=Pos	4	amod	_	start_char=761|end_char=764
+4	things	thing	NOUN	NNS	Number=Plur	2	obj	_	start_char=765|end_char=771|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	start_char=771|end_char=772|SpaceAfter=No
+
+# text = These are some DisAdvantages for not taking the old ideas.
+# sent_id = 12
+1	These	this	PRON	DT	Number=Plur|PronType=Dem	4	nsubj	_	start_char=772|end_char=777
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=778|end_char=781
+3	some	some	DET	DT	_	4	det	_	start_char=782|end_char=786
+4	DisAdvantages	disadvantage	NOUN	NNS	Number=Plur	0	root	_	start_char=787|end_char=800
+5	for	for	SCONJ	IN	_	7	mark	_	start_char=801|end_char=804
+6	not	not	PART	RB	_	7	advmod	_	start_char=805|end_char=808
+7	taking	take	VERB	VBG	VerbForm=Ger	4	acl	_	start_char=809|end_char=815
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=816|end_char=819
+9	old	old	ADJ	JJ	Degree=Pos	10	amod	_	start_char=820|end_char=823
+10	ideas	idea	NOUN	NNS	Number=Plur	7	obj	_	start_char=824|end_char=829|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=829|end_char=830|SpacesAfter=\n\n\n
+
+# text = Repetition of things is a bad idea.
+# sent_id = 13
+1	Repetition	repetition	NOUN	NN	Number=Sing	7	nsubj	_	start_char=833|end_char=843
+2	of	of	ADP	IN	_	3	case	_	start_char=844|end_char=846
+3	things	thing	NOUN	NNS	Number=Plur	1	nmod	_	start_char=847|end_char=853
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=854|end_char=856
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=857|end_char=858
+6	bad	bad	ADJ	JJ	Degree=Pos	7	amod	_	start_char=859|end_char=862
+7	idea	idea	NOUN	NN	Number=Sing	0	root	_	start_char=863|end_char=867|SpaceAfter=No
+8	.	.	PUNCT	.	_	7	punct	_	start_char=867|end_char=868|SpaceAfter=No
+
+# text = Inorder to Improve our intellectuval abilities we have to improve the new ideas.
+# sent_id = 14
+1	Inorder	inorder	NOUN	NN	Number=Sing	8	nsubj	_	start_char=868|end_char=875
+2	to	to	PART	TO	_	3	mark	_	start_char=876|end_char=878
+3	Improve	improve	VERB	VB	VerbForm=Inf	1	acl	_	start_char=879|end_char=886
+4	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=887|end_char=890
+5	intellectuval	intellectuval	ADJ	JJ	Degree=Pos	6	amod	_	start_char=891|end_char=904
+6	abilities	ability	NOUN	NNS	Number=Plur	3	obj	_	start_char=905|end_char=914
+7	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	8	nsubj	_	start_char=915|end_char=917
+8	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=918|end_char=922
+9	to	to	PART	TO	_	10	mark	_	start_char=923|end_char=925
+10	improve	improve	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=926|end_char=933
+11	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=934|end_char=937
+12	new	new	ADJ	JJ	Degree=Pos	13	amod	_	start_char=938|end_char=941
+13	ideas	idea	NOUN	NNS	Number=Plur	10	obj	_	start_char=942|end_char=947|SpaceAfter=No
+14	.	.	PUNCT	.	_	8	punct	_	start_char=947|end_char=948|SpaceAfter=No
+
+# text = Once we find the new things and new ideas the organization or anyother criteria
+# sent_id = 15
+1	Once	once	SCONJ	IN	_	3	mark	_	start_char=948|end_char=952
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=953|end_char=955
+3	find	find	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=956|end_char=960
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=961|end_char=964
+5	new	new	ADJ	JJ	Degree=Pos	6	amod	_	start_char=965|end_char=968
+6	things	thing	NOUN	NNS	Number=Plur	3	obj	_	start_char=969|end_char=975
+7	and	and	CCONJ	CC	_	9	cc	_	start_char=976|end_char=979
+8	new	new	ADJ	JJ	Degree=Pos	9	amod	_	start_char=980|end_char=983
+9	ideas	idea	NOUN	NNS	Number=Plur	6	conj	_	start_char=984|end_char=989
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=990|end_char=993
+11	organization	organization	NOUN	NN	Number=Sing	6	appos	_	start_char=994|end_char=1006
+12	or	or	CCONJ	CC	_	14	cc	_	start_char=1007|end_char=1009
+13	anyother	anyother	DET	DT	_	14	det	_	start_char=1010|end_char=1018
+14	criteria	criterion	NOUN	NNS	Number=Plur	11	conj	_	start_char=1019|end_char=1027
+
+# text = Where we are working gives awards and also gives the better position than now you are working and also a good salary.
+# sent_id = 16
+1	Where	where	ADV	WRB	PronType=Int	5	advmod	_	start_char=1028|end_char=1033
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=1034|end_char=1036
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=1037|end_char=1040
+4	working	work	VERB	VBG	Tense=Pres|VerbForm=Part	1	advcl:relcl	_	start_char=1041|end_char=1048
+5	gives	give	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1049|end_char=1054
+6	awards	award	NOUN	NNS	Number=Plur	5	obj	_	start_char=1055|end_char=1061
+7	and	and	CCONJ	CC	_	9	cc	_	start_char=1062|end_char=1065
+8	also	also	ADV	RB	_	9	advmod	_	start_char=1066|end_char=1070
+9	gives	give	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	start_char=1071|end_char=1076
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1077|end_char=1080
+11	better	good	ADJ	JJR	Degree=Cmp	12	amod	_	start_char=1081|end_char=1087
+12	position	position	NOUN	NN	Number=Sing	9	obj	_	start_char=1088|end_char=1096
+13	than	than	SCONJ	IN	_	17	mark	_	start_char=1097|end_char=1101
+14	now	now	ADV	RB	_	17	advmod	_	start_char=1102|end_char=1105
+15	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	17	nsubj	_	start_char=1106|end_char=1109
+16	are	be	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	17	aux	_	start_char=1110|end_char=1113
+17	working	work	VERB	VBG	Tense=Pres|VerbForm=Part	9	advcl	_	start_char=1114|end_char=1121
+18	and	and	CCONJ	CC	_	22	cc	_	start_char=1122|end_char=1125
+19	also	also	ADV	RB	_	22	advmod	_	start_char=1126|end_char=1130
+20	a	a	DET	DT	Definite=Ind|PronType=Art	22	det	_	start_char=1131|end_char=1132
+21	good	good	ADJ	JJ	Degree=Pos	22	amod	_	start_char=1133|end_char=1137
+22	salary	salary	NOUN	NN	Number=Sing	17	conj	_	start_char=1138|end_char=1144|SpaceAfter=No
+23	.	.	PUNCT	.	_	5	punct	_	start_char=1144|end_char=1145|SpaceAfter=No
+
+# text = By doing new things we have to discover many things ,these will be helpful for the future use.
+# sent_id = 17
+1	By	by	SCONJ	IN	_	2	mark	_	start_char=1145|end_char=1147
+2	doing	do	VERB	VBG	VerbForm=Ger	15	advcl	_	start_char=1148|end_char=1153
+3	new	new	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1154|end_char=1157
+4	things	thing	NOUN	NNS	Number=Plur	2	obj	_	start_char=1158|end_char=1164
+5	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	start_char=1165|end_char=1167
+6	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1168|end_char=1172
+7	to	to	PART	TO	_	8	mark	_	start_char=1173|end_char=1175
+8	discover	discover	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=1176|end_char=1184
+9	many	many	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1185|end_char=1189
+10	things	thing	NOUN	NNS	Number=Plur	8	obj	_	start_char=1190|end_char=1196
+11	,	,	PUNCT	,	_	15	punct	_	start_char=1197|end_char=1198|SpaceAfter=No
+12	these	this	PRON	DT	Number=Plur|PronType=Dem	15	nsubj	_	start_char=1198|end_char=1203
+13	will	will	AUX	MD	VerbForm=Fin	15	aux	_	start_char=1204|end_char=1208|SpacesAfter=\s\s
+14	be	be	AUX	VB	VerbForm=Inf	15	cop	_	start_char=1210|end_char=1212
+15	helpful	helpful	ADJ	JJ	Degree=Pos	6	parataxis	_	start_char=1213|end_char=1220
+16	for	for	ADP	IN	_	19	case	_	start_char=1221|end_char=1224
+17	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=1225|end_char=1228
+18	future	future	ADJ	JJ	Degree=Pos	19	amod	_	start_char=1229|end_char=1235
+19	use	use	NOUN	NN	Number=Sing	15	obl	_	start_char=1236|end_char=1239|SpaceAfter=No
+20	.	.	PUNCT	.	_	6	punct	_	start_char=1239|end_char=1240|SpaceAfter=No
+
+# text = Once we find new idea it will be useful for many Generations and our name be printed in many books.
+# sent_id = 18
+1	Once	once	SCONJ	IN	_	3	mark	_	start_char=1240|end_char=1244
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=1245|end_char=1247
+3	find	find	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=1248|end_char=1252
+4	new	new	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1253|end_char=1256
+5	idea	idea	NOUN	NN	Number=Sing	3	obj	_	start_char=1257|end_char=1261
+6	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=1262|end_char=1264
+7	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=1265|end_char=1269
+8	be	be	AUX	VB	VerbForm=Inf	9	cop	_	start_char=1270|end_char=1272
+9	useful	useful	ADJ	JJ	Degree=Pos	0	root	_	start_char=1273|end_char=1279
+10	for	for	ADP	IN	_	12	case	_	start_char=1280|end_char=1283
+11	many	many	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1284|end_char=1288
+12	Generations	generation	NOUN	NNS	Number=Plur	9	obl	_	start_char=1289|end_char=1300
+13	and	and	CCONJ	CC	_	17	cc	_	start_char=1301|end_char=1304
+14	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=1305|end_char=1308
+15	name	name	NOUN	NN	Number=Sing	17	nsubj:pass	_	start_char=1309|end_char=1313
+16	be	be	AUX	VB	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	17	aux:pass	_	start_char=1314|end_char=1316
+17	printed	print	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	9	conj	_	start_char=1317|end_char=1324
+18	in	in	ADP	IN	_	20	case	_	start_char=1325|end_char=1327
+19	many	many	ADJ	JJ	Degree=Pos	20	amod	_	start_char=1328|end_char=1332
+20	books	book	NOUN	NNS	Number=Plur	17	obl	_	start_char=1333|end_char=1338|SpaceAfter=No
+21	.	.	PUNCT	.	_	9	punct	_	start_char=1338|end_char=1339|SpaceAfter=No
+
+# text = If we don't get proper reponse at the time of inventing the new things ,Prosperous name will come after centuries or decades.
+# sent_id = 19
+1	If	if	SCONJ	IN	_	5	mark	_	start_char=1339|end_char=1341
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	start_char=1342|end_char=1344
+3-4	don't	_	_	_	_	_	_	_	start_char=1345|end_char=1350
+3	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=1345|end_char=1347
+4	n't	not	PART	RB	_	5	advmod	_	start_char=1347|end_char=1350
+5	get	get	VERB	VB	VerbForm=Inf	20	advcl	_	start_char=1351|end_char=1354
+6	proper	proper	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1355|end_char=1361
+7	reponse	reponse	NOUN	NN	Number=Sing	5	obj	_	start_char=1362|end_char=1369
+8	at	at	ADP	IN	_	10	case	_	start_char=1370|end_char=1372
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=1373|end_char=1376
+10	time	time	NOUN	NN	Number=Sing	5	obl	_	start_char=1377|end_char=1381
+11	of	of	SCONJ	IN	_	12	mark	_	start_char=1382|end_char=1384
+12	inventing	invent	VERB	VBG	VerbForm=Ger	10	acl	_	start_char=1385|end_char=1394
+13	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=1395|end_char=1398
+14	new	new	ADJ	JJ	Degree=Pos	15	amod	_	start_char=1399|end_char=1402
+15	things	thing	NOUN	NNS	Number=Plur	12	obj	_	start_char=1403|end_char=1409
+16	,	,	PUNCT	,	_	5	punct	_	start_char=1410|end_char=1411|SpaceAfter=No
+17	Prosperous	prosperous	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1411|end_char=1421
+18	name	name	NOUN	NN	Number=Sing	20	nsubj	_	start_char=1422|end_char=1426
+19	will	will	AUX	MD	VerbForm=Fin	20	aux	_	start_char=1427|end_char=1431
+20	come	come	VERB	VB	VerbForm=Inf	0	root	_	start_char=1432|end_char=1436
+21	after	after	ADP	IN	_	22	case	_	start_char=1437|end_char=1442
+22	centuries	century	NOUN	NNS	Number=Plur	20	obl	_	start_char=1443|end_char=1452
+23	or	or	CCONJ	CC	_	24	cc	_	start_char=1453|end_char=1455
+24	decades	decade	NOUN	NNS	Number=Plur	22	conj	_	start_char=1456|end_char=1463|SpaceAfter=No
+25	.	.	PUNCT	.	_	20	punct	_	start_char=1463|end_char=1464|SpaceAfter=No
+
+# text = So According to me finding the new ones is great rather than old ones.
+# sent_id = 20
+1	So	so	ADV	RB	_	10	advmod	_	start_char=1464|end_char=1466
+2	According	accord	VERB	VBG	VerbForm=Ger	4	case	_	start_char=1467|end_char=1476
+3	to	to	ADP	IN	_	2	fixed	_	start_char=1477|end_char=1479
+4	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	10	obl	_	start_char=1480|end_char=1482
+5	finding	find	VERB	VBG	VerbForm=Ger	10	csubj	_	start_char=1483|end_char=1490
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1491|end_char=1494
+7	new	new	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1495|end_char=1498
+8	ones	one	NOUN	NNS	Number=Plur	5	obj	_	start_char=1499|end_char=1503
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=1504|end_char=1506
+10	great	great	ADJ	JJ	Degree=Pos	0	root	_	start_char=1507|end_char=1512
+11	rather	rather	ADV	RB	_	14	cc	_	start_char=1513|end_char=1519
+12	than	than	ADP	IN	_	11	fixed	_	start_char=1520|end_char=1524
+13	old	old	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1525|end_char=1528
+14	ones	one	NOUN	NNS	Number=Plur	10	conj	_	start_char=1529|end_char=1533|SpaceAfter=No
+15	.	.	PUNCT	.	_	10	punct	_	start_char=1533|end_char=1534|SpaceAfter=No
+
+# text = These are some Advantages of getting to do new things and new ideas.
+# sent_id = 21
+1	These	this	PRON	DT	Number=Plur|PronType=Dem	4	nsubj	_	start_char=1534|end_char=1539
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=1540|end_char=1543
+3	some	some	DET	DT	_	4	det	_	start_char=1544|end_char=1548
+4	Advantages	advantage	NOUN	NNS	Number=Plur	0	root	_	start_char=1549|end_char=1559
+5	of	of	SCONJ	IN	_	6	mark	_	start_char=1560|end_char=1562
+6	getting	get	VERB	VBG	VerbForm=Ger	4	acl	_	start_char=1563|end_char=1570
+7	to	to	PART	TO	_	8	mark	_	start_char=1571|end_char=1573
+8	do	do	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=1574|end_char=1576
+9	new	new	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1577|end_char=1580
+10	things	thing	NOUN	NNS	Number=Plur	8	obj	_	start_char=1581|end_char=1587
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=1588|end_char=1591
+12	new	new	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1592|end_char=1595
+13	ideas	idea	NOUN	NNS	Number=Plur	10	conj	_	start_char=1596|end_char=1601|SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	start_char=1601|end_char=1602|SpaceAfter=No
+

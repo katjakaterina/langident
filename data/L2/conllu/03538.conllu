@@ -1,0 +1,370 @@
+# text = Agree or Disagree?!
+# sent_id = 0
+1	Agree	agree	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=39|end_char=44|SpacesBefore=\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s
+2	or	or	CCONJ	CC	_	3	cc	_	start_char=45|end_char=47
+3	Disagree	disagree	VERB	VB	Mood=Imp|Person=2|VerbForm=Fin	1	conj	_	start_char=48|end_char=56|SpaceAfter=No
+4	?!	?!	PUNCT	.	_	1	punct	_	start_char=56|end_char=58|SpacesAfter=\n\n\s\s\s
+
+# text = When i first read this statement i thought it's hard for me to choose if i agree or disagree with the following statement.
+# sent_id = 1
+1	When	when	ADV	WRB	PronType=Int	4	advmod	_	start_char=63|end_char=67
+2	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=68|end_char=69
+3	first	first	ADV	RB	NumType=Ord	4	advmod	_	start_char=70|end_char=75
+4	read	read	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	8	advcl	_	start_char=76|end_char=80
+5	this	this	DET	DT	Number=Sing|PronType=Dem	6	det	_	start_char=81|end_char=85
+6	statement	statement	NOUN	NN	Number=Sing	4	obj	_	start_char=86|end_char=95
+7	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=96|end_char=97
+8	thought	think	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=98|end_char=105
+9-10	it's	_	_	_	_	_	_	_	start_char=106|end_char=110
+9	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	11	expl	_	start_char=106|end_char=108
+10	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=108|end_char=110
+11	hard	hard	ADJ	JJ	Degree=Pos	8	ccomp	_	start_char=111|end_char=115
+12	for	for	SCONJ	IN	_	15	mark	_	start_char=116|end_char=119
+13	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	start_char=120|end_char=122
+14	to	to	PART	TO	_	15	mark	_	start_char=123|end_char=125
+15	choose	choose	VERB	VB	VerbForm=Inf	11	csubj	_	start_char=126|end_char=132
+16	if	if	SCONJ	IN	_	18	mark	_	start_char=133|end_char=135
+17	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	18	nsubj	_	start_char=136|end_char=137
+18	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	15	ccomp	_	start_char=138|end_char=143
+19	or	or	CCONJ	CC	_	20	cc	_	start_char=144|end_char=146
+20	disagree	disagree	VERB	VB	Mood=Ind|Number=Sing|VerbForm=Fin	18	conj	_	start_char=147|end_char=155
+21	with	with	ADP	IN	_	24	case	_	start_char=156|end_char=160
+22	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=161|end_char=164
+23	following	follow	VERB	VBG	VerbForm=Ger	24	amod	_	start_char=165|end_char=174
+24	statement	statement	NOUN	NN	Number=Sing	20	obl	_	start_char=175|end_char=184|SpaceAfter=No
+25	.	.	PUNCT	.	_	8	punct	_	start_char=184|end_char=185|SpaceAfter=No
+
+# text = After thinking for few minutes, I now know an answer!
+# sent_id = 2
+1	After	after	SCONJ	IN	_	2	mark	_	start_char=185|end_char=190
+2	thinking	think	VERB	VBG	VerbForm=Ger	9	advcl	_	start_char=191|end_char=199
+3	for	for	ADP	IN	_	5	case	_	start_char=200|end_char=203
+4	few	few	ADJ	JJ	Degree=Pos	5	amod	_	start_char=204|end_char=207
+5	minutes	minute	NOUN	NNS	Number=Plur	2	obl	_	start_char=208|end_char=215|SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	start_char=215|end_char=216
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=217|end_char=218
+8	now	now	ADV	RB	_	9	advmod	_	start_char=219|end_char=222
+9	know	know	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=223|end_char=227
+10	an	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=228|end_char=230
+11	answer	answer	NOUN	NN	Number=Sing	9	obj	_	start_char=231|end_char=237|SpaceAfter=No
+12	!	!	PUNCT	.	_	9	punct	_	start_char=237|end_char=238|SpacesAfter=\n
+
+# text = I agree and disagree at the same time!
+# sent_id = 3
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=239|end_char=240
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=241|end_char=246
+3	and	and	CCONJ	CC	_	4	cc	_	start_char=247|end_char=250
+4	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=251|end_char=259
+5	at	at	ADP	IN	_	8	case	_	start_char=260|end_char=262
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=263|end_char=266
+7	same	same	ADJ	JJ	Degree=Pos	8	amod	_	start_char=267|end_char=271
+8	time	time	NOUN	NN	Number=Sing	4	obl	_	start_char=272|end_char=276|SpaceAfter=No
+9	!	!	PUNCT	.	_	2	punct	_	start_char=276|end_char=277
+
+# text = I think its good to have broad knowledge of many academic subjects and at the same time,i think that specializing in a a certain subject is perfect too!
+# sent_id = 4
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=278|end_char=279
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=280|end_char=285
+3	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=286|end_char=289
+4	good	good	ADJ	JJ	Degree=Pos	2	ccomp	_	start_char=290|end_char=294
+5	to	to	PART	TO	_	6	mark	_	start_char=295|end_char=297
+6	have	have	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=298|end_char=302
+7	broad	broad	ADJ	JJ	Degree=Pos	8	amod	_	start_char=303|end_char=308
+8	knowledge	knowledge	NOUN	NN	Number=Sing	6	obj	_	start_char=309|end_char=318
+9	of	of	ADP	IN	_	12	case	_	start_char=319|end_char=321
+10	many	many	ADJ	JJ	Degree=Pos	12	amod	_	start_char=322|end_char=326
+11	academic	academic	ADJ	JJ	Degree=Pos	12	amod	_	start_char=327|end_char=335
+12	subjects	subject	NOUN	NNS	Number=Plur	8	nmod	_	start_char=336|end_char=344
+13	and	and	CCONJ	CC	_	20	cc	_	start_char=345|end_char=348
+14	at	at	ADP	IN	_	17	case	_	start_char=349|end_char=351
+15	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=352|end_char=355
+16	same	same	ADJ	JJ	Degree=Pos	17	amod	_	start_char=356|end_char=360
+17	time	time	NOUN	NN	Number=Sing	20	obl	_	start_char=361|end_char=365|SpaceAfter=No
+18	,	,	PUNCT	,	_	20	punct	_	start_char=365|end_char=366|SpaceAfter=No
+19	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	20	nsubj	_	start_char=366|end_char=367
+20	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=368|end_char=373
+21	that	that	SCONJ	IN	_	29	mark	_	start_char=374|end_char=378
+22	specializing	specialize	VERB	VBG	VerbForm=Ger	29	csubj	_	start_char=379|end_char=391
+23	in	in	ADP	IN	_	27	case	_	start_char=392|end_char=394
+24	a	a	DET	DT	Definite=Ind|PronType=Art	27	det	_	start_char=395|end_char=396
+25	a	a	DET	DT	Definite=Ind|PronType=Art	27	det	_	start_char=397|end_char=398
+26	certain	certain	ADJ	JJ	Degree=Pos	27	amod	_	start_char=399|end_char=406
+27	subject	subject	NOUN	NN	Number=Sing	22	obl	_	start_char=407|end_char=414
+28	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	cop	_	start_char=415|end_char=417
+29	perfect	perfect	ADJ	JJ	Degree=Pos	20	ccomp	_	start_char=418|end_char=425
+30	too	too	ADV	RB	_	29	advmod	_	start_char=426|end_char=429|SpaceAfter=No
+31	!	!	PUNCT	.	_	2	punct	_	start_char=429|end_char=430|SpacesAfter=\n\s\s
+
+# text = Both conditions have advantages.
+# sent_id = 5
+1	Both	both	DET	DT	_	2	det	_	start_char=433|end_char=437
+2	conditions	condition	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=438|end_char=448
+3	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=449|end_char=453
+4	advantages	advantage	NOUN	NNS	Number=Plur	3	obj	_	start_char=454|end_char=464|SpaceAfter=No
+5	.	.	PUNCT	.	_	3	punct	_	start_char=464|end_char=465
+
+# text = One of the advantages of having broad knowledge in more than one subject is that this knowledge can help you alot in understanding what people say.
+# sent_id = 6
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	19	nsubj:outer	_	start_char=466|end_char=469
+2	of	of	ADP	IN	_	4	case	_	start_char=470|end_char=472
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=473|end_char=476
+4	advantages	advantage	NOUN	NNS	Number=Plur	1	nmod	_	start_char=477|end_char=487
+5	of	of	SCONJ	IN	_	6	mark	_	start_char=488|end_char=490
+6	having	have	VERB	VBG	VerbForm=Ger	4	acl	_	start_char=491|end_char=497
+7	broad	broad	ADJ	JJ	Degree=Pos	8	amod	_	start_char=498|end_char=503
+8	knowledge	knowledge	NOUN	NN	Number=Sing	6	obj	_	start_char=504|end_char=513
+9	in	in	ADP	IN	_	13	case	_	start_char=514|end_char=516
+10	more	more	ADJ	JJR	Degree=Cmp	13	advmod	_	start_char=517|end_char=521
+11	than	than	ADP	IN	_	10	fixed	_	start_char=522|end_char=526
+12	one	one	NUM	CD	NumForm=Word|NumType=Card	13	nummod	_	start_char=527|end_char=530
+13	subject	subject	NOUN	NN	Number=Sing	6	obl	_	start_char=531|end_char=538
+14	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	start_char=539|end_char=541
+15	that	that	SCONJ	IN	_	19	mark	_	start_char=542|end_char=546
+16	this	this	DET	DT	Number=Sing|PronType=Dem	17	det	_	start_char=547|end_char=551
+17	knowledge	knowledge	NOUN	NN	Number=Sing	19	nsubj	_	start_char=552|end_char=561
+18	can	can	AUX	MD	VerbForm=Fin	19	aux	_	start_char=562|end_char=565
+19	help	help	VERB	VB	VerbForm=Inf	0	root	_	start_char=566|end_char=570
+20	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	19	obj	_	start_char=571|end_char=574
+21	alot	alot	ADV	RB	_	19	advmod	_	start_char=575|end_char=579
+22	in	in	SCONJ	IN	_	23	mark	_	start_char=580|end_char=582
+23	understanding	understand	VERB	VBG	VerbForm=Ger	19	advcl	_	start_char=583|end_char=596
+24	what	what	PRON	WP	PronType=Rel	23	obj	_	start_char=597|end_char=601
+25	people	person	NOUN	NNS	Number=Plur	26	nsubj	_	start_char=602|end_char=608
+26	say	say	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	acl:relcl	_	start_char=609|end_char=612|SpaceAfter=No
+27	.	.	PUNCT	.	_	19	punct	_	start_char=612|end_char=613
+
+# text = For example, if you are a person who has a broad knowledge in various academic subjects, you will somehow understand a program that talk about politics!
+# sent_id = 7
+1	For	for	ADP	IN	_	2	case	_	start_char=614|end_char=617
+2	example	example	NOUN	NN	Number=Sing	22	obl	_	start_char=618|end_char=625|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=625|end_char=626
+4	if	if	SCONJ	IN	_	8	mark	_	start_char=627|end_char=629
+5	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	8	nsubj	_	start_char=630|end_char=633
+6	are	be	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=634|end_char=637
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=638|end_char=639
+8	person	person	NOUN	NN	Number=Sing	22	advcl	_	start_char=640|end_char=646
+9	who	who	PRON	WP	PronType=Rel	10	nsubj	_	start_char=647|end_char=650
+10	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	start_char=651|end_char=654
+11	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=655|end_char=656
+12	broad	broad	ADJ	JJ	Degree=Pos	13	amod	_	start_char=657|end_char=662
+13	knowledge	knowledge	NOUN	NN	Number=Sing	10	obj	_	start_char=663|end_char=672
+14	in	in	ADP	IN	_	17	case	_	start_char=673|end_char=675
+15	various	various	ADJ	JJ	Degree=Pos	17	amod	_	start_char=676|end_char=683
+16	academic	academic	ADJ	JJ	Degree=Pos	17	amod	_	start_char=684|end_char=692
+17	subjects	subject	NOUN	NNS	Number=Plur	13	nmod	_	start_char=693|end_char=701|SpaceAfter=No
+18	,	,	PUNCT	,	_	8	punct	_	start_char=701|end_char=702
+19	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	22	nsubj	_	start_char=703|end_char=706
+20	will	will	AUX	MD	VerbForm=Fin	22	aux	_	start_char=707|end_char=711
+21	somehow	somehow	ADV	RB	_	22	advmod	_	start_char=712|end_char=719
+22	understand	understand	VERB	VB	VerbForm=Inf	0	root	_	start_char=720|end_char=730
+23	a	a	DET	DT	Definite=Ind|PronType=Art	24	det	_	start_char=731|end_char=732
+24	program	program	NOUN	NN	Number=Sing	22	obj	_	start_char=733|end_char=740
+25	that	that	PRON	WDT	PronType=Rel	26	nsubj	_	start_char=741|end_char=745
+26	talk	talk	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	acl:relcl	_	start_char=746|end_char=750
+27	about	about	ADP	IN	_	28	case	_	start_char=751|end_char=756
+28	politics	politics	NOUN	NNS	Number=Plur	26	obl	_	start_char=757|end_char=765|SpaceAfter=No
+29	!	!	PUNCT	.	_	22	punct	_	start_char=765|end_char=766
+
+# text = But if you were a person that specialized in one specific subject and that subject, for example was Astronomy, it'll be hard for you to understand a political program!
+# sent_id = 8
+1	But	but	CCONJ	CC	_	25	cc	_	start_char=767|end_char=770
+2	if	if	SCONJ	IN	_	6	mark	_	start_char=771|end_char=773
+3	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	6	nsubj	_	start_char=774|end_char=777
+4	were	be	AUX	VBD	Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin	6	cop	_	start_char=778|end_char=782
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=783|end_char=784
+6	person	person	NOUN	NN	Number=Sing	25	advcl	_	start_char=785|end_char=791
+7	that	that	PRON	WDT	PronType=Rel	8	nsubj	_	start_char=792|end_char=796
+8	specialized	specialize	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	6	acl:relcl	_	start_char=797|end_char=808
+9	in	in	ADP	IN	_	12	case	_	start_char=809|end_char=811
+10	one	one	NUM	CD	NumForm=Word|NumType=Card	12	nummod	_	start_char=812|end_char=815
+11	specific	specific	ADJ	JJ	Degree=Pos	12	amod	_	start_char=816|end_char=824
+12	subject	subject	NOUN	NN	Number=Sing	8	obl	_	start_char=825|end_char=832
+13	and	and	CCONJ	CC	_	15	cc	_	start_char=833|end_char=836
+14	that	that	DET	DT	Number=Sing|PronType=Dem	15	det	_	start_char=837|end_char=841
+15	subject	subject	NOUN	NN	Number=Sing	12	conj	_	start_char=842|end_char=849|SpaceAfter=No
+16	,	,	PUNCT	,	_	6	punct	_	start_char=849|end_char=850
+17	for	for	ADP	IN	_	18	case	_	start_char=851|end_char=854
+18	example	example	NOUN	NN	Number=Sing	25	obl	_	start_char=855|end_char=862
+19	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	18	cop	_	start_char=863|end_char=866
+20	Astronomy	astronomy	PROPN	NNP	Number=Sing	25	nsubj	_	start_char=867|end_char=876|SpaceAfter=No
+21	,	,	PUNCT	,	_	6	punct	_	start_char=876|end_char=877
+22-23	it'll	_	_	_	_	_	_	_	start_char=878|end_char=883
+22	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	25	expl	_	start_char=878|end_char=880
+23	'll	will	AUX	MD	VerbForm=Fin	25	aux	_	start_char=880|end_char=883
+24	be	be	AUX	VB	VerbForm=Inf	25	cop	_	start_char=884|end_char=886
+25	hard	hard	ADJ	JJ	Degree=Pos	0	root	_	start_char=887|end_char=891
+26	for	for	SCONJ	IN	_	29	mark	_	start_char=892|end_char=895
+27	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	29	nsubj	_	start_char=896|end_char=899
+28	to	to	PART	TO	_	29	mark	_	start_char=900|end_char=902
+29	understand	understand	VERB	VB	VerbForm=Inf	25	csubj	_	start_char=903|end_char=913
+30	a	a	DET	DT	Definite=Ind|PronType=Art	32	det	_	start_char=914|end_char=915
+31	political	political	ADJ	JJ	Degree=Pos	32	amod	_	start_char=916|end_char=925
+32	program	program	NOUN	NN	Number=Sing	29	obj	_	start_char=926|end_char=933|SpaceAfter=No
+33	!	!	PUNCT	.	_	25	punct	_	start_char=933|end_char=934|SpacesAfter=\s\n\s\s
+
+# text = An advantage for a person that has knowledge in only a specific subject is that this person will have deep information in the subject that they studied.
+# sent_id = 9
+1	An	a	DET	DT	Definite=Ind|PronType=Art	2	det	_	start_char=938|end_char=940
+2	advantage	advantage	NOUN	NN	Number=Sing	19	nsubj:outer	_	start_char=941|end_char=950
+3	for	for	ADP	IN	_	5	case	_	start_char=951|end_char=954
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=955|end_char=956
+5	person	person	NOUN	NN	Number=Sing	2	nmod	_	start_char=957|end_char=963
+6	that	that	PRON	WDT	PronType=Rel	7	nsubj	_	start_char=964|end_char=968
+7	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	start_char=969|end_char=972
+8	knowledge	knowledge	NOUN	NN	Number=Sing	7	obj	_	start_char=973|end_char=982
+9	in	in	ADP	IN	_	13	case	_	start_char=983|end_char=985
+10	only	only	ADV	RB	_	13	advmod	_	start_char=986|end_char=990
+11	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=991|end_char=992
+12	specific	specific	ADJ	JJ	Degree=Pos	13	amod	_	start_char=993|end_char=1001
+13	subject	subject	NOUN	NN	Number=Sing	7	obl	_	start_char=1002|end_char=1009
+14	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	start_char=1010|end_char=1012
+15	that	that	SCONJ	IN	_	19	mark	_	start_char=1013|end_char=1017
+16	this	this	DET	DT	Number=Sing|PronType=Dem	17	det	_	start_char=1018|end_char=1022
+17	person	person	NOUN	NN	Number=Sing	19	nsubj	_	start_char=1023|end_char=1029
+18	will	will	AUX	MD	VerbForm=Fin	19	aux	_	start_char=1030|end_char=1034
+19	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=1035|end_char=1039
+20	deep	deep	ADJ	JJ	Degree=Pos	21	amod	_	start_char=1040|end_char=1044
+21	information	information	NOUN	NN	Number=Sing	19	obj	_	start_char=1045|end_char=1056
+22	in	in	ADP	IN	_	24	case	_	start_char=1057|end_char=1059
+23	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=1060|end_char=1063
+24	subject	subject	NOUN	NN	Number=Sing	21	nmod	_	start_char=1064|end_char=1071
+25	that	that	PRON	WDT	PronType=Rel	27	obj	_	start_char=1072|end_char=1076
+26	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	27	nsubj	_	start_char=1077|end_char=1081
+27	studied	study	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	24	acl:relcl	_	start_char=1082|end_char=1089|SpaceAfter=No
+28	.	.	PUNCT	.	_	19	punct	_	start_char=1089|end_char=1090
+
+# text = For example, a person who specialized in business will have good information and detailed information in this subject.
+# sent_id = 10
+1	For	for	ADP	IN	_	2	case	_	start_char=1091|end_char=1094
+2	example	example	NOUN	NN	Number=Sing	11	obl	_	start_char=1095|end_char=1102|SpaceAfter=No
+3	,	,	PUNCT	,	_	11	punct	_	start_char=1102|end_char=1103
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1104|end_char=1105
+5	person	person	NOUN	NN	Number=Sing	11	nsubj	_	start_char=1106|end_char=1112
+6	who	who	PRON	WP	PronType=Rel	7	nsubj	_	start_char=1113|end_char=1116
+7	specialized	specialize	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	acl:relcl	_	start_char=1117|end_char=1128
+8	in	in	ADP	IN	_	9	case	_	start_char=1129|end_char=1131
+9	business	business	NOUN	NN	Number=Sing	7	obl	_	start_char=1132|end_char=1140
+10	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=1141|end_char=1145
+11	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=1146|end_char=1150
+12	good	good	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1151|end_char=1155
+13	information	information	NOUN	NN	Number=Sing	11	obj	_	start_char=1156|end_char=1167
+14	and	and	CCONJ	CC	_	16	cc	_	start_char=1168|end_char=1171
+15	detailed	detailed	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1172|end_char=1180
+16	information	information	NOUN	NN	Number=Sing	13	conj	_	start_char=1181|end_char=1192
+17	in	in	ADP	IN	_	19	case	_	start_char=1193|end_char=1195
+18	this	this	DET	DT	Number=Sing|PronType=Dem	19	det	_	start_char=1196|end_char=1200
+19	subject	subject	NOUN	NN	Number=Sing	11	obl	_	start_char=1201|end_char=1208|SpaceAfter=No
+20	.	.	PUNCT	.	_	11	punct	_	start_char=1208|end_char=1209
+
+# text = In contrast, a person that is not specialized in a specific subject will not know detailed information in a subject like business for example.
+# sent_id = 11
+1	In	in	ADP	IN	_	2	case	_	start_char=1210|end_char=1212
+2	contrast	contrast	NOUN	NN	Number=Sing	16	obl	_	start_char=1213|end_char=1221|SpaceAfter=No
+3	,	,	PUNCT	,	_	16	punct	_	start_char=1221|end_char=1222
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1223|end_char=1224
+5	person	person	NOUN	NN	Number=Sing	16	nsubj	_	start_char=1225|end_char=1231
+6	that	that	PRON	WDT	PronType=Rel	9	nsubj	_	start_char=1232|end_char=1236
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1237|end_char=1239
+8	not	not	PART	RB	_	9	advmod	_	start_char=1240|end_char=1243
+9	specialized	specialize	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	5	acl:relcl	_	start_char=1244|end_char=1255
+10	in	in	ADP	IN	_	13	case	_	start_char=1256|end_char=1258
+11	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=1259|end_char=1260
+12	specific	specific	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1261|end_char=1269
+13	subject	subject	NOUN	NN	Number=Sing	9	obl	_	start_char=1270|end_char=1277
+14	will	will	AUX	MD	VerbForm=Fin	16	aux	_	start_char=1278|end_char=1282
+15	not	not	PART	RB	_	16	advmod	_	start_char=1283|end_char=1286
+16	know	know	VERB	VB	VerbForm=Inf	0	root	_	start_char=1287|end_char=1291
+17	detailed	detailed	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1292|end_char=1300
+18	information	information	NOUN	NN	Number=Sing	16	obj	_	start_char=1301|end_char=1312
+19	in	in	ADP	IN	_	21	case	_	start_char=1313|end_char=1315
+20	a	a	DET	DT	Definite=Ind|PronType=Art	21	det	_	start_char=1316|end_char=1317
+21	subject	subject	NOUN	NN	Number=Sing	18	nmod	_	start_char=1318|end_char=1325
+22	like	like	ADP	IN	_	23	case	_	start_char=1326|end_char=1330
+23	business	business	NOUN	NN	Number=Sing	21	nmod	_	start_char=1331|end_char=1339
+24	for	for	ADP	IN	_	25	case	_	start_char=1340|end_char=1343
+25	example	example	NOUN	NN	Number=Sing	21	nmod	_	start_char=1344|end_char=1351|SpaceAfter=No
+26	.	.	PUNCT	.	_	16	punct	_	start_char=1351|end_char=1352|SpacesAfter=\s\n\s\s
+
+# text = There are more advantages and disadvantages for both conditions but i just wanted to state these that i actually can think of for now.
+# sent_id = 12
+1	There	there	PRON	EX	_	2	expl	_	start_char=1356|end_char=1361
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1362|end_char=1365
+3	more	more	ADJ	JJR	Degree=Cmp	4	amod	_	start_char=1366|end_char=1370
+4	advantages	advantage	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=1371|end_char=1381
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=1382|end_char=1385
+6	disadvantages	disadvantage	NOUN	NNS	Number=Plur	4	conj	_	start_char=1386|end_char=1399
+7	for	for	ADP	IN	_	9	case	_	start_char=1400|end_char=1403
+8	both	both	DET	DT	_	9	det	_	start_char=1404|end_char=1408
+9	conditions	condition	NOUN	NNS	Number=Plur	4	nmod	_	start_char=1409|end_char=1419
+10	but	but	CCONJ	CC	_	13	cc	_	start_char=1420|end_char=1423
+11	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	start_char=1424|end_char=1425
+12	just	just	ADV	RB	_	13	advmod	_	start_char=1426|end_char=1430
+13	wanted	want	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	2	conj	_	start_char=1431|end_char=1437
+14	to	to	PART	TO	_	15	mark	_	start_char=1438|end_char=1440
+15	state	state	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=1441|end_char=1446
+16	these	this	PRON	DT	Number=Plur|PronType=Dem	15	obj	_	start_char=1447|end_char=1452
+17	that	that	PRON	WDT	PronType=Rel	21	obl	_	start_char=1453|end_char=1457
+18	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	21	nsubj	_	start_char=1458|end_char=1459
+19	actually	actually	ADV	RB	_	21	advmod	_	start_char=1460|end_char=1468
+20	can	can	AUX	MD	VerbForm=Fin	21	aux	_	start_char=1469|end_char=1472
+21	think	think	VERB	VB	VerbForm=Inf	15	ccomp	_	start_char=1473|end_char=1478
+22	of	of	ADP	IN	_	17	case	_	start_char=1479|end_char=1481
+23	for	for	ADP	IN	_	24	case	_	start_char=1482|end_char=1485
+24	now	now	ADV	RB	_	21	obl	_	start_char=1486|end_char=1489|SpaceAfter=No
+25	.	.	PUNCT	.	_	2	punct	_	start_char=1489|end_char=1490
+
+# text = I think that it would be perfect if a person has broad knowledge of various academic subjects as a well as specializing in a certain subject too, but who will actually do that?!
+# sent_id = 13
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1491|end_char=1492
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1493|end_char=1498
+3	that	that	SCONJ	IN	_	7	mark	_	start_char=1499|end_char=1503
+4	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	expl	_	start_char=1504|end_char=1506
+5	would	would	AUX	MD	VerbForm=Fin	7	aux	_	start_char=1507|end_char=1512
+6	be	be	AUX	VB	VerbForm=Inf	7	cop	_	start_char=1513|end_char=1515
+7	perfect	perfect	ADJ	JJ	Degree=Pos	2	ccomp	_	start_char=1516|end_char=1523
+8	if	if	SCONJ	IN	_	11	mark	_	start_char=1524|end_char=1526
+9	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=1527|end_char=1528
+10	person	person	NOUN	NN	Number=Sing	11	nsubj	_	start_char=1529|end_char=1535
+11	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	start_char=1536|end_char=1539
+12	broad	broad	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1540|end_char=1545
+13	knowledge	knowledge	NOUN	NN	Number=Sing	11	obj	_	start_char=1546|end_char=1555
+14	of	of	ADP	IN	_	17	case	_	start_char=1556|end_char=1558
+15	various	various	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1559|end_char=1566
+16	academic	academic	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1567|end_char=1575
+17	subjects	subject	NOUN	NNS	Number=Plur	13	nmod	_	start_char=1576|end_char=1584
+18	as	as	ADP	IN	_	22	case	_	start_char=1585|end_char=1587
+19	a	a	DET	DT	Definite=Ind|PronType=Art	20	det	_	start_char=1588|end_char=1589
+20	well	well	ADV	RB	Degree=Pos	22	advmod	_	start_char=1590|end_char=1594
+21	as	as	SCONJ	IN	_	22	mark	_	start_char=1595|end_char=1597
+22	specializing	specialize	VERB	VBG	VerbForm=Ger	11	obl	_	start_char=1598|end_char=1610
+23	in	in	ADP	IN	_	26	case	_	start_char=1611|end_char=1613
+24	a	a	DET	DT	Definite=Ind|PronType=Art	26	det	_	start_char=1614|end_char=1615
+25	certain	certain	ADJ	JJ	Degree=Pos	26	amod	_	start_char=1616|end_char=1623
+26	subject	subject	NOUN	NN	Number=Sing	22	obl	_	start_char=1624|end_char=1631
+27	too	too	ADV	RB	_	11	advmod	_	start_char=1632|end_char=1635|SpaceAfter=No
+28	,	,	PUNCT	,	_	33	punct	_	start_char=1635|end_char=1636
+29	but	but	CCONJ	CC	_	33	cc	_	start_char=1637|end_char=1640
+30	who	who	PRON	WP	PronType=Int	33	nsubj	_	start_char=1641|end_char=1644
+31	will	will	AUX	MD	VerbForm=Fin	33	aux	_	start_char=1645|end_char=1649
+32	actually	actually	ADV	RB	_	33	advmod	_	start_char=1650|end_char=1658
+33	do	do	VERB	VB	VerbForm=Inf	2	conj	_	start_char=1659|end_char=1661
+34	that	that	PRON	DT	Number=Sing|PronType=Dem	33	obj	_	start_char=1662|end_char=1666|SpaceAfter=No
+35	?!	?!	PUNCT	.	_	2	punct	_	start_char=1666|end_char=1668
+
+# text = As for me, I really want to but it's hard!!
+# sent_id = 14
+1	As	as	ADP	IN	_	3	case	_	start_char=1669|end_char=1671
+2	for	for	ADP	IN	_	1	fixed	_	start_char=1672|end_char=1675
+3	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	7	obl	_	start_char=1676|end_char=1678|SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	start_char=1678|end_char=1679
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=1680|end_char=1681
+6	really	really	ADV	RB	_	7	advmod	_	start_char=1682|end_char=1688
+7	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1689|end_char=1693
+8	to	to	PART	TO	_	7	xcomp	_	start_char=1694|end_char=1696
+9	but	but	CCONJ	CC	_	12	cc	_	start_char=1697|end_char=1700
+10-11	it's	_	_	_	_	_	_	_	start_char=1701|end_char=1705
+10	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	start_char=1701|end_char=1703
+11	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=1703|end_char=1705
+12	hard	hard	ADJ	JJ	Degree=Pos	7	conj	_	start_char=1706|end_char=1710|SpaceAfter=No
+13	!!	!!	PUNCT	.	_	7	punct	_	start_char=1710|end_char=1712|SpaceAfter=No
+

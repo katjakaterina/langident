@@ -1,0 +1,407 @@
+# text = "In twenty years there will be fewer cars in use than there are today."
+# sent_id = 0
+1	"	"	PUNCT	``	_	7	punct	_	start_char=0|end_char=1|SpaceAfter=No
+2	In	in	ADP	IN	_	4	case	_	start_char=1|end_char=3
+3	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	4	nummod	_	start_char=4|end_char=10
+4	years	year	NOUN	NNS	Number=Plur	7	obl	_	start_char=11|end_char=16
+5	there	there	PRON	EX	_	7	expl	_	start_char=17|end_char=22
+6	will	will	AUX	MD	VerbForm=Fin	7	aux	_	start_char=23|end_char=27
+7	be	be	AUX	VB	VerbForm=Inf	0	root	_	start_char=28|end_char=30
+8	fewer	few	ADJ	JJR	Degree=Cmp	9	amod	_	start_char=31|end_char=36
+9	cars	car	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=37|end_char=41
+10	in	in	ADP	IN	_	11	case	_	start_char=42|end_char=44
+11	use	use	NOUN	NN	Number=Sing	9	nmod	_	start_char=45|end_char=48
+12	than	than	SCONJ	IN	_	14	mark	_	start_char=49|end_char=53
+13	there	there	PRON	EX	_	14	expl	_	start_char=54|end_char=59
+14	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=60|end_char=63
+15	today	today	NOUN	NN	Number=Sing	14	obl:tmod	_	start_char=64|end_char=69|SpaceAfter=No
+16	.	.	PUNCT	.	_	7	punct	_	start_char=69|end_char=70|SpaceAfter=No
+17	"	"	PUNCT	''	_	9	punct	_	start_char=70|end_char=71|SpacesAfter=\n\s\n
+
+# text = I am not agree with this statement.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=74|end_char=75
+2	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=76|end_char=78
+3	not	not	PART	RB	_	4	advmod	_	start_char=79|end_char=82
+4	agree	agree	VERB	VB	VerbForm=Inf	0	root	_	start_char=83|end_char=88
+5	with	with	ADP	IN	_	7	case	_	start_char=89|end_char=93
+6	this	this	DET	DT	Number=Sing|PronType=Dem	7	det	_	start_char=94|end_char=98
+7	statement	statement	NOUN	NN	Number=Sing	4	obl	_	start_char=99|end_char=108|SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	start_char=108|end_char=109
+
+# text = The reasons are following:
+# sent_id = 2
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=110|end_char=113
+2	reasons	reason	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=114|end_char=121
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=122|end_char=125
+4	following	follow	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=126|end_char=135|SpaceAfter=No
+5	:	:	PUNCT	:	_	4	punct	_	start_char=135|end_char=136|SpacesAfter=\n\n
+
+# text = 1. As the year goes on technology will improve and this will result in manufacturing good cars in much cheaper rates than today.
+# sent_id = 3
+1	1	1	NUM	LS	_	10	nummod	_	start_char=138|end_char=139|SpaceAfter=No
+2	.	.	PUNCT	.	_	1	punct	_	start_char=139|end_char=140
+3	As	as	SCONJ	IN	_	6	mark	_	start_char=141|end_char=143
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=144|end_char=147
+5	year	year	NOUN	NN	Number=Sing	6	nsubj	_	start_char=148|end_char=152
+6	goes	go	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=153|end_char=157
+7	on	on	ADP	RP	_	6	compound:prt	_	start_char=158|end_char=160
+8	technology	technology	NOUN	NN	Number=Sing	6	obl	_	start_char=161|end_char=171
+9	will	will	AUX	MD	VerbForm=Fin	10	aux	_	start_char=172|end_char=176
+10	improve	improve	VERB	VB	VerbForm=Inf	0	root	_	start_char=177|end_char=184
+11	and	and	CCONJ	CC	_	14	cc	_	start_char=185|end_char=188
+12	this	this	PRON	DT	Number=Sing|PronType=Dem	14	nsubj	_	start_char=189|end_char=193
+13	will	will	AUX	MD	VerbForm=Fin	14	aux	_	start_char=194|end_char=198
+14	result	result	VERB	VB	VerbForm=Inf	10	conj	_	start_char=199|end_char=205
+15	in	in	SCONJ	IN	_	16	mark	_	start_char=206|end_char=208
+16	manufacturing	manufacture	VERB	VBG	VerbForm=Ger	14	advcl	_	start_char=209|end_char=222
+17	good	good	ADJ	JJ	Degree=Pos	18	amod	_	start_char=223|end_char=227
+18	cars	car	NOUN	NNS	Number=Plur	16	obj	_	start_char=228|end_char=232
+19	in	in	ADP	IN	_	22	case	_	start_char=233|end_char=235
+20	much	much	ADV	RB	_	21	advmod	_	start_char=236|end_char=240
+21	cheaper	cheap	ADJ	JJR	Degree=Cmp	22	amod	_	start_char=241|end_char=248
+22	rates	rate	NOUN	NNS	Number=Plur	16	obl	_	start_char=249|end_char=254
+23	than	than	ADP	IN	_	24	case	_	start_char=255|end_char=259
+24	today	today	NOUN	NN	Number=Sing	16	obl	_	start_char=260|end_char=265|SpaceAfter=No
+25	.	.	PUNCT	.	_	10	punct	_	start_char=265|end_char=266
+
+# text = So as the price of cars decreases more consumer will buy cars.
+# sent_id = 4
+1	So	so	ADV	RB	_	11	advmod	_	start_char=267|end_char=269
+2	as	as	SCONJ	IN	_	7	mark	_	start_char=270|end_char=272
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=273|end_char=276
+4	price	price	NOUN	NN	Number=Sing	7	nsubj	_	start_char=277|end_char=282
+5	of	of	ADP	IN	_	6	case	_	start_char=283|end_char=285
+6	cars	car	NOUN	NNS	Number=Plur	4	nmod	_	start_char=286|end_char=290
+7	decreases	decrease	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	advcl	_	start_char=291|end_char=300
+8	more	more	ADJ	JJR	Degree=Cmp	9	amod	_	start_char=301|end_char=305
+9	consumer	consumer	NOUN	NN	Number=Sing	11	nsubj	_	start_char=306|end_char=314
+10	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=315|end_char=319
+11	buy	buy	VERB	VB	VerbForm=Inf	0	root	_	start_char=320|end_char=323
+12	cars	car	NOUN	NNS	Number=Plur	11	obj	_	start_char=324|end_char=328|SpaceAfter=No
+13	.	.	PUNCT	.	_	11	punct	_	start_char=328|end_char=329
+
+# text = This is simple Demand - Supply principle of Economics.
+# sent_id = 5
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	7	nsubj	_	start_char=330|end_char=334
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=335|end_char=337
+3	simple	simple	ADJ	JJ	Degree=Pos	7	amod	_	start_char=338|end_char=344
+4	Demand	demand	NOUN	NN	Number=Sing	6	compound	_	start_char=345|end_char=351
+5	-	-	PUNCT	HYPH	_	6	punct	_	start_char=352|end_char=353
+6	Supply	supply	NOUN	NN	Number=Sing	7	compound	_	start_char=354|end_char=360
+7	principle	principle	NOUN	NN	Number=Sing	0	root	_	start_char=361|end_char=370
+8	of	of	ADP	IN	_	9	case	_	start_char=371|end_char=373
+9	Economics	economics	NOUN	NNS	Number=Plur	7	nmod	_	start_char=374|end_char=383|SpaceAfter=No
+10	.	.	PUNCT	.	_	7	punct	_	start_char=383|end_char=384|SpacesAfter=\n\n
+
+# text = 2. Also population of world is continuously increasing.
+# sent_id = 6
+1	2	2	NUM	LS	_	9	nummod	_	start_char=386|end_char=387|SpaceAfter=No
+2	.	.	PUNCT	.	_	1	punct	_	start_char=387|end_char=388
+3	Also	also	ADV	RB	_	9	advmod	_	start_char=389|end_char=393
+4	population	population	NOUN	NN	Number=Sing	9	nsubj	_	start_char=394|end_char=404
+5	of	of	ADP	IN	_	6	case	_	start_char=405|end_char=407
+6	world	world	NOUN	NN	Number=Sing	4	nmod	_	start_char=408|end_char=413
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=414|end_char=416
+8	continuously	continuously	ADV	RB	_	9	advmod	_	start_char=417|end_char=429
+9	increasing	increase	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=430|end_char=440|SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	start_char=440|end_char=441
+
+# text = The more number of users will be there and they will use more cars.
+# sent_id = 7
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=442|end_char=445
+2	more	more	ADJ	JJR	Degree=Cmp	3	amod	_	start_char=446|end_char=450
+3	number	number	NOUN	NN	Number=Sing	8	nsubj	_	start_char=451|end_char=457
+4	of	of	ADP	IN	_	5	case	_	start_char=458|end_char=460
+5	users	user	NOUN	NNS	Number=Plur	3	nmod	_	start_char=461|end_char=466
+6	will	will	AUX	MD	VerbForm=Fin	8	aux	_	start_char=467|end_char=471
+7	be	be	AUX	VB	VerbForm=Inf	8	cop	_	start_char=472|end_char=474
+8	there	there	ADV	RB	PronType=Dem	0	root	_	start_char=475|end_char=480
+9	and	and	CCONJ	CC	_	12	cc	_	start_char=481|end_char=484
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=485|end_char=489
+11	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=490|end_char=494
+12	use	use	VERB	VB	VerbForm=Inf	8	conj	_	start_char=495|end_char=498
+13	more	more	ADJ	JJR	Degree=Cmp	14	amod	_	start_char=499|end_char=503
+14	cars	car	NOUN	NNS	Number=Plur	12	obj	_	start_char=504|end_char=508|SpaceAfter=No
+15	.	.	PUNCT	.	_	8	punct	_	start_char=508|end_char=509
+
+# text = This will imply the usage of more cars than today's era.
+# sent_id = 8
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	3	nsubj	_	start_char=510|end_char=514
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=515|end_char=519
+3	imply	imply	VERB	VB	VerbForm=Inf	0	root	_	start_char=520|end_char=525
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=526|end_char=529
+5	usage	usage	NOUN	NN	Number=Sing	3	obj	_	start_char=530|end_char=535
+6	of	of	ADP	IN	_	8	case	_	start_char=536|end_char=538
+7	more	more	ADJ	JJR	Degree=Cmp	8	amod	_	start_char=539|end_char=543
+8	cars	car	NOUN	NNS	Number=Plur	5	nmod	_	start_char=544|end_char=548
+9	than	than	ADP	IN	_	12	case	_	start_char=549|end_char=553
+10-11	today's	_	_	_	_	_	_	_	start_char=554|end_char=561
+10	today	today	NOUN	NN	Number=Sing	12	nmod:poss	_	start_char=554|end_char=559
+11	's	's	PART	POS	_	10	case	_	start_char=559|end_char=561
+12	era	era	NOUN	NN	Number=Sing	3	obl	_	start_char=562|end_char=565|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=565|end_char=566|SpacesAfter=\n\n
+
+# text = 3. Cars are means of transport.
+# sent_id = 9
+1	3.	3.	X	LS	_	4	dep	_	start_char=568|end_char=570
+2	Cars	Car	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=571|end_char=575
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=576|end_char=579
+4	means	means	NOUN	NNS	Number=Plur	0	root	_	start_char=580|end_char=585
+5	of	of	ADP	IN	_	6	case	_	start_char=586|end_char=588
+6	transport	transport	NOUN	NN	Number=Sing	4	nmod	_	start_char=589|end_char=598|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=598|end_char=599
+
+# text = In twenty years business will grow rapidy in differnet areas.
+# sent_id = 10
+1	In	in	ADP	IN	_	3	case	_	start_char=600|end_char=602
+2	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=603|end_char=609
+3	years	year	NOUN	NNS	Number=Plur	6	obl	_	start_char=610|end_char=615
+4	business	business	NOUN	NN	Number=Sing	6	nsubj	_	start_char=616|end_char=624
+5	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=625|end_char=629
+6	grow	grow	VERB	VB	VerbForm=Inf	0	root	_	start_char=630|end_char=634
+7	rapidy	rapidy	ADJ	JJ	Degree=Pos	6	xcomp	_	start_char=635|end_char=641
+8	in	in	ADP	IN	_	10	case	_	start_char=642|end_char=644
+9	differnet	differnet	ADJ	JJ	Degree=Pos	10	amod	_	start_char=645|end_char=654
+10	areas	area	NOUN	NNS	Number=Plur	6	obl	_	start_char=655|end_char=660|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=660|end_char=661
+
+# text = More packages will have to be delivered or transferred.
+# sent_id = 11
+1	More	more	ADJ	JJR	Degree=Cmp	2	amod	_	start_char=662|end_char=666
+2	packages	package	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=667|end_char=675
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=676|end_char=680
+4	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=681|end_char=685
+5	to	to	PART	TO	_	7	mark	_	start_char=686|end_char=688
+6	be	be	AUX	VB	VerbForm=Inf	7	aux:pass	_	start_char=689|end_char=691
+7	delivered	deliver	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	4	xcomp	_	start_char=692|end_char=701
+8	or	or	CCONJ	CC	_	9	cc	_	start_char=702|end_char=704
+9	transferred	transfer	VERB	VBN	Tense=Past|VerbForm=Part	7	conj	_	start_char=705|end_char=716|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=716|end_char=717
+
+# text = So this will recquire larger number of transpotaion hence increase in number of cars.
+# sent_id = 12
+1	So	so	ADV	RB	_	4	advmod	_	start_char=718|end_char=720
+2	this	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=721|end_char=725
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=726|end_char=730
+4	recquire	recquire	VERB	VB	VerbForm=Inf	0	root	_	start_char=731|end_char=739
+5	larger	large	ADJ	JJR	Degree=Cmp	6	amod	_	start_char=740|end_char=746
+6	number	number	NOUN	NN	Number=Sing	4	obj	_	start_char=747|end_char=753
+7	of	of	ADP	IN	_	8	case	_	start_char=754|end_char=756
+8	transpotaion	transpotaion	NOUN	NN	Number=Sing	6	nmod	_	start_char=757|end_char=769
+9	hence	hence	ADV	RB	_	10	advmod	_	start_char=770|end_char=775
+10	increase	increase	NOUN	NN	Number=Sing	6	nmod	_	start_char=776|end_char=784
+11	in	in	ADP	IN	_	12	case	_	start_char=785|end_char=787
+12	number	number	NOUN	NN	Number=Sing	10	nmod	_	start_char=788|end_char=794
+13	of	of	ADP	IN	_	14	case	_	start_char=795|end_char=797
+14	cars	car	NOUN	NNS	Number=Plur	12	nmod	_	start_char=798|end_char=802|SpaceAfter=No
+15	.	.	PUNCT	.	_	4	punct	_	start_char=802|end_char=803|SpacesAfter=\n\n
+
+# text = 4. In next twenty years fashion/glamour will also increase.
+# sent_id = 13
+1	4	4	NUM	LS	_	12	nummod	_	start_char=805|end_char=806|SpaceAfter=No
+2	.	.	PUNCT	.	_	1	punct	_	start_char=806|end_char=807
+3	In	in	ADP	IN	_	6	case	_	start_char=808|end_char=810
+4	next	next	ADJ	JJ	Degree=Pos	6	amod	_	start_char=811|end_char=815
+5	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	6	nummod	_	start_char=816|end_char=822
+6	years	year	NOUN	NNS	Number=Plur	12	obl	_	start_char=823|end_char=828
+7	fashion	fashion	NOUN	NN	Number=Sing	12	nsubj	_	start_char=829|end_char=836|SpaceAfter=No
+8	/	/	SYM	,	_	9	cc	_	start_char=836|end_char=837|SpaceAfter=No
+9	glamour	glamour	NOUN	NN	Number=Sing	7	conj	_	start_char=837|end_char=844
+10	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=845|end_char=849
+11	also	also	ADV	RB	_	12	advmod	_	start_char=850|end_char=854
+12	increase	increase	VERB	VB	VerbForm=Inf	0	root	_	start_char=855|end_char=863|SpaceAfter=No
+13	.	.	PUNCT	.	_	12	punct	_	start_char=863|end_char=864
+
+# text = So each individual will want to have his own car.
+# sent_id = 14
+1	So	so	ADV	RB	_	5	advmod	_	start_char=865|end_char=867
+2	each	each	DET	DT	_	3	det	_	start_char=868|end_char=872
+3	individual	individual	NOUN	NN	Number=Sing	5	nsubj	_	start_char=873|end_char=883
+4	will	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=884|end_char=888
+5	want	want	VERB	VB	VerbForm=Inf	0	root	_	start_char=889|end_char=893
+6	to	to	PART	TO	_	7	mark	_	start_char=894|end_char=896
+7	have	have	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=897|end_char=901
+8	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=902|end_char=905
+9	own	own	ADJ	JJ	Degree=Pos	10	amod	_	start_char=906|end_char=909
+10	car	car	NOUN	NN	Number=Sing	7	obj	_	start_char=910|end_char=913|SpaceAfter=No
+11	.	.	PUNCT	.	_	5	punct	_	start_char=913|end_char=914
+
+# text = This will also led to increase in usage of cars.
+# sent_id = 15
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=915|end_char=919
+2	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=920|end_char=924
+3	also	also	ADV	RB	_	4	advmod	_	start_char=925|end_char=929
+4	led	lead	VERB	VB	VerbForm=Inf	0	root	_	start_char=930|end_char=933
+5	to	to	ADP	IN	_	6	case	_	start_char=934|end_char=936
+6	increase	increase	NOUN	NN	Number=Sing	4	obl	_	start_char=937|end_char=945
+7	in	in	ADP	IN	_	8	case	_	start_char=946|end_char=948
+8	usage	usage	NOUN	NN	Number=Sing	6	nmod	_	start_char=949|end_char=954
+9	of	of	ADP	IN	_	10	case	_	start_char=955|end_char=957
+10	cars	car	NOUN	NNS	Number=Plur	8	nmod	_	start_char=958|end_char=962|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=962|end_char=963|SpacesAfter=\n\n
+
+# text = 5. In next twenty years number of industry will increase.
+# sent_id = 16
+1	5	5	NUM	LS	_	11	nummod	_	start_char=965|end_char=966|SpaceAfter=No
+2	.	.	PUNCT	.	_	1	punct	_	start_char=966|end_char=967
+3	In	in	ADP	IN	_	6	case	_	start_char=968|end_char=970
+4	next	next	ADJ	JJ	Degree=Pos	6	amod	_	start_char=971|end_char=975
+5	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	6	nummod	_	start_char=976|end_char=982
+6	years	year	NOUN	NNS	Number=Plur	11	obl	_	start_char=983|end_char=988
+7	number	number	NOUN	NN	Number=Sing	11	nsubj	_	start_char=989|end_char=995
+8	of	of	ADP	IN	_	9	case	_	start_char=996|end_char=998
+9	industry	industry	NOUN	NN	Number=Sing	7	nmod	_	start_char=999|end_char=1007
+10	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=1008|end_char=1012
+11	increase	increase	VERB	VB	VerbForm=Inf	0	root	_	start_char=1013|end_char=1021|SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	start_char=1021|end_char=1022
+
+# text = Also industries have to set up in different locations other that residential area to avoid harms from pollution.
+# sent_id = 17
+1	Also	also	ADV	RB	_	3	advmod	_	start_char=1023|end_char=1027
+2	industries	industry	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=1028|end_char=1038
+3	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1039|end_char=1043
+4	to	to	PART	TO	_	5	mark	_	start_char=1044|end_char=1046
+5	set	set	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=1047|end_char=1050
+6	up	up	ADP	RP	_	5	compound:prt	_	start_char=1051|end_char=1053
+7	in	in	ADP	IN	_	9	case	_	start_char=1054|end_char=1056
+8	different	different	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1057|end_char=1066
+9	locations	location	NOUN	NNS	Number=Plur	5	obl	_	start_char=1067|end_char=1076
+10	other	other	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1077|end_char=1082
+11	that	that	DET	DT	Number=Sing|PronType=Dem	13	det	_	start_char=1083|end_char=1087
+12	residential	residential	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1088|end_char=1099
+13	area	area	NOUN	NN	Number=Sing	9	nmod	_	start_char=1100|end_char=1104
+14	to	to	PART	TO	_	15	mark	_	start_char=1105|end_char=1107
+15	avoid	avoid	VERB	VB	VerbForm=Inf	5	advcl	_	start_char=1108|end_char=1113
+16	harms	harm	NOUN	NNS	Number=Plur	15	obj	_	start_char=1114|end_char=1119
+17	from	from	ADP	IN	_	18	case	_	start_char=1120|end_char=1124
+18	pollution	pollution	NOUN	NN	Number=Sing	16	nmod	_	start_char=1125|end_char=1134|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=1134|end_char=1135
+
+# text = So more we have to travel greater the need of cars and greater the need larger the number of cars used.
+# sent_id = 18
+1	So	so	ADV	RB	_	2	advmod	_	start_char=1136|end_char=1138
+2	more	more	ADJ	JJR	Degree=Cmp	4	advmod	_	start_char=1139|end_char=1143
+3	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=1144|end_char=1146
+4	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1147|end_char=1151
+5	to	to	PART	TO	_	6	mark	_	start_char=1152|end_char=1154
+6	travel	travel	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=1155|end_char=1161
+7	greater	great	ADJ	JJR	Degree=Cmp	9	amod	_	start_char=1162|end_char=1169
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1170|end_char=1173
+9	need	need	NOUN	NN	Number=Sing	6	obj	_	start_char=1174|end_char=1178
+10	of	of	ADP	IN	_	11	case	_	start_char=1179|end_char=1181
+11	cars	car	NOUN	NNS	Number=Plur	9	nmod	_	start_char=1182|end_char=1186
+12	and	and	CCONJ	CC	_	15	cc	_	start_char=1187|end_char=1190
+13	greater	great	ADJ	JJR	Degree=Cmp	15	amod	_	start_char=1191|end_char=1198
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=1199|end_char=1202
+15	need	need	NOUN	NN	Number=Sing	9	conj	_	start_char=1203|end_char=1207
+16	larger	large	ADJ	JJR	Degree=Cmp	15	amod	_	start_char=1208|end_char=1214
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1215|end_char=1218
+18	number	number	NOUN	NN	Number=Sing	16	nsubj	_	start_char=1219|end_char=1225
+19	of	of	ADP	IN	_	20	case	_	start_char=1226|end_char=1228
+20	cars	car	NOUN	NNS	Number=Plur	18	nmod	_	start_char=1229|end_char=1233
+21	used	use	VERB	VBN	Tense=Past|VerbForm=Part	20	acl	_	start_char=1234|end_char=1238|SpaceAfter=No
+22	.	.	PUNCT	.	_	4	punct	_	start_char=1238|end_char=1239|SpacesAfter=\n\n
+
+# text = 6. Time is money and time will be much more valuable then.
+# sent_id = 19
+1	6	6	NUM	LS	_	5	nummod	_	start_char=1241|end_char=1242|SpaceAfter=No
+2	.	.	PUNCT	.	_	1	punct	_	start_char=1242|end_char=1243
+3	Time	time	NOUN	NN	Number=Sing	5	nsubj	_	start_char=1244|end_char=1248
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1249|end_char=1251
+5	money	money	NOUN	NN	Number=Sing	0	root	_	start_char=1252|end_char=1257
+6	and	and	CCONJ	CC	_	12	cc	_	start_char=1258|end_char=1261
+7	time	time	NOUN	NN	Number=Sing	12	nsubj	_	start_char=1262|end_char=1266
+8	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=1267|end_char=1271
+9	be	be	AUX	VB	VerbForm=Inf	12	cop	_	start_char=1272|end_char=1274
+10	much	much	ADV	RB	_	11	advmod	_	start_char=1275|end_char=1279
+11	more	more	ADV	RBR	Degree=Cmp	12	advmod	_	start_char=1280|end_char=1284
+12	valuable	valuable	ADJ	JJ	Degree=Pos	5	conj	_	start_char=1285|end_char=1293
+13	then	then	ADV	RB	PronType=Dem	12	advmod	_	start_char=1294|end_char=1298|SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	start_char=1298|end_char=1299
+
+# text = So we will want to cut our times in going one place to another, will want to decrease in travelling time hence to use more good cars as private vehcile.
+# sent_id = 20
+1	So	so	ADV	RB	_	4	advmod	_	start_char=1300|end_char=1302
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=1303|end_char=1305
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1306|end_char=1310
+4	want	want	VERB	VB	VerbForm=Inf	0	root	_	start_char=1311|end_char=1315
+5	to	to	PART	TO	_	6	mark	_	start_char=1316|end_char=1318
+6	cut	cut	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=1319|end_char=1322
+7	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=1323|end_char=1326
+8	times	time	NOUN	NNS	Number=Plur	6	obj	_	start_char=1327|end_char=1332
+9	in	in	SCONJ	IN	_	10	mark	_	start_char=1333|end_char=1335
+10	going	go	VERB	VBG	VerbForm=Ger	6	advcl	_	start_char=1336|end_char=1341
+11	one	one	NUM	CD	NumForm=Word|NumType=Card	12	nummod	_	start_char=1342|end_char=1345
+12	place	place	NOUN	NN	Number=Sing	10	obj	_	start_char=1346|end_char=1351
+13	to	to	ADP	IN	_	14	case	_	start_char=1352|end_char=1354
+14	another	another	DET	DT	_	10	obl	_	start_char=1355|end_char=1362|SpaceAfter=No
+15	,	,	PUNCT	,	_	17	punct	_	start_char=1362|end_char=1363
+16	will	will	AUX	MD	VerbForm=Fin	17	aux	_	start_char=1364|end_char=1368
+17	want	want	VERB	VB	VerbForm=Inf	4	parataxis	_	start_char=1369|end_char=1373
+18	to	to	PART	TO	_	19	mark	_	start_char=1374|end_char=1376
+19	decrease	decrease	VERB	VB	VerbForm=Inf	17	xcomp	_	start_char=1377|end_char=1385
+20	in	in	ADP	IN	_	22	case	_	start_char=1386|end_char=1388
+21	travelling	travelling	NOUN	NN	Number=Sing	22	compound	_	start_char=1389|end_char=1399
+22	time	time	NOUN	NN	Number=Sing	19	obl	_	start_char=1400|end_char=1404
+23	hence	hence	ADV	RB	_	25	advmod	_	start_char=1405|end_char=1410
+24	to	to	PART	TO	_	25	mark	_	start_char=1411|end_char=1413
+25	use	use	VERB	VB	VerbForm=Inf	19	advcl	_	start_char=1414|end_char=1417
+26	more	more	ADJ	JJR	Degree=Cmp	28	amod	_	start_char=1418|end_char=1422
+27	good	good	ADJ	JJ	Degree=Pos	28	amod	_	start_char=1423|end_char=1427
+28	cars	car	NOUN	NNS	Number=Plur	25	obj	_	start_char=1428|end_char=1432
+29	as	as	ADP	IN	_	31	case	_	start_char=1433|end_char=1435
+30	private	private	ADJ	JJ	Degree=Pos	31	amod	_	start_char=1436|end_char=1443
+31	vehcile	vehcile	NOUN	NN	Number=Sing	25	obl	_	start_char=1444|end_char=1451|SpaceAfter=No
+32	.	.	PUNCT	.	_	4	punct	_	start_char=1451|end_char=1452|SpacesAfter=\n\n
+
+# text = 7. More advertisement and product poppularity will also force user to but new advanced car hence increase in number of cars used.
+# sent_id = 21
+1	7	7	NUM	LS	_	10	nummod	_	start_char=1454|end_char=1455|SpaceAfter=No
+2	.	.	PUNCT	.	_	1	punct	_	start_char=1455|end_char=1456
+3	More	more	ADJ	JJR	Degree=Cmp	4	amod	_	start_char=1457|end_char=1461
+4	advertisement	advertisement	NOUN	NN	Number=Sing	10	nsubj	_	start_char=1462|end_char=1475
+5	and	and	CCONJ	CC	_	7	cc	_	start_char=1476|end_char=1479
+6	product	product	NOUN	NN	Number=Sing	7	compound	_	start_char=1480|end_char=1487
+7	poppularity	poppularity	NOUN	NN	Number=Sing	4	conj	_	start_char=1488|end_char=1499
+8	will	will	AUX	MD	VerbForm=Fin	10	aux	_	start_char=1500|end_char=1504
+9	also	also	ADV	RB	_	10	advmod	_	start_char=1505|end_char=1509
+10	force	force	VERB	VB	VerbForm=Inf	0	root	_	start_char=1510|end_char=1515
+11	user	user	NOUN	NN	Number=Sing	16	compound	_	start_char=1516|end_char=1520
+12	to	to	ADP	IN	_	16	case	_	start_char=1521|end_char=1523
+13	but	but	CCONJ	CC	_	14	cc	_	start_char=1524|end_char=1527
+14	new	new	ADJ	JJ	Degree=Pos	11	conj	_	start_char=1528|end_char=1531
+15	advanced	advanced	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1532|end_char=1540
+16	car	car	NOUN	NN	Number=Sing	10	obj	_	start_char=1541|end_char=1544
+17	hence	hence	ADV	RB	_	18	advmod	_	start_char=1545|end_char=1550
+18	increase	increase	NOUN	NN	Number=Sing	10	obj	_	start_char=1551|end_char=1559
+19	in	in	ADP	IN	_	20	case	_	start_char=1560|end_char=1562
+20	number	number	NOUN	NN	Number=Sing	18	nmod	_	start_char=1563|end_char=1569
+21	of	of	ADP	IN	_	22	case	_	start_char=1570|end_char=1572
+22	cars	car	NOUN	NNS	Number=Plur	20	nmod	_	start_char=1573|end_char=1577
+23	used	use	VERB	VBN	Tense=Past|VerbForm=Part	20	acl	_	start_char=1578|end_char=1582|SpaceAfter=No
+24	.	.	PUNCT	.	_	10	punct	_	start_char=1582|end_char=1583|SpacesAfter=\n\n
+
+# text = These are some of the reasons thats why I think usage of cars will increase in next twenty years.
+# sent_id = 22
+1	These	this	PRON	DT	Number=Plur|PronType=Dem	3	nsubj	_	start_char=1585|end_char=1590
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=1591|end_char=1594
+3	some	some	DET	DT	_	0	root	_	start_char=1595|end_char=1599
+4	of	of	ADP	IN	_	6	case	_	start_char=1600|end_char=1602
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1603|end_char=1606
+6	reasons	reason	NOUN	NNS	Number=Plur	3	nmod	_	start_char=1607|end_char=1614
+7	thats	thats	SCONJ	IN	_	10	mark	_	start_char=1615|end_char=1620
+8	why	why	ADV	WRB	PronType=Int	10	advmod	_	start_char=1621|end_char=1624
+9	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	start_char=1625|end_char=1626
+10	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	start_char=1627|end_char=1632
+11	usage	usage	NOUN	NN	Number=Sing	15	nsubj	_	start_char=1633|end_char=1638
+12	of	of	ADP	IN	_	13	case	_	start_char=1639|end_char=1641
+13	cars	car	NOUN	NNS	Number=Plur	11	nmod	_	start_char=1642|end_char=1646
+14	will	will	AUX	MD	VerbForm=Fin	15	aux	_	start_char=1647|end_char=1651
+15	increase	increase	VERB	VB	VerbForm=Inf	10	ccomp	_	start_char=1652|end_char=1660
+16	in	in	ADP	IN	_	19	case	_	start_char=1661|end_char=1663
+17	next	next	ADJ	JJ	Degree=Pos	19	amod	_	start_char=1664|end_char=1668
+18	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	19	nummod	_	start_char=1669|end_char=1675
+19	years	year	NOUN	NNS	Number=Plur	15	obl	_	start_char=1676|end_char=1681|SpaceAfter=No
+20	.	.	PUNCT	.	_	3	punct	_	start_char=1681|end_char=1682|SpaceAfter=No
+

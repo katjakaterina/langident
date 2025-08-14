@@ -1,0 +1,391 @@
+# text = Most advertisements make products seem much better than they really are to sell more thier products to consumers.
+# sent_id = 0
+1	Most	most	ADJ	JJS	Degree=Sup	2	amod	_	start_char=1|end_char=5|SpacesBefore=\t
+2	advertisements	advertisement	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=6|end_char=20
+3	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=21|end_char=25
+4	products	product	NOUN	NNS	Number=Plur	3	obj	_	start_char=26|end_char=34
+5	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	start_char=35|end_char=39
+6	much	much	ADV	RB	_	7	advmod	_	start_char=40|end_char=44
+7	better	good	ADJ	JJR	Degree=Cmp	5	xcomp	_	start_char=45|end_char=51
+8	than	than	SCONJ	IN	_	11	mark	_	start_char=52|end_char=56
+9	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=57|end_char=61
+10	really	really	ADV	RB	_	11	advmod	_	start_char=62|end_char=68
+11	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	start_char=69|end_char=72
+12	to	to	PART	TO	_	13	mark	_	start_char=73|end_char=75
+13	sell	sell	VERB	VB	VerbForm=Inf	5	advcl	_	start_char=76|end_char=80
+14	more	more	ADJ	JJR	Degree=Cmp	16	amod	_	start_char=81|end_char=85
+15	thier	thier	ADJ	JJ	Degree=Pos	16	amod	_	start_char=86|end_char=91
+16	products	product	NOUN	NNS	Number=Plur	13	obj	_	start_char=92|end_char=100
+17	to	to	ADP	IN	_	18	case	_	start_char=101|end_char=103
+18	consumers	consumer	NOUN	NNS	Number=Plur	13	obl	_	start_char=104|end_char=113|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=113|end_char=114
+
+# text = However, I really disagree this becase of three reasons: disappointment of costomer, destroying brand image, and decreasing company's profit.
+# sent_id = 1
+1	However	however	ADV	RB	_	5	advmod	_	start_char=115|end_char=122|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=122|end_char=123
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=124|end_char=125
+4	really	really	ADV	RB	_	5	advmod	_	start_char=126|end_char=132
+5	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=133|end_char=141
+6	this	this	DET	DT	Number=Sing|PronType=Dem	7	det	_	start_char=142|end_char=146
+7	becase	becase	NOUN	NN	Number=Sing	5	obj	_	start_char=147|end_char=153
+8	of	of	ADP	IN	_	10	case	_	start_char=154|end_char=156
+9	three	three	NUM	CD	NumForm=Word|NumType=Card	10	nummod	_	start_char=157|end_char=162
+10	reasons	reason	NOUN	NNS	Number=Plur	7	nmod	_	start_char=163|end_char=170|SpaceAfter=No
+11	:	:	PUNCT	:	_	12	punct	_	start_char=170|end_char=171
+12	disappointment	disappointment	NOUN	NN	Number=Sing	10	appos	_	start_char=172|end_char=186
+13	of	of	ADP	IN	_	14	case	_	start_char=187|end_char=189
+14	costomer	costomer	NOUN	NN	Number=Sing	12	nmod	_	start_char=190|end_char=198|SpaceAfter=No
+15	,	,	PUNCT	,	_	16	punct	_	start_char=198|end_char=199
+16	destroying	destroy	VERB	VBG	VerbForm=Ger	12	conj	_	start_char=200|end_char=210
+17	brand	brand	NOUN	NN	Number=Sing	18	compound	_	start_char=211|end_char=216
+18	image	image	NOUN	NN	Number=Sing	16	obj	_	start_char=217|end_char=222|SpaceAfter=No
+19	,	,	PUNCT	,	_	21	punct	_	start_char=222|end_char=223
+20	and	and	CCONJ	CC	_	21	cc	_	start_char=224|end_char=227
+21	decreasing	decrease	VERB	VBG	VerbForm=Ger	12	conj	_	start_char=228|end_char=238
+22-23	company's	_	_	_	_	_	_	_	start_char=239|end_char=248
+22	company	company	NOUN	NN	Number=Sing	24	nmod:poss	_	start_char=239|end_char=246
+23	's	's	PART	POS	_	22	case	_	start_char=246|end_char=248
+24	profit	profit	NOUN	NN	Number=Sing	21	obj	_	start_char=249|end_char=255|SpaceAfter=No
+25	.	.	PUNCT	.	_	5	punct	_	start_char=255|end_char=256|SpacesAfter=\n\t
+
+# text = First of all, it brings the disappointment of costomers.
+# sent_id = 2
+1	First	first	ADV	RB	NumType=Ord	6	advmod	_	start_char=258|end_char=263
+2	of	of	ADP	IN	_	3	case	_	start_char=264|end_char=266
+3	all	all	DET	DT	_	1	obl	_	start_char=267|end_char=270|SpaceAfter=No
+4	,	,	PUNCT	,	_	1	punct	_	start_char=270|end_char=271
+5	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=272|end_char=274
+6	brings	bring	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=275|end_char=281
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=282|end_char=285
+8	disappointment	disappointment	NOUN	NN	Number=Sing	6	obj	_	start_char=286|end_char=300
+9	of	of	ADP	IN	_	10	case	_	start_char=301|end_char=303
+10	costomers	costomer	NOUN	NNS	Number=Plur	8	nmod	_	start_char=304|end_char=313|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=313|end_char=314
+
+# text = For example, let's assume one woman buys a product thorough seeing advertisements.
+# sent_id = 3
+1	For	for	ADP	IN	_	2	case	_	start_char=315|end_char=318
+2	example	example	NOUN	NN	Number=Sing	4	obl	_	start_char=319|end_char=326|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=326|end_char=327
+4-5	let's	_	_	_	_	_	_	_	start_char=328|end_char=333
+4	let	let	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=328|end_char=331
+5	's	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	4	obj	_	start_char=331|end_char=333
+6	assume	assume	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=334|end_char=340
+7	one	one	NUM	CD	NumForm=Word|NumType=Card	8	nummod	_	start_char=341|end_char=344
+8	woman	woman	NOUN	NN	Number=Sing	9	nsubj	_	start_char=345|end_char=350
+9	buys	busy	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	ccomp	_	start_char=351|end_char=355
+10	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=356|end_char=357
+11	product	product	NOUN	NN	Number=Sing	9	obj	_	start_char=358|end_char=365
+12	thorough	thorough	ADJ	JJ	Degree=Pos	9	xcomp	_	start_char=366|end_char=374
+13	seeing	see	VERB	VBG	VerbForm=Ger	9	advcl	_	start_char=375|end_char=381
+14	advertisements	advertisement	NOUN	NNS	Number=Plur	13	obj	_	start_char=382|end_char=396|SpaceAfter=No
+15	.	.	PUNCT	.	_	4	punct	_	start_char=396|end_char=397
+
+# text = At first time, she is very happy to buying that product becasue it seems really great on the advertisements.
+# sent_id = 4
+1	At	at	ADP	IN	_	3	case	_	start_char=398|end_char=400
+2	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	3	amod	_	start_char=401|end_char=406
+3	time	time	NOUN	NN	Number=Sing	8	obl	_	start_char=407|end_char=411|SpaceAfter=No
+4	,	,	PUNCT	,	_	8	punct	_	start_char=411|end_char=412
+5	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	start_char=413|end_char=416
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=417|end_char=419
+7	very	very	ADV	RB	_	8	advmod	_	start_char=420|end_char=424
+8	happy	happy	ADJ	JJ	Degree=Pos	0	root	_	start_char=425|end_char=430
+9	to	to	SCONJ	IN	_	10	mark	_	start_char=431|end_char=433
+10	buying	buy	VERB	VBG	VerbForm=Ger	8	advcl	_	start_char=434|end_char=440
+11	that	that	DET	DT	Number=Sing|PronType=Dem	12	det	_	start_char=441|end_char=445
+12	product	product	NOUN	NN	Number=Sing	10	obj	_	start_char=446|end_char=453
+13	becasue	becasue	ADV	RB	_	15	advmod	_	start_char=454|end_char=461
+14	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	15	nsubj	_	start_char=462|end_char=464
+15	seems	seem	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	parataxis	_	start_char=465|end_char=470
+16	really	really	ADV	RB	_	17	advmod	_	start_char=471|end_char=477
+17	great	great	ADJ	JJ	Degree=Pos	15	xcomp	_	start_char=478|end_char=483
+18	on	on	ADP	IN	_	20	case	_	start_char=484|end_char=486
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=487|end_char=490
+20	advertisements	advertisement	NOUN	NNS	Number=Plur	15	obl	_	start_char=491|end_char=505|SpaceAfter=No
+21	.	.	PUNCT	.	_	8	punct	_	start_char=505|end_char=506
+
+# text = However, she will regret buying the product soon becasue the product is not good as much as she expects.
+# sent_id = 5
+1	However	however	ADV	RB	_	5	advmod	_	start_char=507|end_char=514|SpaceAfter=No
+2	,	,	PUNCT	,	_	5	punct	_	start_char=514|end_char=515
+3	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=516|end_char=519
+4	will	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=520|end_char=524
+5	regret	regret	VERB	VB	VerbForm=Inf	0	root	_	start_char=525|end_char=531
+6	buying	buy	VERB	VBG	VerbForm=Ger	5	xcomp	_	start_char=532|end_char=538
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=539|end_char=542
+8	product	product	NOUN	NN	Number=Sing	6	obj	_	start_char=543|end_char=550
+9	soon	soon	ADV	RB	Degree=Pos	6	advmod	_	start_char=551|end_char=555
+10	becasue	becasue	ADV	RB	_	6	advmod	_	start_char=556|end_char=563
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=564|end_char=567
+12	product	product	NOUN	NN	Number=Sing	15	nsubj	_	start_char=568|end_char=575
+13	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	start_char=576|end_char=578
+14	not	not	PART	RB	_	15	advmod	_	start_char=579|end_char=582
+15	good	good	ADJ	JJ	Degree=Pos	5	parataxis	_	start_char=583|end_char=587
+16	as	as	ADV	RB	_	17	advmod	_	start_char=588|end_char=590
+17	much	much	ADV	RB	Degree=Pos	15	advmod	_	start_char=591|end_char=595
+18	as	as	SCONJ	IN	_	20	mark	_	start_char=596|end_char=598
+19	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	20	nsubj	_	start_char=599|end_char=602
+20	expects	expect	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	_	start_char=603|end_char=610|SpaceAfter=No
+21	.	.	PUNCT	.	_	5	punct	_	start_char=610|end_char=611
+
+# text = Therefore, this costomer will never try to buy the same brand's products.
+# sent_id = 6
+1	Therefore	therefore	ADV	RB	_	7	advmod	_	start_char=612|end_char=621|SpaceAfter=No
+2	,	,	PUNCT	,	_	7	punct	_	start_char=621|end_char=622
+3	this	this	DET	DT	Number=Sing|PronType=Dem	4	det	_	start_char=623|end_char=627
+4	costomer	costomer	NOUN	NN	Number=Sing	7	nsubj	_	start_char=628|end_char=636
+5	will	will	AUX	MD	VerbForm=Fin	7	aux	_	start_char=637|end_char=641
+6	never	never	ADV	RB	_	7	advmod	_	start_char=642|end_char=647
+7	try	try	VERB	VB	VerbForm=Inf	0	root	_	start_char=648|end_char=651
+8	to	to	PART	TO	_	9	mark	_	start_char=652|end_char=654
+9	buy	buy	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=655|end_char=658
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=659|end_char=662
+11	same	same	ADJ	JJ	Degree=Pos	12	amod	_	start_char=663|end_char=667
+12-13	brand's	_	_	_	_	_	_	_	start_char=668|end_char=675
+12	brand	brand	NOUN	NN	Number=Sing	14	nmod:poss	_	start_char=668|end_char=673
+13	's	's	PART	POS	_	12	case	_	start_char=673|end_char=675
+14	products	product	NOUN	NNS	Number=Plur	9	obj	_	start_char=676|end_char=684|SpaceAfter=No
+15	.	.	PUNCT	.	_	7	punct	_	start_char=684|end_char=685|SpacesAfter=\n\t
+
+# text = Next, it destorys brand's image.
+# sent_id = 7
+1	Next	next	ADV	RB	_	4	advmod	_	start_char=687|end_char=691|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=691|end_char=692
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=693|end_char=695
+4	destorys	destory	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=696|end_char=704
+5-6	brand's	_	_	_	_	_	_	_	start_char=705|end_char=712
+5	brand	brand	NOUN	NN	Number=Sing	7	nmod:poss	_	start_char=705|end_char=710
+6	's	's	PART	POS	_	5	case	_	start_char=710|end_char=712
+7	image	image	NOUN	NN	Number=Sing	4	obj	_	start_char=713|end_char=718|SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	start_char=718|end_char=719
+
+# text = If one company keeps advertising their products seem much better that they really are, we costomers will not buy them because we already know that the advertiments does not tell the truth through our experience.
+# sent_id = 8
+1	If	if	SCONJ	IN	_	4	mark	_	start_char=720|end_char=722
+2	one	one	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=723|end_char=726
+3	company	company	NOUN	NN	Number=Sing	4	nsubj	_	start_char=727|end_char=734
+4	keeps	keep	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	advcl	_	start_char=735|end_char=740
+5	advertising	advertise	VERB	VBG	VerbForm=Ger	4	xcomp	_	start_char=741|end_char=752
+6	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=753|end_char=758
+7	products	product	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=759|end_char=767
+8	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	ccomp	_	start_char=768|end_char=772
+9	much	much	ADV	RB	_	10	advmod	_	start_char=773|end_char=777
+10	better	good	ADJ	JJR	Degree=Cmp	8	xcomp	_	start_char=778|end_char=784
+11	that	that	SCONJ	IN	_	14	mark	_	start_char=785|end_char=789
+12	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	14	nsubj	_	start_char=790|end_char=794
+13	really	really	ADV	RB	_	14	advmod	_	start_char=795|end_char=801
+14	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=802|end_char=805|SpaceAfter=No
+15	,	,	PUNCT	,	_	4	punct	_	start_char=805|end_char=806
+16	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	20	nsubj	_	start_char=807|end_char=809
+17	costomers	costomer	NOUN	NNS	Number=Plur	20	nsubj	_	start_char=810|end_char=819
+18	will	will	AUX	MD	VerbForm=Fin	20	aux	_	start_char=820|end_char=824
+19	not	not	PART	RB	_	20	advmod	_	start_char=825|end_char=828
+20	buy	buy	VERB	VB	VerbForm=Inf	0	root	_	start_char=829|end_char=832
+21	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	20	obj	_	start_char=833|end_char=837
+22	because	because	SCONJ	IN	_	25	mark	_	start_char=838|end_char=845
+23	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	25	nsubj	_	start_char=846|end_char=848
+24	already	already	ADV	RB	_	25	advmod	_	start_char=849|end_char=856
+25	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	20	advcl	_	start_char=857|end_char=861
+26	that	that	SCONJ	IN	_	31	mark	_	start_char=862|end_char=866
+27	the	the	DET	DT	Definite=Def|PronType=Art	28	det	_	start_char=867|end_char=870
+28	advertiments	advertiment	NOUN	NNS	Number=Plur	31	nsubj	_	start_char=871|end_char=883
+29	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	aux	_	start_char=884|end_char=888
+30	not	not	PART	RB	_	31	advmod	_	start_char=889|end_char=892
+31	tell	tell	VERB	VB	VerbForm=Inf	25	ccomp	_	start_char=893|end_char=897
+32	the	the	DET	DT	Definite=Def|PronType=Art	33	det	_	start_char=898|end_char=901
+33	truth	truth	NOUN	NN	Number=Sing	31	obj	_	start_char=902|end_char=907
+34	through	through	ADP	IN	_	36	case	_	start_char=908|end_char=915
+35	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	36	nmod:poss	_	start_char=916|end_char=919
+36	experience	experience	NOUN	NN	Number=Sing	31	obl	_	start_char=920|end_char=930|SpaceAfter=No
+37	.	.	PUNCT	.	_	20	punct	_	start_char=930|end_char=931
+
+# text = Becasue of this, the company's brand image will be destroyed and needs a lot of time to recover the image again.
+# sent_id = 9
+1	Becasue	becasue	ADV	RB	_	12	advmod	_	start_char=932|end_char=939
+2	of	of	ADP	IN	_	3	case	_	start_char=940|end_char=942
+3	this	this	PRON	DT	Number=Sing|PronType=Dem	1	obl	_	start_char=943|end_char=947|SpaceAfter=No
+4	,	,	PUNCT	,	_	12	punct	_	start_char=947|end_char=948
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=949|end_char=952
+6-7	company's	_	_	_	_	_	_	_	start_char=953|end_char=962
+6	company	company	NOUN	NN	Number=Sing	9	nmod:poss	_	start_char=953|end_char=960
+7	's	's	PART	POS	_	6	case	_	start_char=960|end_char=962
+8	brand	brand	NOUN	NN	Number=Sing	9	compound	_	start_char=963|end_char=968
+9	image	image	NOUN	NN	Number=Sing	12	nsubj:pass	_	start_char=969|end_char=974
+10	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=975|end_char=979
+11	be	be	AUX	VB	VerbForm=Inf	12	aux:pass	_	start_char=980|end_char=982
+12	destroyed	destroy	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=983|end_char=992
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=993|end_char=996
+14	needs	need	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	conj	_	start_char=997|end_char=1002
+15	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=1003|end_char=1004
+16	lot	lot	NOUN	NN	Number=Sing	14	obj	_	start_char=1005|end_char=1008
+17	of	of	ADP	IN	_	18	case	_	start_char=1009|end_char=1011
+18	time	time	NOUN	NN	Number=Sing	16	nmod	_	start_char=1012|end_char=1016
+19	to	to	PART	TO	_	20	mark	_	start_char=1017|end_char=1019
+20	recover	recover	VERB	VB	VerbForm=Inf	14	advcl	_	start_char=1020|end_char=1027
+21	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=1028|end_char=1031
+22	image	image	NOUN	NN	Number=Sing	20	obj	_	start_char=1032|end_char=1037
+23	again	again	ADV	RB	_	20	advmod	_	start_char=1038|end_char=1043|SpaceAfter=No
+24	.	.	PUNCT	.	_	12	punct	_	start_char=1043|end_char=1044|SpacesAfter=\s\n\t
+
+# text = At last, it brings a severe loss to the company.
+# sent_id = 10
+1	At	at	ADP	IN	_	2	case	_	start_char=1047|end_char=1049
+2	last	last	ADJ	JJ	Degree=Pos	5	obl	_	start_char=1050|end_char=1054|SpaceAfter=No
+3	,	,	PUNCT	,	_	5	punct	_	start_char=1054|end_char=1055
+4	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=1056|end_char=1058
+5	brings	bring	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1059|end_char=1065
+6	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=1066|end_char=1067
+7	severe	severe	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1068|end_char=1074
+8	loss	loss	NOUN	NN	Number=Sing	5	obj	_	start_char=1075|end_char=1079
+9	to	to	ADP	IN	_	11	case	_	start_char=1080|end_char=1082
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1083|end_char=1086
+11	company	company	NOUN	NN	Number=Sing	8	nmod	_	start_char=1087|end_char=1094|SpaceAfter=No
+12	.	.	PUNCT	.	_	5	punct	_	start_char=1094|end_char=1095
+
+# text = Maybe, at first time, the company wants to sell thier products than other competitive companys' prducts by making products seem much better than they really are.
+# sent_id = 11
+1	Maybe	maybe	ADV	RB	_	9	advmod	_	start_char=1096|end_char=1101|SpaceAfter=No
+2	,	,	PUNCT	,	_	9	punct	_	start_char=1101|end_char=1102
+3	at	at	ADP	IN	_	5	case	_	start_char=1103|end_char=1105
+4	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	5	amod	_	start_char=1106|end_char=1111
+5	time	time	NOUN	NN	Number=Sing	9	obl	_	start_char=1112|end_char=1116|SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	start_char=1116|end_char=1117
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1118|end_char=1121
+8	company	company	NOUN	NN	Number=Sing	9	nsubj	_	start_char=1122|end_char=1129
+9	wants	want	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1130|end_char=1135
+10	to	to	PART	TO	_	11	mark	_	start_char=1136|end_char=1138
+11	sell	sell	VERB	VB	VerbForm=Inf	9	xcomp	_	start_char=1139|end_char=1143
+12	thier	thier	DET	DT	Number=Plur|PronType=Dem	13	amod	_	start_char=1144|end_char=1149
+13	products	product	NOUN	NNS	Number=Plur	11	obj	_	start_char=1150|end_char=1158
+14	than	than	ADP	IN	_	19	case	_	start_char=1159|end_char=1163
+15	other	other	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1164|end_char=1169
+16	competitive	competitive	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1170|end_char=1181
+17-18	companys'	_	_	_	_	_	_	_	start_char=1182|end_char=1191
+17	companys	company	NOUN	NNS	Number=Plur	19	nmod:poss	_	start_char=1182|end_char=1190
+18	'	's	PART	POS	_	17	case	_	start_char=1190|end_char=1191
+19	prducts	prduct	NOUN	NNS	Number=Plur	11	obl	_	start_char=1192|end_char=1199
+20	by	by	SCONJ	IN	_	21	mark	_	start_char=1200|end_char=1202
+21	making	make	VERB	VBG	VerbForm=Ger	11	advcl	_	start_char=1203|end_char=1209
+22	products	product	NOUN	NNS	Number=Plur	21	obj	_	start_char=1210|end_char=1218
+23	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	ccomp	_	start_char=1219|end_char=1223
+24	much	much	ADV	RB	_	25	advmod	_	start_char=1224|end_char=1228
+25	better	good	ADJ	JJR	Degree=Cmp	23	xcomp	_	start_char=1229|end_char=1235
+26	than	than	SCONJ	IN	_	29	mark	_	start_char=1236|end_char=1240
+27	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	29	nsubj	_	start_char=1241|end_char=1245
+28	really	really	ADV	RB	_	29	advmod	_	start_char=1246|end_char=1252
+29	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	advcl	_	start_char=1253|end_char=1256|SpaceAfter=No
+30	.	.	PUNCT	.	_	9	punct	_	start_char=1256|end_char=1257
+
+# text = However, the company will lose the costomers and costomers' faith becasue the costomers really want to buy some products that seem as much as good they really are.
+# sent_id = 12
+1	However	however	ADV	RB	_	6	advmod	_	start_char=1258|end_char=1265|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=1265|end_char=1266
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1267|end_char=1270
+4	company	company	NOUN	NN	Number=Sing	6	nsubj	_	start_char=1271|end_char=1278
+5	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1279|end_char=1283
+6	lose	lose	VERB	VB	VerbForm=Inf	0	root	_	start_char=1284|end_char=1288
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1289|end_char=1292
+8	costomers	costomer	NOUN	NNS	Number=Plur	12	nmod:poss	_	start_char=1293|end_char=1302
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=1303|end_char=1306
+10-11	costomers'	_	_	_	_	_	_	_	start_char=1307|end_char=1317
+10	costomers	costomer	NOUN	NNS	Number=Plur	8	conj	_	start_char=1307|end_char=1316
+11	'	's	PART	POS	_	10	case	_	start_char=1316|end_char=1317
+12	faith	faith	NOUN	NN	Number=Sing	6	obj	_	start_char=1318|end_char=1323
+13	becasue	becasue	ADV	RB	_	17	advmod	_	start_char=1324|end_char=1331
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=1332|end_char=1335
+15	costomers	costomer	NOUN	NNS	Number=Plur	17	nsubj	_	start_char=1336|end_char=1345
+16	really	really	ADV	RB	_	17	advmod	_	start_char=1346|end_char=1352
+17	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	parataxis	_	start_char=1353|end_char=1357
+18	to	to	PART	TO	_	19	mark	_	start_char=1358|end_char=1360
+19	buy	buy	VERB	VB	VerbForm=Inf	17	xcomp	_	start_char=1361|end_char=1364
+20	some	some	DET	DT	_	21	det	_	start_char=1365|end_char=1369
+21	products	product	NOUN	NNS	Number=Plur	19	obj	_	start_char=1370|end_char=1378
+22	that	that	PRON	WDT	PronType=Rel	23	nsubj	_	start_char=1379|end_char=1383
+23	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	acl:relcl	_	start_char=1384|end_char=1388
+24	as	as	ADV	RB	_	25	advmod	_	start_char=1389|end_char=1391
+25	much	much	ADV	RB	Degree=Pos	23	advmod	_	start_char=1392|end_char=1396
+26	as	as	SCONJ	IN	_	27	mark	_	start_char=1397|end_char=1399
+27	good	good	ADJ	JJ	Degree=Pos	25	advcl	_	start_char=1400|end_char=1404
+28	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	30	nsubj	_	start_char=1405|end_char=1409
+29	really	really	ADV	RB	_	30	advmod	_	start_char=1410|end_char=1416
+30	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	27	advcl:relcl	_	start_char=1417|end_char=1420|SpaceAfter=No
+31	.	.	PUNCT	.	_	6	punct	_	start_char=1420|end_char=1421|SpacesAfter=\s\n\t
+
+# text = Because of these three reasons, I really disagree making products seem much better that they really are.
+# sent_id = 13
+1	Because	because	ADP	IN	_	5	case	_	start_char=1424|end_char=1431
+2	of	of	ADP	IN	_	1	fixed	_	start_char=1432|end_char=1434
+3	these	this	DET	DT	Number=Plur|PronType=Dem	5	det	_	start_char=1435|end_char=1440
+4	three	three	NUM	CD	NumForm=Word|NumType=Card	5	nummod	_	start_char=1441|end_char=1446
+5	reasons	reason	NOUN	NNS	Number=Plur	9	obl	_	start_char=1447|end_char=1454|SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	start_char=1454|end_char=1455
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=1456|end_char=1457
+8	really	really	ADV	RB	_	9	advmod	_	start_char=1458|end_char=1464
+9	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1465|end_char=1473
+10	making	make	VERB	VBG	VerbForm=Ger	9	xcomp	_	start_char=1474|end_char=1480
+11	products	product	NOUN	NNS	Number=Plur	10	obj	_	start_char=1481|end_char=1489
+12	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	ccomp	_	start_char=1490|end_char=1494
+13	much	much	ADV	RB	_	14	advmod	_	start_char=1495|end_char=1499
+14	better	good	ADJ	JJR	Degree=Cmp	12	xcomp	_	start_char=1500|end_char=1506
+15	that	that	SCONJ	IN	_	18	mark	_	start_char=1507|end_char=1511
+16	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	18	nsubj	_	start_char=1512|end_char=1516
+17	really	really	ADV	RB	_	18	advmod	_	start_char=1517|end_char=1523
+18	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	ccomp	_	start_char=1524|end_char=1527|SpaceAfter=No
+19	.	.	PUNCT	.	_	9	punct	_	start_char=1527|end_char=1528
+
+# text = A false advertisement brings disappointment of costomer, destroying brand image, and decreasing company's profit.
+# sent_id = 14
+1	A	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=1529|end_char=1530
+2	false	false	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1531|end_char=1536
+3	advertisement	advertisement	NOUN	NN	Number=Sing	4	nsubj	_	start_char=1537|end_char=1550
+4	brings	bring	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1551|end_char=1557
+5	disappointment	disappointment	NOUN	NN	Number=Sing	4	obj	_	start_char=1558|end_char=1572
+6	of	of	ADP	IN	_	7	case	_	start_char=1573|end_char=1575
+7	costomer	costomer	NOUN	NN	Number=Sing	5	nmod	_	start_char=1576|end_char=1584|SpaceAfter=No
+8	,	,	PUNCT	,	_	9	punct	_	start_char=1584|end_char=1585
+9	destroying	destroy	VERB	VBG	VerbForm=Ger	7	conj	_	start_char=1586|end_char=1596
+10	brand	brand	NOUN	NN	Number=Sing	11	compound	_	start_char=1597|end_char=1602
+11	image	image	NOUN	NN	Number=Sing	7	conj	_	start_char=1603|end_char=1608|SpaceAfter=No
+12	,	,	PUNCT	,	_	14	punct	_	start_char=1608|end_char=1609
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=1610|end_char=1613
+14	decreasing	decrease	VERB	VBG	VerbForm=Ger	4	conj	_	start_char=1614|end_char=1624
+15-16	company's	_	_	_	_	_	_	_	start_char=1625|end_char=1634
+15	company	company	NOUN	NN	Number=Sing	17	nmod:poss	_	start_char=1625|end_char=1632
+16	's	's	PART	POS	_	15	case	_	start_char=1632|end_char=1634
+17	profit	profit	NOUN	NN	Number=Sing	14	obj	_	start_char=1635|end_char=1641|SpaceAfter=No
+18	.	.	PUNCT	.	_	4	punct	_	start_char=1641|end_char=1642
+
+# text = Altoought the company can sell its products than any other companise at the first time, the company will cost two or three times more than they do.
+# sent_id = 15
+1	Altoought	Altoought	PROPN	NNP	Number=Sing	20	nsubj	_	start_char=1643|end_char=1652
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1653|end_char=1656
+3	company	company	NOUN	NN	Number=Sing	5	nsubj	_	start_char=1657|end_char=1664
+4	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1665|end_char=1668
+5	sell	sell	VERB	VB	VerbForm=Inf	1	acl:relcl	_	start_char=1669|end_char=1673
+6	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=1674|end_char=1677
+7	products	product	NOUN	NNS	Number=Plur	5	obj	_	start_char=1678|end_char=1686
+8	than	than	ADP	IN	_	11	case	_	start_char=1687|end_char=1691
+9	any	any	DET	DT	_	11	det	_	start_char=1692|end_char=1695
+10	other	other	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1696|end_char=1701
+11	companise	companise	NOUN	NN	Number=Sing	5	obl	_	start_char=1702|end_char=1711
+12	at	at	ADP	IN	_	15	case	_	start_char=1712|end_char=1714
+13	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=1715|end_char=1718
+14	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	15	amod	_	start_char=1719|end_char=1724
+15	time	time	NOUN	NN	Number=Sing	5	obl	_	start_char=1725|end_char=1729|SpaceAfter=No
+16	,	,	PUNCT	,	_	20	punct	_	start_char=1729|end_char=1730
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1731|end_char=1734
+18	company	company	NOUN	NN	Number=Sing	20	nsubj	_	start_char=1735|end_char=1742
+19	will	will	AUX	MD	VerbForm=Fin	20	aux	_	start_char=1743|end_char=1747
+20	cost	cost	VERB	VB	VerbForm=Inf	0	root	_	start_char=1748|end_char=1752
+21	two	two	NUM	CD	NumForm=Word|NumType=Card	24	nummod	_	start_char=1753|end_char=1756
+22	or	or	CCONJ	CC	_	23	cc	_	start_char=1757|end_char=1759
+23	three	three	NUM	CD	NumForm=Word|NumType=Card	21	conj	_	start_char=1760|end_char=1765
+24	times	time	NOUN	NNS	Number=Plur	25	obl:npmod	_	start_char=1766|end_char=1771
+25	more	more	ADJ	JJR	Degree=Cmp	20	obj	_	start_char=1772|end_char=1776
+26	than	than	SCONJ	IN	_	28	mark	_	start_char=1777|end_char=1781
+27	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	28	nsubj	_	start_char=1782|end_char=1786
+28	do	do	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	advcl	_	start_char=1787|end_char=1789|SpaceAfter=No
+29	.	.	PUNCT	.	_	20	punct	_	start_char=1789|end_char=1790|SpaceAfter=No
+

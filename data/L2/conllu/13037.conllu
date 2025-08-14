@@ -1,0 +1,135 @@
+# text = Most advertisements make products seem much better than they really are.
+# sent_id = 0
+1	Most	most	ADJ	JJS	Degree=Sup	2	amod	_	start_char=1|end_char=5|SpacesBefore=\s
+2	advertisements	advertisement	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=6|end_char=20
+3	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=21|end_char=25
+4	products	product	NOUN	NNS	Number=Plur	3	obj	_	start_char=26|end_char=34
+5	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	xcomp	_	start_char=35|end_char=39
+6	much	much	ADV	RB	_	7	advmod	_	start_char=40|end_char=44
+7	better	good	ADJ	JJR	Degree=Cmp	5	xcomp	_	start_char=45|end_char=51
+8	than	than	SCONJ	IN	_	11	mark	_	start_char=52|end_char=56
+9	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=57|end_char=61
+10	really	really	ADV	RB	_	11	advmod	_	start_char=62|end_char=68
+11	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	start_char=69|end_char=72|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=72|end_char=73|SpacesAfter=\n
+
+# text = I am disagree with this statement because a lot of twince the products are only beautiful but don't do their work.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=74|end_char=75
+2	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=76|end_char=78
+3	disagree	disagree	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=79|end_char=87
+4	with	with	ADP	IN	_	6	case	_	start_char=88|end_char=92
+5	this	this	DET	DT	Number=Sing|PronType=Dem	6	det	_	start_char=93|end_char=97
+6	statement	statement	NOUN	NN	Number=Sing	3	obl	_	start_char=98|end_char=107
+7	because	because	SCONJ	IN	_	16	mark	_	start_char=108|end_char=115
+8	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=116|end_char=117
+9	lot	lot	NOUN	NN	Number=Sing	16	nsubj	_	start_char=118|end_char=121
+10	of	of	ADP	IN	_	11	case	_	start_char=122|end_char=124
+11	twince	twince	NOUN	NN	Number=Sing	9	nmod	_	start_char=125|end_char=131
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=132|end_char=135
+13	products	product	NOUN	NNS	Number=Plur	16	nsubj	_	start_char=136|end_char=144
+14	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	start_char=145|end_char=148
+15	only	only	ADV	RB	_	16	advmod	_	start_char=149|end_char=153
+16	beautiful	beautiful	ADJ	JJ	Degree=Pos	3	advcl	_	start_char=154|end_char=163
+17	but	but	CCONJ	CC	_	20	cc	_	start_char=164|end_char=167
+18-19	don't	_	_	_	_	_	_	_	start_char=168|end_char=173
+18	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	aux	_	start_char=168|end_char=170
+19	n't	not	PART	RB	_	20	advmod	_	start_char=170|end_char=173
+20	do	do	VERB	VB	VerbForm=Inf	16	conj	_	start_char=174|end_char=176
+21	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	22	nmod:poss	_	start_char=177|end_char=182
+22	work	work	NOUN	NN	Number=Sing	20	obj	_	start_char=183|end_char=187|SpaceAfter=No
+23	.	.	PUNCT	.	_	3	punct	_	start_char=187|end_char=188|SpacesAfter=\n
+
+# text = For example cloths,pc,tv...are very important for their signature and beautiful for their colors but aren't good pieces.
+# sent_id = 2
+1	For	for	ADP	IN	_	2	case	_	start_char=189|end_char=192
+2	example	example	NOUN	NN	Number=Sing	3	compound	_	start_char=193|end_char=200
+3	cloths	cloth	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=201|end_char=207|SpaceAfter=No
+4	,	,	PUNCT	,	_	5	punct	_	start_char=207|end_char=208|SpaceAfter=No
+5	pc	pc	NOUN	NN	Number=Sing	3	conj	_	start_char=208|end_char=210|SpaceAfter=No
+6	,	,	PUNCT	,	_	7	punct	_	start_char=210|end_char=211|SpaceAfter=No
+7	tv	TV	NOUN	NN	Number=Sing	3	appos	_	start_char=211|end_char=213|SpaceAfter=No
+8	...	...	PUNCT	,	_	11	punct	_	start_char=213|end_char=216|SpaceAfter=No
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=216|end_char=219
+10	very	very	ADV	RB	_	11	advmod	_	start_char=220|end_char=224
+11	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=225|end_char=234
+12	for	for	ADP	IN	_	14	case	_	start_char=235|end_char=238
+13	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=239|end_char=244
+14	signature	signature	NOUN	NN	Number=Sing	11	obl	_	start_char=245|end_char=254
+15	and	and	CCONJ	CC	_	16	cc	_	start_char=255|end_char=258
+16	beautiful	beautiful	ADJ	JJ	Degree=Pos	14	conj	_	start_char=259|end_char=268
+17	for	for	ADP	IN	_	19	case	_	start_char=269|end_char=272
+18	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	19	nmod:poss	_	start_char=273|end_char=278
+19	colors	color	NOUN	NNS	Number=Plur	16	obl	_	start_char=279|end_char=285|SpacesAfter=\s\s
+20	but	but	CCONJ	CC	_	24	cc	_	start_char=287|end_char=290
+21-22	aren't	_	_	_	_	_	_	_	start_char=291|end_char=297
+21	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	cop	_	start_char=291|end_char=294
+22	n't	not	PART	RB	_	24	advmod	_	start_char=294|end_char=297
+23	good	good	ADJ	JJ	Degree=Pos	24	amod	_	start_char=298|end_char=302
+24	pieces	piece	NOUN	NNS	Number=Plur	11	conj	_	start_char=303|end_char=309|SpaceAfter=No
+25	.	.	PUNCT	.	_	11	punct	_	start_char=309|end_char=310|SpacesAfter=\n
+
+# text = My sister buys a lot of products very cheapy but after a season she can't use their because are broke and I am very tired with my sister.
+# sent_id = 3
+1	My	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	nmod:poss	_	start_char=311|end_char=313
+2	sister	sister	NOUN	NN	Number=Sing	3	nsubj	_	start_char=314|end_char=320
+3	buys	busy	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=321|end_char=325
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=326|end_char=327
+5	lot	lot	NOUN	NN	Number=Sing	3	obj	_	start_char=328|end_char=331
+6	of	of	ADP	IN	_	7	case	_	start_char=332|end_char=334
+7	products	product	NOUN	NNS	Number=Plur	5	nmod	_	start_char=335|end_char=343
+8	very	very	ADV	RB	_	9	advmod	_	start_char=344|end_char=348
+9	cheapy	cheapy	ADJ	JJ	Degree=Pos	3	advmod	_	start_char=349|end_char=355
+10	but	but	CCONJ	CC	_	17	cc	_	start_char=356|end_char=359
+11	after	after	ADP	IN	_	13	case	_	start_char=360|end_char=365
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=366|end_char=367
+13	season	season	NOUN	NN	Number=Sing	17	obl	_	start_char=368|end_char=374
+14	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	start_char=375|end_char=378
+15-16	can't	_	_	_	_	_	_	_	start_char=379|end_char=384
+15	ca	can	AUX	MD	VerbForm=Fin	17	aux	_	start_char=379|end_char=381
+16	n't	not	PART	RB	_	17	advmod	_	start_char=381|end_char=384
+17	use	use	VERB	VB	VerbForm=Inf	3	conj	_	start_char=385|end_char=388
+18	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	17	obj	_	start_char=389|end_char=394
+19	because	because	SCONJ	IN	_	21	mark	_	start_char=395|end_char=402
+20	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	cop	_	start_char=403|end_char=406
+21	broke	broke	ADJ	JJ	Degree=Pos	17	advcl	_	start_char=407|end_char=412
+22	and	and	CCONJ	CC	_	26	cc	_	start_char=413|end_char=416
+23	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	26	nsubj	_	start_char=417|end_char=418
+24	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	26	cop	_	start_char=419|end_char=421
+25	very	very	ADV	RB	_	26	advmod	_	start_char=422|end_char=426
+26	tired	tired	ADJ	JJ	Degree=Pos	17	conj	_	start_char=427|end_char=432
+27	with	with	ADP	IN	_	29	case	_	start_char=433|end_char=437
+28	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	29	nmod:poss	_	start_char=438|end_char=440
+29	sister	sister	NOUN	NN	Number=Sing	26	obl	_	start_char=441|end_char=447|SpaceAfter=No
+30	.	.	PUNCT	.	_	3	punct	_	start_char=447|end_char=448|SpacesAfter=\n
+
+# text = I will never buy a cheap cloth because I like change very often my product and I don't want use a lot of money.
+# sent_id = 4
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=449|end_char=450
+2	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=451|end_char=455
+3	never	never	ADV	RB	_	4	advmod	_	start_char=456|end_char=461
+4	buy	buy	VERB	VB	VerbForm=Inf	0	root	_	start_char=462|end_char=465
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=466|end_char=467
+6	cheap	cheap	ADJ	JJ	Degree=Pos	7	amod	_	start_char=468|end_char=473
+7	cloth	cloth	NOUN	NN	Number=Sing	4	obj	_	start_char=474|end_char=479
+8	because	because	SCONJ	IN	_	10	mark	_	start_char=480|end_char=487
+9	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	start_char=488|end_char=489
+10	like	like	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	advcl	_	start_char=490|end_char=494
+11	change	change	NOUN	NN	Number=Sing	10	obj	_	start_char=495|end_char=501
+12	very	very	ADV	RB	_	13	advmod	_	start_char=502|end_char=506
+13	often	often	ADV	RB	_	10	advmod	_	start_char=507|end_char=512
+14	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=513|end_char=515
+15	product	product	NOUN	NN	Number=Sing	10	obj	_	start_char=516|end_char=523
+16	and	and	CCONJ	CC	_	20	cc	_	start_char=524|end_char=527
+17	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	20	nsubj	_	start_char=528|end_char=529
+18-19	don't	_	_	_	_	_	_	_	start_char=530|end_char=535
+18	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	20	aux	_	start_char=530|end_char=532
+19	n't	not	PART	RB	_	20	advmod	_	start_char=532|end_char=535
+20	want	want	VERB	VB	VerbForm=Inf	4	conj	_	start_char=536|end_char=540
+21	use	use	VERB	VB	VerbForm=Inf	20	xcomp	_	start_char=541|end_char=544
+22	a	a	DET	DT	Definite=Ind|PronType=Art	23	det	_	start_char=545|end_char=546
+23	lot	lot	NOUN	NN	Number=Sing	21	obj	_	start_char=547|end_char=550
+24	of	of	ADP	IN	_	25	case	_	start_char=551|end_char=553
+25	money	money	NOUN	NN	Number=Sing	23	nmod	_	start_char=554|end_char=559|SpaceAfter=No
+26	.	.	PUNCT	.	_	4	punct	_	start_char=559|end_char=560|SpaceAfter=No
+

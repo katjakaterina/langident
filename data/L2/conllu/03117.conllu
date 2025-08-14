@@ -1,0 +1,589 @@
+# text = i do agree this statment but then they cannot generalise this.
+# sent_id = 0
+1	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=0|end_char=1
+2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=2|end_char=4
+3	agree	agree	VERB	VB	VerbForm=Inf	0	root	_	start_char=5|end_char=10
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=11|end_char=15
+5	statment	statment	NOUN	NN	Number=Sing	3	obj	_	start_char=16|end_char=24
+6	but	but	CCONJ	CC	_	11	cc	_	start_char=25|end_char=28
+7	then	then	ADV	RB	PronType=Dem	11	advmod	_	start_char=29|end_char=33
+8	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=34|end_char=38
+9-10	cannot	_	_	_	_	_	_	_	start_char=39|end_char=45
+9	can	can	AUX	MD	VerbForm=Fin	11	aux	_	start_char=39|end_char=42
+10	not	not	PART	RB	_	11	advmod	_	start_char=42|end_char=45
+11	generalise	generalise	VERB	VB	VerbForm=Inf	3	conj	_	start_char=46|end_char=56
+12	this	this	PRON	DT	Number=Sing|PronType=Dem	11	obj	_	start_char=57|end_char=61|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=61|end_char=62
+
+# text = we have got some statements to support our proposition.
+# sent_id = 1
+1	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=63|end_char=65
+2	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=66|end_char=70
+3	got	get	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=71|end_char=74
+4	some	some	DET	DT	_	5	det	_	start_char=75|end_char=79
+5	statements	statement	NOUN	NNS	Number=Plur	3	obj	_	start_char=80|end_char=90
+6	to	to	PART	TO	_	7	mark	_	start_char=91|end_char=93
+7	support	support	VERB	VB	VerbForm=Inf	5	acl	_	start_char=94|end_char=101
+8	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=102|end_char=105
+9	proposition	proposition	NOUN	NN	Number=Sing	7	obj	_	start_char=106|end_char=117|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=117|end_char=118|SpacesAfter=\n\n
+
+# text = nowadays people are becoming busy with their own work and not finding the least of the time to help and bring up the community around them.
+# sent_id = 2
+1	nowadays	nowadays	ADV	RB	_	4	advmod	_	start_char=120|end_char=128
+2	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=129|end_char=135
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=136|end_char=139
+4	becoming	become	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=140|end_char=148
+5	busy	busy	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=149|end_char=153
+6	with	with	ADP	IN	_	9	case	_	start_char=154|end_char=158
+7	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=159|end_char=164
+8	own	own	ADJ	JJ	Degree=Pos	9	amod	_	start_char=165|end_char=168
+9	work	work	NOUN	NN	Number=Sing	5	obl	_	start_char=169|end_char=173
+10	and	and	CCONJ	CC	_	12	cc	_	start_char=174|end_char=177
+11	not	not	PART	RB	_	12	advmod	_	start_char=178|end_char=181
+12	finding	find	VERB	VBG	VerbForm=Ger	4	conj	_	start_char=182|end_char=189
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=190|end_char=193
+14	least	least	ADJ	JJS	Degree=Sup	12	obj	_	start_char=194|end_char=199
+15	of	of	ADP	IN	_	17	case	_	start_char=200|end_char=202
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=203|end_char=206
+17	time	time	NOUN	NN	Number=Sing	14	nmod	_	start_char=207|end_char=211
+18	to	to	PART	TO	_	19	mark	_	start_char=212|end_char=214
+19	help	help	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=215|end_char=219
+20	and	and	CCONJ	CC	_	21	cc	_	start_char=220|end_char=223
+21	bring	bring	VERB	VB	VerbForm=Inf	19	conj	_	start_char=224|end_char=229
+22	up	up	ADP	RP	_	21	compound:prt	_	start_char=230|end_char=232
+23	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=233|end_char=236
+24	community	community	NOUN	NN	Number=Sing	21	obj	_	start_char=237|end_char=246
+25	around	around	ADP	IN	_	26	case	_	start_char=247|end_char=253
+26	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	21	obl	_	start_char=254|end_char=258|SpaceAfter=No
+27	.	.	PUNCT	.	_	4	punct	_	start_char=258|end_char=259|SpacesAfter=\s\n\n\n
+
+# text = the generalisation is unfair based on the fact that the voluntary organisations are still holding their services and they are not extinct.
+# sent_id = 3
+1	the	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=263|end_char=266
+2	generalisation	generalisation	NOUN	NN	Number=Sing	4	nsubj	_	start_char=267|end_char=281
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=282|end_char=284
+4	unfair	unfair	ADJ	JJ	Degree=Pos	0	root	_	start_char=285|end_char=291
+5	based	base	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	4	advcl	_	start_char=292|end_char=297
+6	on	on	ADP	IN	_	8	case	_	start_char=298|end_char=300
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=301|end_char=304
+8	fact	fact	NOUN	NN	Number=Sing	5	obl	_	start_char=305|end_char=309
+9	that	that	SCONJ	IN	_	15	mark	_	start_char=310|end_char=314
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=315|end_char=318
+11	voluntary	voluntary	ADJ	JJ	Degree=Pos	12	amod	_	start_char=319|end_char=328
+12	organisations	organisation	NOUN	NNS	Number=Plur	15	nsubj	_	start_char=329|end_char=342
+13	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	aux	_	start_char=343|end_char=346
+14	still	still	ADV	RB	_	15	advmod	_	start_char=347|end_char=352
+15	holding	hold	VERB	VBG	Tense=Pres|VerbForm=Part	8	acl	_	start_char=353|end_char=360
+16	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	17	nmod:poss	_	start_char=361|end_char=366
+17	services	service	NOUN	NNS	Number=Plur	15	obj	_	start_char=367|end_char=375
+18	and	and	CCONJ	CC	_	22	cc	_	start_char=376|end_char=379
+19	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	22	nsubj	_	start_char=380|end_char=384
+20	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	start_char=385|end_char=388
+21	not	not	PART	RB	_	22	advmod	_	start_char=389|end_char=392
+22	extinct	extinct	ADJ	JJ	Degree=Pos	15	conj	_	start_char=393|end_char=400|SpaceAfter=No
+23	.	.	PUNCT	.	_	4	punct	_	start_char=400|end_char=401
+
+# text = ofcourse this proposition is validated in a way that atleast their number has gone down.
+# sent_id = 4
+1	ofcourse	ofcourse	ADV	RB	_	5	advmod	_	start_char=402|end_char=410
+2	this	this	DET	DT	Number=Sing|PronType=Dem	3	det	_	start_char=411|end_char=415
+3	proposition	proposition	NOUN	NN	Number=Sing	5	nsubj:pass	_	start_char=416|end_char=427
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	start_char=428|end_char=430
+5	validated	validate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=431|end_char=440
+6	in	in	ADP	IN	_	8	case	_	start_char=441|end_char=443
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=444|end_char=445
+8	way	way	NOUN	NN	Number=Sing	5	obl	_	start_char=446|end_char=449
+9	that	that	PRON	WDT	PronType=Rel	14	mark	_	start_char=450|end_char=454
+10	atleast	atleast	ADV	RB	_	14	advmod	_	start_char=455|end_char=462
+11	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=463|end_char=468
+12	number	number	NOUN	NN	Number=Sing	14	nsubj	_	start_char=469|end_char=475
+13	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=476|end_char=479
+14	gone	go	VERB	VBN	Tense=Past|VerbForm=Part	8	acl:relcl	_	start_char=480|end_char=484
+15	down	down	ADV	RB	_	14	advmod	_	start_char=485|end_char=489|SpaceAfter=No
+16	.	.	PUNCT	.	_	5	punct	_	start_char=489|end_char=490
+
+# text = this is because a few of the young may be really interested in helping the society.
+# sent_id = 5
+1	this	this	PRON	DT	Number=Sing|PronType=Dem	12	nsubj:outer	_	start_char=491|end_char=495
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=496|end_char=498
+3	because	because	SCONJ	IN	_	12	mark	_	start_char=499|end_char=506
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=507|end_char=508
+5	few	few	ADJ	JJ	Degree=Pos	12	nsubj	_	start_char=509|end_char=512
+6	of	of	ADP	IN	_	8	case	_	start_char=513|end_char=515
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=516|end_char=519
+8	young	young	NOUN	NN	Number=Sing	5	nmod	_	start_char=520|end_char=525
+9	may	may	AUX	MD	VerbForm=Fin	12	aux	_	start_char=526|end_char=529
+10	be	be	AUX	VB	VerbForm=Inf	12	cop	_	start_char=530|end_char=532
+11	really	really	ADV	RB	_	12	advmod	_	start_char=533|end_char=539
+12	interested	interested	ADJ	JJ	Degree=Pos	0	root	_	start_char=540|end_char=550
+13	in	in	SCONJ	IN	_	14	mark	_	start_char=551|end_char=553
+14	helping	help	VERB	VBG	VerbForm=Ger	12	advcl	_	start_char=554|end_char=561
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=562|end_char=565
+16	society	society	NOUN	NN	Number=Sing	14	obj	_	start_char=566|end_char=573|SpaceAfter=No
+17	.	.	PUNCT	.	_	12	punct	_	start_char=573|end_char=574
+
+# text = also very few classes in young students may find these activities helping their career in turn.
+# sent_id = 6
+1	also	also	ADV	RB	_	9	advmod	_	start_char=575|end_char=579
+2	very	very	ADV	RB	_	3	advmod	_	start_char=580|end_char=584
+3	few	few	ADJ	JJ	Degree=Pos	4	amod	_	start_char=585|end_char=588
+4	classes	class	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=589|end_char=596
+5	in	in	ADP	IN	_	7	case	_	start_char=597|end_char=599
+6	young	young	ADJ	JJ	Degree=Pos	7	amod	_	start_char=600|end_char=605
+7	students	student	NOUN	NNS	Number=Plur	4	nmod	_	start_char=606|end_char=614
+8	may	may	AUX	MD	VerbForm=Fin	9	aux	_	start_char=615|end_char=618
+9	find	find	VERB	VB	VerbForm=Inf	0	root	_	start_char=619|end_char=623
+10	these	this	DET	DT	Number=Plur|PronType=Dem	11	det	_	start_char=624|end_char=629
+11	activities	activity	NOUN	NNS	Number=Plur	9	obj	_	start_char=630|end_char=640
+12	helping	help	VERB	VBG	VerbForm=Ger	9	xcomp	_	start_char=641|end_char=648
+13	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=649|end_char=654
+14	career	career	NOUN	NN	Number=Sing	12	obj	_	start_char=655|end_char=661
+15	in	in	ADP	IN	_	16	case	_	start_char=662|end_char=664
+16	turn	turn	NOUN	NN	Number=Sing	12	obl	_	start_char=665|end_char=669|SpaceAfter=No
+17	.	.	PUNCT	.	_	9	punct	_	start_char=669|end_char=670
+
+# text = for example humanities and social sciences students find that these activities are improving them in their academic career.
+# sent_id = 7
+1	for	for	ADP	IN	_	2	case	_	start_char=671|end_char=674
+2	example	example	NOUN	NN	Number=Sing	8	obl	_	start_char=675|end_char=682
+3	humanities	humanity	NOUN	NNS	Number=Plur	7	compound	_	start_char=683|end_char=693
+4	and	and	CCONJ	CC	_	6	cc	_	start_char=694|end_char=697
+5	social	social	ADJ	JJ	Degree=Pos	6	amod	_	start_char=698|end_char=704
+6	sciences	science	NOUN	NNS	Number=Plur	3	conj	_	start_char=705|end_char=713|SpacesAfter=\s\s
+7	students	student	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=715|end_char=723
+8	find	find	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=724|end_char=728
+9	that	that	SCONJ	IN	_	13	mark	_	start_char=729|end_char=733
+10	these	this	DET	DT	Number=Plur|PronType=Dem	11	det	_	start_char=734|end_char=739
+11	activities	activity	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=740|end_char=750
+12	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=751|end_char=754
+13	improving	improve	VERB	VBG	Tense=Pres|VerbForm=Part	8	ccomp	_	start_char=755|end_char=764
+14	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	13	obj	_	start_char=765|end_char=769
+15	in	in	ADP	IN	_	18	case	_	start_char=770|end_char=772
+16	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	18	nmod:poss	_	start_char=773|end_char=778
+17	academic	academic	ADJ	JJ	Degree=Pos	18	amod	_	start_char=779|end_char=787
+18	career	career	NOUN	NN	Number=Sing	13	obl	_	start_char=788|end_char=794|SpaceAfter=No
+19	.	.	PUNCT	.	_	8	punct	_	start_char=794|end_char=795
+
+# text = so even if they work they may not be working wholeheartedly.
+# sent_id = 8
+1	so	so	ADV	RB	_	10	advmod	_	start_char=796|end_char=798
+2	even	even	ADV	RB	_	5	advmod	_	start_char=799|end_char=803
+3	if	if	SCONJ	IN	_	5	mark	_	start_char=804|end_char=806
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=807|end_char=811
+5	work	work	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=812|end_char=816
+6	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	10	nsubj	_	start_char=817|end_char=821
+7	may	may	AUX	MD	VerbForm=Fin	10	aux	_	start_char=822|end_char=825
+8	not	not	PART	RB	_	10	advmod	_	start_char=826|end_char=829
+9	be	be	AUX	VB	VerbForm=Inf	10	aux	_	start_char=830|end_char=832
+10	working	work	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=833|end_char=840
+11	wholeheartedly	wholeheartedly	ADV	RB	_	10	advmod	_	start_char=841|end_char=855|SpaceAfter=No
+12	.	.	PUNCT	.	_	10	punct	_	start_char=855|end_char=856|SpacesAfter=\s\n\n
+
+# text = in that way the no of people finding a career in these sciences are in turn very few.
+# sent_id = 9
+1	in	in	ADP	IN	_	3	case	_	start_char=859|end_char=861
+2	that	that	DET	DT	Number=Sing|PronType=Dem	3	det	_	start_char=862|end_char=866
+3	way	way	NOUN	NN	Number=Sing	18	obl	_	start_char=867|end_char=870
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=871|end_char=874
+5	no	no	DET	DT	_	18	nsubj	_	start_char=875|end_char=877
+6	of	of	ADP	IN	_	7	case	_	start_char=878|end_char=880
+7	people	person	NOUN	NNS	Number=Plur	5	nmod	_	start_char=881|end_char=887
+8	finding	find	VERB	VBG	VerbForm=Ger	7	acl	_	start_char=888|end_char=895
+9	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=896|end_char=897
+10	career	career	NOUN	NN	Number=Sing	8	obj	_	start_char=898|end_char=904
+11	in	in	ADP	IN	_	13	case	_	start_char=905|end_char=907
+12	these	this	DET	DT	Number=Plur|PronType=Dem	13	det	_	start_char=908|end_char=913
+13	sciences	science	NOUN	NNS	Number=Plur	8	obl	_	start_char=914|end_char=922
+14	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	start_char=923|end_char=926
+15	in	in	ADP	IN	_	16	case	_	start_char=927|end_char=929
+16	turn	turn	NOUN	NN	Number=Sing	18	obl	_	start_char=930|end_char=934
+17	very	very	ADV	RB	_	18	advmod	_	start_char=935|end_char=939
+18	few	few	ADJ	JJ	Degree=Pos	0	root	_	start_char=940|end_char=943|SpaceAfter=No
+19	.	.	PUNCT	.	_	18	punct	_	start_char=943|end_char=944
+
+# text = so partly the proponent is true.
+# sent_id = 10
+1	so	so	ADV	RB	_	6	advmod	_	start_char=945|end_char=947
+2	partly	partly	ADV	RB	_	6	advmod	_	start_char=948|end_char=954
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=955|end_char=958
+4	proponent	proponent	NOUN	NN	Number=Sing	6	nsubj	_	start_char=959|end_char=968
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=969|end_char=971
+6	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=972|end_char=976|SpaceAfter=No
+7	.	.	PUNCT	.	_	6	punct	_	start_char=976|end_char=977|SpacesAfter=\s\n\n
+
+# text = people who are more interested may not find time to carry out these activities beside their careers.
+# sent_id = 11
+1	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=980|end_char=986
+2	who	who	PRON	WP	PronType=Rel	5	nsubj	_	start_char=987|end_char=990
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=991|end_char=994
+4	more	more	ADV	RBR	Degree=Cmp	5	advmod	_	start_char=995|end_char=999
+5	interested	interested	ADJ	JJ	Degree=Pos	1	acl:relcl	_	start_char=1000|end_char=1010
+6	may	may	AUX	MD	VerbForm=Fin	8	aux	_	start_char=1011|end_char=1014
+7	not	not	PART	RB	_	8	advmod	_	start_char=1015|end_char=1018
+8	find	find	VERB	VB	VerbForm=Inf	0	root	_	start_char=1019|end_char=1023
+9	time	time	NOUN	NN	Number=Sing	8	obj	_	start_char=1024|end_char=1028
+10	to	to	PART	TO	_	11	mark	_	start_char=1029|end_char=1031
+11	carry	carry	VERB	VB	VerbForm=Inf	9	acl	_	start_char=1032|end_char=1037
+12	out	out	ADP	RP	_	11	compound:prt	_	start_char=1038|end_char=1041
+13	these	this	DET	DT	Number=Plur|PronType=Dem	14	det	_	start_char=1042|end_char=1047
+14	activities	activity	NOUN	NNS	Number=Plur	11	obj	_	start_char=1048|end_char=1058
+15	beside	beside	ADP	IN	_	17	case	_	start_char=1059|end_char=1065
+16	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	17	nmod:poss	_	start_char=1066|end_char=1071
+17	careers	career	NOUN	NNS	Number=Plur	11	obl	_	start_char=1072|end_char=1079|SpaceAfter=No
+18	.	.	PUNCT	.	_	8	punct	_	start_char=1079|end_char=1080
+
+# text = the careers heading in one direction and themselves in the other.
+# sent_id = 12
+1	the	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1081|end_char=1084
+2	careers	career	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=1085|end_char=1092
+3	heading	head	VERB	VBG	VerbForm=Ger	0	root	_	start_char=1093|end_char=1100
+4	in	in	ADP	IN	_	6	case	_	start_char=1101|end_char=1103
+5	one	one	NUM	CD	NumForm=Word|NumType=Card	6	nummod	_	start_char=1104|end_char=1107
+6	direction	direction	NOUN	NN	Number=Sing	3	obl	_	start_char=1108|end_char=1117
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=1118|end_char=1121
+8	themselves	themselves	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs|Reflex=Yes	6	conj	_	start_char=1122|end_char=1132
+9	in	in	ADP	IN	_	11	case	_	start_char=1133|end_char=1135
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1136|end_char=1139
+11	other	other	ADJ	JJ	Degree=Pos	8	nmod	_	start_char=1140|end_char=1145|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=1145|end_char=1146
+
+# text = in that way the current society losing the devoted people.
+# sent_id = 13
+1	in	in	ADP	IN	_	3	case	_	start_char=1147|end_char=1149
+2	that	that	DET	DT	Number=Sing|PronType=Dem	3	det	_	start_char=1150|end_char=1154
+3	way	way	NOUN	NN	Number=Sing	7	obl	_	start_char=1155|end_char=1158
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1159|end_char=1162
+5	current	current	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1163|end_char=1170
+6	society	society	NOUN	NN	Number=Sing	7	nsubj	_	start_char=1171|end_char=1178
+7	losing	lose	VERB	VBG	VerbForm=Ger	0	root	_	start_char=1179|end_char=1185
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=1186|end_char=1189
+9	devoted	devoted	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1190|end_char=1197
+10	people	person	NOUN	NNS	Number=Plur	7	obj	_	start_char=1198|end_char=1204|SpaceAfter=No
+11	.	.	PUNCT	.	_	7	punct	_	start_char=1204|end_char=1205
+
+# text = there should be an organised program to bring up these people towards streams like humanities and social sciences.
+# sent_id = 14
+1	there	there	PRON	EX	_	3	expl	_	start_char=1206|end_char=1211
+2	should	should	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1212|end_char=1218
+3	be	be	VERB	VB	VerbForm=Inf	0	root	_	start_char=1219|end_char=1221
+4	an	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1222|end_char=1224
+5	organised	organised	VERB	VBN	Tense=Past|VerbForm=Part	6	amod	_	start_char=1225|end_char=1234
+6	program	program	NOUN	NN	Number=Sing	3	nsubj	_	start_char=1235|end_char=1242
+7	to	to	PART	TO	_	8	mark	_	start_char=1243|end_char=1245
+8	bring	bring	VERB	VB	VerbForm=Inf	6	acl	_	start_char=1246|end_char=1251
+9	up	up	ADP	RP	_	8	compound:prt	_	start_char=1252|end_char=1254
+10	these	this	DET	DT	Number=Plur|PronType=Dem	11	det	_	start_char=1255|end_char=1260
+11	people	person	NOUN	NNS	Number=Plur	8	obj	_	start_char=1261|end_char=1267
+12	towards	towards	ADP	IN	_	13	case	_	start_char=1268|end_char=1275
+13	streams	stream	NOUN	NNS	Number=Plur	8	obl	_	start_char=1276|end_char=1283
+14	like	like	ADP	IN	_	15	case	_	start_char=1284|end_char=1288
+15	humanities	humanity	NOUN	NNS	Number=Plur	13	nmod	_	start_char=1289|end_char=1299
+16	and	and	CCONJ	CC	_	18	cc	_	start_char=1300|end_char=1303
+17	social	social	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1304|end_char=1310
+18	sciences	science	NOUN	NNS	Number=Plur	15	conj	_	start_char=1311|end_char=1319|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=1319|end_char=1320
+
+# text = this may be a pratical difficulty.
+# sent_id = 15
+1	this	this	PRON	DT	Number=Sing|PronType=Dem	6	nsubj	_	start_char=1321|end_char=1325
+2	may	may	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1326|end_char=1329
+3	be	be	AUX	VB	VerbForm=Inf	6	cop	_	start_char=1330|end_char=1332
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1333|end_char=1334
+5	pratical	pratical	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1335|end_char=1343
+6	difficulty	difficulty	NOUN	NN	Number=Sing	0	root	_	start_char=1344|end_char=1354|SpaceAfter=No
+7	.	.	PUNCT	.	_	6	punct	_	start_char=1354|end_char=1355
+
+# text = so, i am saying that this statement is true to some extent.
+# sent_id = 16
+1	so	so	ADV	RB	_	5	advmod	_	start_char=1356|end_char=1358|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1358|end_char=1359
+3	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1360|end_char=1361
+4	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=1362|end_char=1364
+5	saying	say	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1365|end_char=1371
+6	that	that	SCONJ	IN	_	10	mark	_	start_char=1372|end_char=1376
+7	this	this	DET	DT	Number=Sing|PronType=Dem	8	det	_	start_char=1377|end_char=1381
+8	statement	statement	NOUN	NN	Number=Sing	10	nsubj	_	start_char=1382|end_char=1391
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=1392|end_char=1394
+10	true	true	ADJ	JJ	Degree=Pos	5	ccomp	_	start_char=1395|end_char=1399
+11	to	to	ADP	IN	_	13	case	_	start_char=1400|end_char=1402
+12	some	some	DET	DT	_	13	det	_	start_char=1403|end_char=1407
+13	extent	extent	NOUN	NN	Number=Sing	10	obl	_	start_char=1408|end_char=1414|SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	start_char=1414|end_char=1415|SpacesAfter=\n\n
+
+# text = some people are leading their careers to dual careers.
+# sent_id = 17
+1	some	some	DET	DT	_	2	det	_	start_char=1417|end_char=1421
+2	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1422|end_char=1428
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=1429|end_char=1432
+4	leading	lead	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1433|end_char=1440
+5	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=1441|end_char=1446
+6	careers	career	NOUN	NNS	Number=Plur	4	obj	_	start_char=1447|end_char=1454
+7	to	to	ADP	IN	_	9	case	_	start_char=1455|end_char=1457
+8	dual	dual	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1458|end_char=1462
+9	careers	career	NOUN	NNS	Number=Plur	4	obl	_	start_char=1463|end_char=1470|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=1470|end_char=1471|SpacesAfter=\s\s
+
+# text = in that case obviously those people are more devoted.
+# sent_id = 18
+1	in	in	ADP	IN	_	3	case	_	start_char=1473|end_char=1475
+2	that	that	DET	DT	Number=Sing|PronType=Dem	3	det	_	start_char=1476|end_char=1480
+3	case	case	NOUN	NN	Number=Sing	9	obl	_	start_char=1481|end_char=1485
+4	obviously	obviously	ADV	RB	_	9	advmod	_	start_char=1486|end_char=1495
+5	those	that	DET	DT	Number=Plur|PronType=Dem	6	det	_	start_char=1496|end_char=1501
+6	people	person	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=1502|end_char=1508
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1509|end_char=1512
+8	more	more	ADV	RBR	Degree=Cmp	9	advmod	_	start_char=1513|end_char=1517
+9	devoted	devoted	ADJ	JJ	Degree=Pos	0	root	_	start_char=1518|end_char=1525|SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	start_char=1525|end_char=1526
+
+# text = and atleast they ar
+# sent_id = 19
+1	and	and	CCONJ	CC	_	4	cc	_	start_char=1527|end_char=1530
+2	atleast	atleast	ADV	RB	_	4	advmod	_	start_char=1531|end_char=1538
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=1539|end_char=1543
+4	ar	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1544|end_char=1546|SpacesAfter=\n\n
+
+# text = also people are more or less selfinterested and they cann't help others.
+# sent_id = 20
+1	also	also	ADV	RB	_	7	advmod	_	start_char=1548|end_char=1552
+2	people	person	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=1553|end_char=1559
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=1560|end_char=1563
+4	more	more	ADV	RBR	Degree=Cmp	7	advmod	_	start_char=1564|end_char=1568
+5	or	or	CCONJ	CC	_	6	cc	_	start_char=1569|end_char=1571
+6	less	less	ADV	RBR	Degree=Cmp	4	conj	_	start_char=1572|end_char=1576
+7	selfinterested	selfinterested	ADJ	JJ	Degree=Pos	0	root	_	start_char=1577|end_char=1591
+8	and	and	CCONJ	CC	_	12	cc	_	start_char=1592|end_char=1595
+9	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=1596|end_char=1600
+10-11	cann't	_	_	_	_	_	_	_	start_char=1601|end_char=1607
+10	can	can	AUX	MD	VerbForm=Fin	12	aux	_	start_char=1601|end_char=1604
+11	n't	not	PART	RB	_	12	advmod	_	start_char=1604|end_char=1607
+12	help	help	VERB	VB	VerbForm=Inf	7	conj	_	start_char=1608|end_char=1612
+13	others	other	NOUN	NNS	Number=Plur	12	obj	_	start_char=1613|end_char=1619|SpaceAfter=No
+14	.	.	PUNCT	.	_	7	punct	_	start_char=1619|end_char=1620
+
+# text = the reason being their needs and desires are not satisfied and they spend almost all of their time in meeting their demands.
+# sent_id = 21
+1	the	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1621|end_char=1624
+2	reason	reason	NOUN	NN	Number=Sing	10	nsubj	_	start_char=1625|end_char=1631
+3	being	be	AUX	VBG	VerbForm=Ger	5	cop	_	start_char=1632|end_char=1637
+4	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=1638|end_char=1643
+5	needs	need	NOUN	NNS	Number=Plur	2	nmod	_	start_char=1644|end_char=1649
+6	and	and	CCONJ	CC	_	7	cc	_	start_char=1650|end_char=1653
+7	desires	desire	NOUN	NNS	Number=Plur	5	conj	_	start_char=1654|end_char=1661
+8	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=1662|end_char=1665
+9	not	not	PART	RB	_	10	advmod	_	start_char=1666|end_char=1669
+10	satisfied	satisfied	ADJ	JJ	Degree=Pos	0	root	_	start_char=1670|end_char=1679
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=1680|end_char=1683
+12	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=1684|end_char=1688
+13	spend	spend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	conj	_	start_char=1689|end_char=1694
+14	almost	almost	ADV	RB	_	15	advmod	_	start_char=1695|end_char=1701
+15	all	all	DET	DT	_	13	obj	_	start_char=1702|end_char=1705
+16	of	of	ADP	IN	_	18	case	_	start_char=1706|end_char=1708
+17	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	18	nmod:poss	_	start_char=1709|end_char=1714
+18	time	time	NOUN	NN	Number=Sing	15	nmod	_	start_char=1715|end_char=1719
+19	in	in	SCONJ	IN	_	20	mark	_	start_char=1720|end_char=1722
+20	meeting	meet	VERB	VBG	VerbForm=Ger	13	advcl	_	start_char=1723|end_char=1730
+21	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	22	nmod:poss	_	start_char=1731|end_char=1736
+22	demands	demand	NOUN	NNS	Number=Plur	20	obj	_	start_char=1737|end_char=1744|SpaceAfter=No
+23	.	.	PUNCT	.	_	10	punct	_	start_char=1744|end_char=1745
+
+# text = not the least they take care of others in such a case.
+# sent_id = 22
+1	not	not	PART	RB	_	3	advmod	_	start_char=1746|end_char=1749|SpacesAfter=\s\s
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1751|end_char=1754
+3	least	least	ADJ	JJS	Degree=Sup	0	root	_	start_char=1755|end_char=1760
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=1761|end_char=1765
+5	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	advcl:relcl	_	start_char=1766|end_char=1770
+6	care	care	NOUN	NN	Number=Sing	5	obj	_	start_char=1771|end_char=1775
+7	of	of	ADP	IN	_	8	case	_	start_char=1776|end_char=1778
+8	others	other	NOUN	NNS	Number=Plur	5	obl	_	start_char=1779|end_char=1785
+9	in	in	ADP	IN	_	12	case	_	start_char=1786|end_char=1788
+10	such	such	DET	PDT	_	12	det:predet	_	start_char=1789|end_char=1793
+11	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=1794|end_char=1795
+12	case	case	NOUN	NN	Number=Sing	5	obl	_	start_char=1796|end_char=1800|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=1800|end_char=1801
+
+# text = one possible reason for such an attitude in young people is that they are new to this world, they look at others and try to imitate them.
+# sent_id = 23
+1	one	one	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=1802|end_char=1805
+2	possible	possible	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1806|end_char=1814
+3	reason	reason	NOUN	NN	Number=Sing	15	nsubj:outer	_	start_char=1815|end_char=1821
+4	for	for	ADP	IN	_	7	case	_	start_char=1822|end_char=1825
+5	such	such	DET	PDT	_	7	det:predet	_	start_char=1826|end_char=1830
+6	an	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=1831|end_char=1833
+7	attitude	attitude	NOUN	NN	Number=Sing	3	nmod	_	start_char=1834|end_char=1842
+8	in	in	ADP	IN	_	10	case	_	start_char=1843|end_char=1845
+9	young	young	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1846|end_char=1851
+10	people	person	NOUN	NNS	Number=Plur	7	nmod	_	start_char=1852|end_char=1858
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	start_char=1859|end_char=1861
+12	that	that	SCONJ	IN	_	15	mark	_	start_char=1862|end_char=1866
+13	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	15	nsubj	_	start_char=1867|end_char=1871
+14	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	start_char=1872|end_char=1875
+15	new	new	ADJ	JJ	Degree=Pos	0	root	_	start_char=1876|end_char=1879
+16	to	to	ADP	IN	_	18	case	_	start_char=1880|end_char=1882
+17	this	this	DET	DT	Number=Sing|PronType=Dem	18	det	_	start_char=1883|end_char=1887
+18	world	world	NOUN	NN	Number=Sing	15	obl	_	start_char=1888|end_char=1893|SpaceAfter=No
+19	,	,	PUNCT	,	_	21	punct	_	start_char=1893|end_char=1894
+20	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	21	nsubj	_	start_char=1895|end_char=1899
+21	look	look	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	parataxis	_	start_char=1900|end_char=1904
+22	at	at	ADP	IN	_	23	case	_	start_char=1905|end_char=1907
+23	others	other	NOUN	NNS	Number=Plur	21	obl	_	start_char=1908|end_char=1914
+24	and	and	CCONJ	CC	_	25	cc	_	start_char=1915|end_char=1918
+25	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	conj	_	start_char=1919|end_char=1922
+26	to	to	PART	TO	_	27	mark	_	start_char=1923|end_char=1925
+27	imitate	imitate	VERB	VB	VerbForm=Inf	25	xcomp	_	start_char=1926|end_char=1933
+28	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	27	obj	_	start_char=1934|end_char=1938|SpaceAfter=No
+29	.	.	PUNCT	.	_	15	punct	_	start_char=1938|end_char=1939
+
+# text = this in turn brings in desires to these souls.
+# sent_id = 24
+1	this	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=1940|end_char=1944
+2	in	in	ADP	IN	_	3	case	_	start_char=1945|end_char=1947
+3	turn	turn	NOUN	NN	Number=Sing	4	obl	_	start_char=1948|end_char=1952
+4	brings	bring	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1953|end_char=1959
+5	in	in	ADP	IN	_	4	compound:prt	_	start_char=1960|end_char=1962
+6	desires	desire	NOUN	NNS	Number=Plur	4	obj	_	start_char=1963|end_char=1970
+7	to	to	ADP	IN	_	9	case	_	start_char=1971|end_char=1973
+8	these	this	DET	DT	Number=Plur|PronType=Dem	9	det	_	start_char=1974|end_char=1979
+9	souls	soul	NOUN	NNS	Number=Plur	4	obl	_	start_char=1980|end_char=1985|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=1985|end_char=1986
+
+# text = and they want to enjoy their time meeting their demands.
+# sent_id = 25
+1	and	and	CCONJ	CC	_	3	cc	_	start_char=1987|end_char=1990
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=1991|end_char=1995
+3	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1996|end_char=2000
+4	to	to	PART	TO	_	5	mark	_	start_char=2001|end_char=2003
+5	enjoy	enjoy	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=2004|end_char=2009
+6	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=2010|end_char=2015
+7	time	time	NOUN	NN	Number=Sing	5	obj	_	start_char=2016|end_char=2020
+8	meeting	meet	VERB	VBG	VerbForm=Ger	5	advcl	_	start_char=2021|end_char=2028
+9	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=2029|end_char=2034
+10	demands	demand	NOUN	NNS	Number=Plur	8	obj	_	start_char=2035|end_char=2042|SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	start_char=2042|end_char=2043|SpacesAfter=\n\n\s
+
+# text = so even if it so there are people committed enough to live for others.
+# sent_id = 26
+1	so	so	ADV	RB	_	7	advmod	_	start_char=2046|end_char=2048
+2	even	even	ADV	RB	_	4	advmod	_	start_char=2049|end_char=2053
+3	if	if	SCONJ	IN	_	4	mark	_	start_char=2054|end_char=2056
+4	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	advcl	_	start_char=2057|end_char=2059
+5	so	so	ADV	RB	_	7	advmod	_	start_char=2060|end_char=2062
+6	there	there	PRON	EX	_	7	expl	_	start_char=2063|end_char=2068
+7	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2069|end_char=2072
+8	people	person	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=2073|end_char=2079
+9	committed	commit	VERB	VBN	Tense=Past|VerbForm=Part	8	acl	_	start_char=2080|end_char=2089
+10	enough	enough	ADV	RB	_	9	advmod	_	start_char=2090|end_char=2096
+11	to	to	PART	TO	_	12	mark	_	start_char=2097|end_char=2099
+12	live	live	VERB	VB	VerbForm=Inf	9	advcl	_	start_char=2100|end_char=2104
+13	for	for	ADP	IN	_	14	case	_	start_char=2105|end_char=2108
+14	others	other	NOUN	NNS	Number=Plur	12	obl	_	start_char=2109|end_char=2115|SpaceAfter=No
+15	.	.	PUNCT	.	_	7	punct	_	start_char=2115|end_char=2116
+
+# text = we have got several examples in our history to support our statement.
+# sent_id = 27
+1	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=2117|end_char=2119
+2	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=2120|end_char=2124
+3	got	get	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=2125|end_char=2128
+4	several	several	ADJ	JJ	Degree=Pos	5	amod	_	start_char=2129|end_char=2136
+5	examples	example	NOUN	NNS	Number=Plur	3	obj	_	start_char=2137|end_char=2145
+6	in	in	ADP	IN	_	8	case	_	start_char=2146|end_char=2148
+7	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=2149|end_char=2152
+8	history	history	NOUN	NN	Number=Sing	5	nmod	_	start_char=2153|end_char=2160
+9	to	to	PART	TO	_	10	mark	_	start_char=2161|end_char=2163
+10	support	support	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=2164|end_char=2171
+11	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=2172|end_char=2175
+12	statement	statement	NOUN	NN	Number=Sing	10	obj	_	start_char=2176|end_char=2185|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=2185|end_char=2186
+
+# text = for example everybody in our country knows the name of mother teressa.
+# sent_id = 28
+1	for	for	ADP	IN	_	2	case	_	start_char=2187|end_char=2190
+2	example	example	NOUN	NN	Number=Sing	7	obl	_	start_char=2191|end_char=2198
+3	everybody	everybody	PRON	NN	Number=Sing|PronType=Tot	7	nsubj	_	start_char=2199|end_char=2208
+4	in	in	ADP	IN	_	6	case	_	start_char=2209|end_char=2211
+5	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=2212|end_char=2215
+6	country	country	NOUN	NN	Number=Sing	3	nmod	_	start_char=2216|end_char=2223
+7	knows	know	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2224|end_char=2229
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=2230|end_char=2233
+9	name	name	NOUN	NN	Number=Sing	7	obj	_	start_char=2234|end_char=2238
+10	of	of	ADP	IN	_	12	case	_	start_char=2239|end_char=2241
+11	mother	mother	NOUN	NN	Number=Sing	12	compound	_	start_char=2242|end_char=2248
+12	teressa	teressa	NOUN	NN	Number=Sing	9	nmod	_	start_char=2249|end_char=2256|SpaceAfter=No
+13	.	.	PUNCT	.	_	7	punct	_	start_char=2256|end_char=2257
+
+# text = because she is one of those devoted to these activities.
+# sent_id = 29
+1	because	because	SCONJ	IN	_	4	mark	_	start_char=2258|end_char=2265
+2	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=2266|end_char=2269
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=2270|end_char=2272
+4	one	one	NUM	CD	NumForm=Word|NumType=Card	0	root	_	start_char=2273|end_char=2276
+5	of	of	ADP	IN	_	6	case	_	start_char=2277|end_char=2279
+6	those	that	PRON	DT	Number=Plur|PronType=Dem	4	nmod	_	start_char=2280|end_char=2285
+7	devoted	devote	VERB	VBN	Tense=Past|VerbForm=Part	6	acl	_	start_char=2286|end_char=2293
+8	to	to	ADP	IN	_	10	case	_	start_char=2294|end_char=2296
+9	these	this	DET	DT	Number=Plur|PronType=Dem	10	det	_	start_char=2297|end_char=2302
+10	activities	activity	NOUN	NNS	Number=Plur	7	obl	_	start_char=2303|end_char=2313|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=2313|end_char=2314
+
+# text = she made her life "living for the poor and the diseased".
+# sent_id = 30
+1	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=2315|end_char=2318
+2	made	make	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=2319|end_char=2323
+3	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=2324|end_char=2327
+4	life	life	NOUN	NN	Number=Sing	2	obj	_	start_char=2328|end_char=2332
+5	"	"	PUNCT	``	_	6	punct	_	start_char=2333|end_char=2334|SpaceAfter=No
+6	living	live	VERB	VBG	VerbForm=Ger	2	xcomp	_	start_char=2334|end_char=2340
+7	for	for	ADP	IN	_	9	case	_	start_char=2341|end_char=2344
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=2345|end_char=2348
+9	poor	poor	ADJ	JJ	Degree=Pos	6	obl	_	start_char=2349|end_char=2353
+10	and	and	CCONJ	CC	_	12	cc	_	start_char=2354|end_char=2357
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=2358|end_char=2361
+12	diseased	diseased	ADJ	JJ	Degree=Pos	9	conj	_	start_char=2362|end_char=2370|SpaceAfter=No
+13	"	"	PUNCT	''	_	6	punct	_	start_char=2370|end_char=2371|SpaceAfter=No
+14	.	.	PUNCT	.	_	2	punct	_	start_char=2371|end_char=2372|SpacesAfter=\n
+
+# text = when you remember certain people like her we may feel that the given proposition is unfair.
+# sent_id = 31
+1	when	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=2373|end_char=2377
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=2378|end_char=2381
+3	remember	remember	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=2382|end_char=2390
+4	certain	certain	ADJ	JJ	Degree=Pos	5	amod	_	start_char=2391|end_char=2398
+5	people	person	NOUN	NNS	Number=Plur	3	obj	_	start_char=2399|end_char=2405
+6	like	like	ADP	IN	_	7	case	_	start_char=2406|end_char=2410
+7	her	her	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nmod	_	start_char=2411|end_char=2414
+8	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	10	nsubj	_	start_char=2415|end_char=2417
+9	may	may	AUX	MD	VerbForm=Fin	10	aux	_	start_char=2418|end_char=2421
+10	feel	feel	VERB	VB	VerbForm=Inf	0	root	_	start_char=2422|end_char=2426
+11	that	that	SCONJ	IN	_	16	mark	_	start_char=2427|end_char=2431
+12	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=2432|end_char=2435
+13	given	give	VERB	VBN	Tense=Past|VerbForm=Part	14	amod	_	start_char=2436|end_char=2441
+14	proposition	proposition	NOUN	NN	Number=Sing	16	nsubj	_	start_char=2442|end_char=2453
+15	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	start_char=2454|end_char=2456
+16	unfair	unfair	ADJ	JJ	Degree=Pos	10	ccomp	_	start_char=2457|end_char=2463|SpaceAfter=No
+17	.	.	PUNCT	.	_	10	punct	_	start_char=2463|end_char=2464|SpacesAfter=\s\s
+
+# text = but in most other times the statement is true and we have got our souls to give the evidence.
+# sent_id = 32
+1	but	but	CCONJ	CC	_	9	cc	_	start_char=2466|end_char=2469
+2	in	in	ADP	IN	_	5	case	_	start_char=2470|end_char=2472
+3	most	most	ADJ	JJS	Degree=Sup	5	amod	_	start_char=2473|end_char=2477
+4	other	other	ADJ	JJ	Degree=Pos	5	amod	_	start_char=2478|end_char=2483
+5	times	time	NOUN	NNS	Number=Plur	9	obl	_	start_char=2484|end_char=2489
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=2490|end_char=2493
+7	statement	statement	NOUN	NN	Number=Sing	9	nsubj	_	start_char=2494|end_char=2503
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=2504|end_char=2506
+9	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=2507|end_char=2511
+10	and	and	CCONJ	CC	_	13	cc	_	start_char=2512|end_char=2515
+11	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	13	nsubj	_	start_char=2516|end_char=2518
+12	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=2519|end_char=2523
+13	got	get	VERB	VBN	Tense=Past|VerbForm=Part	9	conj	_	start_char=2524|end_char=2527
+14	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=2528|end_char=2531
+15	souls	soul	NOUN	NNS	Number=Plur	13	obj	_	start_char=2532|end_char=2537
+16	to	to	PART	TO	_	17	mark	_	start_char=2538|end_char=2540
+17	give	give	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=2541|end_char=2545
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=2546|end_char=2549
+19	evidence	evidence	NOUN	NN	Number=Sing	17	obj	_	start_char=2550|end_char=2558|SpaceAfter=No
+20	.	.	PUNCT	.	_	9	punct	_	start_char=2558|end_char=2559|SpaceAfter=No
+

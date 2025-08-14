@@ -1,0 +1,189 @@
+# text = Yes, I do.
+# sent_id = 0
+1	Yes	yes	INTJ	UH	_	4	discourse	_	start_char=0|end_char=3|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=3|end_char=4
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=5|end_char=6
+4	do	do	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=7|end_char=9|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=9|end_char=10
+
+# text = But perhaps I need to do a correction of that.
+# sent_id = 1
+1	But	but	CCONJ	CC	_	4	cc	_	start_char=11|end_char=14
+2	perhaps	perhaps	ADV	RB	_	4	advmod	_	start_char=15|end_char=22
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=23|end_char=24
+4	need	need	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=25|end_char=29
+5	to	to	PART	TO	_	6	mark	_	start_char=30|end_char=32
+6	do	do	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=33|end_char=35
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=36|end_char=37
+8	correction	correction	NOUN	NN	Number=Sing	6	obj	_	start_char=38|end_char=48
+9	of	of	ADP	IN	_	10	case	_	start_char=49|end_char=51
+10	that	that	PRON	DT	Number=Sing|PronType=Dem	8	nmod	_	start_char=52|end_char=56|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=56|end_char=57
+
+# text = Because doesn't always happend.
+# sent_id = 2
+1	Because	because	SCONJ	IN	_	5	mark	_	start_char=58|end_char=65
+2-3	doesn't	_	_	_	_	_	_	_	start_char=66|end_char=73|SpacesAfter=\s\s
+2	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=66|end_char=70
+3	n't	not	PART	RB	_	5	advmod	_	start_char=70|end_char=73
+4	always	always	ADV	RB	_	5	advmod	_	start_char=75|end_char=81
+5	happend	happend	VERB	VB	VerbForm=Inf	0	root	_	start_char=82|end_char=89|SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	start_char=89|end_char=90
+
+# text = When a person try to do things that other people find out much riskly is because this person doesn't feel complete.
+# sent_id = 3
+1	When	when	ADV	WRB	PronType=Int	4	advmod	_	start_char=91|end_char=95
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=96|end_char=97
+3	person	person	NOUN	NN	Number=Sing	4	nsubj	_	start_char=98|end_char=104
+4	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	advcl	_	start_char=105|end_char=108
+5	to	to	PART	TO	_	6	mark	_	start_char=109|end_char=111
+6	do	do	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=112|end_char=114
+7	things	thing	NOUN	NNS	Number=Plur	6	obj	_	start_char=115|end_char=121
+8	that	that	PRON	WDT	PronType=Rel	11	obj	_	start_char=122|end_char=126
+9	other	other	ADJ	JJ	Degree=Pos	10	amod	_	start_char=127|end_char=132
+10	people	person	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=133|end_char=139
+11	find	find	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	start_char=140|end_char=144
+12	out	out	ADP	RP	_	11	compound:prt	_	start_char=145|end_char=148
+13	much	much	ADV	RB	_	14	advmod	_	start_char=149|end_char=153
+14	riskly	riskly	ADV	RB	_	11	advmod	_	start_char=154|end_char=160
+15	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	cop	_	start_char=161|end_char=163
+16	because	because	SCONJ	IN	_	21	mark	_	start_char=164|end_char=171
+17	this	this	DET	DT	Number=Sing|PronType=Dem	18	det	_	start_char=172|end_char=176
+18	person	person	NOUN	NN	Number=Sing	21	nsubj	_	start_char=177|end_char=183
+19-20	doesn't	_	_	_	_	_	_	_	start_char=184|end_char=191
+19	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	aux	_	start_char=184|end_char=188
+20	n't	not	PART	RB	_	21	advmod	_	start_char=188|end_char=191
+21	feel	feel	VERB	VB	VerbForm=Inf	0	root	_	start_char=192|end_char=196
+22	complete	complete	ADJ	JJ	Degree=Pos	21	xcomp	_	start_char=197|end_char=205|SpaceAfter=No
+23	.	.	PUNCT	.	_	21	punct	_	start_char=205|end_char=206
+
+# text = An other answer to find out why a successful man make a risk his life could be the bore in his life.
+# sent_id = 4
+1	An	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=207|end_char=209
+2	other	other	ADJ	JJ	Degree=Pos	3	amod	_	start_char=210|end_char=215
+3	answer	answer	NOUN	NN	Number=Sing	0	root	_	start_char=216|end_char=222
+4	to	to	PART	TO	_	5	mark	_	start_char=223|end_char=225
+5	find	find	VERB	VB	VerbForm=Inf	3	acl	_	start_char=226|end_char=230
+6	out	out	ADP	RP	_	5	compound:prt	_	start_char=231|end_char=234
+7	why	why	ADV	WRB	PronType=Int	11	advmod	_	start_char=235|end_char=238
+8	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=239|end_char=240
+9	successful	successful	ADJ	JJ	Degree=Pos	10	amod	_	start_char=241|end_char=251
+10	man	man	NOUN	NN	Number=Sing	11	nsubj	_	start_char=252|end_char=255
+11	make	make	VERB	VB	Mood=Ind|VerbForm=Inf	5	ccomp	_	start_char=256|end_char=260
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=261|end_char=262
+13	risk	risk	NOUN	NN	Number=Sing	11	obj	_	start_char=263|end_char=267
+14	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=268|end_char=271
+15	life	life	NOUN	NN	Number=Sing	19	nsubj	_	start_char=272|end_char=276
+16	could	could	AUX	MD	VerbForm=Fin	19	aux	_	start_char=277|end_char=282
+17	be	be	AUX	VB	VerbForm=Inf	19	cop	_	start_char=283|end_char=285
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=286|end_char=289
+19	bore	bore	NOUN	NN	Number=Sing	5	ccomp	_	start_char=290|end_char=294
+20	in	in	ADP	IN	_	22	case	_	start_char=295|end_char=297
+21	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	22	nmod:poss	_	start_char=298|end_char=301
+22	life	life	NOUN	NN	Number=Sing	19	nmod	_	start_char=302|end_char=306|SpaceAfter=No
+23	.	.	PUNCT	.	_	3	punct	_	start_char=306|end_char=307
+
+# text = When a person have much more success once he has got all that a man could desiring.
+# sent_id = 5
+1	When	when	ADV	WRB	PronType=Int	4	advmod	_	start_char=308|end_char=312
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=313|end_char=314
+3	person	person	NOUN	NN	Number=Sing	4	nsubj	_	start_char=315|end_char=321
+4	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=322|end_char=326
+5	much	much	ADV	RB	_	6	advmod	_	start_char=327|end_char=331
+6	more	more	ADJ	JJR	Degree=Cmp	7	amod	_	start_char=332|end_char=336
+7	success	success	NOUN	NN	Number=Sing	4	obj	_	start_char=337|end_char=344
+8	once	once	SCONJ	IN	_	11	mark	_	start_char=345|end_char=349
+9	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	start_char=350|end_char=352
+10	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux	_	start_char=353|end_char=356
+11	got	get	VERB	VBN	Tense=Past|VerbForm=Part	4	advcl	_	start_char=357|end_char=360
+12	all	all	DET	DT	_	11	obj	_	start_char=361|end_char=364
+13	that	that	PRON	WDT	PronType=Rel	17	obj	_	start_char=365|end_char=369
+14	a	a	DET	DT	Definite=Ind|PronType=Art	15	det	_	start_char=370|end_char=371
+15	man	man	NOUN	NN	Number=Sing	17	nsubj	_	start_char=372|end_char=375
+16	could	could	AUX	MD	VerbForm=Fin	17	aux	_	start_char=376|end_char=381
+17	desiring	desire	VERB	VBG	VerbForm=Ger	12	acl:relcl	_	start_char=382|end_char=390|SpaceAfter=No
+18	.	.	PUNCT	.	_	4	punct	_	start_char=390|end_char=391
+
+# text = But when you have all that you want you don't stop to desire.
+# sent_id = 6
+1	But	but	CCONJ	CC	_	12	cc	_	start_char=392|end_char=395
+2	when	when	ADV	WRB	PronType=Int	4	advmod	_	start_char=396|end_char=400
+3	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	4	nsubj	_	start_char=401|end_char=404
+4	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	12	advcl	_	start_char=405|end_char=409
+5	all	all	DET	DT	_	4	obj	_	start_char=410|end_char=413
+6	that	that	PRON	WDT	PronType=Rel	8	obj	_	start_char=414|end_char=418
+7	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	8	nsubj	_	start_char=419|end_char=422
+8	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	start_char=423|end_char=427|SpacesAfter=\s\s
+9	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	12	nsubj	_	start_char=429|end_char=432
+10-11	don't	_	_	_	_	_	_	_	start_char=433|end_char=438
+10	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	12	aux	_	start_char=433|end_char=435
+11	n't	not	PART	RB	_	12	advmod	_	start_char=435|end_char=438
+12	stop	stop	VERB	VB	VerbForm=Inf	0	root	_	start_char=439|end_char=443
+13	to	to	PART	TO	_	14	mark	_	start_char=444|end_char=446
+14	desire	desire	VERB	VB	VerbForm=Inf	12	xcomp	_	start_char=447|end_char=453|SpaceAfter=No
+15	.	.	PUNCT	.	_	12	punct	_	start_char=453|end_char=454
+
+# text = Still you want!
+# sent_id = 7
+1	Still	still	ADV	RB	_	3	advmod	_	start_char=455|end_char=460
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=461|end_char=464
+3	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=465|end_char=469|SpaceAfter=No
+4	!	!	PUNCT	.	_	3	punct	_	start_char=469|end_char=470
+
+# text = This is one's but there are more.
+# sent_id = 8
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	3	nsubj	_	start_char=471|end_char=475
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=476|end_char=478
+3-4	one's	_	_	_	_	_	_	_	start_char=479|end_char=484
+3	one	one	NUM	CD	NumForm=Word|NumType=Card	0	root	_	start_char=479|end_char=482
+4	's	's	PART	POS	_	3	case	_	start_char=482|end_char=484
+5	but	but	CCONJ	CC	_	7	cc	_	start_char=485|end_char=488
+6	there	there	PRON	EX	_	7	expl	_	start_char=489|end_char=494
+7	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=495|end_char=498
+8	more	more	ADJ	JJR	Degree=Cmp	7	nsubj	_	start_char=499|end_char=503|SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	start_char=503|end_char=504
+
+# text = People that have had success love play with the fire.
+# sent_id = 9
+1	People	person	NOUN	NNS	Number=Plur	0	root	_	start_char=505|end_char=511
+2	that	that	PRON	WDT	PronType=Rel	4	nsubj	_	start_char=512|end_char=516
+3	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=517|end_char=521
+4	had	have	VERB	VBN	Tense=Past|VerbForm=Part	1	acl:relcl	_	start_char=522|end_char=525
+5	success	success	NOUN	NN	Number=Sing	4	obj	_	start_char=526|end_char=533
+6	love	love	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=534|end_char=538
+7	play	play	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=539|end_char=543
+8	with	with	ADP	IN	_	10	case	_	start_char=544|end_char=548
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=549|end_char=552
+10	fire	fire	NOUN	NN	Number=Sing	7	obl	_	start_char=553|end_char=557|SpaceAfter=No
+11	.	.	PUNCT	.	_	1	punct	_	start_char=557|end_char=558
+
+# text = Hight emotions make them powerful and allowed them to become safer themselves.
+# sent_id = 10
+1	Hight	hight	ADJ	JJ	Degree=Pos	2	amod	_	start_char=559|end_char=564
+2	emotions	emotion	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=565|end_char=573
+3	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=574|end_char=578
+4	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	obj	_	start_char=579|end_char=583
+5	powerful	powerful	ADJ	JJ	Degree=Pos	3	xcomp	_	start_char=584|end_char=592
+6	and	and	CCONJ	CC	_	7	cc	_	start_char=593|end_char=596
+7	allowed	allow	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	3	conj	_	start_char=597|end_char=604
+8	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	7	iobj	_	start_char=605|end_char=609
+9	to	to	PART	TO	_	10	mark	_	start_char=610|end_char=612
+10	become	become	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=613|end_char=619
+11	safer	safe	ADJ	JJR	Degree=Cmp	10	xcomp	_	start_char=620|end_char=625
+12	themselves	themselves	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs|Reflex=Yes	11	obj	_	start_char=626|end_char=636|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=636|end_char=637
+
+# text = This can also increase their successful!!!
+# sent_id = 11
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=638|end_char=642
+2	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=643|end_char=646
+3	also	also	ADV	RB	_	4	advmod	_	start_char=647|end_char=651
+4	increase	increase	VERB	VB	VerbForm=Inf	0	root	_	start_char=652|end_char=660
+5	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=661|end_char=666
+6	successful	successful	ADJ	JJ	Degree=Pos	4	obj	_	start_char=667|end_char=677|SpaceAfter=No
+7	!!!	!!!	PUNCT	.	_	4	punct	_	start_char=677|end_char=680
+
+# text = The
+# sent_id = 12
+1	The	the	DET	DT	Definite=Def|PronType=Art	0	root	_	start_char=681|end_char=684|SpaceAfter=No
+

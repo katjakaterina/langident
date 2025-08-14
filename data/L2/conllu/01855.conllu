@@ -1,0 +1,480 @@
+# text = I agree to the statement where I believe most adverstisements make products seem much better than they really are.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1|end_char=2|SpacesBefore=\t
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=8
+3	to	to	ADP	IN	_	5	case	_	start_char=9|end_char=11
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=12|end_char=15
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=16|end_char=25
+6	where	where	ADV	WRB	PronType=Rel	8	advmod	_	start_char=26|end_char=31
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=32|end_char=33
+8	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	start_char=34|end_char=41
+9	most	most	ADJ	JJS	Degree=Sup	10	amod	_	start_char=42|end_char=46
+10	adverstisements	adverstisement	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=47|end_char=62
+11	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	ccomp	_	start_char=63|end_char=67
+12	products	product	NOUN	NNS	Number=Plur	11	obj	_	start_char=68|end_char=76
+13	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	xcomp	_	start_char=77|end_char=81
+14	much	much	ADV	RB	_	15	advmod	_	start_char=82|end_char=86
+15	better	good	ADJ	JJR	Degree=Cmp	13	xcomp	_	start_char=87|end_char=93
+16	than	than	SCONJ	IN	_	19	mark	_	start_char=94|end_char=98
+17	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	19	nsubj	_	start_char=99|end_char=103
+18	really	really	ADV	RB	_	19	advmod	_	start_char=104|end_char=110
+19	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	start_char=111|end_char=114|SpaceAfter=No
+20	.	.	PUNCT	.	_	2	punct	_	start_char=114|end_char=115
+
+# text = Such statement can be supported by my own personal experience and my friend's experience.
+# sent_id = 1
+1	Such	such	ADJ	JJ	Degree=Pos	2	amod	_	start_char=116|end_char=120
+2	statement	statement	NOUN	NN	Number=Sing	5	nsubj:pass	_	start_char=121|end_char=130
+3	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=131|end_char=134
+4	be	be	AUX	VB	VerbForm=Inf	5	aux:pass	_	start_char=135|end_char=137
+5	supported	support	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=138|end_char=147
+6	by	by	ADP	IN	_	10	case	_	start_char=148|end_char=150
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=151|end_char=153
+8	own	own	ADJ	JJ	Degree=Pos	10	amod	_	start_char=154|end_char=157
+9	personal	personal	ADJ	JJ	Degree=Pos	10	amod	_	start_char=158|end_char=166
+10	experience	experience	NOUN	NN	Number=Sing	5	obl	_	start_char=167|end_char=177
+11	and	and	CCONJ	CC	_	15	cc	_	start_char=178|end_char=181
+12	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=182|end_char=184
+13-14	friend's	_	_	_	_	_	_	_	start_char=185|end_char=193
+13	friend	friend	NOUN	NN	Number=Sing	15	nmod:poss	_	start_char=185|end_char=191
+14	's	's	PART	POS	_	13	case	_	start_char=191|end_char=193
+15	experience	experience	NOUN	NN	Number=Sing	10	conj	_	start_char=194|end_char=204|SpaceAfter=No
+16	.	.	PUNCT	.	_	5	punct	_	start_char=204|end_char=205|SpacesAfter=\s\n\t
+
+# text = Through media, such as magazines and televisions, many products are advertised.
+# sent_id = 2
+1	Through	through	ADP	IN	_	2	case	_	start_char=208|end_char=215
+2	media	media	NOUN	NN	Number=Sing	13	obl	_	start_char=216|end_char=221|SpaceAfter=No
+3	,	,	PUNCT	,	_	6	punct	_	start_char=221|end_char=222
+4	such	such	ADJ	JJ	Degree=Pos	6	case	_	start_char=223|end_char=227
+5	as	as	ADP	IN	_	4	fixed	_	start_char=228|end_char=230
+6	magazines	magazine	NOUN	NNS	Number=Plur	2	nmod	_	start_char=231|end_char=240
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=241|end_char=244
+8	televisions	television	NOUN	NNS	Number=Plur	6	conj	_	start_char=245|end_char=256|SpaceAfter=No
+9	,	,	PUNCT	,	_	2	punct	_	start_char=256|end_char=257
+10	many	many	ADJ	JJ	Degree=Pos	11	amod	_	start_char=258|end_char=262
+11	products	product	NOUN	NNS	Number=Plur	13	nsubj:pass	_	start_char=263|end_char=271
+12	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux:pass	_	start_char=272|end_char=275
+13	advertised	advertise	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=276|end_char=286|SpaceAfter=No
+14	.	.	PUNCT	.	_	13	punct	_	start_char=286|end_char=287
+
+# text = Many of the products seem very cheap and good in quality from the way they are presented.
+# sent_id = 3
+1	Many	many	ADJ	JJ	Degree=Pos	5	nsubj	_	start_char=288|end_char=292
+2	of	of	ADP	IN	_	4	case	_	start_char=293|end_char=295
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=296|end_char=299
+4	products	product	NOUN	NNS	Number=Plur	1	nmod	_	start_char=300|end_char=308
+5	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=309|end_char=313
+6	very	very	ADV	RB	_	7	advmod	_	start_char=314|end_char=318
+7	cheap	cheap	ADJ	JJ	Degree=Pos	5	xcomp	_	start_char=319|end_char=324
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=325|end_char=328
+9	good	good	ADJ	JJ	Degree=Pos	7	conj	_	start_char=329|end_char=333
+10	in	in	ADP	IN	_	11	case	_	start_char=334|end_char=336
+11	quality	quality	NOUN	NN	Number=Sing	7	obl	_	start_char=337|end_char=344
+12	from	from	ADP	IN	_	14	case	_	start_char=345|end_char=349
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=350|end_char=353
+14	way	way	NOUN	NN	Number=Sing	7	obl	_	start_char=354|end_char=357
+15	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	17	nsubj	_	start_char=358|end_char=362
+16	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux	_	start_char=363|end_char=366
+17	presented	present	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	14	acl:relcl	_	start_char=367|end_char=376|SpaceAfter=No
+18	.	.	PUNCT	.	_	5	punct	_	start_char=376|end_char=377
+
+# text = One day, I was watching an advertisement channel where they sold a hair removal spray.
+# sent_id = 4
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	2	nummod	_	start_char=378|end_char=381
+2	day	day	NOUN	NN	Number=Sing	6	obl:tmod	_	start_char=382|end_char=385|SpaceAfter=No
+3	,	,	PUNCT	,	_	6	punct	_	start_char=385|end_char=386
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=387|end_char=388
+5	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	6	aux	_	start_char=389|end_char=392
+6	watching	watch	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=393|end_char=401
+7	an	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=402|end_char=404
+8	advertisement	advertisement	NOUN	NN	Number=Sing	9	compound	_	start_char=405|end_char=418
+9	channel	channel	NOUN	NN	Number=Sing	6	obj	_	start_char=419|end_char=426
+10	where	where	ADV	WRB	PronType=Rel	12	advmod	_	start_char=427|end_char=432
+11	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=433|end_char=437
+12	sold	sell	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	9	acl:relcl	_	start_char=438|end_char=442
+13	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=443|end_char=444
+14	hair	hair	NOUN	NN	Number=Sing	15	compound	_	start_char=445|end_char=449
+15	removal	removal	NOUN	NN	Number=Sing	16	compound	_	start_char=450|end_char=457
+16	spray	spray	NOUN	NN	Number=Sing	12	obj	_	start_char=458|end_char=463|SpaceAfter=No
+17	.	.	PUNCT	.	_	6	punct	_	start_char=463|end_char=464
+
+# text = The advertiser showed how anyone can remove their hair by spraying on their hair and simply wiping it by a towel.
+# sent_id = 5
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=465|end_char=468
+2	advertiser	advertiser	NOUN	NN	Number=Sing	3	nsubj	_	start_char=469|end_char=479
+3	showed	show	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=480|end_char=486
+4	how	how	ADV	WRB	PronType=Int	7	advmod	_	start_char=487|end_char=490
+5	anyone	anyone	PRON	NN	Number=Sing|PronType=Ind	7	nsubj	_	start_char=491|end_char=497
+6	can	can	AUX	MD	VerbForm=Fin	7	aux	_	start_char=498|end_char=501
+7	remove	remove	VERB	VB	VerbForm=Inf	3	ccomp	_	start_char=502|end_char=508
+8	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=509|end_char=514
+9	hair	hair	NOUN	NN	Number=Sing	7	obj	_	start_char=515|end_char=519
+10	by	by	SCONJ	IN	_	11	mark	_	start_char=520|end_char=522
+11	spraying	spraying	VERB	VBG	VerbForm=Ger	7	advcl	_	start_char=523|end_char=531
+12	on	on	ADP	IN	_	14	case	_	start_char=532|end_char=534
+13	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=535|end_char=540
+14	hair	hair	NOUN	NN	Number=Sing	11	obl	_	start_char=541|end_char=545
+15	and	and	CCONJ	CC	_	17	cc	_	start_char=546|end_char=549
+16	simply	simply	ADV	RB	_	17	advmod	_	start_char=550|end_char=556
+17	wiping	wipe	VERB	VBG	VerbForm=Ger	11	conj	_	start_char=557|end_char=563
+18	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	17	obj	_	start_char=564|end_char=566
+19	by	by	ADP	IN	_	21	case	_	start_char=567|end_char=569
+20	a	a	DET	DT	Definite=Ind|PronType=Art	21	det	_	start_char=570|end_char=571
+21	towel	towel	NOUN	NN	Number=Sing	17	obl	_	start_char=572|end_char=577|SpaceAfter=No
+22	.	.	PUNCT	.	_	3	punct	_	start_char=577|end_char=578
+
+# text = The show also showed a person remoivng her hair through wax very painfully, trying to get across the point this product is better than any other method to remove hair.
+# sent_id = 6
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=579|end_char=582
+2	show	show	NOUN	NN	Number=Sing	4	nsubj	_	start_char=583|end_char=587
+3	also	also	ADV	RB	_	4	advmod	_	start_char=588|end_char=592
+4	showed	show	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=593|end_char=599
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=600|end_char=601
+6	person	person	NOUN	NN	Number=Sing	4	obj	_	start_char=602|end_char=608
+7	remoivng	remoive	VERB	VB	VerbForm=Ger	4	ccomp	_	start_char=609|end_char=617
+8	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=618|end_char=621
+9	hair	hair	NOUN	NN	Number=Sing	7	obj	_	start_char=622|end_char=626
+10	through	through	ADP	IN	_	11	case	_	start_char=627|end_char=634
+11	wax	wax	NOUN	NN	Number=Sing	7	obl	_	start_char=635|end_char=638
+12	very	very	ADV	RB	_	13	advmod	_	start_char=639|end_char=643
+13	painfully	painfully	ADV	RB	_	7	advmod	_	start_char=644|end_char=653|SpaceAfter=No
+14	,	,	PUNCT	,	_	15	punct	_	start_char=653|end_char=654
+15	trying	try	VERB	VBG	VerbForm=Ger	4	advcl	_	start_char=655|end_char=661
+16	to	to	PART	TO	_	17	mark	_	start_char=662|end_char=664
+17	get	get	VERB	VB	VerbForm=Inf	15	xcomp	_	start_char=665|end_char=668
+18	across	across	ADP	IN	_	20	case	_	start_char=669|end_char=675
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=676|end_char=679
+20	point	point	NOUN	NN	Number=Sing	17	obl	_	start_char=680|end_char=685
+21	this	this	DET	DT	Number=Sing|PronType=Dem	22	det	_	start_char=686|end_char=690
+22	product	product	NOUN	NN	Number=Sing	24	nsubj	_	start_char=691|end_char=698
+23	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	cop	_	start_char=699|end_char=701
+24	better	good	ADJ	JJR	Degree=Cmp	20	acl:relcl	_	start_char=702|end_char=708
+25	than	than	ADP	IN	_	28	case	_	start_char=709|end_char=713
+26	any	any	DET	DT	_	28	det	_	start_char=714|end_char=717
+27	other	other	ADJ	JJ	Degree=Pos	28	amod	_	start_char=718|end_char=723
+28	method	method	NOUN	NN	Number=Sing	24	obl	_	start_char=724|end_char=730
+29	to	to	PART	TO	_	30	mark	_	start_char=731|end_char=733
+30	remove	remove	VERB	VB	VerbForm=Inf	28	acl	_	start_char=734|end_char=740
+31	hair	hair	NOUN	NN	Number=Sing	30	obj	_	start_char=741|end_char=745|SpaceAfter=No
+32	.	.	PUNCT	.	_	4	punct	_	start_char=745|end_char=746
+
+# text = Strongly convinced by the advertisement, I bought the spray and excitingly waited for its arrival.
+# sent_id = 7
+1	Strongly	strongly	ADV	RB	_	2	advmod	_	start_char=747|end_char=755
+2	convinced	convince	VERB	VBN	Tense=Past|VerbForm=Part	8	advcl	_	start_char=756|end_char=765
+3	by	by	ADP	IN	_	5	case	_	start_char=766|end_char=768
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=769|end_char=772
+5	advertisement	advertisement	NOUN	NN	Number=Sing	2	obl	_	start_char=773|end_char=786|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	start_char=786|end_char=787
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=788|end_char=789
+8	bought	buy	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=790|end_char=796
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=797|end_char=800
+10	spray	spray	NOUN	NN	Number=Sing	8	obj	_	start_char=801|end_char=806
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=807|end_char=810
+12	excitingly	excitingly	ADV	RB	_	13	advmod	_	start_char=811|end_char=821
+13	waited	wait	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	8	conj	_	start_char=822|end_char=828
+14	for	for	ADP	IN	_	16	case	_	start_char=829|end_char=832
+15	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	16	nmod:poss	_	start_char=833|end_char=836
+16	arrival	arrival	NOUN	NN	Number=Sing	13	obl	_	start_char=837|end_char=844|SpaceAfter=No
+17	.	.	PUNCT	.	_	8	punct	_	start_char=844|end_char=845
+
+# text = When the product arrived, I tried on the spray immediatly.
+# sent_id = 8
+1	When	when	ADV	WRB	PronType=Int	4	advmod	_	start_char=846|end_char=850
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=851|end_char=854
+3	product	product	NOUN	NN	Number=Sing	4	nsubj	_	start_char=855|end_char=862
+4	arrived	arrive	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	advcl	_	start_char=863|end_char=870|SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	start_char=870|end_char=871
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=872|end_char=873
+7	tried	try	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=874|end_char=879
+8	on	on	ADP	IN	_	10	case	_	start_char=880|end_char=882
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=883|end_char=886
+10	spray	spray	NOUN	NN	Number=Sing	7	obl	_	start_char=887|end_char=892
+11	immediatly	immediatly	ADV	RB	_	7	advmod	_	start_char=893|end_char=903|SpaceAfter=No
+12	.	.	PUNCT	.	_	7	punct	_	start_char=903|end_char=904
+
+# text = I was dissapointed when the spray did not work at all.
+# sent_id = 9
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=905|end_char=906
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	cop	_	start_char=907|end_char=910
+3	dissapointed	dissapoint	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=911|end_char=923
+4	when	when	ADV	WRB	PronType=Int	9	advmod	_	start_char=924|end_char=928
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=929|end_char=932
+6	spray	spray	NOUN	NN	Number=Sing	9	nsubj	_	start_char=933|end_char=938
+7	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	aux	_	start_char=939|end_char=942
+8	not	not	PART	RB	_	9	advmod	_	start_char=943|end_char=946
+9	work	work	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=947|end_char=951
+10	at	at	ADP	IN	_	11	case	_	start_char=952|end_char=954
+11	all	all	DET	DT	_	9	obl	_	start_char=955|end_char=958|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=958|end_char=959
+
+# text = I kept spraying and wiping but my hairs never came off.
+# sent_id = 10
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=960|end_char=961
+2	kept	keep	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=962|end_char=966
+3	spraying	spraying	VERB	VBG	VerbForm=Ger	2	xcomp	_	start_char=967|end_char=975
+4	and	and	CCONJ	CC	_	5	cc	_	start_char=976|end_char=979
+5	wiping	wipe	VERB	VBG	VerbForm=Ger	3	conj	_	start_char=980|end_char=986
+6	but	but	CCONJ	CC	_	10	cc	_	start_char=987|end_char=990
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=991|end_char=993
+8	hairs	hair	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=994|end_char=999
+9	never	never	ADV	RB	_	10	advmod	_	start_char=1000|end_char=1005
+10	came	come	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	2	conj	_	start_char=1006|end_char=1010
+11	off	off	ADP	RP	_	10	compound:prt	_	start_char=1011|end_char=1014|SpaceAfter=No
+12	.	.	PUNCT	.	_	2	punct	_	start_char=1014|end_char=1015
+
+# text = From this experience, I realized how advertisements make product seems much better than they really are.
+# sent_id = 11
+1	From	from	ADP	IN	_	3	case	_	start_char=1016|end_char=1020
+2	this	this	DET	DT	Number=Sing|PronType=Dem	3	det	_	start_char=1021|end_char=1025
+3	experience	experience	NOUN	NN	Number=Sing	6	obl	_	start_char=1026|end_char=1036|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=1036|end_char=1037
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=1038|end_char=1039
+6	realized	realize	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1040|end_char=1048
+7	how	how	ADV	WRB	PronType=Int	11	advmod	_	start_char=1049|end_char=1052
+8	advertisements	advertisement	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=1053|end_char=1067
+9	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	advcl:relcl	_	start_char=1068|end_char=1072
+10	product	product	NOUN	NN	Number=Sing	9	obj	_	start_char=1073|end_char=1080
+11	seems	seem	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	ccomp	_	start_char=1081|end_char=1086
+12	much	much	ADV	RB	_	13	advmod	_	start_char=1087|end_char=1091
+13	better	good	ADJ	JJR	Degree=Cmp	11	xcomp	_	start_char=1092|end_char=1098
+14	than	than	SCONJ	IN	_	17	mark	_	start_char=1099|end_char=1103
+15	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	17	nsubj	_	start_char=1104|end_char=1108
+16	really	really	ADV	RB	_	17	advmod	_	start_char=1109|end_char=1115
+17	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	_	start_char=1116|end_char=1119|SpaceAfter=No
+18	.	.	PUNCT	.	_	6	punct	_	start_char=1119|end_char=1120|SpacesAfter=\s\n\t
+
+# text = Another example that supports my opinion is through my friend's experience.
+# sent_id = 12
+1	Another	another	DET	DT	_	2	det	_	start_char=1123|end_char=1130
+2	example	example	NOUN	NN	Number=Sing	12	nsubj	_	start_char=1131|end_char=1138
+3	that	that	PRON	WDT	PronType=Rel	4	nsubj	_	start_char=1139|end_char=1143
+4	supports	support	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	start_char=1144|end_char=1152
+5	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=1153|end_char=1155
+6	opinion	opinion	NOUN	NN	Number=Sing	4	obj	_	start_char=1156|end_char=1163
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=1164|end_char=1166
+8	through	through	ADP	IN	_	12	case	_	start_char=1167|end_char=1174
+9	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=1175|end_char=1177
+10-11	friend's	_	_	_	_	_	_	_	start_char=1178|end_char=1186
+10	friend	friend	NOUN	NN	Number=Sing	12	nmod:poss	_	start_char=1178|end_char=1184
+11	's	's	PART	POS	_	10	case	_	start_char=1184|end_char=1186
+12	experience	experience	NOUN	NN	Number=Sing	0	root	_	start_char=1187|end_char=1197|SpaceAfter=No
+13	.	.	PUNCT	.	_	12	punct	_	start_char=1197|end_char=1198
+
+# text = My friend ordered a cosmetic magazine since she was interested in buying some make-up for herself.
+# sent_id = 13
+1	My	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	nmod:poss	_	start_char=1199|end_char=1201
+2	friend	friend	NOUN	NN	Number=Sing	3	nsubj	_	start_char=1202|end_char=1208
+3	ordered	order	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1209|end_char=1216
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1217|end_char=1218
+5	cosmetic	cosmetic	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1219|end_char=1227
+6	magazine	magazine	NOUN	NN	Number=Sing	3	obj	_	start_char=1228|end_char=1236
+7	since	since	SCONJ	IN	_	10	mark	_	start_char=1237|end_char=1242
+8	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	start_char=1243|end_char=1246
+9	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	cop	_	start_char=1247|end_char=1250
+10	interested	interested	ADJ	JJ	Degree=Pos	3	advcl	_	start_char=1251|end_char=1261
+11	in	in	SCONJ	IN	_	12	mark	_	start_char=1262|end_char=1264
+12	buying	buy	VERB	VBG	VerbForm=Ger	10	advcl	_	start_char=1265|end_char=1271
+13	some	some	DET	DT	_	16	det	_	start_char=1272|end_char=1276
+14	make	make	NOUN	NN	Number=Sing	16	compound	_	start_char=1277|end_char=1281|SpaceAfter=No
+15	-	-	PUNCT	HYPH	_	16	punct	_	start_char=1281|end_char=1282|SpaceAfter=No
+16	up	up	NOUN	NN	Number=Sing	12	obj	_	start_char=1282|end_char=1284
+17	for	for	ADP	IN	_	18	case	_	start_char=1285|end_char=1288
+18	herself	herself	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs|Reflex=Yes	12	obl	_	start_char=1289|end_char=1296|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=1296|end_char=1297
+
+# text = When she took a look at the cosmetic magazine, she was surprised at herself for not buying all of her cosmetic through magazine.
+# sent_id = 14
+1	When	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=1298|end_char=1302
+2	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=1303|end_char=1306
+3	took	take	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	13	advcl	_	start_char=1307|end_char=1311
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1312|end_char=1313
+5	look	look	NOUN	NN	Number=Sing	3	obj	_	start_char=1314|end_char=1318
+6	at	at	ADP	IN	_	9	case	_	start_char=1319|end_char=1321
+7	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1322|end_char=1325
+8	cosmetic	cosmetic	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1326|end_char=1334
+9	magazine	magazine	NOUN	NN	Number=Sing	5	nmod	_	start_char=1335|end_char=1343|SpaceAfter=No
+10	,	,	PUNCT	,	_	3	punct	_	start_char=1343|end_char=1344
+11	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	13	nsubj:pass	_	start_char=1345|end_char=1348
+12	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	13	aux:pass	_	start_char=1349|end_char=1352
+13	surprised	surprise	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1353|end_char=1362
+14	at	at	ADP	IN	_	15	case	_	start_char=1363|end_char=1365
+15	herself	herself	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs|Reflex=Yes	13	obl	_	start_char=1366|end_char=1373
+16	for	for	SCONJ	IN	_	18	mark	_	start_char=1374|end_char=1377
+17	not	not	PART	RB	_	18	advmod	_	start_char=1378|end_char=1381
+18	buying	buy	VERB	VBG	VerbForm=Ger	13	advcl	_	start_char=1382|end_char=1388
+19	all	all	DET	DT	_	18	obj	_	start_char=1389|end_char=1392
+20	of	of	ADP	IN	_	24	case	_	start_char=1393|end_char=1395
+21	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	24	nmod:poss	_	start_char=1396|end_char=1399
+22	cosmetic	cosmetic	ADJ	JJ	Degree=Pos	19	nmod	_	start_char=1400|end_char=1408
+23	through	through	ADP	IN	_	24	case	_	start_char=1409|end_char=1416
+24	magazine	magazine	NOUN	NN	Number=Sing	19	nmod	_	start_char=1417|end_char=1425|SpaceAfter=No
+25	.	.	PUNCT	.	_	13	punct	_	start_char=1425|end_char=1426
+
+# text = The product were much cheapter and seemed better than buying at stores.
+# sent_id = 15
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1427|end_char=1430
+2	product	product	NOUN	NN	Number=Sing	5	nsubj	_	start_char=1431|end_char=1438
+3	were	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	cop	_	start_char=1439|end_char=1443
+4	much	much	ADV	RB	_	5	advmod	_	start_char=1444|end_char=1448
+5	cheapter	cheapter	ADJ	JJ	Degree=Pos	0	root	_	start_char=1449|end_char=1457
+6	and	and	CCONJ	CC	_	7	cc	_	start_char=1458|end_char=1461
+7	seemed	seem	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	conj	_	start_char=1462|end_char=1468
+8	better	good	ADJ	JJR	Degree=Cmp	7	xcomp	_	start_char=1469|end_char=1475
+9	than	than	SCONJ	IN	_	10	mark	_	start_char=1476|end_char=1480
+10	buying	buy	VERB	VBG	VerbForm=Ger	8	advcl	_	start_char=1481|end_char=1487
+11	at	at	ADP	IN	_	12	case	_	start_char=1488|end_char=1490
+12	stores	store	NOUN	NNS	Number=Plur	10	obl	_	start_char=1491|end_char=1497|SpaceAfter=No
+13	.	.	PUNCT	.	_	5	punct	_	start_char=1497|end_char=1498|SpacesAfter=\s\s
+
+# text = She told me how she was never going to buy cosmetic products at Sephora or other cosmetic stores.
+# sent_id = 16
+1	She	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1500|end_char=1503
+2	told	tell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1504|end_char=1508
+3	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	2	iobj	_	start_char=1509|end_char=1511
+4	how	how	ADV	WRB	PronType=Int	8	advmod	_	start_char=1512|end_char=1515
+5	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	start_char=1516|end_char=1519
+6	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	8	aux	_	start_char=1520|end_char=1523
+7	never	never	ADV	RB	_	8	advmod	_	start_char=1524|end_char=1529
+8	going	go	VERB	VBG	Tense=Pres|VerbForm=Part	2	ccomp	_	start_char=1530|end_char=1535
+9	to	to	PART	TO	_	10	mark	_	start_char=1536|end_char=1538
+10	buy	buy	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=1539|end_char=1542
+11	cosmetic	cosmetic	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1543|end_char=1551
+12	products	product	NOUN	NNS	Number=Plur	10	obj	_	start_char=1552|end_char=1560
+13	at	at	ADP	IN	_	14	case	_	start_char=1561|end_char=1563
+14	Sephora	Sephora	PROPN	NNP	Number=Sing	10	obl	_	start_char=1564|end_char=1571
+15	or	or	CCONJ	CC	_	18	cc	_	start_char=1572|end_char=1574
+16	other	other	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1575|end_char=1580
+17	cosmetic	cosmetic	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1581|end_char=1589
+18	stores	store	NOUN	NNS	Number=Plur	14	conj	_	start_char=1590|end_char=1596|SpaceAfter=No
+19	.	.	PUNCT	.	_	2	punct	_	start_char=1596|end_char=1597
+
+# text = My friend ordered a pack of lip sticks through the cosmetic magazine and she was busy bragging about it to her other friends.
+# sent_id = 17
+1	My	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	nmod:poss	_	start_char=1598|end_char=1600
+2	friend	friend	NOUN	NN	Number=Sing	3	nsubj	_	start_char=1601|end_char=1607
+3	ordered	order	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1608|end_char=1615
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1616|end_char=1617
+5	pack	pack	NOUN	NN	Number=Sing	3	obj	_	start_char=1618|end_char=1622
+6	of	of	ADP	IN	_	8	case	_	start_char=1623|end_char=1625
+7	lip	lip	NOUN	NN	Number=Sing	8	compound	_	start_char=1626|end_char=1629
+8	sticks	stick	NOUN	NNS	Number=Plur	5	nmod	_	start_char=1630|end_char=1636
+9	through	through	ADP	IN	_	12	case	_	start_char=1637|end_char=1644
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1645|end_char=1648
+11	cosmetic	cosmetic	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1649|end_char=1657
+12	magazine	magazine	NOUN	NN	Number=Sing	3	obl	_	start_char=1658|end_char=1666
+13	and	and	CCONJ	CC	_	16	cc	_	start_char=1667|end_char=1670
+14	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	start_char=1671|end_char=1674
+15	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	16	cop	_	start_char=1675|end_char=1678
+16	busy	busy	ADJ	JJ	Degree=Pos	3	conj	_	start_char=1679|end_char=1683
+17	bragging	brag	VERB	VBG	VerbForm=Ger	16	xcomp	_	start_char=1684|end_char=1692
+18	about	about	ADP	IN	_	19	case	_	start_char=1693|end_char=1698
+19	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	17	obl	_	start_char=1699|end_char=1701
+20	to	to	ADP	IN	_	23	case	_	start_char=1702|end_char=1704
+21	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	23	nmod:poss	_	start_char=1705|end_char=1708
+22	other	other	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1709|end_char=1714
+23	friends	friend	NOUN	NNS	Number=Plur	17	obl	_	start_char=1715|end_char=1722|SpaceAfter=No
+24	.	.	PUNCT	.	_	3	punct	_	start_char=1722|end_char=1723
+
+# text = However, when the lip sticks arrived, they were so much smaller than they appeared in the magazine.
+# sent_id = 18
+1	However	however	ADV	RB	_	13	advmod	_	start_char=1724|end_char=1731|SpaceAfter=No
+2	,	,	PUNCT	,	_	13	punct	_	start_char=1731|end_char=1732
+3	when	when	ADV	WRB	PronType=Int	7	advmod	_	start_char=1733|end_char=1737
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1738|end_char=1741
+5	lip	lip	NOUN	NN	Number=Sing	6	compound	_	start_char=1742|end_char=1745
+6	sticks	stick	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=1746|end_char=1752
+7	arrived	arrive	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	13	advcl	_	start_char=1753|end_char=1760|SpaceAfter=No
+8	,	,	PUNCT	,	_	13	punct	_	start_char=1760|end_char=1761
+9	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=1762|end_char=1766
+10	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	13	cop	_	start_char=1767|end_char=1771
+11	so	so	ADV	RB	_	12	advmod	_	start_char=1772|end_char=1774
+12	much	much	ADV	RB	_	13	advmod	_	start_char=1775|end_char=1779
+13	smaller	small	ADJ	JJR	Degree=Cmp	0	root	_	start_char=1780|end_char=1787
+14	than	than	SCONJ	IN	_	16	mark	_	start_char=1788|end_char=1792
+15	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	16	nsubj	_	start_char=1793|end_char=1797
+16	appeared	appear	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	13	advcl	_	start_char=1798|end_char=1806
+17	in	in	ADP	IN	_	19	case	_	start_char=1807|end_char=1809
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=1810|end_char=1813
+19	magazine	magazine	NOUN	NN	Number=Sing	16	obl	_	start_char=1814|end_char=1822|SpaceAfter=No
+20	.	.	PUNCT	.	_	13	punct	_	start_char=1822|end_char=1823
+
+# text = The lip sticks were only about 1 inch long.
+# sent_id = 19
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1824|end_char=1827
+2	lip	lip	NOUN	NN	Number=Sing	3	compound	_	start_char=1828|end_char=1831
+3	sticks	stick	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=1832|end_char=1838
+4	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	9	cop	_	start_char=1839|end_char=1843
+5	only	only	ADV	RB	_	7	advmod	_	start_char=1844|end_char=1848
+6	about	about	ADV	RB	_	7	advmod	_	start_char=1849|end_char=1854
+7	1	1	NUM	CD	NumForm=Digit|NumType=Card	8	nummod	_	start_char=1855|end_char=1856
+8	inch	inch	NOUN	NN	Number=Sing	9	obl:npmod	_	start_char=1857|end_char=1861
+9	long	long	ADV	RB	Degree=Pos	0	root	_	start_char=1862|end_char=1866|SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	start_char=1866|end_char=1867
+
+# text = From then on, my friend learned to never order anything through magazines.
+# sent_id = 20
+1	From	from	ADP	IN	_	2	case	_	start_char=1868|end_char=1872
+2	then	then	ADV	RB	PronType=Dem	7	obl	_	start_char=1873|end_char=1877
+3	on	on	ADV	RB	_	2	advmod	_	start_char=1878|end_char=1880|SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	start_char=1880|end_char=1881
+5	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=1882|end_char=1884
+6	friend	friend	NOUN	NN	Number=Sing	7	nsubj	_	start_char=1885|end_char=1891
+7	learned	learn	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1892|end_char=1899
+8	to	to	PART	TO	_	10	mark	_	start_char=1900|end_char=1902
+9	never	never	ADV	RB	_	10	advmod	_	start_char=1903|end_char=1908
+10	order	order	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=1909|end_char=1914
+11	anything	anything	PRON	NN	Number=Sing|PronType=Ind	10	obj	_	start_char=1915|end_char=1923
+12	through	through	ADP	IN	_	13	case	_	start_char=1924|end_char=1931
+13	magazines	magazine	NOUN	NNS	Number=Plur	10	obl	_	start_char=1932|end_char=1941|SpaceAfter=No
+14	.	.	PUNCT	.	_	7	punct	_	start_char=1941|end_char=1942|SpacesAfter=\s\n\t
+
+# text = From these two experiences described above, it can seen that most advertisements do make products seem much better than they really are.
+# sent_id = 21
+1	From	from	ADP	IN	_	4	case	_	start_char=1945|end_char=1949
+2	these	this	DET	DT	Number=Plur|PronType=Dem	4	det	_	start_char=1950|end_char=1955
+3	two	two	NUM	CD	NumForm=Word|NumType=Card	4	nummod	_	start_char=1956|end_char=1959
+4	experiences	experience	NOUN	NNS	Number=Plur	10	obl	_	start_char=1960|end_char=1971
+5	described	describe	VERB	VBN	Tense=Past|VerbForm=Part	4	acl	_	start_char=1972|end_char=1981
+6	above	above	ADV	RB	_	5	advmod	_	start_char=1982|end_char=1987|SpaceAfter=No
+7	,	,	PUNCT	,	_	10	punct	_	start_char=1987|end_char=1988
+8	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	start_char=1989|end_char=1991
+9	can	can	AUX	MD	VerbForm=Fin	10	aux	_	start_char=1992|end_char=1995
+10	seen	see	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=1996|end_char=2000
+11	that	that	SCONJ	IN	_	15	mark	_	start_char=2001|end_char=2005
+12	most	most	ADJ	JJS	Degree=Sup	13	amod	_	start_char=2006|end_char=2010
+13	advertisements	advertisement	NOUN	NNS	Number=Plur	15	nsubj	_	start_char=2011|end_char=2025
+14	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	aux	_	start_char=2026|end_char=2028
+15	make	make	VERB	VB	VerbForm=Inf	10	ccomp	_	start_char=2029|end_char=2033
+16	products	product	NOUN	NNS	Number=Plur	15	obj	_	start_char=2034|end_char=2042
+17	seem	seem	VERB	VB	VerbForm=Inf	15	xcomp	_	start_char=2043|end_char=2047
+18	much	much	ADV	RB	_	19	advmod	_	start_char=2048|end_char=2052
+19	better	good	ADJ	JJR	Degree=Cmp	17	xcomp	_	start_char=2053|end_char=2059
+20	than	than	SCONJ	IN	_	23	mark	_	start_char=2060|end_char=2064
+21	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	23	nsubj	_	start_char=2065|end_char=2069
+22	really	really	ADV	RB	_	23	advmod	_	start_char=2070|end_char=2076
+23	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	advcl	_	start_char=2077|end_char=2080|SpaceAfter=No
+24	.	.	PUNCT	.	_	10	punct	_	start_char=2080|end_char=2081
+
+# text = We should all be causious of the advertisements and look into it carefully before buying any products.
+# sent_id = 22
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	start_char=2082|end_char=2084
+2	should	should	AUX	MD	VerbForm=Fin	5	aux	_	start_char=2085|end_char=2091
+3	all	all	ADV	RB	_	5	advmod	_	start_char=2092|end_char=2095
+4	be	be	AUX	VB	VerbForm=Inf	5	cop	_	start_char=2096|end_char=2098
+5	causious	causious	ADJ	JJ	Degree=Pos	0	root	_	start_char=2099|end_char=2107
+6	of	of	ADP	IN	_	8	case	_	start_char=2108|end_char=2110
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=2111|end_char=2114
+8	advertisements	advertisement	NOUN	NNS	Number=Plur	5	obl	_	start_char=2115|end_char=2129
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=2130|end_char=2133
+10	look	look	VERB	VB	VerbForm=Inf	5	conj	_	start_char=2134|end_char=2138
+11	into	into	ADP	IN	_	12	case	_	start_char=2139|end_char=2143
+12	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	obl	_	start_char=2144|end_char=2146
+13	carefully	carefully	ADV	RB	_	10	advmod	_	start_char=2147|end_char=2156
+14	before	before	SCONJ	IN	_	15	mark	_	start_char=2157|end_char=2163
+15	buying	buy	VERB	VBG	VerbForm=Ger	10	advcl	_	start_char=2164|end_char=2170
+16	any	any	DET	DT	_	17	det	_	start_char=2171|end_char=2174
+17	products	product	NOUN	NNS	Number=Plur	15	obj	_	start_char=2175|end_char=2183|SpaceAfter=No
+18	.	.	PUNCT	.	_	5	punct	_	start_char=2183|end_char=2184|SpaceAfter=No
+

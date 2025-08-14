@@ -1,0 +1,615 @@
+# text = Less than 100 years ago, people could only expect to live up to 40 or 50 years of age, or even less.
+# sent_id = 0
+1	Less	less	ADJ	JJR	Degree=Cmp	3	advmod	_	start_char=0|end_char=4
+2	than	than	ADP	IN	_	1	fixed	_	start_char=5|end_char=9
+3	100	100	NUM	CD	NumForm=Digit|NumType=Card	4	nummod	_	start_char=10|end_char=13
+4	years	year	NOUN	NNS	Number=Plur	5	obl:tmod	_	start_char=14|end_char=19
+5	ago	ago	ADV	RB	_	10	advmod	_	start_char=20|end_char=23|SpaceAfter=No
+6	,	,	PUNCT	,	_	5	punct	_	start_char=23|end_char=24
+7	people	person	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=25|end_char=31
+8	could	could	AUX	MD	VerbForm=Fin	10	aux	_	start_char=32|end_char=37
+9	only	only	ADV	RB	_	10	advmod	_	start_char=38|end_char=42
+10	expect	expect	VERB	VB	VerbForm=Inf	0	root	_	start_char=43|end_char=49
+11	to	to	PART	TO	_	12	mark	_	start_char=50|end_char=52
+12	live	live	VERB	VB	VerbForm=Inf	10	xcomp	_	start_char=53|end_char=57
+13	up	up	ADV	RB	_	15	advmod	_	start_char=58|end_char=60
+14	to	to	ADP	IN	_	13	fixed	_	start_char=61|end_char=63
+15	40	40	NUM	CD	NumForm=Digit|NumType=Card	18	nummod	_	start_char=64|end_char=66
+16	or	or	CCONJ	CC	_	17	cc	_	start_char=67|end_char=69
+17	50	50	NUM	CD	NumForm=Digit|NumType=Card	15	conj	_	start_char=70|end_char=72
+18	years	year	NOUN	NNS	Number=Plur	12	obj	_	start_char=73|end_char=78
+19	of	of	ADP	IN	_	20	case	_	start_char=79|end_char=81
+20	age	age	NOUN	NN	Number=Sing	18	nmod	_	start_char=82|end_char=85|SpaceAfter=No
+21	,	,	PUNCT	,	_	24	punct	_	start_char=85|end_char=86
+22	or	or	CCONJ	CC	_	24	cc	_	start_char=87|end_char=89
+23	even	even	ADV	RB	_	24	advmod	_	start_char=90|end_char=94
+24	less	less	ADJ	JJR	Degree=Cmp	18	conj	_	start_char=95|end_char=99|SpaceAfter=No
+25	.	.	PUNCT	.	_	10	punct	_	start_char=99|end_char=100
+
+# text = But today, many elders reache 100 years or over.
+# sent_id = 1
+1	But	but	CCONJ	CC	_	6	cc	_	start_char=101|end_char=104
+2	today	today	NOUN	NN	Number=Sing	6	obl:tmod	_	start_char=105|end_char=110|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=110|end_char=111
+4	many	many	ADJ	JJ	Degree=Pos	5	amod	_	start_char=112|end_char=116
+5	elders	elder	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=117|end_char=123
+6	reache	reache	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=124|end_char=130
+7	100	100	NUM	CD	NumForm=Digit|NumType=Card	8	nummod	_	start_char=131|end_char=134
+8	years	year	NOUN	NNS	Number=Plur	6	obl:tmod	_	start_char=135|end_char=140
+9	or	or	CCONJ	CC	_	10	cc	_	start_char=141|end_char=143
+10	over	over	ADV	RB	_	8	conj	_	start_char=144|end_char=148|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=148|end_char=149
+
+# text = Researchers show that life expectancy increases continuously.
+# sent_id = 2
+1	Researchers	researcher	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=150|end_char=161
+2	show	show	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=162|end_char=166
+3	that	that	SCONJ	IN	_	6	mark	_	start_char=167|end_char=171
+4	life	life	NOUN	NN	Number=Sing	5	compound	_	start_char=172|end_char=176
+5	expectancy	expectancy	NOUN	NN	Number=Sing	6	nsubj	_	start_char=177|end_char=187
+6	increases	increase	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=188|end_char=197
+7	continuously	continuously	ADV	RB	_	6	advmod	_	start_char=198|end_char=210|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=210|end_char=211
+
+# text = Older people live older and many scientist believe it is a direct response to how they enjoy life.
+# sent_id = 3
+1	Older	old	ADJ	JJR	Degree=Cmp	2	amod	_	start_char=212|end_char=217
+2	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=218|end_char=224
+3	live	live	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=225|end_char=229
+4	older	old	ADJ	JJR	Degree=Cmp	3	xcomp	_	start_char=230|end_char=235
+5	and	and	CCONJ	CC	_	8	cc	_	start_char=236|end_char=239
+6	many	many	ADJ	JJ	Degree=Pos	7	amod	_	start_char=240|end_char=244
+7	scientist	scientist	NOUN	NN	Number=Sing	8	nsubj	_	start_char=245|end_char=254
+8	believe	believe	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=255|end_char=262
+9	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	start_char=263|end_char=265
+10	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=266|end_char=268
+11	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=269|end_char=270
+12	direct	direct	ADJ	JJ	Degree=Pos	13	amod	_	start_char=271|end_char=277
+13	response	response	NOUN	NN	Number=Sing	8	ccomp	_	start_char=278|end_char=286
+14	to	to	ADP	IN	_	15	case	_	start_char=287|end_char=289
+15	how	how	ADV	WRB	PronType=Int	13	nmod	_	start_char=290|end_char=293
+16	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	17	nsubj	_	start_char=294|end_char=298
+17	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	advcl:relcl	_	start_char=299|end_char=304
+18	life	life	NOUN	NN	Number=Sing	17	obj	_	start_char=305|end_char=309|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=309|end_char=310
+
+# text = Personnaly, I strongly support the fact that older people have a full life that is equal to the yonger people, and for many reasons.
+# sent_id = 4
+1	Personnaly	personnaly	ADV	RB	_	5	advmod	_	start_char=311|end_char=321|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=321|end_char=322
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=323|end_char=324
+4	strongly	strongly	ADV	RB	_	5	advmod	_	start_char=325|end_char=333
+5	support	support	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=334|end_char=341
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=342|end_char=345
+7	fact	fact	NOUN	NN	Number=Sing	5	obj	_	start_char=346|end_char=350
+8	that	that	SCONJ	IN	_	11	mark	_	start_char=351|end_char=355
+9	older	old	ADJ	JJR	Degree=Cmp	10	amod	_	start_char=356|end_char=361
+10	people	person	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=362|end_char=368
+11	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	acl	_	start_char=369|end_char=373
+12	a	a	DET	DT	Definite=Ind|PronType=Art	14	det	_	start_char=374|end_char=375
+13	full	full	ADJ	JJ	Degree=Pos	14	amod	_	start_char=376|end_char=380
+14	life	life	NOUN	NN	Number=Sing	11	obj	_	start_char=381|end_char=385
+15	that	that	PRON	WDT	PronType=Rel	17	nsubj	_	start_char=386|end_char=390
+16	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	start_char=391|end_char=393
+17	equal	equal	ADJ	JJ	Degree=Pos	14	acl:relcl	_	start_char=394|end_char=399
+18	to	to	ADP	IN	_	21	case	_	start_char=400|end_char=402
+19	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=403|end_char=406
+20	yonger	yong	ADJ	JJ	Degree=Pos	21	amod	_	start_char=407|end_char=413
+21	people	person	NOUN	NNS	Number=Plur	17	obl	_	start_char=414|end_char=420|SpaceAfter=No
+22	,	,	PUNCT	,	_	26	punct	_	start_char=420|end_char=421
+23	and	and	CCONJ	CC	_	26	cc	_	start_char=422|end_char=425
+24	for	for	ADP	IN	_	26	case	_	start_char=426|end_char=429
+25	many	many	ADJ	JJ	Degree=Pos	26	amod	_	start_char=430|end_char=434
+26	reasons	reason	NOUN	NNS	Number=Plur	21	conj	_	start_char=435|end_char=442|SpaceAfter=No
+27	.	.	PUNCT	.	_	5	punct	_	start_char=442|end_char=443
+
+# text = Mainly, the improvement of infrastructure in society help older people to participate in many activites.
+# sent_id = 5
+1	Mainly	mainly	ADV	RB	_	9	advmod	_	start_char=444|end_char=450|SpaceAfter=No
+2	,	,	PUNCT	,	_	9	punct	_	start_char=450|end_char=451
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=452|end_char=455
+4	improvement	improvement	NOUN	NN	Number=Sing	9	nsubj	_	start_char=456|end_char=467
+5	of	of	ADP	IN	_	6	case	_	start_char=468|end_char=470
+6	infrastructure	infrastructure	NOUN	NN	Number=Sing	4	nmod	_	start_char=471|end_char=485
+7	in	in	ADP	IN	_	8	case	_	start_char=486|end_char=488
+8	society	society	NOUN	NN	Number=Sing	6	nmod	_	start_char=489|end_char=496
+9	help	help	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=497|end_char=501
+10	older	old	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=502|end_char=507
+11	people	person	NOUN	NNS	Number=Plur	9	obj	_	start_char=508|end_char=514
+12	to	to	PART	TO	_	13	mark	_	start_char=515|end_char=517
+13	participate	participate	VERB	VB	VerbForm=Inf	9	xcomp	_	start_char=518|end_char=529
+14	in	in	ADP	IN	_	16	case	_	start_char=530|end_char=532
+15	many	many	ADJ	JJ	Degree=Pos	16	amod	_	start_char=533|end_char=537
+16	activites	activite	NOUN	NNS	Number=Plur	13	obl	_	start_char=538|end_char=547|SpaceAfter=No
+17	.	.	PUNCT	.	_	9	punct	_	start_char=547|end_char=548
+
+# text = As well, the adaptation of these activities to the elderly increases their participation.
+# sent_id = 6
+1	As	as	ADV	RB	_	12	advmod	_	start_char=549|end_char=551
+2	well	well	ADV	RB	Degree=Pos	1	fixed	_	start_char=552|end_char=556|SpaceAfter=No
+3	,	,	PUNCT	,	_	12	punct	_	start_char=556|end_char=557
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=558|end_char=561
+5	adaptation	adaptation	NOUN	NN	Number=Sing	12	nsubj	_	start_char=562|end_char=572
+6	of	of	ADP	IN	_	8	case	_	start_char=573|end_char=575
+7	these	this	DET	DT	Number=Plur|PronType=Dem	8	det	_	start_char=576|end_char=581
+8	activities	activity	NOUN	NNS	Number=Plur	5	nmod	_	start_char=582|end_char=592
+9	to	to	ADP	IN	_	11	case	_	start_char=593|end_char=595
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=596|end_char=599
+11	elderly	elderly	NOUN	NN	Number=Sing	8	nmod	_	start_char=600|end_char=607
+12	increases	increase	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=608|end_char=617
+13	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=618|end_char=623
+14	participation	participation	NOUN	NN	Number=Sing	12	obj	_	start_char=624|end_char=637|SpaceAfter=No
+15	.	.	PUNCT	.	_	12	punct	_	start_char=637|end_char=638|SpacesAfter=\n\n
+
+# text = More people of old age composes the society of today.
+# sent_id = 7
+1	More	more	ADJ	JJR	Degree=Cmp	2	amod	_	start_char=640|end_char=644
+2	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=645|end_char=651
+3	of	of	ADP	IN	_	5	case	_	start_char=652|end_char=654
+4	old	old	ADJ	JJ	Degree=Pos	5	amod	_	start_char=655|end_char=658
+5	age	age	NOUN	NN	Number=Sing	2	nmod	_	start_char=659|end_char=662
+6	composes	compose	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=663|end_char=671
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=672|end_char=675
+8	society	society	NOUN	NN	Number=Sing	6	obj	_	start_char=676|end_char=683
+9	of	of	ADP	IN	_	10	case	_	start_char=684|end_char=686
+10	today	today	NOUN	NN	Number=Sing	8	nmod	_	start_char=687|end_char=692|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=692|end_char=693
+
+# text = This clearly emphasies the need for activities specifically targeted at older people.
+# sent_id = 8
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	3	nsubj	_	start_char=694|end_char=698
+2	clearly	clearly	ADV	RB	_	3	advmod	_	start_char=699|end_char=706
+3	emphasies	emphasy	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=707|end_char=716
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=717|end_char=720
+5	need	need	NOUN	NN	Number=Sing	3	obj	_	start_char=721|end_char=725
+6	for	for	ADP	IN	_	7	case	_	start_char=726|end_char=729
+7	activities	activity	NOUN	NNS	Number=Plur	5	nmod	_	start_char=730|end_char=740
+8	specifically	specifically	ADV	RB	_	9	advmod	_	start_char=741|end_char=753
+9	targeted	target	VERB	VBN	Tense=Past|VerbForm=Part	7	acl	_	start_char=754|end_char=762
+10	at	at	ADP	IN	_	12	case	_	start_char=763|end_char=765
+11	older	old	ADJ	JJR	Degree=Cmp	12	amod	_	start_char=766|end_char=771
+12	people	person	NOUN	NNS	Number=Plur	9	obl	_	start_char=772|end_char=778|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=778|end_char=779
+
+# text = But how can they participate if they cannot attend them.
+# sent_id = 9
+1	But	but	CCONJ	CC	_	5	cc	_	start_char=780|end_char=783
+2	how	how	ADV	WRB	PronType=Int	5	advmod	_	start_char=784|end_char=787
+3	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=788|end_char=791
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=792|end_char=796
+5	participate	participate	VERB	VB	VerbForm=Inf	0	root	_	start_char=797|end_char=808
+6	if	if	SCONJ	IN	_	10	mark	_	start_char=809|end_char=811
+7	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	10	nsubj	_	start_char=812|end_char=816
+8-9	cannot	_	_	_	_	_	_	_	start_char=817|end_char=823
+8	can	can	AUX	MD	VerbForm=Fin	10	aux	_	start_char=817|end_char=820
+9	not	not	PART	RB	_	10	advmod	_	start_char=820|end_char=823
+10	attend	attend	VERB	VB	VerbForm=Inf	5	advcl	_	start_char=824|end_char=830
+11	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	10	obj	_	start_char=831|end_char=835|SpaceAfter=No
+12	.	.	PUNCT	.	_	5	punct	_	start_char=835|end_char=836
+
+# text = City counsil are modifying their infrastructures to address this.
+# sent_id = 10
+1	City	city	NOUN	NN	Number=Sing	2	compound	_	start_char=837|end_char=841
+2	counsil	counsil	NOUN	NN	Number=Sing	4	nsubj	_	start_char=842|end_char=849
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=850|end_char=853
+4	modifying	modify	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=854|end_char=863
+5	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=864|end_char=869
+6	infrastructures	infrastructure	NOUN	NNS	Number=Plur	4	obj	_	start_char=870|end_char=885
+7	to	to	PART	TO	_	8	mark	_	start_char=886|end_char=888
+8	address	address	VERB	VB	VerbForm=Inf	4	advcl	_	start_char=889|end_char=896
+9	this	this	PRON	DT	Number=Sing|PronType=Dem	8	obj	_	start_char=897|end_char=901|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=901|end_char=902
+
+# text = They created bus services for them and provided them with people to accompany them in their activites.
+# sent_id = 11
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=903|end_char=907
+2	created	create	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=908|end_char=915
+3	bus	bus	NOUN	NN	Number=Sing	4	compound	_	start_char=916|end_char=919
+4	services	service	NOUN	NNS	Number=Plur	2	obj	_	start_char=920|end_char=928
+5	for	for	ADP	IN	_	6	case	_	start_char=929|end_char=932
+6	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	2	obl	_	start_char=933|end_char=937
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=938|end_char=941
+8	provided	provide	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	2	conj	_	start_char=942|end_char=950
+9	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	8	obj	_	start_char=951|end_char=955
+10	with	with	ADP	IN	_	11	case	_	start_char=956|end_char=960
+11	people	person	NOUN	NNS	Number=Plur	8	obl	_	start_char=961|end_char=967
+12	to	to	PART	TO	_	13	mark	_	start_char=968|end_char=970
+13	accompany	accompany	VERB	VB	VerbForm=Inf	8	advcl	_	start_char=971|end_char=980
+14	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	13	obj	_	start_char=981|end_char=985
+15	in	in	ADP	IN	_	17	case	_	start_char=986|end_char=988
+16	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	17	nmod:poss	_	start_char=989|end_char=994
+17	activites	activite	NOUN	NNS	Number=Plur	13	obl	_	start_char=995|end_char=1004|SpaceAfter=No
+18	.	.	PUNCT	.	_	2	punct	_	start_char=1004|end_char=1005
+
+# text = It resulted in an increase of participation, and elderly people like it.
+# sent_id = 12
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1006|end_char=1008
+2	resulted	result	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1009|end_char=1017
+3	in	in	ADP	IN	_	5	case	_	start_char=1018|end_char=1020
+4	an	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1021|end_char=1023
+5	increase	increase	NOUN	NN	Number=Sing	2	obl	_	start_char=1024|end_char=1032
+6	of	of	ADP	IN	_	7	case	_	start_char=1033|end_char=1035
+7	participation	participation	NOUN	NN	Number=Sing	5	nmod	_	start_char=1036|end_char=1049|SpaceAfter=No
+8	,	,	PUNCT	,	_	11	punct	_	start_char=1049|end_char=1050
+9	and	and	CCONJ	CC	_	11	cc	_	start_char=1051|end_char=1054
+10	elderly	elderly	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1055|end_char=1062
+11	people	person	NOUN	NNS	Number=Plur	5	conj	_	start_char=1063|end_char=1069
+12	like	like	ADP	IN	_	13	case	_	start_char=1070|end_char=1074
+13	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	11	nmod	_	start_char=1075|end_char=1077|SpaceAfter=No
+14	.	.	PUNCT	.	_	2	punct	_	start_char=1077|end_char=1078|SpacesAfter=\s\s
+
+# text = This certainly shows that they can enjoy life as much as other age groups do.
+# sent_id = 13
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	3	nsubj	_	start_char=1080|end_char=1084
+2	certainly	certainly	ADV	RB	_	3	advmod	_	start_char=1085|end_char=1094
+3	shows	show	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1095|end_char=1100
+4	that	that	SCONJ	IN	_	7	mark	_	start_char=1101|end_char=1105
+5	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	start_char=1106|end_char=1110
+6	can	can	AUX	MD	VerbForm=Fin	7	aux	_	start_char=1111|end_char=1114
+7	enjoy	enjoy	VERB	VB	VerbForm=Inf	3	ccomp	_	start_char=1115|end_char=1120
+8	life	life	NOUN	NN	Number=Sing	7	obj	_	start_char=1121|end_char=1125
+9	as	as	ADV	RB	_	10	advmod	_	start_char=1126|end_char=1128
+10	much	much	ADV	RB	Degree=Pos	7	advmod	_	start_char=1129|end_char=1133
+11	as	as	SCONJ	IN	_	15	mark	_	start_char=1134|end_char=1136
+12	other	other	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1137|end_char=1142
+13	age	age	NOUN	NN	Number=Sing	14	compound	_	start_char=1143|end_char=1146
+14	groups	group	NOUN	NNS	Number=Plur	15	nsubj	_	start_char=1147|end_char=1153
+15	do	do	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=1154|end_char=1156|SpaceAfter=No
+16	.	.	PUNCT	.	_	3	punct	_	start_char=1156|end_char=1157
+
+# text = But these activites also need adaptation.
+# sent_id = 14
+1	But	but	CCONJ	CC	_	5	cc	_	start_char=1158|end_char=1161
+2	these	this	DET	DT	Number=Plur|PronType=Dem	3	det	_	start_char=1162|end_char=1167
+3	activites	activite	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1168|end_char=1177
+4	also	also	ADV	RB	_	5	advmod	_	start_char=1178|end_char=1182
+5	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1183|end_char=1187
+6	adaptation	adaptation	NOUN	NN	Number=Sing	5	obj	_	start_char=1188|end_char=1198|SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	start_char=1198|end_char=1199|SpacesAfter=\s\n\n
+
+# text = Initially, the type of activities available tended to be more focused on the yonger crowds, and this for many reasons.
+# sent_id = 15
+1	Initially	initially	ADV	RB	_	8	advmod	_	start_char=1202|end_char=1211|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1211|end_char=1212
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1213|end_char=1216
+4	type	type	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1217|end_char=1221
+5	of	of	ADP	IN	_	6	case	_	start_char=1222|end_char=1224
+6	activities	activity	NOUN	NNS	Number=Plur	4	nmod	_	start_char=1225|end_char=1235
+7	available	available	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1236|end_char=1245
+8	tended	tend	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1246|end_char=1252
+9	to	to	PART	TO	_	12	mark	_	start_char=1253|end_char=1255
+10	be	be	AUX	VB	VerbForm=Inf	12	cop	_	start_char=1256|end_char=1258
+11	more	more	ADV	RBR	Degree=Cmp	12	advmod	_	start_char=1259|end_char=1263
+12	focused	focus	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	8	xcomp	_	start_char=1264|end_char=1271
+13	on	on	ADP	IN	_	16	case	_	start_char=1272|end_char=1274
+14	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1275|end_char=1278
+15	yonger	yonger	NOUN	NN	Number=Sing	16	compound	_	start_char=1279|end_char=1285
+16	crowds	crowd	NOUN	NNS	Number=Plur	12	obl	_	start_char=1286|end_char=1292|SpaceAfter=No
+17	,	,	PUNCT	,	_	19	punct	_	start_char=1292|end_char=1293
+18	and	and	CCONJ	CC	_	19	cc	_	start_char=1294|end_char=1297
+19	this	this	PRON	DT	Number=Sing|PronType=Dem	16	conj	_	start_char=1298|end_char=1302
+20	for	for	ADP	IN	_	22	case	_	start_char=1303|end_char=1306
+21	many	many	ADJ	JJ	Degree=Pos	22	amod	_	start_char=1307|end_char=1311
+22	reasons	reason	NOUN	NNS	Number=Plur	19	nmod	_	start_char=1312|end_char=1319|SpaceAfter=No
+23	.	.	PUNCT	.	_	8	punct	_	start_char=1319|end_char=1320
+
+# text = Yonger people were more "seen" around the city and were definitely more active.
+# sent_id = 16
+1	Yonger	yong	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1321|end_char=1327
+2	people	person	NOUN	NNS	Number=Plur	6	nsubj:pass	_	start_char=1328|end_char=1334
+3	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	6	aux:pass	_	start_char=1335|end_char=1339
+4	more	more	ADV	RBR	Degree=Cmp	6	advmod	_	start_char=1340|end_char=1344
+5	"	"	PUNCT	``	_	6	punct	_	start_char=1345|end_char=1346|SpaceAfter=No
+6	seen	see	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1346|end_char=1350|SpaceAfter=No
+7	"	"	PUNCT	''	_	6	punct	_	start_char=1350|end_char=1351
+8	around	around	ADP	IN	_	10	case	_	start_char=1352|end_char=1358
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=1359|end_char=1362
+10	city	city	NOUN	NN	Number=Sing	6	obl	_	start_char=1363|end_char=1367
+11	and	and	CCONJ	CC	_	15	cc	_	start_char=1368|end_char=1371
+12	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	15	cop	_	start_char=1372|end_char=1376
+13	definitely	definitely	ADV	RB	_	15	advmod	_	start_char=1377|end_char=1387
+14	more	more	ADV	RBR	Degree=Cmp	15	advmod	_	start_char=1388|end_char=1392
+15	active	active	ADJ	JJ	Degree=Pos	6	conj	_	start_char=1393|end_char=1399|SpaceAfter=No
+16	.	.	PUNCT	.	_	6	punct	_	start_char=1399|end_char=1400
+
+# text = These two features created the illusion that they enjoy more life.
+# sent_id = 17
+1	These	this	DET	DT	Number=Plur|PronType=Dem	3	det	_	start_char=1401|end_char=1406
+2	two	two	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=1407|end_char=1410
+3	features	feature	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1411|end_char=1419
+4	created	create	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1420|end_char=1427
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1428|end_char=1431
+6	illusion	illusion	NOUN	NN	Number=Sing	4	obj	_	start_char=1432|end_char=1440
+7	that	that	SCONJ	IN	_	9	mark	_	start_char=1441|end_char=1445
+8	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	9	nsubj	_	start_char=1446|end_char=1450
+9	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	acl	_	start_char=1451|end_char=1456
+10	more	more	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=1457|end_char=1461
+11	life	life	NOUN	NN	Number=Sing	9	obj	_	start_char=1462|end_char=1466|SpaceAfter=No
+12	.	.	PUNCT	.	_	4	punct	_	start_char=1466|end_char=1467
+
+# text = But older people can also enjoy activities and it has an important impact on their longevity.
+# sent_id = 18
+1	But	but	CCONJ	CC	_	6	cc	_	start_char=1468|end_char=1471
+2	older	old	ADJ	JJR	Degree=Cmp	3	amod	_	start_char=1472|end_char=1477
+3	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=1478|end_char=1484
+4	can	can	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1485|end_char=1488
+5	also	also	ADV	RB	_	6	advmod	_	start_char=1489|end_char=1493
+6	enjoy	enjoy	VERB	VB	VerbForm=Inf	0	root	_	start_char=1494|end_char=1499
+7	activities	activity	NOUN	NNS	Number=Plur	6	obj	_	start_char=1500|end_char=1510
+8	and	and	CCONJ	CC	_	10	cc	_	start_char=1511|end_char=1514
+9	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	start_char=1515|end_char=1517
+10	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	start_char=1518|end_char=1521
+11	an	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=1522|end_char=1524
+12	important	important	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1525|end_char=1534
+13	impact	impact	NOUN	NN	Number=Sing	10	obj	_	start_char=1535|end_char=1541
+14	on	on	ADP	IN	_	16	case	_	start_char=1542|end_char=1544
+15	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	16	nmod:poss	_	start_char=1545|end_char=1550
+16	longevity	longevity	NOUN	NN	Number=Sing	13	nmod	_	start_char=1551|end_char=1560|SpaceAfter=No
+17	.	.	PUNCT	.	_	6	punct	_	start_char=1560|end_char=1561
+
+# text = The increase of life expectancy is a clear example of it.
+# sent_id = 19
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1562|end_char=1565
+2	increase	increase	NOUN	NN	Number=Sing	9	nsubj	_	start_char=1566|end_char=1574
+3	of	of	ADP	IN	_	5	case	_	start_char=1575|end_char=1577
+4	life	life	NOUN	NN	Number=Sing	5	compound	_	start_char=1578|end_char=1582
+5	expectancy	expectancy	NOUN	NN	Number=Sing	2	nmod	_	start_char=1583|end_char=1593
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1594|end_char=1596
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=1597|end_char=1598
+8	clear	clear	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1599|end_char=1604
+9	example	example	NOUN	NN	Number=Sing	0	root	_	start_char=1605|end_char=1612
+10	of	of	ADP	IN	_	11	case	_	start_char=1613|end_char=1615
+11	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	9	nmod	_	start_char=1616|end_char=1618|SpaceAfter=No
+12	.	.	PUNCT	.	_	9	punct	_	start_char=1618|end_char=1619|SpacesAfter=\s\s
+
+# text = The city created activities just for the elderly, such as dances and dinner where they can meet together, share their memories, and enjoy themselves.
+# sent_id = 20
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1621|end_char=1624
+2	city	city	NOUN	NN	Number=Sing	3	nsubj	_	start_char=1625|end_char=1629
+3	created	create	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1630|end_char=1637
+4	activities	activity	NOUN	NNS	Number=Plur	3	obj	_	start_char=1638|end_char=1648
+5	just	just	ADV	RB	_	8	advmod	_	start_char=1649|end_char=1653
+6	for	for	ADP	IN	_	8	case	_	start_char=1654|end_char=1657
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1658|end_char=1661
+8	elderly	elderly	NOUN	NN	Number=Sing	3	obl	_	start_char=1662|end_char=1669|SpaceAfter=No
+9	,	,	PUNCT	,	_	12	punct	_	start_char=1669|end_char=1670
+10	such	such	ADJ	JJ	Degree=Pos	12	case	_	start_char=1671|end_char=1675
+11	as	as	ADP	IN	_	10	fixed	_	start_char=1676|end_char=1678
+12	dances	dance	NOUN	NNS	Number=Plur	8	nmod	_	start_char=1679|end_char=1685
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=1686|end_char=1689
+14	dinner	dinner	NOUN	NN	Number=Sing	12	conj	_	start_char=1690|end_char=1696
+15	where	where	ADV	WRB	PronType=Rel	18	advmod	_	start_char=1697|end_char=1702
+16	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	18	nsubj	_	start_char=1703|end_char=1707
+17	can	can	AUX	MD	VerbForm=Fin	18	aux	_	start_char=1708|end_char=1711
+18	meet	meet	VERB	VB	VerbForm=Inf	12	acl:relcl	_	start_char=1712|end_char=1716
+19	together	together	ADV	RB	_	18	advmod	_	start_char=1717|end_char=1725|SpaceAfter=No
+20	,	,	PUNCT	,	_	21	punct	_	start_char=1725|end_char=1726
+21	share	share	VERB	VB	VerbForm=Inf	18	conj	_	start_char=1727|end_char=1732
+22	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	23	nmod:poss	_	start_char=1733|end_char=1738
+23	memories	memory	NOUN	NNS	Number=Plur	21	obj	_	start_char=1739|end_char=1747|SpaceAfter=No
+24	,	,	PUNCT	,	_	26	punct	_	start_char=1747|end_char=1748
+25	and	and	CCONJ	CC	_	26	cc	_	start_char=1749|end_char=1752
+26	enjoy	enjoy	VERB	VB	VerbForm=Inf	18	conj	_	start_char=1753|end_char=1758
+27	themselves	themselves	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs|Reflex=Yes	26	obj	_	start_char=1759|end_char=1769|SpaceAfter=No
+28	.	.	PUNCT	.	_	3	punct	_	start_char=1769|end_char=1770|SpacesAfter=\s\s
+
+# text = These new meetings definitely provided more reasons to life better and fuller for them.
+# sent_id = 21
+1	These	this	DET	DT	Number=Plur|PronType=Dem	3	det	_	start_char=1772|end_char=1777
+2	new	new	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1778|end_char=1781
+3	meetings	meeting	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1782|end_char=1790
+4	definitely	definitely	ADV	RB	_	5	advmod	_	start_char=1791|end_char=1801
+5	provided	provide	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1802|end_char=1810
+6	more	more	ADJ	JJR	Degree=Cmp	7	amod	_	start_char=1811|end_char=1815
+7	reasons	reason	NOUN	NNS	Number=Plur	5	obj	_	start_char=1816|end_char=1823
+8	to	to	PART	TO	_	9	case	_	start_char=1824|end_char=1826
+9	life	life	NOUN	NN	Number=Sing	7	nmod	_	start_char=1827|end_char=1831
+10	better	good	ADJ	JJR	Degree=Cmp	7	acl	_	start_char=1832|end_char=1838
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=1839|end_char=1842
+12	fuller	full	ADJ	JJR	Degree=Cmp	10	conj	_	start_char=1843|end_char=1849
+13	for	for	ADP	IN	_	14	case	_	start_char=1850|end_char=1853
+14	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	10	obl	_	start_char=1854|end_char=1858|SpaceAfter=No
+15	.	.	PUNCT	.	_	5	punct	_	start_char=1858|end_char=1859|SpacesAfter=\n\n
+
+# text = To prove the point further, societies have also introduced programs of activities where both young and old people can participate together.
+# sent_id = 22
+1	To	to	PART	TO	_	2	mark	_	start_char=1861|end_char=1863
+2	prove	prove	VERB	VB	VerbForm=Inf	10	advcl	_	start_char=1864|end_char=1869
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1870|end_char=1873
+4	point	point	NOUN	NN	Number=Sing	2	obj	_	start_char=1874|end_char=1879
+5	further	further	ADV	RBR	Degree=Cmp	2	advmod	_	start_char=1880|end_char=1887|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	start_char=1887|end_char=1888
+7	societies	society	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=1889|end_char=1898
+8	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux	_	start_char=1899|end_char=1903
+9	also	also	ADV	RB	_	10	advmod	_	start_char=1904|end_char=1908
+10	introduced	introduce	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=1909|end_char=1919
+11	programs	program	NOUN	NNS	Number=Plur	10	obj	_	start_char=1920|end_char=1928
+12	of	of	ADP	IN	_	13	case	_	start_char=1929|end_char=1931
+13	activities	activity	NOUN	NNS	Number=Plur	11	nmod	_	start_char=1932|end_char=1942
+14	where	where	ADV	WRB	PronType=Rel	21	advmod	_	start_char=1943|end_char=1948
+15	both	both	DET	DT	_	19	det	_	start_char=1949|end_char=1953
+16	young	young	ADJ	JJ	Degree=Pos	19	amod	_	start_char=1954|end_char=1959
+17	and	and	CCONJ	CC	_	18	cc	_	start_char=1960|end_char=1963
+18	old	old	ADJ	JJ	Degree=Pos	16	conj	_	start_char=1964|end_char=1967
+19	people	person	NOUN	NNS	Number=Plur	21	nsubj	_	start_char=1968|end_char=1974
+20	can	can	AUX	MD	VerbForm=Fin	21	aux	_	start_char=1975|end_char=1978
+21	participate	participate	VERB	VB	VerbForm=Inf	13	acl:relcl	_	start_char=1979|end_char=1990
+22	together	together	ADV	RB	_	21	advmod	_	start_char=1991|end_char=1999|SpaceAfter=No
+23	.	.	PUNCT	.	_	10	punct	_	start_char=1999|end_char=2000
+
+# text = I participated in a program in my city where I accompanied one or two elders to shows or activites specialy designed for them.
+# sent_id = 23
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=2001|end_char=2002
+2	participated	participate	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=2003|end_char=2015
+3	in	in	ADP	IN	_	5	case	_	start_char=2016|end_char=2018
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=2019|end_char=2020
+5	program	program	NOUN	NN	Number=Sing	2	obl	_	start_char=2021|end_char=2028
+6	in	in	ADP	IN	_	8	case	_	start_char=2029|end_char=2031
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=2032|end_char=2034
+8	city	city	NOUN	NN	Number=Sing	5	nmod	_	start_char=2035|end_char=2039
+9	where	where	ADV	WRB	PronType=Rel	11	advmod	_	start_char=2040|end_char=2045
+10	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	start_char=2046|end_char=2047
+11	accompanied	accompany	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	5	acl:relcl	_	start_char=2048|end_char=2059
+12	one	one	NUM	CD	NumForm=Word|NumType=Card	15	nummod	_	start_char=2060|end_char=2063
+13	or	or	CCONJ	CC	_	14	cc	_	start_char=2064|end_char=2066
+14	two	two	NUM	CD	NumForm=Word|NumType=Card	12	conj	_	start_char=2067|end_char=2070
+15	elders	elder	NOUN	NNS	Number=Plur	11	obj	_	start_char=2071|end_char=2077
+16	to	to	ADP	IN	_	17	case	_	start_char=2078|end_char=2080
+17	shows	show	NOUN	NNS	Number=Plur	11	obl	_	start_char=2081|end_char=2086
+18	or	or	CCONJ	CC	_	19	cc	_	start_char=2087|end_char=2089
+19	activites	activite	NOUN	NNS	Number=Plur	17	conj	_	start_char=2090|end_char=2099
+20	specialy	specialy	ADV	RB	_	21	advmod	_	start_char=2100|end_char=2108
+21	designed	design	VERB	VBN	Tense=Past|VerbForm=Part	17	acl	_	start_char=2109|end_char=2117
+22	for	for	ADP	IN	_	23	case	_	start_char=2118|end_char=2121
+23	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	21	obl	_	start_char=2122|end_char=2126|SpaceAfter=No
+24	.	.	PUNCT	.	_	2	punct	_	start_char=2126|end_char=2127
+
+# text = I immensly enjoyed when they share their experience with me.
+# sent_id = 24
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=2128|end_char=2129
+2	immensly	immensly	ADV	RB	_	3	advmod	_	start_char=2130|end_char=2138
+3	enjoyed	enjoy	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=2139|end_char=2146
+4	when	when	ADV	WRB	PronType=Int	6	advmod	_	start_char=2147|end_char=2151
+5	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=2152|end_char=2156
+6	share	share	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	advcl	_	start_char=2157|end_char=2162
+7	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=2163|end_char=2168
+8	experience	experience	NOUN	NN	Number=Sing	6	obj	_	start_char=2169|end_char=2179
+9	with	with	ADP	IN	_	10	case	_	start_char=2180|end_char=2184
+10	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	6	obl	_	start_char=2185|end_char=2187|SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	start_char=2187|end_char=2188
+
+# text = It help me understand life better and enjoy my life.
+# sent_id = 25
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=2189|end_char=2191
+2	help	help	VERB	VBP	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2192|end_char=2196
+3	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	2	obj	_	start_char=2197|end_char=2199
+4	understand	understand	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=2200|end_char=2210
+5	life	life	NOUN	NN	Number=Sing	4	obj	_	start_char=2211|end_char=2215
+6	better	well	ADV	RBR	Degree=Cmp	4	advmod	_	start_char=2216|end_char=2222
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=2223|end_char=2226
+8	enjoy	enjoy	VERB	VB	VerbForm=Inf	4	conj	_	start_char=2227|end_char=2232
+9	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=2233|end_char=2235
+10	life	life	NOUN	NN	Number=Sing	8	obj	_	start_char=2236|end_char=2240|SpaceAfter=No
+11	.	.	PUNCT	.	_	2	punct	_	start_char=2240|end_char=2241
+
+# text = I bring them a flavor of youth that make them forget other problems they are facing.
+# sent_id = 26
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=2242|end_char=2243
+2	bring	bring	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2244|end_char=2249
+3	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	2	iobj	_	start_char=2250|end_char=2254
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=2255|end_char=2256
+5	flavor	flavor	NOUN	NN	Number=Sing	2	obj	_	start_char=2257|end_char=2263
+6	of	of	ADP	IN	_	7	case	_	start_char=2264|end_char=2266
+7	youth	youth	NOUN	NN	Number=Sing	5	nmod	_	start_char=2267|end_char=2272
+8	that	that	PRON	WDT	PronType=Rel	9	nsubj	_	start_char=2273|end_char=2277
+9	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	start_char=2278|end_char=2282
+10	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	9	obj	_	start_char=2283|end_char=2287
+11	forget	forget	VERB	VB	VerbForm=Inf	9	xcomp	_	start_char=2288|end_char=2294
+12	other	other	ADJ	JJ	Degree=Pos	13	amod	_	start_char=2295|end_char=2300
+13	problems	problem	NOUN	NNS	Number=Plur	11	obj	_	start_char=2301|end_char=2309
+14	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	16	nsubj	_	start_char=2310|end_char=2314
+15	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	aux	_	start_char=2315|end_char=2318
+16	facing	face	VERB	VBG	Tense=Pres|VerbForm=Part	13	acl:relcl	_	start_char=2319|end_char=2325|SpaceAfter=No
+17	.	.	PUNCT	.	_	2	punct	_	start_char=2325|end_char=2326
+
+# text = So we both enjoy life together.
+# sent_id = 27
+1	So	so	ADV	RB	_	4	advmod	_	start_char=2327|end_char=2329
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=2330|end_char=2332
+3	both	both	DET	DT	_	2	det	_	start_char=2333|end_char=2337
+4	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2338|end_char=2343
+5	life	life	NOUN	NN	Number=Sing	4	obj	_	start_char=2344|end_char=2348
+6	together	together	ADV	RB	_	4	advmod	_	start_char=2349|end_char=2357|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=2357|end_char=2358|SpacesAfter=\n\n
+
+# text = To conlude, I believe that any people, no matter their age, can enjoy life to its fulless.
+# sent_id = 28
+1	To	to	PART	TO	_	2	mark	_	start_char=2360|end_char=2362
+2	conlude	conlude	VERB	VB	VerbForm=Inf	5	advcl	_	start_char=2363|end_char=2370|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=2370|end_char=2371
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=2372|end_char=2373
+5	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2374|end_char=2381
+6	that	that	SCONJ	IN	_	16	mark	_	start_char=2382|end_char=2386
+7	any	any	DET	DT	_	8	det	_	start_char=2387|end_char=2390
+8	people	person	NOUN	NNS	Number=Plur	16	nsubj	_	start_char=2391|end_char=2397|SpaceAfter=No
+9	,	,	PUNCT	,	_	8	punct	_	start_char=2397|end_char=2398
+10	no	no	DET	DT	_	11	det	_	start_char=2399|end_char=2401
+11	matter	matter	NOUN	NN	Number=Sing	8	nmod:npmod	_	start_char=2402|end_char=2408
+12	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=2409|end_char=2414
+13	age	age	NOUN	NN	Number=Sing	11	nmod:npmod	_	start_char=2415|end_char=2418|SpaceAfter=No
+14	,	,	PUNCT	,	_	8	punct	_	start_char=2418|end_char=2419
+15	can	can	AUX	MD	VerbForm=Fin	16	aux	_	start_char=2420|end_char=2423
+16	enjoy	enjoy	VERB	VB	VerbForm=Inf	5	ccomp	_	start_char=2424|end_char=2429
+17	life	life	NOUN	NN	Number=Sing	16	obj	_	start_char=2430|end_char=2434
+18	to	to	ADP	IN	_	20	case	_	start_char=2435|end_char=2437
+19	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	20	nmod:poss	_	start_char=2438|end_char=2441
+20	fulless	fulless	ADJ	JJ	Degree=Pos	16	obl	_	start_char=2442|end_char=2449|SpaceAfter=No
+21	.	.	PUNCT	.	_	5	punct	_	start_char=2449|end_char=2450
+
+# text = To do so, societies need to provide adapted activites to the different age groups.
+# sent_id = 29
+1	To	to	PART	TO	_	2	mark	_	start_char=2451|end_char=2453
+2	do	do	VERB	VB	VerbForm=Inf	6	advcl	_	start_char=2454|end_char=2456
+3	so	so	ADV	RB	_	2	advmod	_	start_char=2457|end_char=2459|SpaceAfter=No
+4	,	,	PUNCT	,	_	2	punct	_	start_char=2459|end_char=2460
+5	societies	society	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=2461|end_char=2470
+6	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2471|end_char=2475
+7	to	to	PART	TO	_	8	mark	_	start_char=2476|end_char=2478
+8	provide	provide	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=2479|end_char=2486
+9	adapted	adapt	VERB	VBN	Tense=Past|VerbForm=Part	10	amod	_	start_char=2487|end_char=2494
+10	activites	activite	NOUN	NNS	Number=Plur	8	obj	_	start_char=2495|end_char=2504
+11	to	to	ADP	IN	_	15	case	_	start_char=2505|end_char=2507
+12	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=2508|end_char=2511
+13	different	different	ADJ	JJ	Degree=Pos	15	amod	_	start_char=2512|end_char=2521
+14	age	age	NOUN	NN	Number=Sing	15	compound	_	start_char=2522|end_char=2525
+15	groups	group	NOUN	NNS	Number=Plur	8	obl	_	start_char=2526|end_char=2532|SpaceAfter=No
+16	.	.	PUNCT	.	_	6	punct	_	start_char=2532|end_char=2533
+
+# text = This can be done by modifying the infrastructures and creating specific activies.
+# sent_id = 30
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj:pass	_	start_char=2534|end_char=2538
+2	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=2539|end_char=2542
+3	be	be	AUX	VB	VerbForm=Inf	4	aux:pass	_	start_char=2543|end_char=2545
+4	done	do	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=2546|end_char=2550
+5	by	by	SCONJ	IN	_	6	mark	_	start_char=2551|end_char=2553
+6	modifying	modify	VERB	VBG	VerbForm=Ger	4	advcl	_	start_char=2554|end_char=2563
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=2564|end_char=2567
+8	infrastructures	infrastructure	NOUN	NNS	Number=Plur	6	obj	_	start_char=2568|end_char=2583
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=2584|end_char=2587
+10	creating	create	VERB	VBG	VerbForm=Ger	6	conj	_	start_char=2588|end_char=2596
+11	specific	specific	ADJ	JJ	Degree=Pos	12	amod	_	start_char=2597|end_char=2605
+12	activies	activy	NOUN	NNS	Number=Plur	10	obj	_	start_char=2606|end_char=2614|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=2614|end_char=2615
+
+# text = Young people as well as older people will benefit from it equally, and will even participate together and help each other to improve their way of life.
+# sent_id = 31
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=2616|end_char=2621
+2	people	person	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=2622|end_char=2628
+3	as	as	ADV	RB	_	7	cc	_	start_char=2629|end_char=2631
+4	well	well	ADV	RB	Degree=Pos	3	fixed	_	start_char=2632|end_char=2636
+5	as	as	ADP	IN	_	3	fixed	_	start_char=2637|end_char=2639
+6	older	old	ADJ	JJR	Degree=Cmp	7	amod	_	start_char=2640|end_char=2645
+7	people	person	NOUN	NNS	Number=Plur	2	conj	_	start_char=2646|end_char=2652
+8	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=2653|end_char=2657
+9	benefit	benefit	VERB	VB	VerbForm=Inf	0	root	_	start_char=2658|end_char=2665
+10	from	from	ADP	IN	_	11	case	_	start_char=2666|end_char=2670
+11	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	9	obl	_	start_char=2671|end_char=2673
+12	equally	equally	ADV	RB	_	9	advmod	_	start_char=2674|end_char=2681|SpaceAfter=No
+13	,	,	PUNCT	,	_	17	punct	_	start_char=2681|end_char=2682
+14	and	and	CCONJ	CC	_	17	cc	_	start_char=2683|end_char=2686
+15	will	will	AUX	MD	VerbForm=Fin	17	aux	_	start_char=2687|end_char=2691
+16	even	even	ADV	RB	_	17	advmod	_	start_char=2692|end_char=2696
+17	participate	participate	VERB	VB	VerbForm=Inf	9	conj	_	start_char=2697|end_char=2708
+18	together	together	ADV	RB	_	17	advmod	_	start_char=2709|end_char=2717
+19	and	and	CCONJ	CC	_	20	cc	_	start_char=2718|end_char=2721
+20	help	help	VERB	VB	VerbForm=Inf	17	conj	_	start_char=2722|end_char=2726
+21	each	each	DET	DT	ExtPos=PRON|PronType=Rcp	20	obj	_	start_char=2727|end_char=2731
+22	other	other	ADJ	JJ	Degree=Pos	21	fixed	_	start_char=2732|end_char=2737
+23	to	to	PART	TO	_	24	mark	_	start_char=2738|end_char=2740
+24	improve	improve	VERB	VB	VerbForm=Inf	20	advcl	_	start_char=2741|end_char=2748
+25	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	26	nmod:poss	_	start_char=2749|end_char=2754
+26	way	way	NOUN	NN	Number=Sing	24	obj	_	start_char=2755|end_char=2758
+27	of	of	ADP	IN	_	28	case	_	start_char=2759|end_char=2761
+28	life	life	NOUN	NN	Number=Sing	26	nmod	_	start_char=2762|end_char=2766|SpaceAfter=No
+29	.	.	PUNCT	.	_	9	punct	_	start_char=2766|end_char=2767|SpaceAfter=No
+

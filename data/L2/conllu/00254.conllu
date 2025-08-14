@@ -1,0 +1,370 @@
+# text = In the world, there are people who succeeded in their business.
+# sent_id = 0
+1	In	in	ADP	IN	_	3	case	_	start_char=1|end_char=3|SpacesBefore=\t
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=4|end_char=7
+3	world	world	NOUN	NN	Number=Sing	6	obl	_	start_char=8|end_char=13|SpaceAfter=No
+4	,	,	PUNCT	,	_	6	punct	_	start_char=13|end_char=14
+5	there	there	PRON	EX	_	6	expl	_	start_char=15|end_char=20
+6	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=21|end_char=24
+7	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=25|end_char=31
+8	who	who	PRON	WP	PronType=Rel	9	nsubj	_	start_char=32|end_char=35
+9	succeeded	succeed	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	7	acl:relcl	_	start_char=36|end_char=45
+10	in	in	ADP	IN	_	12	case	_	start_char=46|end_char=48
+11	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=49|end_char=54
+12	business	business	NOUN	NN	Number=Sing	9	obl	_	start_char=55|end_char=63|SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	start_char=63|end_char=64
+
+# text = I agree with the statement that successful people try new things and take riskes rather than only doing what they already know how to do well because the society is always interested in new products and it is more effective to provide new products faster compare to its competitors.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=65|end_char=66
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=67|end_char=72
+3	with	with	ADP	IN	_	5	case	_	start_char=73|end_char=77
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=78|end_char=81
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=82|end_char=91
+6	that	that	SCONJ	IN	_	9	mark	_	start_char=92|end_char=96
+7	successful	successful	ADJ	JJ	Degree=Pos	8	amod	_	start_char=97|end_char=107
+8	people	person	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=108|end_char=114
+9	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	acl	_	start_char=115|end_char=118
+10	new	new	ADJ	JJ	Degree=Pos	11	amod	_	start_char=119|end_char=122
+11	things	thing	NOUN	NNS	Number=Plur	9	obj	_	start_char=123|end_char=129
+12	and	and	CCONJ	CC	_	13	cc	_	start_char=130|end_char=133
+13	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	conj	_	start_char=134|end_char=138
+14	riskes	risk	NOUN	NNS	Number=Plur	13	obj	_	start_char=139|end_char=145
+15	rather	rather	ADV	RB	_	18	cc	_	start_char=146|end_char=152
+16	than	than	ADP	IN	_	15	fixed	_	start_char=153|end_char=157
+17	only	only	ADV	RB	_	18	advmod	_	start_char=158|end_char=162
+18	doing	do	VERB	VBG	VerbForm=Ger	9	conj	_	start_char=163|end_char=168
+19	what	what	PRON	WP	PronType=Rel	18	obj	_	start_char=169|end_char=173
+20	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	22	nsubj	_	start_char=174|end_char=178
+21	already	already	ADV	RB	_	22	advmod	_	start_char=179|end_char=186
+22	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	acl:relcl	_	start_char=187|end_char=191
+23	how	how	ADV	WRB	PronType=Int	25	advmod	_	start_char=192|end_char=195
+24	to	to	PART	TO	_	25	mark	_	start_char=196|end_char=198
+25	do	do	VERB	VB	VerbForm=Inf	22	xcomp	_	start_char=199|end_char=201
+26	well	well	ADV	RB	Degree=Pos	25	advmod	_	start_char=202|end_char=206
+27	because	because	SCONJ	IN	_	32	mark	_	start_char=207|end_char=214
+28	the	the	DET	DT	Definite=Def|PronType=Art	29	det	_	start_char=215|end_char=218
+29	society	society	NOUN	NN	Number=Sing	32	nsubj	_	start_char=219|end_char=226
+30	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	cop	_	start_char=227|end_char=229
+31	always	always	ADV	RB	_	32	advmod	_	start_char=230|end_char=236
+32	interested	interested	ADJ	JJ	Degree=Pos	18	advcl	_	start_char=237|end_char=247
+33	in	in	ADP	IN	_	35	case	_	start_char=248|end_char=250
+34	new	new	ADJ	JJ	Degree=Pos	35	amod	_	start_char=251|end_char=254
+35	products	product	NOUN	NNS	Number=Plur	32	obl	_	start_char=255|end_char=263
+36	and	and	CCONJ	CC	_	40	cc	_	start_char=264|end_char=267
+37	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	40	nsubj	_	start_char=268|end_char=270
+38	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	40	cop	_	start_char=271|end_char=273
+39	more	more	ADV	RBR	Degree=Cmp	40	advmod	_	start_char=274|end_char=278
+40	effective	effective	ADJ	JJ	Degree=Pos	32	conj	_	start_char=279|end_char=288
+41	to	to	PART	TO	_	42	mark	_	start_char=289|end_char=291
+42	provide	provide	VERB	VB	VerbForm=Inf	40	csubj	_	start_char=292|end_char=299
+43	new	new	ADJ	JJ	Degree=Pos	44	amod	_	start_char=300|end_char=303
+44	products	product	NOUN	NNS	Number=Plur	42	obj	_	start_char=304|end_char=312
+45	faster	fast	ADV	RBR	Degree=Cmp	46	advmod	_	start_char=313|end_char=319
+46	compare	compare	VERB	VB	VerbForm=Inf	42	xcomp	_	start_char=320|end_char=327
+47	to	to	ADP	IN	_	49	case	_	start_char=328|end_char=330
+48	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	49	nmod:poss	_	start_char=331|end_char=334
+49	competitors	competitor	NOUN	NNS	Number=Plur	46	obl	_	start_char=335|end_char=346|SpaceAfter=No
+50	.	.	PUNCT	.	_	2	punct	_	start_char=346|end_char=347|SpacesAfter=\n\t
+
+# text = One of the reasons that I agree to the statement is that the costomers always aim to have new goods or survices.
+# sent_id = 2
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	16	nsubj:outer	_	start_char=349|end_char=352
+2	of	of	ADP	IN	_	4	case	_	start_char=353|end_char=355
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=356|end_char=359
+4	reasons	reason	NOUN	NNS	Number=Plur	1	nmod	_	start_char=360|end_char=367
+5	that	that	PRON	WDT	PronType=Rel	7	obj	_	start_char=368|end_char=372
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=373|end_char=374
+7	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=375|end_char=380
+8	to	to	ADP	IN	_	10	case	_	start_char=381|end_char=383
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=384|end_char=387
+10	statement	statement	NOUN	NN	Number=Sing	7	obl	_	start_char=388|end_char=397
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	start_char=398|end_char=400
+12	that	that	SCONJ	IN	_	16	mark	_	start_char=401|end_char=405|SpacesAfter=\s\s
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=407|end_char=410
+14	costomers	costomer	NOUN	NNS	Number=Plur	16	nsubj	_	start_char=411|end_char=420
+15	always	always	ADV	RB	_	16	advmod	_	start_char=421|end_char=427
+16	aim	aim	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=428|end_char=431
+17	to	to	PART	TO	_	18	mark	_	start_char=432|end_char=434
+18	have	have	VERB	VB	VerbForm=Inf	16	xcomp	_	start_char=435|end_char=439
+19	new	new	ADJ	JJ	Degree=Pos	20	amod	_	start_char=440|end_char=443
+20	goods	goods	NOUN	NNS	Number=Plur	18	obj	_	start_char=444|end_char=449
+21	or	or	CCONJ	CC	_	22	cc	_	start_char=450|end_char=452
+22	survices	survice	NOUN	NNS	Number=Plur	20	conj	_	start_char=453|end_char=461|SpaceAfter=No
+23	.	.	PUNCT	.	_	16	punct	_	start_char=461|end_char=462
+
+# text = In the recent society that has a large number of goods and survices, people tend to be boared to keep seeing same products.
+# sent_id = 3
+1	In	in	ADP	IN	_	4	case	_	start_char=463|end_char=465
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=466|end_char=469
+3	recent	recent	ADJ	JJ	Degree=Pos	4	amod	_	start_char=470|end_char=476
+4	society	society	NOUN	NN	Number=Sing	16	obl	_	start_char=477|end_char=484
+5	that	that	PRON	WDT	PronType=Rel	6	nsubj	_	start_char=485|end_char=489
+6	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=490|end_char=493
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=494|end_char=495
+8	large	large	ADJ	JJ	Degree=Pos	9	amod	_	start_char=496|end_char=501
+9	number	number	NOUN	NN	Number=Sing	6	obj	_	start_char=502|end_char=508
+10	of	of	ADP	IN	_	11	case	_	start_char=509|end_char=511
+11	goods	goods	NOUN	NNS	Number=Plur	9	nmod	_	start_char=512|end_char=517
+12	and	and	CCONJ	CC	_	13	cc	_	start_char=518|end_char=521
+13	survices	survice	NOUN	NNS	Number=Plur	11	conj	_	start_char=522|end_char=530|SpaceAfter=No
+14	,	,	PUNCT	,	_	4	punct	_	start_char=530|end_char=531
+15	people	person	NOUN	NNS	Number=Plur	16	nsubj	_	start_char=532|end_char=538
+16	tend	tend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=539|end_char=543
+17	to	to	PART	TO	_	19	mark	_	start_char=544|end_char=546
+18	be	be	AUX	VB	VerbForm=Inf	19	aux:pass	_	start_char=547|end_char=549
+19	boared	boar	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	16	xcomp	_	start_char=550|end_char=556
+20	to	to	PART	TO	_	21	mark	_	start_char=557|end_char=559
+21	keep	keep	VERB	VB	VerbForm=Inf	19	advcl	_	start_char=560|end_char=564
+22	seeing	see	VERB	VBG	VerbForm=Ger	21	xcomp	_	start_char=565|end_char=571
+23	same	same	ADJ	JJ	Degree=Pos	24	amod	_	start_char=572|end_char=576
+24	products	product	NOUN	NNS	Number=Plur	22	obj	_	start_char=577|end_char=585|SpaceAfter=No
+25	.	.	PUNCT	.	_	16	punct	_	start_char=585|end_char=586
+
+# text = They always want new or interesting products that are different as the others.
+# sent_id = 4
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=587|end_char=591
+2	always	always	ADV	RB	_	3	advmod	_	start_char=592|end_char=598
+3	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=599|end_char=603
+4	new	new	ADJ	JJ	Degree=Pos	7	amod	_	start_char=604|end_char=607
+5	or	or	CCONJ	CC	_	6	cc	_	start_char=608|end_char=610
+6	interesting	interesting	ADJ	JJ	Degree=Pos	4	conj	_	start_char=611|end_char=622
+7	products	product	NOUN	NNS	Number=Plur	3	obj	_	start_char=623|end_char=631
+8	that	that	PRON	WDT	PronType=Rel	10	nsubj	_	start_char=632|end_char=636
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=637|end_char=640
+10	different	different	ADJ	JJ	Degree=Pos	7	acl:relcl	_	start_char=641|end_char=650
+11	as	as	ADP	IN	_	13	case	_	start_char=651|end_char=653
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=654|end_char=657
+13	others	other	NOUN	NNS	Number=Plur	10	obl	_	start_char=658|end_char=664|SpaceAfter=No
+14	.	.	PUNCT	.	_	3	punct	_	start_char=664|end_char=665
+
+# text = Apple, the computer company, is one of the effective examples.
+# sent_id = 5
+1	Apple	Apple	PROPN	NNP	Number=Sing	8	nsubj	_	start_char=666|end_char=671|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=671|end_char=672
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=673|end_char=676
+4	computer	computer	NOUN	NN	Number=Sing	5	compound	_	start_char=677|end_char=685
+5	company	company	NOUN	NN	Number=Sing	1	appos	_	start_char=686|end_char=693|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=693|end_char=694
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=695|end_char=697
+8	one	one	NUM	CD	NumForm=Word|NumType=Card	0	root	_	start_char=698|end_char=701
+9	of	of	ADP	IN	_	12	case	_	start_char=702|end_char=704
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=705|end_char=708
+11	effective	effective	ADJ	JJ	Degree=Pos	12	amod	_	start_char=709|end_char=718
+12	examples	example	NOUN	NNS	Number=Plur	8	nmod	_	start_char=719|end_char=727|SpaceAfter=No
+13	.	.	PUNCT	.	_	8	punct	_	start_char=727|end_char=728
+
+# text = Few years ago, it invented a music player called iPod.
+# sent_id = 6
+1	Few	few	ADJ	JJ	Degree=Pos	2	amod	_	start_char=729|end_char=732
+2	years	year	NOUN	NNS	Number=Plur	3	obl:tmod	_	start_char=733|end_char=738
+3	ago	ago	ADV	RB	_	6	advmod	_	start_char=739|end_char=742|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=742|end_char=743
+5	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=744|end_char=746
+6	invented	invent	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=747|end_char=755
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=756|end_char=757
+8	music	music	NOUN	NN	Number=Sing	9	compound	_	start_char=758|end_char=763
+9	player	player	NOUN	NN	Number=Sing	6	obj	_	start_char=764|end_char=770
+10	called	call	VERB	VBN	Tense=Past|VerbForm=Part	9	acl	_	start_char=771|end_char=777
+11	iPod	iPod	PROPN	NNP	Number=Sing	10	xcomp	_	start_char=778|end_char=782|SpaceAfter=No
+12	.	.	PUNCT	.	_	6	punct	_	start_char=782|end_char=783
+
+# text = It can hold a large quantity of music than others.
+# sent_id = 7
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=784|end_char=786
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=787|end_char=790
+3	hold	hold	VERB	VB	VerbForm=Inf	0	root	_	start_char=791|end_char=795
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=796|end_char=797
+5	large	large	ADJ	JJ	Degree=Pos	6	amod	_	start_char=798|end_char=803
+6	quantity	quantity	NOUN	NN	Number=Sing	3	obj	_	start_char=804|end_char=812
+7	of	of	ADP	IN	_	8	case	_	start_char=813|end_char=815
+8	music	music	NOUN	NN	Number=Sing	6	nmod	_	start_char=816|end_char=821
+9	than	than	ADP	IN	_	10	case	_	start_char=822|end_char=826
+10	others	other	NOUN	NNS	Number=Plur	3	obl	_	start_char=827|end_char=833|SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	start_char=833|end_char=834
+
+# text = It soon became famous that all people have one of them.
+# sent_id = 8
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=835|end_char=837
+2	soon	soon	ADV	RB	Degree=Pos	3	advmod	_	start_char=838|end_char=842
+3	became	become	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=843|end_char=849
+4	famous	famous	ADJ	JJ	Degree=Pos	3	xcomp	_	start_char=850|end_char=856
+5	that	that	SCONJ	IN	_	8	mark	_	start_char=857|end_char=861
+6	all	all	DET	DT	_	7	det	_	start_char=862|end_char=865
+7	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=866|end_char=872
+8	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	start_char=873|end_char=877
+9	one	one	NUM	CD	NumForm=Word|NumType=Card	8	obj	_	start_char=878|end_char=881
+10	of	of	ADP	IN	_	11	case	_	start_char=882|end_char=884
+11	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	9	nmod	_	start_char=885|end_char=889|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=889|end_char=890|SpacesAfter=\n\t
+
+# text = Another reason is that people who provided a new prodyuct earlier than its competitors becomes famous at the For example, TOYOTA, Japanese car company, succeed its business by producing new type of car, high-brid car.
+# sent_id = 9
+1	Another	another	DET	DT	_	2	det	_	start_char=892|end_char=899
+2	reason	reason	NOUN	NN	Number=Sing	28	nsubj:outer	_	start_char=900|end_char=906
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	cop	_	start_char=907|end_char=909
+4	that	that	SCONJ	IN	_	28	mark	_	start_char=910|end_char=914
+5	people	person	NOUN	NNS	Number=Plur	28	nsubj	_	start_char=915|end_char=921
+6	who	who	PRON	WP	PronType=Rel	7	nsubj	_	start_char=922|end_char=925
+7	provided	provide	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	5	acl:relcl	_	start_char=926|end_char=934
+8	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=935|end_char=936
+9	new	new	ADJ	JJ	Degree=Pos	10	amod	_	start_char=937|end_char=940
+10	prodyuct	prodyuct	NOUN	NN	Number=Sing	7	obj	_	start_char=941|end_char=949
+11	earlier	early	ADV	RBR	Degree=Cmp	7	advmod	_	start_char=950|end_char=957
+12	than	than	SCONJ	IN	_	15	mark	_	start_char=958|end_char=962
+13	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=963|end_char=966
+14	competitors	competitor	NOUN	NNS	Number=Plur	15	nsubj	_	start_char=967|end_char=978
+15	becomes	become	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	advcl	_	start_char=979|end_char=986
+16	famous	famous	ADJ	JJ	Degree=Pos	15	xcomp	_	start_char=987|end_char=993
+17	at	at	ADP	IN	_	20	case	_	start_char=994|end_char=996
+18	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=997|end_char=1000
+19	For	for	ADP	IN	_	20	case	_	start_char=1001|end_char=1004
+20	example	example	NOUN	NN	Number=Sing	16	obl	_	start_char=1005|end_char=1012|SpaceAfter=No
+21	,	,	PUNCT	,	_	22	punct	_	start_char=1012|end_char=1013
+22	TOYOTA	TOYOTA	PROPN	NNP	Number=Sing	5	appos	_	start_char=1014|end_char=1020|SpaceAfter=No
+23	,	,	PUNCT	,	_	26	punct	_	start_char=1020|end_char=1021
+24	Japanese	Japanese	ADJ	JJ	Degree=Pos	26	amod	_	start_char=1022|end_char=1030
+25	car	car	NOUN	NN	Number=Sing	26	compound	_	start_char=1031|end_char=1034
+26	company	company	NOUN	NN	Number=Sing	22	conj	_	start_char=1035|end_char=1042|SpaceAfter=No
+27	,	,	PUNCT	,	_	5	punct	_	start_char=1042|end_char=1043
+28	succeed	succeed	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1044|end_char=1051
+29	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	30	nmod:poss	_	start_char=1052|end_char=1055
+30	business	business	NOUN	NN	Number=Sing	28	obj	_	start_char=1056|end_char=1064
+31	by	by	SCONJ	IN	_	32	mark	_	start_char=1065|end_char=1067
+32	producing	produce	VERB	VBG	VerbForm=Ger	28	advcl	_	start_char=1068|end_char=1077
+33	new	new	ADJ	JJ	Degree=Pos	34	amod	_	start_char=1078|end_char=1081
+34	type	type	NOUN	NN	Number=Sing	32	obj	_	start_char=1082|end_char=1086
+35	of	of	ADP	IN	_	36	case	_	start_char=1087|end_char=1089
+36	car	car	NOUN	NN	Number=Sing	34	nmod	_	start_char=1090|end_char=1093|SpaceAfter=No
+37	,	,	PUNCT	,	_	41	punct	_	start_char=1093|end_char=1094
+38	high	high	ADJ	JJ	Degree=Pos	40	amod	_	start_char=1095|end_char=1099|SpaceAfter=No
+39	-	-	PUNCT	HYPH	_	40	punct	_	start_char=1099|end_char=1100|SpaceAfter=No
+40	brid	brid	NOUN	NN	Number=Sing	41	compound	_	start_char=1100|end_char=1104
+41	car	car	NOUN	NN	Number=Sing	34	appos	_	start_char=1105|end_char=1108|SpaceAfter=No
+42	.	.	PUNCT	.	_	28	punct	_	start_char=1108|end_char=1109
+
+# text = The high-brid cars use only a little amount of gasoline compared to the cars from other car companies.
+# sent_id = 10
+1	The	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1110|end_char=1113
+2	high	high	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1114|end_char=1118|SpaceAfter=No
+3	-	-	PUNCT	HYPH	_	4	punct	_	start_char=1118|end_char=1119|SpaceAfter=No
+4	brid	brid	NOUN	NN	Number=Sing	5	compound	_	start_char=1119|end_char=1123
+5	cars	car	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=1124|end_char=1128
+6	use	use	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1129|end_char=1132
+7	only	only	ADV	RB	_	10	advmod	_	start_char=1133|end_char=1137
+8	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=1138|end_char=1139
+9	little	little	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1140|end_char=1146
+10	amount	amount	NOUN	NN	Number=Sing	6	obj	_	start_char=1147|end_char=1153
+11	of	of	ADP	IN	_	12	case	_	start_char=1154|end_char=1156
+12	gasoline	gasoline	NOUN	NN	Number=Sing	10	nmod	_	start_char=1157|end_char=1165
+13	compared	compare	VERB	VBN	Tense=Past|VerbForm=Part	6	advcl	_	start_char=1166|end_char=1174
+14	to	to	ADP	IN	_	16	case	_	start_char=1175|end_char=1177
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1178|end_char=1181
+16	cars	car	NOUN	NNS	Number=Plur	13	obl	_	start_char=1182|end_char=1186
+17	from	from	ADP	IN	_	20	case	_	start_char=1187|end_char=1191
+18	other	other	ADJ	JJ	Degree=Pos	20	amod	_	start_char=1192|end_char=1197
+19	car	car	NOUN	NN	Number=Sing	20	compound	_	start_char=1198|end_char=1201
+20	companies	company	NOUN	NNS	Number=Plur	16	nmod	_	start_char=1202|end_char=1211|SpaceAfter=No
+21	.	.	PUNCT	.	_	6	punct	_	start_char=1211|end_char=1212
+
+# text = Since the gas price is high in recent years, people tend to buy the cars that consumes less gasoline.
+# sent_id = 11
+1	Since	since	SCONJ	IN	_	6	mark	_	start_char=1213|end_char=1218
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1219|end_char=1222
+3	gas	gas	NOUN	NN	Number=Sing	4	compound	_	start_char=1223|end_char=1226
+4	price	price	NOUN	NN	Number=Sing	6	nsubj	_	start_char=1227|end_char=1232
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=1233|end_char=1235
+6	high	high	ADJ	JJ	Degree=Pos	12	advcl	_	start_char=1236|end_char=1240
+7	in	in	ADP	IN	_	9	case	_	start_char=1241|end_char=1243
+8	recent	recent	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1244|end_char=1250
+9	years	year	NOUN	NNS	Number=Plur	6	obl	_	start_char=1251|end_char=1256|SpaceAfter=No
+10	,	,	PUNCT	,	_	12	punct	_	start_char=1256|end_char=1257
+11	people	person	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=1258|end_char=1264
+12	tend	tend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1265|end_char=1269
+13	to	to	PART	TO	_	14	mark	_	start_char=1270|end_char=1272
+14	buy	buy	VERB	VB	VerbForm=Inf	12	xcomp	_	start_char=1273|end_char=1276
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1277|end_char=1280
+16	cars	car	NOUN	NNS	Number=Plur	14	obj	_	start_char=1281|end_char=1285
+17	that	that	PRON	WDT	PronType=Rel	18	nsubj	_	start_char=1286|end_char=1290
+18	consumes	consume	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	acl:relcl	_	start_char=1291|end_char=1299
+19	less	less	ADJ	JJR	Degree=Cmp	20	amod	_	start_char=1300|end_char=1304
+20	gasoline	gasoline	NOUN	NN	Number=Sing	18	obj	_	start_char=1305|end_char=1313|SpaceAfter=No
+21	.	.	PUNCT	.	_	12	punct	_	start_char=1313|end_char=1314
+
+# text = For now, a lot of companies produce high-brid cars.
+# sent_id = 12
+1	For	for	ADP	IN	_	2	case	_	start_char=1315|end_char=1318
+2	now	now	ADV	RB	_	8	obl	_	start_char=1319|end_char=1322|SpaceAfter=No
+3	,	,	PUNCT	,	_	8	punct	_	start_char=1322|end_char=1323
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1324|end_char=1325
+5	lot	lot	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1326|end_char=1329
+6	of	of	ADP	IN	_	7	case	_	start_char=1330|end_char=1332
+7	companies	company	NOUN	NNS	Number=Plur	5	nmod	_	start_char=1333|end_char=1342
+8	produce	produce	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1343|end_char=1350
+9	high	high	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1351|end_char=1355|SpaceAfter=No
+10	-	-	PUNCT	HYPH	_	9	punct	_	start_char=1355|end_char=1356|SpaceAfter=No
+11	brid	brid	NOUN	NN	Number=Sing	12	compound	_	start_char=1356|end_char=1360
+12	cars	car	NOUN	NNS	Number=Plur	8	obj	_	start_char=1361|end_char=1365|SpaceAfter=No
+13	.	.	PUNCT	.	_	8	punct	_	start_char=1365|end_char=1366
+
+# text = However, TOYOTA, the prior for this product, has the fame and believe of the society.
+# sent_id = 13
+1	However	however	ADV	RB	_	11	advmod	_	start_char=1367|end_char=1374|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1374|end_char=1375
+3	TOYOTA	TOYOTA	PROPN	NNP	Number=Sing	11	nsubj	_	start_char=1376|end_char=1382|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=1382|end_char=1383
+5	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1384|end_char=1387
+6	prior	prior	ADJ	JJ	Degree=Pos	9	case	_	start_char=1388|end_char=1393
+7	for	for	ADP	IN	_	9	case	_	start_char=1394|end_char=1397
+8	this	this	DET	DT	Number=Sing|PronType=Dem	9	det	_	start_char=1398|end_char=1402
+9	product	product	NOUN	NN	Number=Sing	3	nmod	_	start_char=1403|end_char=1410|SpaceAfter=No
+10	,	,	PUNCT	,	_	3	punct	_	start_char=1410|end_char=1411
+11	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1412|end_char=1415
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1416|end_char=1419
+13	fame	fame	NOUN	NN	Number=Sing	11	obj	_	start_char=1420|end_char=1424
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=1425|end_char=1428
+15	believe	believe	VERB	VB	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	11	conj	_	start_char=1429|end_char=1436
+16	of	of	ADP	IN	_	18	case	_	start_char=1437|end_char=1439
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1440|end_char=1443
+18	society	society	NOUN	NN	Number=Sing	15	obl	_	start_char=1444|end_char=1451|SpaceAfter=No
+19	.	.	PUNCT	.	_	11	punct	_	start_char=1451|end_char=1452|SpacesAfter=\n\t
+
+# text = Due to the rich quantity of products in this society, it is the most important thing to produce goods that customers want.
+# sent_id = 14
+1	Due	due	ADP	IN	_	5	case	_	start_char=1454|end_char=1457
+2	to	to	ADP	IN	_	1	fixed	_	start_char=1458|end_char=1460
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1461|end_char=1464
+4	rich	rich	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1465|end_char=1469
+5	quantity	quantity	NOUN	NN	Number=Sing	17	obl	_	start_char=1470|end_char=1478
+6	of	of	ADP	IN	_	7	case	_	start_char=1479|end_char=1481
+7	products	product	NOUN	NNS	Number=Plur	5	nmod	_	start_char=1482|end_char=1490
+8	in	in	ADP	IN	_	10	case	_	start_char=1491|end_char=1493
+9	this	this	DET	DT	Number=Sing|PronType=Dem	10	det	_	start_char=1494|end_char=1498
+10	society	society	NOUN	NN	Number=Sing	7	nmod	_	start_char=1499|end_char=1506|SpaceAfter=No
+11	,	,	PUNCT	,	_	5	punct	_	start_char=1506|end_char=1507
+12	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	start_char=1508|end_char=1510
+13	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	start_char=1511|end_char=1513
+14	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=1514|end_char=1517
+15	most	most	ADV	RBS	Degree=Sup	16	advmod	_	start_char=1518|end_char=1522
+16	important	important	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1523|end_char=1532
+17	thing	thing	NOUN	NN	Number=Sing	0	root	_	start_char=1533|end_char=1538
+18	to	to	PART	TO	_	19	mark	_	start_char=1539|end_char=1541
+19	produce	produce	VERB	VB	VerbForm=Inf	17	acl	_	start_char=1542|end_char=1549
+20	goods	goods	NOUN	NNS	Number=Plur	19	obj	_	start_char=1550|end_char=1555
+21	that	that	PRON	WDT	PronType=Rel	23	obj	_	start_char=1556|end_char=1560
+22	customers	customer	NOUN	NNS	Number=Plur	23	nsubj	_	start_char=1561|end_char=1570
+23	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	acl:relcl	_	start_char=1571|end_char=1575|SpaceAfter=No
+24	.	.	PUNCT	.	_	17	punct	_	start_char=1575|end_char=1576|SpacesAfter=\s\s
+
+# text = This is the fastest way to be succeed.
+# sent_id = 15
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	5	nsubj	_	start_char=1578|end_char=1582
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1583|end_char=1585
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1586|end_char=1589
+4	fastest	fast	ADJ	JJS	Degree=Sup	5	amod	_	start_char=1590|end_char=1597
+5	way	way	NOUN	NN	Number=Sing	0	root	_	start_char=1598|end_char=1601
+6	to	to	PART	TO	_	8	mark	_	start_char=1602|end_char=1604
+7	be	be	AUX	VB	VerbForm=Inf	8	cop	_	start_char=1605|end_char=1607
+8	succeed	succeed	VERB	VB	Tense=Past|VerbForm=Part	5	acl	_	start_char=1608|end_char=1615|SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	start_char=1615|end_char=1616|SpaceAfter=No
+

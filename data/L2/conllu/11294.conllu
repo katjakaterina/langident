@@ -1,0 +1,362 @@
+# text = I disagree with the statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=10
+3	with	with	ADP	IN	_	5	case	_	start_char=11|end_char=15
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=16|end_char=19
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=20|end_char=29|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=29|end_char=30
+
+# text = Because i think that , do something we are known is more easlier to handle.
+# sent_id = 1
+1	Because	because	SCONJ	IN	_	3	mark	_	start_char=31|end_char=38
+2	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=39|end_char=40
+3	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	13	advcl	_	start_char=41|end_char=46
+4	that	that	SCONJ	IN	_	13	mark	_	start_char=47|end_char=51
+5	,	,	PUNCT	,	_	4	punct	_	start_char=52|end_char=53
+6	do	do	VERB	VB	Mood=Imp|VerbForm=Fin	13	csubj	_	start_char=54|end_char=56
+7	something	something	PRON	NN	Number=Sing|PronType=Ind	6	obj	_	start_char=57|end_char=66
+8	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	10	nsubj	_	start_char=67|end_char=69
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	10	aux	_	start_char=70|end_char=73
+10	known	know	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	7	acl:relcl	_	start_char=74|end_char=79
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=80|end_char=82
+12	more	more	ADV	RBR	Degree=Cmp	13	advmod	_	start_char=83|end_char=87
+13	easlier	easly	ADJ	JJ	Degree=Pos	0	root	_	start_char=88|end_char=95
+14	to	to	PART	TO	_	15	mark	_	start_char=96|end_char=98
+15	handle	handle	VERB	VB	VerbForm=Inf	13	ccomp	_	start_char=99|end_char=105|SpaceAfter=No
+16	.	.	PUNCT	.	_	13	punct	_	start_char=105|end_char=106
+
+# text = Successful people have done something that he good at , and this thing make him successful.
+# sent_id = 2
+1	Successful	successful	ADJ	JJ	Degree=Pos	2	amod	_	start_char=107|end_char=117
+2	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=118|end_char=124
+3	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=125|end_char=129
+4	done	do	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=130|end_char=134
+5	something	something	PRON	NN	Number=Sing|PronType=Ind	4	obj	_	start_char=135|end_char=144
+6	that	that	PRON	WDT	PronType=Rel	8	obl	_	start_char=145|end_char=149
+7	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	start_char=150|end_char=152
+8	good	good	ADJ	JJ	Degree=Pos	5	acl:relcl	_	start_char=153|end_char=157
+9	at	at	ADP	IN	_	6	case	_	start_char=158|end_char=160
+10	,	,	PUNCT	,	_	14	punct	_	start_char=161|end_char=162
+11	and	and	CCONJ	CC	_	14	cc	_	start_char=163|end_char=166
+12	this	this	DET	DT	Number=Sing|PronType=Dem	13	det	_	start_char=167|end_char=171
+13	thing	thing	NOUN	NN	Number=Sing	14	nsubj	_	start_char=172|end_char=177
+14	make	make	VERB	VB	VerbForm=Inf	4	conj	_	start_char=178|end_char=182
+15	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obj	_	start_char=183|end_char=186
+16	successful	successful	ADJ	JJ	Degree=Pos	14	xcomp	_	start_char=187|end_char=197|SpaceAfter=No
+17	.	.	PUNCT	.	_	4	punct	_	start_char=197|end_char=198|SpacesAfter=\n\n
+
+# text = Use Disney for example.
+# sent_id = 3
+1	Use	use	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=200|end_char=203
+2	Disney	Disney	PROPN	NNP	Number=Sing	1	obj	_	start_char=204|end_char=210
+3	for	for	ADP	IN	_	4	case	_	start_char=211|end_char=214
+4	example	example	NOUN	NN	Number=Sing	1	obl	_	start_char=215|end_char=222|SpaceAfter=No
+5	.	.	PUNCT	.	_	1	punct	_	start_char=222|end_char=223
+
+# text = every years , they will have new cartoons to show us .
+# sent_id = 4
+1	every	every	DET	DT	_	2	det	_	start_char=224|end_char=229
+2	years	year	NOUN	NNS	Number=Plur	6	obl:tmod	_	start_char=230|end_char=235
+3	,	,	PUNCT	,	_	6	punct	_	start_char=236|end_char=237
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=238|end_char=242
+5	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=243|end_char=247
+6	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=248|end_char=252
+7	new	new	ADJ	JJ	Degree=Pos	8	amod	_	start_char=253|end_char=256
+8	cartoons	cartoon	NOUN	NNS	Number=Plur	6	obj	_	start_char=257|end_char=265
+9	to	to	PART	TO	_	10	mark	_	start_char=266|end_char=268
+10	show	show	VERB	VB	VerbForm=Inf	6	advcl	_	start_char=269|end_char=273
+11	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	10	iobj	_	start_char=274|end_char=276
+12	.	.	PUNCT	.	_	6	punct	_	start_char=277|end_char=278
+
+# text = Many people all over the world must watch them.
+# sent_id = 5
+1	Many	many	ADJ	JJ	Degree=Pos	2	amod	_	start_char=279|end_char=283
+2	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=284|end_char=290
+3	all	all	ADV	RB	_	6	advmod	_	start_char=291|end_char=294
+4	over	over	ADP	IN	_	6	case	_	start_char=295|end_char=299
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=300|end_char=303
+6	world	world	NOUN	NN	Number=Sing	2	nmod	_	start_char=304|end_char=309
+7	must	must	AUX	MD	VerbForm=Fin	8	aux	_	start_char=310|end_char=314
+8	watch	watch	VERB	VB	VerbForm=Inf	0	root	_	start_char=315|end_char=320
+9	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	8	obj	_	start_char=321|end_char=325|SpaceAfter=No
+10	.	.	PUNCT	.	_	8	punct	_	start_char=325|end_char=326
+
+# text = Becaus Disney is good at creative cartoons.
+# sent_id = 6
+1	Becaus	becaus	SCONJ	IN	_	4	mark	_	start_char=327|end_char=333
+2	Disney	Disney	PROPN	NNP	Number=Sing	4	nsubj	_	start_char=334|end_char=340
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=341|end_char=343
+4	good	good	ADJ	JJ	Degree=Pos	0	root	_	start_char=344|end_char=348
+5	at	at	ADP	IN	_	7	case	_	start_char=349|end_char=351
+6	creative	creative	ADJ	JJ	Degree=Pos	7	amod	_	start_char=352|end_char=360
+7	cartoons	cartoon	NOUN	NNS	Number=Plur	4	obl	_	start_char=361|end_char=369|SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	start_char=369|end_char=370
+
+# text = These cartoon make Disney famous , successful and wonderful.
+# sent_id = 7
+1	These	this	DET	DT	Number=Plur|PronType=Dem	2	det	_	start_char=371|end_char=376
+2	cartoon	cartoon	NOUN	NN	Number=Sing	3	nsubj	_	start_char=377|end_char=384
+3	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=385|end_char=389
+4	Disney	Disney	PROPN	NNP	Number=Sing	3	obj	_	start_char=390|end_char=396
+5	famous	famous	ADJ	JJ	Degree=Pos	3	xcomp	_	start_char=397|end_char=403
+6	,	,	PUNCT	,	_	7	punct	_	start_char=404|end_char=405
+7	successful	successful	ADJ	JJ	Degree=Pos	5	conj	_	start_char=406|end_char=416
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=417|end_char=420
+9	wonderful	wonderful	ADJ	JJ	Degree=Pos	5	conj	_	start_char=421|end_char=430|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=430|end_char=431
+
+# text = Disney also has their own Disneyland.
+# sent_id = 8
+1	Disney	Disney	PROPN	NNP	Number=Sing	3	nsubj	_	start_char=432|end_char=438
+2	also	also	ADV	RB	_	3	advmod	_	start_char=439|end_char=443
+3	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=444|end_char=447
+4	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=448|end_char=453
+5	own	own	ADJ	JJ	Degree=Pos	6	amod	_	start_char=454|end_char=457
+6	Disneyland	Disneyland	PROPN	NNP	Number=Sing	3	obj	_	start_char=458|end_char=468|SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	start_char=468|end_char=469
+
+# text = It is a famous story that everyone knows.
+# sent_id = 9
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=470|end_char=472
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=473|end_char=475
+3	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=476|end_char=477
+4	famous	famous	ADJ	JJ	Degree=Pos	5	amod	_	start_char=478|end_char=484
+5	story	story	NOUN	NN	Number=Sing	0	root	_	start_char=485|end_char=490
+6	that	that	PRON	WDT	PronType=Rel	8	obj	_	start_char=491|end_char=495
+7	everyone	everyone	PRON	NN	Number=Sing|PronType=Tot	8	nsubj	_	start_char=496|end_char=504
+8	knows	know	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	start_char=505|end_char=510|SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	start_char=510|end_char=511
+
+# text = However, if Disney try to do something they haven't done before , such as they going to have a fashion store to selling some high fashion clothes.
+# sent_id = 10
+1	However	however	ADV	RB	_	5	advmod	_	start_char=512|end_char=519|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=519|end_char=520
+3	if	if	SCONJ	IN	_	5	mark	_	start_char=521|end_char=523
+4	Disney	Disney	PROPN	NNP	Number=Sing	5	nsubj	_	start_char=524|end_char=530
+5	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=531|end_char=534
+6	to	to	PART	TO	_	7	mark	_	start_char=535|end_char=537
+7	do	do	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=538|end_char=540
+8	something	something	PRON	NN	Number=Sing|PronType=Ind	7	obj	_	start_char=541|end_char=550
+9	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=551|end_char=555
+10-11	haven't	_	_	_	_	_	_	_	start_char=556|end_char=563
+10	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	aux	_	start_char=556|end_char=560
+11	n't	not	PART	RB	_	12	advmod	_	start_char=560|end_char=563
+12	done	do	VERB	VBN	Tense=Past|VerbForm=Part	8	acl:relcl	_	start_char=564|end_char=568
+13	before	before	ADV	RB	_	12	advmod	_	start_char=569|end_char=575
+14	,	,	PUNCT	,	_	18	punct	_	start_char=576|end_char=577
+15	such	such	ADJ	JJ	Degree=Pos	18	mark	_	start_char=578|end_char=582
+16	as	as	SCONJ	IN	_	15	fixed	_	start_char=583|end_char=585
+17	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	18	nsubj	_	start_char=586|end_char=590
+18	going	go	VERB	VBG	VerbForm=Ger	7	advcl	_	start_char=591|end_char=596
+19	to	to	PART	TO	_	20	mark	_	start_char=597|end_char=599
+20	have	have	VERB	VB	VerbForm=Inf	18	xcomp	_	start_char=600|end_char=604
+21	a	a	DET	DT	Definite=Ind|PronType=Art	23	det	_	start_char=605|end_char=606
+22	fashion	fashion	NOUN	NN	Number=Sing	23	compound	_	start_char=607|end_char=614
+23	store	store	NOUN	NN	Number=Sing	20	obj	_	start_char=615|end_char=620
+24	to	to	SCONJ	IN	_	25	mark	_	start_char=621|end_char=623
+25	selling	sell	VERB	VBG	VerbForm=Ger	20	advcl	_	start_char=624|end_char=631
+26	some	some	DET	DT	_	29	det	_	start_char=632|end_char=636
+27	high	high	ADJ	JJ	Degree=Pos	28	amod	_	start_char=637|end_char=641
+28	fashion	fashion	NOUN	NN	Number=Sing	29	compound	_	start_char=642|end_char=649
+29	clothes	clothes	NOUN	NNS	Number=Plur	25	obj	_	start_char=650|end_char=657|SpaceAfter=No
+30	.	.	PUNCT	.	_	5	punct	_	start_char=657|end_char=658
+
+# text = I think it may be not working.
+# sent_id = 11
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=659|end_char=660
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=661|end_char=666
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	start_char=667|end_char=669
+4	may	may	AUX	MD	VerbForm=Fin	7	aux	_	start_char=670|end_char=673
+5	be	be	AUX	VB	VerbForm=Inf	7	aux	_	start_char=674|end_char=676
+6	not	not	PART	RB	_	7	advmod	_	start_char=677|end_char=680
+7	working	work	VERB	VBG	Tense=Pres|VerbForm=Part	2	ccomp	_	start_char=681|end_char=688|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=688|end_char=689
+
+# text = Becaus they are not good at creative fashion things , they can't use the same ways to creative fashion from creative cartoon.
+# sent_id = 12
+1	Becaus	becaus	SCONJ	IN	_	5	mark	_	start_char=690|end_char=696
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=697|end_char=701
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=702|end_char=705
+4	not	not	PART	RB	_	5	advmod	_	start_char=706|end_char=709
+5	good	good	ADJ	JJ	Degree=Pos	14	advcl	_	start_char=710|end_char=714
+6	at	at	ADP	IN	_	9	case	_	start_char=715|end_char=717
+7	creative	creative	ADJ	JJ	Degree=Pos	9	amod	_	start_char=718|end_char=726
+8	fashion	fashion	NOUN	NN	Number=Sing	9	compound	_	start_char=727|end_char=734
+9	things	thing	NOUN	NNS	Number=Plur	5	obl	_	start_char=735|end_char=741
+10	,	,	PUNCT	,	_	5	punct	_	start_char=742|end_char=743
+11	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	14	nsubj	_	start_char=744|end_char=748
+12-13	can't	_	_	_	_	_	_	_	start_char=749|end_char=754
+12	ca	can	AUX	MD	VerbForm=Fin	14	aux	_	start_char=749|end_char=751
+13	n't	not	PART	RB	_	14	advmod	_	start_char=751|end_char=754
+14	use	use	VERB	VB	VerbForm=Inf	0	root	_	start_char=755|end_char=758
+15	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=759|end_char=762
+16	same	same	ADJ	JJ	Degree=Pos	17	amod	_	start_char=763|end_char=767
+17	ways	way	NOUN	NNS	Number=Plur	14	obj	_	start_char=768|end_char=772
+18	to	to	ADP	IN	_	20	case	_	start_char=773|end_char=775
+19	creative	creative	ADJ	JJ	Degree=Pos	20	amod	_	start_char=776|end_char=784
+20	fashion	fashion	NOUN	NN	Number=Sing	17	nmod	_	start_char=785|end_char=792
+21	from	from	ADP	IN	_	23	case	_	start_char=793|end_char=797
+22	creative	creative	ADJ	JJ	Degree=Pos	23	amod	_	start_char=798|end_char=806
+23	cartoon	cartoon	NOUN	NN	Number=Sing	14	obl	_	start_char=807|end_char=814|SpaceAfter=No
+24	.	.	PUNCT	.	_	14	punct	_	start_char=814|end_char=815
+
+# text = May be they can success at the end.
+# sent_id = 13
+1	May	may	AUX	MD	VerbForm=Fin	2	nsubj	_	start_char=816|end_char=819
+2	be	be	AUX	VB	VerbForm=Inf	0	root	_	start_char=820|end_char=822
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=823|end_char=827
+4	can	can	AUX	MD	VerbForm=Fin	5	cop	_	start_char=828|end_char=831
+5	success	success	NOUN	NN	Number=Sing	2	nsubj	_	start_char=832|end_char=839
+6	at	at	ADP	IN	_	8	case	_	start_char=840|end_char=842
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=843|end_char=846
+8	end	end	NOUN	NN	Number=Sing	5	nmod	_	start_char=847|end_char=850|SpaceAfter=No
+9	.	.	PUNCT	.	_	2	punct	_	start_char=850|end_char=851
+
+# text = But i have no idea about the date they can do it.
+# sent_id = 14
+1	But	but	CCONJ	CC	_	3	cc	_	start_char=852|end_char=855
+2	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=856|end_char=857
+3	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=858|end_char=862
+4	no	no	DET	DT	_	5	det	_	start_char=863|end_char=865
+5	idea	idea	NOUN	NN	Number=Sing	3	obj	_	start_char=866|end_char=870
+6	about	about	ADP	IN	_	8	case	_	start_char=871|end_char=876
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=877|end_char=880
+8	date	date	NOUN	NN	Number=Sing	5	nmod	_	start_char=881|end_char=885
+9	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=886|end_char=890
+10	can	can	AUX	MD	VerbForm=Fin	11	aux	_	start_char=891|end_char=894
+11	do	do	VERB	VB	VerbForm=Inf	8	acl:relcl	_	start_char=895|end_char=897
+12	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	11	obj	_	start_char=898|end_char=900|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=900|end_char=901
+
+# text = Before they are success in the fashion ares , they must lose many time and money.
+# sent_id = 15
+1	Before	before	SCONJ	IN	_	4	mark	_	start_char=902|end_char=908
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=909|end_char=913
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=914|end_char=917
+4	success	success	NOUN	NN	Number=Sing	12	advcl	_	start_char=918|end_char=925
+5	in	in	ADP	IN	_	8	case	_	start_char=926|end_char=928
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=929|end_char=932
+7	fashion	fashion	NOUN	NN	Number=Sing	8	compound	_	start_char=933|end_char=940
+8	ares	are	NOUN	NN	Number=Sing	4	nmod	_	start_char=941|end_char=945
+9	,	,	PUNCT	,	_	12	punct	_	start_char=946|end_char=947
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=948|end_char=952
+11	must	must	AUX	MD	VerbForm=Fin	12	aux	_	start_char=953|end_char=957
+12	lose	lose	VERB	VB	VerbForm=Inf	0	root	_	start_char=958|end_char=962
+13	many	many	ADJ	JJ	Degree=Pos	14	amod	_	start_char=963|end_char=967
+14	time	time	NOUN	NN	Number=Sing	12	obj	_	start_char=968|end_char=972
+15	and	and	CCONJ	CC	_	16	cc	_	start_char=973|end_char=976
+16	money	money	NOUN	NN	Number=Sing	14	conj	_	start_char=977|end_char=982|SpaceAfter=No
+17	.	.	PUNCT	.	_	12	punct	_	start_char=982|end_char=983
+
+# text = People can not know about why Disney want to creative fashion.
+# sent_id = 16
+1	People	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=984|end_char=990
+2	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=991|end_char=994
+3	not	not	PART	RB	_	4	advmod	_	start_char=995|end_char=998
+4	know	know	VERB	VB	VerbForm=Inf	0	root	_	start_char=999|end_char=1003
+5	about	about	SCONJ	IN	_	6	case	_	start_char=1004|end_char=1009
+6	why	why	ADV	WRB	PronType=Int	4	obl	_	start_char=1010|end_char=1013
+7	Disney	Disney	PROPN	NNP	Number=Sing	8	nsubj	_	start_char=1014|end_char=1020
+8	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	advcl:relcl	_	start_char=1021|end_char=1025
+9	to	to	PART	TO	_	11	case	_	start_char=1026|end_char=1028
+10	creative	creative	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1029|end_char=1037
+11	fashion	fashion	NOUN	NN	Number=Sing	8	obj	_	start_char=1038|end_char=1045|SpaceAfter=No
+12	.	.	PUNCT	.	_	4	punct	_	start_char=1045|end_char=1046
+
+# text = Because all people just know their cartoon is fantastic.
+# sent_id = 17
+1	Because	because	SCONJ	IN	_	5	mark	_	start_char=1047|end_char=1054
+2	all	all	DET	DT	_	3	det	_	start_char=1055|end_char=1058
+3	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1059|end_char=1065
+4	just	just	ADV	RB	_	5	advmod	_	start_char=1066|end_char=1070
+5	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1071|end_char=1075
+6	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=1076|end_char=1081
+7	cartoon	cartoon	NOUN	NN	Number=Sing	9	nsubj	_	start_char=1082|end_char=1089
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1090|end_char=1092
+9	fantastic	fantastic	ADJ	JJ	Degree=Pos	5	ccomp	_	start_char=1093|end_char=1102|SpaceAfter=No
+10	.	.	PUNCT	.	_	5	punct	_	start_char=1102|end_char=1103
+
+# text = No one will belive that they can do it at the beganning.
+# sent_id = 18
+1	No	no	DET	DT	_	2	det	_	start_char=1104|end_char=1106
+2	one	one	PRON	NN	Number=Sing|PronType=Neg	4	nsubj	_	start_char=1107|end_char=1110
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1111|end_char=1115
+4	belive	belive	VERB	VB	VerbForm=Inf	0	root	_	start_char=1116|end_char=1122
+5	that	that	SCONJ	IN	_	8	mark	_	start_char=1123|end_char=1127
+6	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	8	nsubj	_	start_char=1128|end_char=1132
+7	can	can	AUX	MD	VerbForm=Fin	8	aux	_	start_char=1133|end_char=1136
+8	do	do	VERB	VB	VerbForm=Inf	4	ccomp	_	start_char=1137|end_char=1139
+9	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	8	obj	_	start_char=1140|end_char=1142
+10	at	at	ADP	IN	_	12	case	_	start_char=1143|end_char=1145
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1146|end_char=1149
+12	beganning	beganning	NOUN	NN	Number=Sing	8	obl	_	start_char=1150|end_char=1159|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=1159|end_char=1160
+
+# text = People will have some brands of fashion to buy clothes.
+# sent_id = 19
+1	People	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=1161|end_char=1167
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1168|end_char=1172
+3	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=1173|end_char=1177
+4	some	some	DET	DT	_	5	det	_	start_char=1178|end_char=1182
+5	brands	brand	NOUN	NNS	Number=Plur	3	obj	_	start_char=1183|end_char=1189
+6	of	of	ADP	IN	_	7	case	_	start_char=1190|end_char=1192
+7	fashion	fashion	NOUN	NN	Number=Sing	5	nmod	_	start_char=1193|end_char=1200
+8	to	to	PART	TO	_	9	mark	_	start_char=1201|end_char=1203
+9	buy	buy	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=1204|end_char=1207
+10	clothes	clothes	NOUN	NNS	Number=Plur	9	obj	_	start_char=1208|end_char=1215|SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	start_char=1215|end_char=1216
+
+# text = Becaus these brands are good at fashion.
+# sent_id = 20
+1	Becaus	becaus	SCONJ	IN	_	5	mark	_	start_char=1217|end_char=1223
+2	these	this	DET	DT	Number=Plur|PronType=Dem	3	det	_	start_char=1224|end_char=1229
+3	brands	brand	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1230|end_char=1236
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1237|end_char=1240
+5	good	good	ADJ	JJ	Degree=Pos	0	root	_	start_char=1241|end_char=1245
+6	at	at	ADP	IN	_	7	case	_	start_char=1246|end_char=1248
+7	fashion	fashion	NOUN	NN	Number=Sing	5	obl	_	start_char=1249|end_char=1256|SpaceAfter=No
+8	.	.	PUNCT	.	_	5	punct	_	start_char=1256|end_char=1257|SpaceAfter=No
+
+# text = They will not try to creative cartoon.
+# sent_id = 21
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=1257|end_char=1261
+2	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1262|end_char=1266
+3	not	not	PART	RB	_	4	advmod	_	start_char=1267|end_char=1270
+4	try	try	VERB	VB	VerbForm=Inf	0	root	_	start_char=1271|end_char=1274
+5	to	to	PART	TO	_	7	case	_	start_char=1275|end_char=1277
+6	creative	creative	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1278|end_char=1286
+7	cartoon	cartoon	NOUN	NN	Number=Sing	4	obj	_	start_char=1287|end_char=1294|SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	start_char=1294|end_char=1295|SpacesAfter=\n\n
+
+# text = So, I think wherever sucessful people or noraml people.
+# sent_id = 22
+1	So	so	INTJ	UH	_	4	discourse	_	start_char=1297|end_char=1299|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1299|end_char=1300
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1301|end_char=1302
+4	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1303|end_char=1308
+5	wherever	wherever	ADV	WRB	PronType=Int	4	obj	_	start_char=1309|end_char=1317
+6	sucessful	sucessful	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1318|end_char=1327
+7	people	person	NOUN	NNS	Number=Plur	4	obj	_	start_char=1328|end_char=1334
+8	or	or	CCONJ	CC	_	10	cc	_	start_char=1335|end_char=1337
+9	noraml	noraml	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1338|end_char=1344
+10	people	person	NOUN	NNS	Number=Plur	7	conj	_	start_char=1345|end_char=1351|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=1351|end_char=1352
+
+# text = They just want to do their best thing of what they good at.
+# sent_id = 23
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=1353|end_char=1357
+2	just	just	ADV	RB	_	3	advmod	_	start_char=1358|end_char=1362
+3	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1363|end_char=1367
+4	to	to	PART	TO	_	5	mark	_	start_char=1368|end_char=1370
+5	do	do	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=1371|end_char=1373
+6	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=1374|end_char=1379
+7	best	good	ADJ	JJS	Degree=Sup	8	amod	_	start_char=1380|end_char=1384
+8	thing	thing	NOUN	NN	Number=Sing	5	obj	_	start_char=1385|end_char=1390
+9	of	of	ADP	IN	_	10	case	_	start_char=1391|end_char=1393
+10	what	what	PRON	WP	PronType=Rel	8	nmod	_	start_char=1394|end_char=1398
+11	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=1399|end_char=1403
+12	good	good	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	start_char=1404|end_char=1408
+13	at	at	ADP	IN	_	12	obl	_	start_char=1409|end_char=1411|SpaceAfter=No
+14	.	.	PUNCT	.	_	3	punct	_	start_char=1411|end_char=1412|SpaceAfter=No
+

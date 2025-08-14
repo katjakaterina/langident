@@ -1,0 +1,121 @@
+# text = I went to trip with family.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1|end_char=2|SpacesBefore=\s
+2	went	go	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=3|end_char=7
+3	to	to	ADP	IN	_	4	case	_	start_char=8|end_char=10
+4	trip	trip	NOUN	NN	Number=Sing	2	obl	_	start_char=11|end_char=15
+5	with	with	ADP	IN	_	6	case	_	start_char=16|end_char=20
+6	family	family	NOUN	NN	Number=Sing	4	nmod	_	start_char=21|end_char=27|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=27|end_char=28
+
+# text = Then we went to hotel, we called to front.
+# sent_id = 1
+1	Then	then	ADV	RB	PronType=Dem	3	advmod	_	start_char=29|end_char=33
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=34|end_char=36
+3	went	go	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	8	ccomp	_	start_char=37|end_char=41
+4	to	to	ADP	IN	_	5	case	_	start_char=42|end_char=44
+5	hotel	hotel	NOUN	NN	Number=Sing	3	obl	_	start_char=45|end_char=50|SpaceAfter=No
+6	,	,	PUNCT	,	_	3	punct	_	start_char=50|end_char=51
+7	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	8	nsubj	_	start_char=52|end_char=54
+8	called	call	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=55|end_char=61
+9	to	to	ADP	IN	_	10	case	_	start_char=62|end_char=64
+10	front	front	NOUN	NN	Number=Sing	8	obl	_	start_char=65|end_char=70|SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	start_char=70|end_char=71
+
+# text = Because we have to lieave at hotel so we want to pick up the baggage by hotelman.
+# sent_id = 2
+1	Because	because	SCONJ	IN	_	3	mark	_	start_char=72|end_char=79
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=80|end_char=82
+3	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=83|end_char=87
+4	to	to	PART	TO	_	5	mark	_	start_char=88|end_char=90
+5	lieave	lieave	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=91|end_char=97
+6	at	at	ADP	IN	_	7	case	_	start_char=98|end_char=100
+7	hotel	hotel	NOUN	NN	Number=Sing	5	obl	_	start_char=101|end_char=106
+8	so	so	ADV	RB	_	10	advmod	_	start_char=107|end_char=109
+9	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	10	nsubj	_	start_char=110|end_char=112
+10	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	3	parataxis	_	start_char=113|end_char=117
+11	to	to	PART	TO	_	12	mark	_	start_char=118|end_char=120
+12	pick	pick	VERB	VB	VerbForm=Inf	10	xcomp	_	start_char=121|end_char=125
+13	up	up	ADP	RP	_	12	compound:prt	_	start_char=126|end_char=128
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=129|end_char=132
+15	baggage	baggage	NOUN	NN	Number=Sing	12	obj	_	start_char=133|end_char=140
+16	by	by	ADP	IN	_	17	case	_	start_char=141|end_char=143
+17	hotelman	hotelman	NOUN	NN	Number=Sing	12	obl	_	start_char=144|end_char=152|SpaceAfter=No
+18	.	.	PUNCT	.	_	3	punct	_	start_char=152|end_char=153
+
+# text = One hotelman took a phone .
+# sent_id = 3
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	2	nummod	_	start_char=154|end_char=157
+2	hotelman	hotelman	NOUN	NN	Number=Sing	3	nsubj	_	start_char=158|end_char=166
+3	took	take	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=167|end_char=171
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=172|end_char=173
+5	phone	phone	NOUN	NN	Number=Sing	3	obj	_	start_char=174|end_char=179
+6	.	.	PUNCT	.	_	3	punct	_	start_char=180|end_char=181
+
+# text = Then he said " I am going to go to your room soon.
+# sent_id = 4
+1	Then	then	ADV	RB	PronType=Dem	3	advmod	_	start_char=182|end_char=186
+2	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=187|end_char=189
+3	said	say	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=190|end_char=194
+4	"	"	PUNCT	``	_	3	punct	_	start_char=195|end_char=196
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=197|end_char=198
+6	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=199|end_char=201
+7	going	go	VERB	VBG	Tense=Pres|VerbForm=Part	3	ccomp	_	start_char=202|end_char=207
+8	to	to	PART	TO	_	9	mark	_	start_char=208|end_char=210
+9	go	go	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=211|end_char=213
+10	to	to	ADP	IN	_	12	case	_	start_char=214|end_char=216
+11	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=217|end_char=221
+12	room	room	NOUN	NN	Number=Sing	9	obl	_	start_char=222|end_char=226
+13	soon	soon	ADV	RB	Degree=Pos	9	advmod	_	start_char=227|end_char=231|SpaceAfter=No
+14	.	.	PUNCT	.	_	3	punct	_	start_char=231|end_char=232
+
+# text = He was good answering .
+# sent_id = 5
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=233|end_char=235
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	cop	_	start_char=236|end_char=239
+3	good	good	ADJ	JJ	Degree=Pos	0	root	_	start_char=240|end_char=244|SpacesAfter=\s\s
+4	answering	answer	VERB	VBG	VerbForm=Ger	3	advcl	_	start_char=246|end_char=255
+5	.	.	PUNCT	.	_	3	punct	_	start_char=256|end_char=257
+
+# text = But we were waiting 20 minitus,But He was not coming.
+# sent_id = 6
+1	But	but	CCONJ	CC	_	4	cc	_	start_char=258|end_char=261
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=262|end_char=264
+3	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	4	aux	_	start_char=265|end_char=269
+4	waiting	wait	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=270|end_char=277
+5	20	20	NUM	CD	NumForm=Digit|NumType=Card	6	nummod	_	start_char=278|end_char=280
+6	minitus	minitus	NOUN	NNS	Number=Plur	4	obj	_	start_char=281|end_char=288|SpaceAfter=No
+7	,	,	PUNCT	,	_	12	punct	_	start_char=288|end_char=289|SpaceAfter=No
+8	But	but	CCONJ	CC	_	12	cc	_	start_char=289|end_char=292
+9	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	start_char=293|end_char=295
+10	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	12	aux	_	start_char=296|end_char=299
+11	not	not	PART	RB	_	12	advmod	_	start_char=300|end_char=303
+12	coming	come	VERB	VBG	Tense=Pres|VerbForm=Part	4	conj	_	start_char=304|end_char=310|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=310|end_char=311
+
+# text = He said soon.
+# sent_id = 7
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=312|end_char=314
+2	said	say	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=315|end_char=319
+3	soon	soon	ADV	RB	Degree=Pos	2	advmod	_	start_char=320|end_char=324|SpaceAfter=No
+4	.	.	PUNCT	.	_	2	punct	_	start_char=324|end_char=325|SpacesAfter=\s\n
+
+# text = if you said something.
+# sent_id = 8
+1	if	if	SCONJ	IN	_	3	mark	_	start_char=327|end_char=329
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=330|end_char=333
+3	said	say	VERB	VBD	Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin	0	root	_	start_char=334|end_char=338
+4	something	something	PRON	NN	Number=Sing|PronType=Ind	3	obj	_	start_char=339|end_char=348|SpaceAfter=No
+5	.	.	PUNCT	.	_	3	punct	_	start_char=348|end_char=349|SpaceAfter=No
+
+# text = I think we have to keep own word
+# sent_id = 9
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=349|end_char=350
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=351|end_char=356
+3	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=357|end_char=359
+4	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=360|end_char=364
+5	to	to	PART	TO	_	6	mark	_	start_char=365|end_char=367
+6	keep	keep	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=368|end_char=372
+7	own	own	ADJ	JJ	Degree=Pos	8	amod	_	start_char=373|end_char=376
+8	word	word	NOUN	NN	Number=Sing	6	obj	_	start_char=377|end_char=381|SpaceAfter=No
+

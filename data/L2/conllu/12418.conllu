@@ -1,0 +1,397 @@
+# text = I disagreee this statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	disagreee	disagreee	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=11
+3	this	this	DET	DT	Number=Sing|PronType=Dem	4	det	_	start_char=12|end_char=16
+4	statement	statement	NOUN	NN	Number=Sing	2	obj	_	start_char=17|end_char=26|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	start_char=26|end_char=27|SpacesAfter=\n
+
+# text = Because,I think it depends on people.
+# sent_id = 1
+1	Because	because	SCONJ	IN	_	4	mark	_	start_char=28|end_char=35|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=35|end_char=36|SpaceAfter=No
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=36|end_char=37
+4	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=38|end_char=43
+5	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=44|end_char=46
+6	depends	depend	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	start_char=47|end_char=54
+7	on	on	ADP	IN	_	8	case	_	start_char=55|end_char=57
+8	people	person	NOUN	NNS	Number=Plur	6	obl	_	start_char=58|end_char=64|SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	start_char=64|end_char=65|SpacesAfter=\s\n
+
+# text = I take one example and approach this problem.
+# sent_id = 2
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=67|end_char=68
+2	take	take	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=69|end_char=73
+3	one	one	NUM	CD	NumForm=Word|NumType=Card	4	nummod	_	start_char=74|end_char=77
+4	example	example	NOUN	NN	Number=Sing	2	obj	_	start_char=78|end_char=85
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=86|end_char=89
+6	approach	approach	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=90|end_char=98
+7	this	this	DET	DT	Number=Sing|PronType=Dem	8	det	_	start_char=99|end_char=103
+8	problem	problem	NOUN	NN	Number=Sing	6	obj	_	start_char=104|end_char=111|SpaceAfter=No
+9	.	.	PUNCT	.	_	2	punct	_	start_char=111|end_char=112|SpacesAfter=\n
+
+# text = Now I live in Tokyo with my grand mother.
+# sent_id = 3
+1	Now	now	ADV	RB	_	3	advmod	_	start_char=113|end_char=116
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=117|end_char=118
+3	live	live	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=119|end_char=123
+4	in	in	ADP	IN	_	5	case	_	start_char=124|end_char=126
+5	Tokyo	Tokyo	PROPN	NNP	Number=Sing	3	obl	_	start_char=127|end_char=132
+6	with	with	ADP	IN	_	9	case	_	start_char=133|end_char=137
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=138|end_char=140
+8	grand	grand	ADJ	JJ	Degree=Pos	9	amod	_	start_char=141|end_char=146
+9	mother	mother	NOUN	NN	Number=Sing	3	obl	_	start_char=147|end_char=153|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=153|end_char=154|SpacesAfter=\n
+
+# text = Her name is Kazuko.
+# sent_id = 4
+1	Her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	nmod:poss	_	start_char=155|end_char=158
+2	name	name	NOUN	NN	Number=Sing	4	nsubj	_	start_char=159|end_char=163
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=164|end_char=166
+4	Kazuko	Kazuko	PROPN	NNP	Number=Sing	0	root	_	start_char=167|end_char=173|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=173|end_char=174
+
+# text = She is 68 years old.
+# sent_id = 5
+1	She	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=175|end_char=178
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=179|end_char=181
+3	68	68	NUM	CD	NumForm=Digit|NumType=Card	4	nummod	_	start_char=182|end_char=184
+4	years	year	NOUN	NNS	Number=Plur	5	obl:npmod	_	start_char=185|end_char=190
+5	old	old	ADJ	JJ	Degree=Pos	0	root	_	start_char=191|end_char=194|SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	start_char=194|end_char=195|SpacesAfter=\n
+
+# text = Usually over 60 are rentnerin and have no work.
+# sent_id = 6
+1	Usually	usually	ADV	RB	_	5	advmod	_	start_char=196|end_char=203
+2	over	over	ADV	RB	_	3	advmod	_	start_char=204|end_char=208
+3	60	60	NUM	CD	NumForm=Digit|NumType=Card	5	nsubj	_	start_char=209|end_char=211
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=212|end_char=215
+5	rentnerin	rentnerin	ADJ	JJ	Degree=Pos	0	root	_	start_char=216|end_char=225
+6	and	and	CCONJ	CC	_	7	cc	_	start_char=226|end_char=229
+7	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	start_char=230|end_char=234
+8	no	no	DET	DT	_	9	det	_	start_char=235|end_char=237
+9	work	work	NOUN	NN	Number=Sing	7	obj	_	start_char=238|end_char=242|SpaceAfter=No
+10	.	.	PUNCT	.	_	5	punct	_	start_char=242|end_char=243|SpacesAfter=\n
+
+# text = But she is still worker.
+# sent_id = 7
+1	But	but	CCONJ	CC	_	5	cc	_	start_char=244|end_char=247
+2	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=248|end_char=251
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=252|end_char=254
+4	still	still	ADV	RB	_	5	advmod	_	start_char=255|end_char=260
+5	worker	worker	NOUN	NN	Number=Sing	0	root	_	start_char=261|end_char=267|SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	start_char=267|end_char=268|SpaceAfter=No
+
+# text = She works in drug store.
+# sent_id = 8
+1	She	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=268|end_char=271
+2	works	work	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=272|end_char=277
+3	in	in	ADP	IN	_	5	case	_	start_char=278|end_char=280
+4	drug	drug	NOUN	NN	Number=Sing	5	compound	_	start_char=281|end_char=285
+5	store	store	NOUN	NN	Number=Sing	2	obl	_	start_char=286|end_char=291|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=291|end_char=292|SpacesAfter=\n
+
+# text = Every day she gets up early and leaves house.
+# sent_id = 9
+1	Every	every	DET	DT	_	2	det	_	start_char=293|end_char=298
+2	day	day	NOUN	NN	Number=Sing	4	obl:tmod	_	start_char=299|end_char=302
+3	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=303|end_char=306
+4	gets	get	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=307|end_char=311
+5	up	up	ADV	RB	_	4	advmod	_	start_char=312|end_char=314
+6	early	early	ADV	RB	Degree=Pos	4	advmod	_	start_char=315|end_char=320
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=321|end_char=324
+8	leaves	leave	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	start_char=325|end_char=331
+9	house	house	NOUN	NN	Number=Sing	8	obj	_	start_char=332|end_char=337|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=337|end_char=338|SpacesAfter=\n
+
+# text = And she goes back to home late.
+# sent_id = 10
+1	And	and	CCONJ	CC	_	3	cc	_	start_char=339|end_char=342
+2	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=343|end_char=346
+3	goes	go	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=347|end_char=351
+4	back	back	ADV	RB	_	3	advmod	_	start_char=352|end_char=356
+5	to	to	ADP	IN	_	6	case	_	start_char=357|end_char=359
+6	home	home	NOUN	NN	Number=Sing	4	obl	_	start_char=360|end_char=364
+7	late	late	ADV	RB	Degree=Pos	3	advmod	_	start_char=365|end_char=369|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=369|end_char=370|SpacesAfter=\n
+
+# text = I thougt that hard working is difficult for her.
+# sent_id = 11
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=371|end_char=372
+2	thougt	thougt	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=373|end_char=379
+3	that	that	SCONJ	IN	_	7	mark	_	start_char=380|end_char=384
+4	hard	hard	ADJ	JJ	Degree=Pos	5	amod	_	start_char=385|end_char=389
+5	working	working	NOUN	NN	Number=Sing	7	nsubj	_	start_char=390|end_char=397
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=398|end_char=400
+7	difficult	difficult	ADJ	JJ	Degree=Pos	2	ccomp	_	start_char=401|end_char=410
+8	for	for	ADP	IN	_	9	case	_	start_char=411|end_char=414
+9	her	her	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	obl	_	start_char=415|end_char=418|SpaceAfter=No
+10	.	.	PUNCT	.	_	2	punct	_	start_char=418|end_char=419
+
+# text = So I asked her "Such a hard working is difficult isn't you?"
+# sent_id = 12
+1	So	so	ADV	RB	_	3	advmod	_	start_char=420|end_char=422
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=423|end_char=424
+3	asked	ask	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=425|end_char=430
+4	her	her	PRON	PRP	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	iobj	_	start_char=431|end_char=434|SpacesAfter=\n
+5	"	"	PUNCT	``	_	3	punct	_	start_char=435|end_char=436|SpaceAfter=No
+6	Such	such	DET	PDT	_	9	det:predet	_	start_char=436|end_char=440
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=441|end_char=442
+8	hard	hard	ADJ	JJ	Degree=Pos	9	amod	_	start_char=443|end_char=447
+9	working	working	NOUN	NN	Number=Sing	11	nsubj	_	start_char=448|end_char=455
+10	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=456|end_char=458
+11	difficult	difficult	ADJ	JJ	Degree=Pos	12	advmod	_	start_char=459|end_char=468|SpacesAfter=\s\s
+12-13	isn't	_	_	_	_	_	_	_	start_char=470|end_char=475
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	start_char=470|end_char=472
+13	n't	not	PART	RB	_	12	advmod	_	start_char=472|end_char=475
+14	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	12	nsubj	_	start_char=476|end_char=479|SpaceAfter=No
+15	?	?	PUNCT	.	_	3	punct	_	start_char=479|end_char=480|SpaceAfter=No
+16	"	"	PUNCT	''	_	3	punct	_	start_char=480|end_char=481|SpacesAfter=\n
+
+# text = "No, it is enjoyable!!"
+# sent_id = 13
+1	"	"	PUNCT	``	_	6	punct	_	start_char=482|end_char=483|SpaceAfter=No
+2	No	no	INTJ	UH	Polarity=Neg	6	discourse	_	start_char=483|end_char=485|SpaceAfter=No
+3	,	,	PUNCT	,	_	6	punct	_	start_char=485|end_char=486
+4	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=487|end_char=489
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=490|end_char=492
+6	enjoyable	enjoyable	ADJ	JJ	Degree=Pos	0	root	_	start_char=493|end_char=502|SpaceAfter=No
+7	!	!	PUNCT	.	_	6	punct	_	start_char=502|end_char=503|SpaceAfter=No
+8	!	!	PUNCT	.	_	6	punct	_	start_char=503|end_char=504|SpaceAfter=No
+9	"	"	PUNCT	''	_	6	punct	_	start_char=504|end_char=505|SpacesAfter=\n
+
+# text = She said.
+# sent_id = 14
+1	She	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=506|end_char=509
+2	said	say	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=510|end_char=514|SpaceAfter=No
+3	.	.	PUNCT	.	_	2	punct	_	start_char=514|end_char=515|SpacesAfter=\n
+
+# text = I was surprised to hear that.
+# sent_id = 15
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=516|end_char=517
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	cop	_	start_char=518|end_char=521
+3	surprised	surprised	ADJ	JJ	Degree=Pos	0	root	_	start_char=522|end_char=531
+4	to	to	PART	TO	_	5	mark	_	start_char=532|end_char=534
+5	hear	hear	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=535|end_char=539
+6	that	that	PRON	DT	Number=Sing|PronType=Dem	5	obj	_	start_char=540|end_char=544|SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	start_char=544|end_char=545|SpacesAfter=\n
+
+# text = She continued.
+# sent_id = 16
+1	She	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=546|end_char=549
+2	continued	continue	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=550|end_char=559|SpaceAfter=No
+3	.	.	PUNCT	.	_	2	punct	_	start_char=559|end_char=560|SpacesAfter=\n
+
+# text = "Once I retired.
+# sent_id = 17
+1	"	"	PUNCT	``	_	4	punct	_	start_char=561|end_char=562|SpaceAfter=No
+2	Once	once	SCONJ	IN	_	4	mark	_	start_char=562|end_char=566
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=567|end_char=568
+4	retired	retire	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=569|end_char=576|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=576|end_char=577
+
+# text = But then I was at a loss what should I do.
+# sent_id = 18
+1	But	but	CCONJ	CC	_	7	cc	_	start_char=578|end_char=581
+2	then	then	ADV	RB	PronType=Dem	7	advmod	_	start_char=582|end_char=586
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=587|end_char=588
+4	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	cop	_	start_char=589|end_char=592
+5	at	at	ADP	IN	_	7	case	_	start_char=593|end_char=595
+6	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=596|end_char=597
+7	loss	loss	NOUN	NN	Number=Sing	0	root	_	start_char=598|end_char=602
+8	what	what	PRON	WP	PronType=Int	11	obj	_	start_char=603|end_char=607
+9	should	should	AUX	MD	VerbForm=Fin	11	aux	_	start_char=608|end_char=614
+10	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	start_char=615|end_char=616
+11	do	do	VERB	VB	VerbForm=Inf	7	acl:relcl	_	start_char=617|end_char=619|SpaceAfter=No
+12	.	.	PUNCT	.	_	7	punct	_	start_char=619|end_char=620
+
+# text = And I had a boring life.
+# sent_id = 19
+1	And	and	CCONJ	CC	_	3	cc	_	start_char=621|end_char=624
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=625|end_char=626
+3	had	have	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=627|end_char=630|SpacesAfter=\n
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=631|end_char=632
+5	boring	boring	ADJ	JJ	Degree=Pos	6	amod	_	start_char=633|end_char=639
+6	life	life	NOUN	NN	Number=Sing	3	obj	_	start_char=640|end_char=644|SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	start_char=644|end_char=645|SpaceAfter=No
+
+# text = After that I determined I work again!!"
+# sent_id = 20
+1	After	after	ADP	IN	_	2	case	_	start_char=645|end_char=650
+2	that	that	PRON	DT	Number=Sing|PronType=Dem	4	obl	_	start_char=651|end_char=655
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=656|end_char=657
+4	determined	determine	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=658|end_char=668
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=669|end_char=670
+6	work	work	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	ccomp	_	start_char=671|end_char=675
+7	again	again	ADV	RB	_	6	advmod	_	start_char=676|end_char=681|SpaceAfter=No
+8	!!	!!	PUNCT	.	_	4	punct	_	start_char=681|end_char=683|SpaceAfter=No
+9	"	"	PUNCT	''	_	4	punct	_	start_char=683|end_char=684|SpacesAfter=\n
+
+# text = Generally speaking I think a lot of people assume "young people enjoy life more than older people do".
+# sent_id = 21
+1	Generally	generally	ADV	RB	_	2	advmod	_	start_char=685|end_char=694
+2	speaking	speak	VERB	VBG	VerbForm=Ger	4	advcl	_	start_char=695|end_char=703
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=704|end_char=705
+4	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=706|end_char=711
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=712|end_char=713
+6	lot	lot	NOUN	NN	Number=Sing	9	nsubj	_	start_char=714|end_char=717
+7	of	of	ADP	IN	_	8	case	_	start_char=718|end_char=720
+8	people	person	NOUN	NNS	Number=Plur	6	nmod	_	start_char=721|end_char=727
+9	assume	assume	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	start_char=728|end_char=734
+10	"	"	PUNCT	``	_	9	punct	_	start_char=735|end_char=736|SpaceAfter=No
+11	young	young	ADJ	JJ	Degree=Pos	12	amod	_	start_char=736|end_char=741
+12	people	person	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=742|end_char=748
+13	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	ccomp	_	start_char=749|end_char=754
+14	life	life	NOUN	NN	Number=Sing	13	obj	_	start_char=755|end_char=759
+15	more	more	ADJ	JJR	Degree=Cmp	13	obj	_	start_char=760|end_char=764
+16	than	than	ADP	IN	_	19	mark	_	start_char=765|end_char=769
+17	older	old	ADJ	JJR	Degree=Cmp	18	amod	_	start_char=770|end_char=775
+18	people	person	NOUN	NNS	Number=Plur	19	nsubj	_	start_char=776|end_char=782
+19	do	do	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	start_char=783|end_char=785|SpaceAfter=No
+20	"	"	PUNCT	''	_	4	punct	_	start_char=785|end_char=786|SpaceAfter=No
+21	.	.	PUNCT	.	_	4	punct	_	start_char=786|end_char=787|SpacesAfter=\n
+
+# text = But strictry speaking, it is nonsense.
+# sent_id = 22
+1	But	but	CCONJ	CC	_	7	cc	_	start_char=788|end_char=791
+2	strictry	strictry	ADJ	JJ	Degree=Pos	3	amod	_	start_char=792|end_char=800
+3	speaking	speak	NOUN	NN	Number=Sing	7	dislocated	_	start_char=801|end_char=809|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=809|end_char=810
+5	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	start_char=811|end_char=813
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=814|end_char=816
+7	nonsense	nonsense	NOUN	NN	Number=Sing	0	root	_	start_char=817|end_char=825|SpaceAfter=No
+8	.	.	PUNCT	.	_	7	punct	_	start_char=825|end_char=826|SpacesAfter=\n
+
+# text = Thinking "young people enjoy life more than older people do" is neglect to older people,I think!!
+# sent_id = 23
+1	Thinking	think	VERB	VBG	VerbForm=Ger	14	csubj	_	start_char=827|end_char=835
+2	"	"	PUNCT	``	_	5	punct	_	start_char=836|end_char=837|SpaceAfter=No
+3	young	young	ADJ	JJ	Degree=Pos	4	amod	_	start_char=837|end_char=842
+4	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=843|end_char=849
+5	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	ccomp	_	start_char=850|end_char=855
+6	life	life	NOUN	NN	Number=Sing	5	obj	_	start_char=856|end_char=860
+7	more	more	ADJ	JJR	Degree=Cmp	5	advmod	_	start_char=861|end_char=865
+8	than	than	ADP	IN	_	11	mark	_	start_char=866|end_char=870
+9	older	old	ADJ	JJR	Degree=Cmp	10	amod	_	start_char=871|end_char=876
+10	people	person	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=877|end_char=883
+11	do	do	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	start_char=884|end_char=886|SpaceAfter=No
+12	"	"	PUNCT	''	_	5	punct	_	start_char=886|end_char=887
+13	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=888|end_char=890
+14	neglect	neglect	NOUN	NN	Number=Sing	0	root	_	start_char=891|end_char=898
+15	to	to	ADP	IN	_	17	case	_	start_char=899|end_char=901
+16	older	old	ADJ	JJR	Degree=Cmp	17	amod	_	start_char=902|end_char=907
+17	people	person	NOUN	NNS	Number=Plur	14	nmod	_	start_char=908|end_char=914|SpaceAfter=No
+18	,	,	PUNCT	,	_	14	punct	_	start_char=914|end_char=915|SpaceAfter=No
+19	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	20	nsubj	_	start_char=915|end_char=916
+20	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	14	parataxis	_	start_char=917|end_char=922|SpaceAfter=No
+21	!!	!!	PUNCT	.	_	14	punct	_	start_char=922|end_char=924|SpacesAfter=\n
+
+# text = Now I'm second grade university student and major in English literature.
+# sent_id = 24
+1	Now	now	ADV	RB	_	7	advmod	_	start_char=925|end_char=928
+2-3	I'm	_	_	_	_	_	_	_	start_char=929|end_char=932
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=929|end_char=930
+3	'm	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=930|end_char=932
+4	second	second	ADJ	JJ	Degree=Pos|NumType=Ord	5	amod	_	start_char=933|end_char=939
+5	grade	grade	NOUN	NN	Number=Sing	7	compound	_	start_char=940|end_char=945
+6	university	university	NOUN	NN	Number=Sing	7	compound	_	start_char=946|end_char=956
+7	student	student	NOUN	NN	Number=Sing	0	root	_	start_char=957|end_char=964
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=965|end_char=968
+9	major	major	NOUN	NN	Number=Sing	7	conj	_	start_char=969|end_char=974
+10	in	in	ADP	IN	_	12	case	_	start_char=975|end_char=977
+11	English	English	ADJ	JJ	Degree=Pos	12	amod	_	start_char=978|end_char=985
+12	literature	literature	NOUN	NN	Number=Sing	7	nmod	_	start_char=986|end_char=996|SpaceAfter=No
+13	.	.	PUNCT	.	_	7	punct	_	start_char=996|end_char=997|SpacesAfter=\n
+
+# text = When I was a freshman, I majored in Gerrman literature.
+# sent_id = 25
+1	When	when	ADV	WRB	PronType=Int	5	advmod	_	start_char=998|end_char=1002
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1003|end_char=1004
+3	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	cop	_	start_char=1005|end_char=1008
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1009|end_char=1010
+5	freshman	freshman	NOUN	NN	Number=Sing	8	advcl	_	start_char=1011|end_char=1019|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=1019|end_char=1020
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=1021|end_char=1022
+8	majored	major	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1023|end_char=1030
+9	in	in	ADP	IN	_	11	case	_	start_char=1031|end_char=1033
+10	Gerrman	Gerrman	PROPN	NNP	Number=Sing	11	compound	_	start_char=1034|end_char=1041
+11	literature	literature	NOUN	NN	Number=Sing	8	obl	_	start_char=1042|end_char=1052|SpaceAfter=No
+12	.	.	PUNCT	.	_	8	punct	_	start_char=1052|end_char=1053|SpacesAfter=\n
+
+# text = It was boring for me.
+# sent_id = 26
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=1054|end_char=1056
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	cop	_	start_char=1057|end_char=1060
+3	boring	boring	ADJ	JJ	Degree=Pos	0	root	_	start_char=1061|end_char=1067
+4	for	for	ADP	IN	_	5	case	_	start_char=1068|end_char=1071
+5	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	3	obl	_	start_char=1072|end_char=1074|SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	start_char=1074|end_char=1075|SpaceAfter=No
+
+# text = so thenI didn't enjoy life.
+# sent_id = 27
+1	so	so	ADV	RB	_	5	advmod	_	start_char=1075|end_char=1077
+2	thenI	thenI	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1078|end_char=1083
+3-4	didn't	_	_	_	_	_	_	_	start_char=1084|end_char=1090
+3	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	aux	_	start_char=1084|end_char=1087
+4	n't	not	PART	RB	_	5	advmod	_	start_char=1087|end_char=1090
+5	enjoy	enjoy	VERB	VB	VerbForm=Inf	0	root	_	start_char=1091|end_char=1096
+6	life	life	NOUN	NN	Number=Sing	5	obj	_	start_char=1097|end_char=1101|SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	start_char=1101|end_char=1102|SpacesAfter=\n
+
+# text = But I decided changing my major and could achieve this desire.
+# sent_id = 28
+1	But	but	CCONJ	CC	_	3	cc	_	start_char=1103|end_char=1106
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=1107|end_char=1108
+3	decided	decide	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1109|end_char=1116
+4	changing	change	VERB	VBG	VerbForm=Ger	3	xcomp	_	start_char=1117|end_char=1125
+5	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=1126|end_char=1128
+6	major	major	NOUN	NN	Number=Sing	4	obj	_	start_char=1129|end_char=1134
+7	and	and	CCONJ	CC	_	9	cc	_	start_char=1135|end_char=1138
+8	could	could	AUX	MD	VerbForm=Fin	9	aux	_	start_char=1139|end_char=1144
+9	achieve	achieve	VERB	VB	VerbForm=Inf	3	conj	_	start_char=1145|end_char=1152
+10	this	this	DET	DT	Number=Sing|PronType=Dem	11	det	_	start_char=1153|end_char=1157
+11	desire	desire	NOUN	NN	Number=Sing	9	obj	_	start_char=1158|end_char=1164|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=1164|end_char=1165|SpacesAfter=\n
+
+# text = So now I am enjoying my daily life!!
+# sent_id = 29
+1	So	so	ADV	RB	_	5	advmod	_	start_char=1166|end_char=1168
+2	now	now	ADV	RB	_	5	advmod	_	start_char=1169|end_char=1172
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1173|end_char=1174
+4	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=1175|end_char=1177
+5	enjoying	enjoy	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1178|end_char=1186
+6	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=1187|end_char=1189
+7	daily	daily	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1190|end_char=1195
+8	life	life	NOUN	NN	Number=Sing	5	obj	_	start_char=1196|end_char=1200|SpaceAfter=No
+9	!!	!!	PUNCT	.	_	5	punct	_	start_char=1200|end_char=1202|SpacesAfter=\n
+
+# text = Conclusion states that "Enjoying life" doesn't matter age!!
+# sent_id = 30
+1	Conclusion	conclusion	NOUN	NN	Number=Sing	2	nsubj	_	start_char=1203|end_char=1213
+2	states	state	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1214|end_char=1220
+3	that	that	SCONJ	IN	_	10	mark	_	start_char=1221|end_char=1225
+4	"	"	PUNCT	``	_	5	punct	_	start_char=1226|end_char=1227|SpaceAfter=No
+5	Enjoying	enjoy	VERB	VBG	VerbForm=Ger	10	csubj	_	start_char=1227|end_char=1235
+6	life	life	NOUN	NN	Number=Sing	5	obj	_	start_char=1236|end_char=1240|SpaceAfter=No
+7	"	"	PUNCT	''	_	5	punct	_	start_char=1240|end_char=1241
+8-9	doesn't	_	_	_	_	_	_	_	start_char=1242|end_char=1249
+8	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	aux	_	start_char=1242|end_char=1246
+9	n't	not	PART	RB	_	10	advmod	_	start_char=1246|end_char=1249
+10	matter	matter	VERB	VB	VerbForm=Inf	2	ccomp	_	start_char=1250|end_char=1256
+11	age	age	NOUN	NN	Number=Sing	10	obj	_	start_char=1257|end_char=1260|SpaceAfter=No
+12	!!	!!	PUNCT	.	_	2	punct	_	start_char=1260|end_char=1262|SpacesAfter=\n
+
+# text = Thank you!!
+# sent_id = 31
+1	Thank	thank	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1263|end_char=1268
+2	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	1	obj	_	start_char=1269|end_char=1272|SpaceAfter=No
+3	!!	!!	PUNCT	.	_	1	punct	_	start_char=1272|end_char=1274|SpacesAfter=\n
+
+# text = That's all!!
+# sent_id = 32
+1-2	That's	_	_	_	_	_	_	_	start_char=1275|end_char=1281
+1	That	that	PRON	DT	Number=Sing|PronType=Dem	3	nsubj	_	start_char=1275|end_char=1279
+2	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=1279|end_char=1281
+3	all	all	DET	DT	_	0	root	_	start_char=1282|end_char=1285|SpaceAfter=No
+4	!!	!!	PUNCT	.	_	3	punct	_	start_char=1285|end_char=1287|SpaceAfter=No
+

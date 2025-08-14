@@ -1,0 +1,287 @@
+# text = I think it`s better to specialize in one specific subject than to have a broad knowledge of many academic subjects.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1|end_char=2|SpacesBefore=\t
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=8
+3-4	it`s	_	_	_	_	_	_	_	start_char=9|end_char=13
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	expl	_	start_char=9|end_char=11
+4	`s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=11|end_char=13
+5	better	good	ADJ	JJR	Degree=Cmp	2	ccomp	_	start_char=14|end_char=20
+6	to	to	PART	TO	_	7	mark	_	start_char=21|end_char=23
+7	specialize	specialize	VERB	VB	VerbForm=Inf	5	csubj	_	start_char=24|end_char=34
+8	in	in	ADP	IN	_	11	case	_	start_char=35|end_char=37
+9	one	one	NUM	CD	NumForm=Word|NumType=Card	11	nummod	_	start_char=38|end_char=41
+10	specific	specific	ADJ	JJ	Degree=Pos	11	amod	_	start_char=42|end_char=50
+11	subject	subject	NOUN	NN	Number=Sing	7	obl	_	start_char=51|end_char=58
+12	than	than	SCONJ	IN	_	14	mark	_	start_char=59|end_char=63
+13	to	to	PART	TO	_	14	mark	_	start_char=64|end_char=66
+14	have	have	VERB	VB	VerbForm=Inf	7	advcl	_	start_char=67|end_char=71
+15	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	_	start_char=72|end_char=73
+16	broad	broad	ADJ	JJ	Degree=Pos	17	amod	_	start_char=74|end_char=79
+17	knowledge	knowledge	NOUN	NN	Number=Sing	14	obj	_	start_char=80|end_char=89
+18	of	of	ADP	IN	_	21	case	_	start_char=90|end_char=92
+19	many	many	ADJ	JJ	Degree=Pos	21	amod	_	start_char=93|end_char=97
+20	academic	academic	ADJ	JJ	Degree=Pos	21	amod	_	start_char=98|end_char=106
+21	subjects	subject	NOUN	NNS	Number=Plur	17	nmod	_	start_char=107|end_char=115|SpaceAfter=No
+22	.	.	PUNCT	.	_	2	punct	_	start_char=115|end_char=116|SpacesAfter=\s\n\t
+
+# text = Today we find a job world that doesn`t wait our studies, our trainings.
+# sent_id = 1
+1	Today	today	NOUN	NN	Number=Sing	3	obl:tmod	_	start_char=119|end_char=124
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=125|end_char=127
+3	find	find	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=128|end_char=132
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=133|end_char=134
+5	job	job	NOUN	NN	Number=Sing	6	compound	_	start_char=135|end_char=138
+6	world	world	NOUN	NN	Number=Sing	3	obj	_	start_char=139|end_char=144
+7	that	that	PRON	WDT	PronType=Rel	10	nsubj	_	start_char=145|end_char=149
+8-9	doesn`t	_	_	_	_	_	_	_	start_char=150|end_char=157
+8	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	aux	_	start_char=150|end_char=154
+9	n`t	not	PART	RB	_	10	advmod	_	start_char=154|end_char=157
+10	wait	wait	VERB	VB	VerbForm=Inf	6	acl:relcl	_	start_char=158|end_char=162
+11	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=163|end_char=166
+12	studies	study	NOUN	NNS	Number=Plur	10	obj	_	start_char=167|end_char=174|SpaceAfter=No
+13	,	,	PUNCT	,	_	15	punct	_	start_char=174|end_char=175
+14	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=176|end_char=179
+15	trainings	training	NOUN	NNS	Number=Plur	12	appos	_	start_char=180|end_char=189|SpaceAfter=No
+16	.	.	PUNCT	.	_	3	punct	_	start_char=189|end_char=190
+
+# text = Graduates are much more than in the `90, and afterall they are more younger, the challenge in these terms are very strong.
+# sent_id = 2
+1	Graduates	graduate	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=191|end_char=200
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=201|end_char=204
+3	much	much	ADV	RB	_	4	advmod	_	start_char=205|end_char=209
+4	more	more	ADJ	JJR	Degree=Cmp	0	root	_	start_char=210|end_char=214
+5	than	than	ADP	IN	_	9	case	_	start_char=215|end_char=219
+6	in	in	ADP	IN	_	9	case	_	start_char=220|end_char=222
+7	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=223|end_char=226
+8	`	`	PUNCT	``	_	9	punct	_	start_char=227|end_char=228|SpaceAfter=No
+9	90	90	NUM	CD	NumForm=Digit|NumType=Card	4	obl	_	start_char=228|end_char=230|SpaceAfter=No
+10	,	,	PUNCT	,	_	16	punct	_	start_char=230|end_char=231
+11	and	and	CCONJ	CC	_	16	cc	_	start_char=232|end_char=235
+12	afterall	afterall	ADV	RB	_	16	advmod	_	start_char=236|end_char=244
+13	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	16	nsubj	_	start_char=245|end_char=249
+14	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	start_char=250|end_char=253
+15	more	more	ADV	RBR	Degree=Cmp	16	advmod	_	start_char=254|end_char=258
+16	younger	young	ADJ	JJR	Degree=Cmp	4	conj	_	start_char=259|end_char=266|SpaceAfter=No
+17	,	,	PUNCT	,	_	25	punct	_	start_char=266|end_char=267
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=268|end_char=271
+19	challenge	challenge	NOUN	NN	Number=Sing	25	nsubj	_	start_char=272|end_char=281
+20	in	in	ADP	IN	_	22	case	_	start_char=282|end_char=284
+21	these	this	DET	DT	Number=Plur|PronType=Dem	22	det	_	start_char=285|end_char=290
+22	terms	term	NOUN	NNS	Number=Plur	19	nmod	_	start_char=291|end_char=296
+23	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	cop	_	start_char=297|end_char=300
+24	very	very	ADV	RB	_	25	advmod	_	start_char=301|end_char=305
+25	strong	strong	ADJ	JJ	Degree=Pos	4	conj	_	start_char=306|end_char=312|SpaceAfter=No
+26	.	.	PUNCT	.	_	4	punct	_	start_char=312|end_char=313
+
+# text = The industry, the company,...the job world marks point on these: your skills have to be more stronger than a while.
+# sent_id = 3
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=314|end_char=317
+2	industry	industry	NOUN	NN	Number=Sing	0	root	_	start_char=318|end_char=326|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=326|end_char=327
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=328|end_char=331
+5	company	company	NOUN	NN	Number=Sing	2	appos	_	start_char=332|end_char=339|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	start_char=339|end_char=340|SpaceAfter=No
+7	...	...	PUNCT	,	_	2	punct	_	start_char=340|end_char=343|SpaceAfter=No
+8	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=343|end_char=346
+9	job	job	NOUN	NN	Number=Sing	11	compound	_	start_char=347|end_char=350
+10	world	world	NOUN	NN	Number=Sing	11	compound	_	start_char=351|end_char=356
+11	marks	mark	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	compound	_	start_char=357|end_char=362
+12	point	point	NOUN	NN	Number=Sing	2	parataxis	_	start_char=363|end_char=368
+13	on	on	ADP	IN	_	14	case	_	start_char=369|end_char=371
+14	these	this	PRON	DT	Number=Plur|PronType=Dem	12	nmod	_	start_char=372|end_char=377|SpaceAfter=No
+15	:	:	PUNCT	:	_	18	punct	_	start_char=377|end_char=378
+16	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	17	nmod:poss	_	start_char=379|end_char=383
+17	skills	skill	NOUN	NNS	Number=Plur	18	nsubj	_	start_char=384|end_char=390
+18	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	parataxis	_	start_char=391|end_char=395
+19	to	to	PART	TO	_	22	mark	_	start_char=396|end_char=398
+20	be	be	AUX	VB	VerbForm=Inf	22	cop	_	start_char=399|end_char=401
+21	more	more	ADV	RBR	Degree=Cmp	22	advmod	_	start_char=402|end_char=406
+22	stronger	strong	ADJ	JJR	Degree=Cmp	18	xcomp	_	start_char=407|end_char=415
+23	than	than	ADP	IN	_	25	case	_	start_char=416|end_char=420
+24	a	a	DET	DT	Definite=Ind|PronType=Art	25	det	_	start_char=421|end_char=422
+25	while	while	NOUN	NN	Number=Sing	22	obl	_	start_char=423|end_char=428|SpaceAfter=No
+26	.	.	PUNCT	.	_	2	punct	_	start_char=428|end_char=429|SpacesAfter=\n\t
+
+# text = We study to find a good job, remunerative and, anyway, that turns back awards.
+# sent_id = 4
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	start_char=431|end_char=433
+2	study	study	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=434|end_char=439
+3	to	to	PART	TO	_	4	mark	_	start_char=440|end_char=442
+4	find	find	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=443|end_char=447
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=448|end_char=449
+6	good	good	ADJ	JJ	Degree=Pos	7	amod	_	start_char=450|end_char=454
+7	job	job	NOUN	NN	Number=Sing	4	obj	_	start_char=455|end_char=458|SpaceAfter=No
+8	,	,	PUNCT	,	_	9	punct	_	start_char=458|end_char=459
+9	remunerative	remunerative	ADJ	JJ	Degree=Pos	7	amod	_	start_char=460|end_char=472
+10	and	and	CCONJ	CC	_	15	cc	_	start_char=473|end_char=476|SpaceAfter=No
+11	,	,	PUNCT	,	_	10	punct	_	start_char=476|end_char=477
+12	anyway	anyway	INTJ	UH	_	15	discourse	_	start_char=478|end_char=484|SpaceAfter=No
+13	,	,	PUNCT	,	_	12	punct	_	start_char=484|end_char=485
+14	that	that	PRON	WDT	PronType=Rel	15	nsubj	_	start_char=486|end_char=490
+15	turns	turn	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	start_char=491|end_char=496
+16	back	back	ADV	RB	_	15	advmod	_	start_char=497|end_char=501
+17	awards	award	NOUN	NNS	Number=Plur	15	obj	_	start_char=502|end_char=508|SpaceAfter=No
+18	.	.	PUNCT	.	_	2	punct	_	start_char=508|end_char=509
+
+# text = Because of this, if all of we have broad knowledge of many academic subjects (who better of others, that`s clarify), we certainly have more problem to find the dreams` job.
+# sent_id = 5
+1	Because	because	ADP	IN	_	3	case	_	start_char=510|end_char=517
+2	of	of	ADP	IN	_	1	fixed	_	start_char=518|end_char=520
+3	this	this	PRON	DT	Number=Sing|PronType=Dem	29	obl	_	start_char=521|end_char=525|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=525|end_char=526
+5	if	if	SCONJ	IN	_	9	mark	_	start_char=527|end_char=529
+6	all	all	DET	DT	_	9	nsubj	_	start_char=530|end_char=533
+7	of	of	ADP	IN	_	8	case	_	start_char=534|end_char=536
+8	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nmod	_	start_char=537|end_char=539
+9	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	29	advcl	_	start_char=540|end_char=544
+10	broad	broad	ADJ	JJ	Degree=Pos	11	amod	_	start_char=545|end_char=550
+11	knowledge	knowledge	NOUN	NN	Number=Sing	9	obj	_	start_char=551|end_char=560
+12	of	of	ADP	IN	_	15	case	_	start_char=561|end_char=563
+13	many	many	ADJ	JJ	Degree=Pos	15	amod	_	start_char=564|end_char=568
+14	academic	academic	ADJ	JJ	Degree=Pos	15	amod	_	start_char=569|end_char=577
+15	subjects	subject	NOUN	NNS	Number=Plur	11	nmod	_	start_char=578|end_char=586
+16	(	(	PUNCT	-LRB-	_	18	punct	_	start_char=587|end_char=588|SpaceAfter=No
+17	who	who	PRON	WP	PronType=Rel	18	nsubj	_	start_char=588|end_char=591
+18	better	good	ADJ	JJR	Degree=Cmp	15	acl:relcl	_	start_char=592|end_char=598
+19	of	of	ADP	IN	_	20	case	_	start_char=599|end_char=601
+20	others	other	NOUN	NNS	Number=Plur	18	obl	_	start_char=602|end_char=608|SpaceAfter=No
+21	,	,	PUNCT	,	_	24	punct	_	start_char=608|end_char=609
+22-23	that`s	_	_	_	_	_	_	_	start_char=610|end_char=616
+22	that	that	PRON	WDT	PronType=Rel	24	obj	_	start_char=610|end_char=614
+23	`s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux	_	start_char=614|end_char=616
+24	clarify	clarify	VERB	VB	VerbForm=Inf	18	parataxis	_	start_char=617|end_char=624|SpaceAfter=No
+25	)	)	PUNCT	-RRB-	_	18	punct	_	start_char=624|end_char=625|SpaceAfter=No
+26	,	,	PUNCT	,	_	9	punct	_	start_char=625|end_char=626
+27	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	29	nsubj	_	start_char=627|end_char=629
+28	certainly	certainly	ADV	RB	_	29	advmod	_	start_char=630|end_char=639
+29	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=640|end_char=644
+30	more	more	ADJ	JJR	Degree=Cmp	31	amod	_	start_char=645|end_char=649
+31	problem	problem	NOUN	NN	Number=Sing	29	obj	_	start_char=650|end_char=657
+32	to	to	PART	TO	_	33	mark	_	start_char=658|end_char=660
+33	find	find	VERB	VB	VerbForm=Inf	31	acl	_	start_char=661|end_char=665
+34	the	the	DET	DT	Definite=Def|PronType=Art	36	det	_	start_char=666|end_char=669
+35	dreams`	dreams`	NOUN	NN	Number=Sing	36	compound	_	start_char=670|end_char=677
+36	job	job	NOUN	NN	Number=Sing	33	obj	_	start_char=678|end_char=681|SpaceAfter=No
+37	.	.	PUNCT	.	_	29	punct	_	start_char=681|end_char=682|SpacesAfter=\n\t
+
+# text = In spite of this, if somebody has a specialistic skill, maybe he`ll find less work announces that respond to his qualifing, but surely he won`t challenge, such as others with a widespread standard knowledge, too hard to obtain that work.
+# sent_id = 6
+1	In	in	ADP	IN	_	2	case	_	start_char=684|end_char=686
+2	spite	spite	NOUN	NN	Number=Sing	16	obl	_	start_char=687|end_char=692
+3	of	of	ADP	IN	_	4	case	_	start_char=693|end_char=695
+4	this	this	PRON	DT	Number=Sing|PronType=Dem	2	nmod	_	start_char=696|end_char=700|SpaceAfter=No
+5	,	,	PUNCT	,	_	2	punct	_	start_char=700|end_char=701
+6	if	if	SCONJ	IN	_	8	mark	_	start_char=702|end_char=704
+7	somebody	somebody	PRON	NN	Number=Sing|PronType=Ind	8	nsubj	_	start_char=705|end_char=713
+8	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	advcl	_	start_char=714|end_char=717
+9	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=718|end_char=719
+10	specialistic	specialistic	ADJ	JJ	Degree=Pos	11	amod	_	start_char=720|end_char=732
+11	skill	skill	NOUN	NN	Number=Sing	8	obj	_	start_char=733|end_char=738|SpaceAfter=No
+12	,	,	PUNCT	,	_	8	punct	_	start_char=738|end_char=739
+13	maybe	maybe	ADV	RB	_	16	advmod	_	start_char=740|end_char=745
+14-15	he`ll	_	_	_	_	_	_	_	start_char=746|end_char=751
+14	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	start_char=746|end_char=748
+15	`ll	will	AUX	MD	VerbForm=Fin	16	aux	_	start_char=748|end_char=751
+16	find	find	VERB	VB	VerbForm=Inf	0	root	_	start_char=752|end_char=756
+17	less	less	ADJ	JJR	Degree=Cmp	18	amod	_	start_char=757|end_char=761
+18	work	work	NOUN	NN	Number=Sing	16	obj	_	start_char=762|end_char=766
+19	announces	announce	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	acl	_	start_char=767|end_char=776
+20	that	that	PRON	WDT	PronType=Rel	21	nsubj	_	start_char=777|end_char=781
+21	respond	respond	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	ccomp	_	start_char=782|end_char=789
+22	to	to	ADP	IN	_	24	case	_	start_char=790|end_char=792
+23	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	24	nmod:poss	_	start_char=793|end_char=796
+24	qualifing	qualifing	NOUN	NN	Number=Sing	21	obl	_	start_char=797|end_char=806|SpaceAfter=No
+25	,	,	PUNCT	,	_	31	punct	_	start_char=806|end_char=807
+26	but	but	CCONJ	CC	_	31	cc	_	start_char=808|end_char=811
+27	surely	surely	ADV	RB	_	31	advmod	_	start_char=812|end_char=818
+28	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	nsubj	_	start_char=819|end_char=821
+29-30	won`t	_	_	_	_	_	_	_	start_char=822|end_char=827
+29	wo	will	AUX	MD	VerbForm=Fin	31	aux	_	start_char=822|end_char=824
+30	n`t	not	PART	RB	_	31	advmod	_	start_char=824|end_char=827
+31	challenge	challenge	VERB	VB	VerbForm=Inf	16	conj	_	start_char=828|end_char=837|SpaceAfter=No
+32	,	,	PUNCT	,	_	35	punct	_	start_char=837|end_char=838
+33	such	such	ADJ	JJ	Degree=Pos	35	case	_	start_char=839|end_char=843
+34	as	as	ADP	IN	_	33	fixed	_	start_char=844|end_char=846
+35	others	other	NOUN	NNS	Number=Plur	31	obl	_	start_char=847|end_char=853
+36	with	with	ADP	IN	_	40	case	_	start_char=854|end_char=858
+37	a	a	DET	DT	Definite=Ind|PronType=Art	40	det	_	start_char=859|end_char=860
+38	widespread	widespread	ADJ	JJ	Degree=Pos	40	amod	_	start_char=861|end_char=871
+39	standard	standard	ADJ	JJ	Degree=Pos	40	amod	_	start_char=872|end_char=880
+40	knowledge	knowledge	NOUN	NN	Number=Sing	35	nmod	_	start_char=881|end_char=890|SpaceAfter=No
+41	,	,	PUNCT	,	_	43	punct	_	start_char=890|end_char=891
+42	too	too	ADV	RB	_	43	advmod	_	start_char=892|end_char=895
+43	hard	hard	ADJ	JJ	Degree=Pos	35	amod	_	start_char=896|end_char=900
+44	to	to	PART	TO	_	45	mark	_	start_char=901|end_char=903
+45	obtain	obtain	VERB	VB	VerbForm=Inf	43	advcl	_	start_char=904|end_char=910
+46	that	that	DET	DT	Number=Sing|PronType=Dem	47	det	_	start_char=911|end_char=915
+47	work	work	NOUN	NN	Number=Sing	45	obj	_	start_char=916|end_char=920|SpaceAfter=No
+48	.	.	PUNCT	.	_	16	punct	_	start_char=920|end_char=921|SpacesAfter=\n\t
+
+# text = I`m an "almost engineer", I see every day on the newspapers, on TV, at my university how hard is today find worthy people: too many people have to broad knowledge of many academic subjects, too many people have to challenge on the same jobs.
+# sent_id = 7
+1-2	I`m	_	_	_	_	_	_	_	start_char=923|end_char=926
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=923|end_char=924
+2	`m	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=924|end_char=926
+3	an	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=927|end_char=929
+4	"	"	PUNCT	``	_	6	punct	_	start_char=930|end_char=931|SpaceAfter=No
+5	almost	almost	ADV	RB	_	6	advmod	_	start_char=931|end_char=937
+6	engineer	engineer	NOUN	NN	Number=Sing	0	root	_	start_char=938|end_char=946|SpaceAfter=No
+7	"	"	PUNCT	''	_	6	punct	_	start_char=946|end_char=947|SpaceAfter=No
+8	,	,	PUNCT	,	_	6	punct	_	start_char=947|end_char=948
+9	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	start_char=949|end_char=950
+10	see	see	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	parataxis	_	start_char=951|end_char=954
+11	every	every	DET	DT	_	12	det	_	start_char=955|end_char=960
+12	day	day	NOUN	NN	Number=Sing	10	obl:tmod	_	start_char=961|end_char=964
+13	on	on	ADP	IN	_	15	case	_	start_char=965|end_char=967
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=968|end_char=971
+15	newspapers	newspaper	NOUN	NNS	Number=Plur	12	nmod	_	start_char=972|end_char=982|SpaceAfter=No
+16	,	,	PUNCT	,	_	18	punct	_	start_char=982|end_char=983
+17	on	on	ADP	IN	_	18	case	_	start_char=984|end_char=986
+18	TV	TV	NOUN	NN	Number=Sing	10	obl	_	start_char=987|end_char=989|SpaceAfter=No
+19	,	,	PUNCT	,	_	27	punct	_	start_char=989|end_char=990
+20	at	at	ADP	IN	_	22	case	_	start_char=991|end_char=993
+21	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	22	nmod:poss	_	start_char=994|end_char=996
+22	university	university	NOUN	NN	Number=Sing	27	obl	_	start_char=997|end_char=1007
+23	how	how	ADV	WRB	PronType=Int	24	advmod	_	start_char=1008|end_char=1011
+24	hard	hard	ADV	RB	Degree=Pos	27	nsubj	_	start_char=1012|end_char=1016
+25	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	cop	_	start_char=1017|end_char=1019
+26	today	today	NOUN	NN	Number=Sing	27	obl:tmod	_	start_char=1020|end_char=1025
+27	find	find	VERB	VB	VerbForm=Inf	10	parataxis	_	start_char=1026|end_char=1030
+28	worthy	worthy	ADJ	JJ	Degree=Pos	29	amod	_	start_char=1031|end_char=1037
+29	people	person	NOUN	NNS	Number=Plur	27	obj	_	start_char=1038|end_char=1044|SpaceAfter=No
+30	:	:	PUNCT	:	_	34	punct	_	start_char=1044|end_char=1045
+31	too	too	ADV	RB	_	32	advmod	_	start_char=1046|end_char=1049
+32	many	many	ADJ	JJ	Degree=Pos	33	amod	_	start_char=1050|end_char=1054
+33	people	person	NOUN	NNS	Number=Plur	34	nsubj	_	start_char=1055|end_char=1061
+34	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	parataxis	_	start_char=1062|end_char=1066
+35	to	to	PART	TO	_	37	case	_	start_char=1067|end_char=1069
+36	broad	broad	ADJ	JJ	Degree=Pos	37	amod	_	start_char=1070|end_char=1075
+37	knowledge	knowledge	NOUN	NN	Number=Sing	34	obj	_	start_char=1076|end_char=1085
+38	of	of	ADP	IN	_	41	case	_	start_char=1086|end_char=1088
+39	many	many	ADJ	JJ	Degree=Pos	41	amod	_	start_char=1089|end_char=1093
+40	academic	academic	ADJ	JJ	Degree=Pos	41	amod	_	start_char=1094|end_char=1102
+41	subjects	subject	NOUN	NNS	Number=Plur	37	nmod	_	start_char=1103|end_char=1111|SpaceAfter=No
+42	,	,	PUNCT	,	_	10	punct	_	start_char=1111|end_char=1112
+43	too	too	ADV	RB	_	44	advmod	_	start_char=1113|end_char=1116
+44	many	many	ADJ	JJ	Degree=Pos	45	amod	_	start_char=1117|end_char=1121
+45	people	person	NOUN	NNS	Number=Plur	46	nsubj	_	start_char=1122|end_char=1128
+46	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	34	parataxis	_	start_char=1129|end_char=1133
+47	to	to	PART	TO	_	48	mark	_	start_char=1134|end_char=1136
+48	challenge	challenge	VERB	VB	VerbForm=Inf	46	xcomp	_	start_char=1137|end_char=1146
+49	on	on	ADP	IN	_	52	case	_	start_char=1147|end_char=1149
+50	the	the	DET	DT	Definite=Def|PronType=Art	52	det	_	start_char=1150|end_char=1153
+51	same	same	ADJ	JJ	Degree=Pos	52	amod	_	start_char=1154|end_char=1158
+52	jobs	job	NOUN	NNS	Number=Plur	48	obl	_	start_char=1159|end_char=1163|SpaceAfter=No
+53	.	.	PUNCT	.	_	6	punct	_	start_char=1163|end_char=1164|SpacesAfter=\n\t
+
+# text = This is my personal opinion on this stateme
+# sent_id = 8
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	5	nsubj	_	start_char=1166|end_char=1170
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1171|end_char=1173
+3	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=1174|end_char=1176
+4	personal	personal	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1177|end_char=1185
+5	opinion	opinion	NOUN	NN	Number=Sing	0	root	_	start_char=1186|end_char=1193
+6	on	on	ADP	IN	_	8	case	_	start_char=1194|end_char=1196
+7	this	this	DET	DT	Number=Sing|PronType=Dem	8	det	_	start_char=1197|end_char=1201
+8	stateme	stateme	NOUN	NN	Number=Sing	5	nmod	_	start_char=1202|end_char=1209|SpaceAfter=No
+

@@ -1,0 +1,545 @@
+# text = I do agree with part of the statement about trying new things.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=1|end_char=2|SpacesBefore=\t
+2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=3|end_char=5
+3	agree	agree	VERB	VB	VerbForm=Inf	0	root	_	start_char=6|end_char=11
+4	with	with	ADP	IN	_	5	case	_	start_char=12|end_char=16
+5	part	part	NOUN	NN	Number=Sing	3	obl	_	start_char=17|end_char=21
+6	of	of	ADP	IN	_	8	case	_	start_char=22|end_char=24
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=25|end_char=28
+8	statement	statement	NOUN	NN	Number=Sing	5	nmod	_	start_char=29|end_char=38
+9	about	about	SCONJ	IN	_	10	mark	_	start_char=39|end_char=44
+10	trying	try	VERB	VBG	VerbForm=Ger	8	acl	_	start_char=45|end_char=51
+11	new	new	ADJ	JJ	Degree=Pos	12	amod	_	start_char=52|end_char=55
+12	things	thing	NOUN	NNS	Number=Plur	10	obj	_	start_char=56|end_char=62|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=62|end_char=63
+
+# text = When placed repeatedly in the same context, individuals tend to limit their horizon to what they know.
+# sent_id = 1
+1	When	when	ADV	WRB	PronType=Int	2	advmod	_	start_char=64|end_char=68
+2	placed	place	VERB	VBN	Tense=Past|VerbForm=Part	10	advcl	_	start_char=69|end_char=75
+3	repeatedly	repeatedly	ADV	RB	_	2	advmod	_	start_char=76|end_char=86
+4	in	in	ADP	IN	_	7	case	_	start_char=87|end_char=89
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=90|end_char=93
+6	same	same	ADJ	JJ	Degree=Pos	7	amod	_	start_char=94|end_char=98
+7	context	context	NOUN	NN	Number=Sing	2	obl	_	start_char=99|end_char=106|SpaceAfter=No
+8	,	,	PUNCT	,	_	2	punct	_	start_char=106|end_char=107
+9	individuals	individual	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=108|end_char=119
+10	tend	tend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=120|end_char=124
+11	to	to	PART	TO	_	12	mark	_	start_char=125|end_char=127
+12	limit	limit	VERB	VB	VerbForm=Inf	10	xcomp	_	start_char=128|end_char=133
+13	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=134|end_char=139
+14	horizon	horizon	NOUN	NN	Number=Sing	12	obj	_	start_char=140|end_char=147
+15	to	to	ADP	IN	_	16	case	_	start_char=148|end_char=150
+16	what	what	PRON	WP	PronType=Rel	12	obl	_	start_char=151|end_char=155
+17	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	18	nsubj	_	start_char=156|end_char=160
+18	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	acl:relcl	_	start_char=161|end_char=165|SpaceAfter=No
+19	.	.	PUNCT	.	_	10	punct	_	start_char=165|end_char=166
+
+# text = In a business environment, this leads to two possible negative results: predictability and lack of innovation.
+# sent_id = 2
+1	In	in	ADP	IN	_	4	case	_	start_char=167|end_char=169
+2	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=170|end_char=171
+3	business	business	NOUN	NN	Number=Sing	4	compound	_	start_char=172|end_char=180
+4	environment	environment	NOUN	NN	Number=Sing	7	obl	_	start_char=181|end_char=192|SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	start_char=192|end_char=193
+6	this	this	PRON	DT	Number=Sing|PronType=Dem	7	nsubj	_	start_char=194|end_char=198
+7	leads	lead	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=199|end_char=204
+8	to	to	ADP	IN	_	12	case	_	start_char=205|end_char=207
+9	two	two	NUM	CD	NumForm=Word|NumType=Card	12	nummod	_	start_char=208|end_char=211
+10	possible	possible	ADJ	JJ	Degree=Pos	12	amod	_	start_char=212|end_char=220
+11	negative	negative	ADJ	JJ	Degree=Pos	12	amod	_	start_char=221|end_char=229
+12	results	result	NOUN	NNS	Number=Plur	7	obl	_	start_char=230|end_char=237|SpaceAfter=No
+13	:	:	PUNCT	:	_	14	punct	_	start_char=237|end_char=238
+14	predictability	predictability	NOUN	NN	Number=Sing	12	appos	_	start_char=239|end_char=253
+15	and	and	CCONJ	CC	_	16	cc	_	start_char=254|end_char=257
+16	lack	lack	NOUN	NN	Number=Sing	14	conj	_	start_char=258|end_char=262
+17	of	of	ADP	IN	_	18	case	_	start_char=263|end_char=265
+18	innovation	innovation	NOUN	NN	Number=Sing	14	nmod	_	start_char=266|end_char=276|SpaceAfter=No
+19	.	.	PUNCT	.	_	7	punct	_	start_char=276|end_char=277
+
+# text = If competitors know that one will continue to do the things it currently does without change, they can adapt and exploit the company's weakness.
+# sent_id = 3
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=278|end_char=280
+2	competitors	competitor	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=281|end_char=292
+3	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	advcl	_	start_char=293|end_char=297
+4	that	that	SCONJ	IN	_	7	mark	_	start_char=298|end_char=302
+5	one	one	PRON	PRP	Number=Sing|Person=3|PronType=Prs	7	nsubj	_	start_char=303|end_char=306
+6	will	will	AUX	MD	VerbForm=Fin	7	aux	_	start_char=307|end_char=311
+7	continue	continue	VERB	VB	VerbForm=Inf	3	ccomp	_	start_char=312|end_char=320
+8	to	to	PART	TO	_	9	mark	_	start_char=321|end_char=323
+9	do	do	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=324|end_char=326
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=327|end_char=330
+11	things	thing	NOUN	NNS	Number=Plur	9	obj	_	start_char=331|end_char=337
+12	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	14	nsubj	_	start_char=338|end_char=340
+13	currently	currently	ADV	RB	_	14	advmod	_	start_char=341|end_char=350
+14	does	do	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	acl:relcl	_	start_char=351|end_char=355
+15	without	without	ADP	IN	_	16	case	_	start_char=356|end_char=363
+16	change	change	NOUN	NN	Number=Sing	14	obl	_	start_char=364|end_char=370|SpaceAfter=No
+17	,	,	PUNCT	,	_	20	punct	_	start_char=370|end_char=371
+18	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	20	nsubj	_	start_char=372|end_char=376
+19	can	can	AUX	MD	VerbForm=Fin	20	aux	_	start_char=377|end_char=380
+20	adapt	adapt	VERB	VB	VerbForm=Inf	0	root	_	start_char=381|end_char=386
+21	and	and	CCONJ	CC	_	22	cc	_	start_char=387|end_char=390
+22	exploit	exploit	VERB	VB	VerbForm=Inf	20	conj	_	start_char=391|end_char=398
+23	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=399|end_char=402
+24-25	company's	_	_	_	_	_	_	_	start_char=403|end_char=412
+24	company	company	NOUN	NN	Number=Sing	26	nmod:poss	_	start_char=403|end_char=410
+25	's	's	PART	POS	_	24	case	_	start_char=410|end_char=412
+26	weakness	weakness	NOUN	NN	Number=Sing	20	obj	_	start_char=413|end_char=421|SpaceAfter=No
+27	.	.	PUNCT	.	_	20	punct	_	start_char=421|end_char=422
+
+# text = In the case of IBM, for instance, led by Louis Gertsner at the time, the company knew how to build and sell computers.
+# sent_id = 4
+1	In	in	ADP	IN	_	3	case	_	start_char=423|end_char=425
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=426|end_char=429
+3	case	case	NOUN	NN	Number=Sing	20	obl	_	start_char=430|end_char=434
+4	of	of	ADP	IN	_	5	case	_	start_char=435|end_char=437
+5	IBM	IBM	PROPN	NNP	Number=Sing	3	nmod	_	start_char=438|end_char=441|SpaceAfter=No
+6	,	,	PUNCT	,	_	20	punct	_	start_char=441|end_char=442
+7	for	for	ADP	IN	_	8	case	_	start_char=443|end_char=446
+8	instance	instance	NOUN	NN	Number=Sing	20	obl	_	start_char=447|end_char=455|SpaceAfter=No
+9	,	,	PUNCT	,	_	8	punct	_	start_char=455|end_char=456
+10	led	lead	VERB	VBN	Tense=Past|VerbForm=Part	20	advcl	_	start_char=457|end_char=460
+11	by	by	ADP	IN	_	12	case	_	start_char=461|end_char=463
+12	Louis	Louis	PROPN	NNP	Number=Sing	10	obl:agent	_	start_char=464|end_char=469
+13	Gertsner	Gertsner	PROPN	NNP	Number=Sing	12	flat	_	start_char=470|end_char=478
+14	at	at	ADP	IN	_	16	case	_	start_char=479|end_char=481
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=482|end_char=485
+16	time	time	NOUN	NN	Number=Sing	10	obl	_	start_char=486|end_char=490|SpaceAfter=No
+17	,	,	PUNCT	,	_	20	punct	_	start_char=490|end_char=491
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=492|end_char=495
+19	company	company	NOUN	NN	Number=Sing	20	nsubj	_	start_char=496|end_char=503
+20	knew	know	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=504|end_char=508
+21	how	how	ADV	WRB	PronType=Int	20	obj	_	start_char=509|end_char=512
+22	to	to	PART	TO	_	23	mark	_	start_char=513|end_char=515
+23	build	build	VERB	VB	VerbForm=Inf	21	acl	_	start_char=516|end_char=521
+24	and	and	CCONJ	CC	_	25	cc	_	start_char=522|end_char=525
+25	sell	sell	VERB	VB	VerbForm=Inf	23	conj	_	start_char=526|end_char=530
+26	computers	computer	NOUN	NNS	Number=Plur	23	obj	_	start_char=531|end_char=540|SpaceAfter=No
+27	.	.	PUNCT	.	_	20	punct	_	start_char=540|end_char=541
+
+# text = The company didn't take any risk, such as engaging in software development or applications.
+# sent_id = 5
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=542|end_char=545
+2	company	company	NOUN	NN	Number=Sing	5	nsubj	_	start_char=546|end_char=553
+3-4	didn't	_	_	_	_	_	_	_	start_char=554|end_char=560
+3	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	aux	_	start_char=554|end_char=557
+4	n't	not	PART	RB	_	5	advmod	_	start_char=557|end_char=560
+5	take	take	VERB	VB	VerbForm=Inf	0	root	_	start_char=561|end_char=565
+6	any	any	DET	DT	_	7	det	_	start_char=566|end_char=569
+7	risk	risk	NOUN	NN	Number=Sing	5	obj	_	start_char=570|end_char=574|SpaceAfter=No
+8	,	,	PUNCT	,	_	11	punct	_	start_char=574|end_char=575
+9	such	such	ADJ	JJ	Degree=Pos	11	mark	_	start_char=576|end_char=580
+10	as	as	SCONJ	IN	_	9	fixed	_	start_char=581|end_char=583
+11	engaging	engage	VERB	VBG	VerbForm=Ger	7	acl	_	start_char=584|end_char=592
+12	in	in	ADP	IN	_	14	case	_	start_char=593|end_char=595
+13	software	software	NOUN	NN	Number=Sing	14	compound	_	start_char=596|end_char=604
+14	development	development	NOUN	NN	Number=Sing	11	obl	_	start_char=605|end_char=616
+15	or	or	CCONJ	CC	_	16	cc	_	start_char=617|end_char=619
+16	applications	application	NOUN	NNS	Number=Plur	14	conj	_	start_char=620|end_char=632|SpaceAfter=No
+17	.	.	PUNCT	.	_	5	punct	_	start_char=632|end_char=633
+
+# text = Emerging companies seized the opportunity, and that is how Microsoft came to market.
+# sent_id = 6
+1	Emerging	Emerging	ADJ	JJ	Degree=Pos	2	amod	_	start_char=634|end_char=642
+2	companies	company	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=643|end_char=652
+3	seized	seize	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=653|end_char=659
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=660|end_char=663
+5	opportunity	opportunity	NOUN	NN	Number=Sing	3	obj	_	start_char=664|end_char=675|SpaceAfter=No
+6	,	,	PUNCT	,	_	10	punct	_	start_char=675|end_char=676
+7	and	and	CCONJ	CC	_	10	cc	_	start_char=677|end_char=680
+8	that	that	PRON	DT	Number=Sing|PronType=Dem	10	nsubj	_	start_char=681|end_char=685
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=686|end_char=688
+10	how	how	ADV	WRB	PronType=Int	3	conj	_	start_char=689|end_char=692
+11	Microsoft	Microsoft	PROPN	NNP	Number=Sing	12	nsubj	_	start_char=693|end_char=702
+12	came	come	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	advcl:relcl	_	start_char=703|end_char=707
+13	to	to	ADP	IN	_	14	case	_	start_char=708|end_char=710
+14	market	market	NOUN	NN	Number=Sing	12	obl	_	start_char=711|end_char=717|SpaceAfter=No
+15	.	.	PUNCT	.	_	3	punct	_	start_char=717|end_char=718
+
+# text = Microsoft, led by Bill Gates, took risks, expanded in new segments, and became a juggernaut compared to IBM.
+# sent_id = 7
+1	Microsoft	Microsoft	PROPN	NNP	Number=Sing	8	nsubj	_	start_char=719|end_char=728|SpaceAfter=No
+2	,	,	PUNCT	,	_	3	punct	_	start_char=728|end_char=729
+3	led	lead	VERB	VBN	Tense=Past|VerbForm=Part	1	acl	_	start_char=730|end_char=733
+4	by	by	ADP	IN	_	5	case	_	start_char=734|end_char=736
+5	Bill	Bill	PROPN	NNP	Number=Sing	3	obl:agent	_	start_char=737|end_char=741
+6	Gates	Gates	PROPN	NNP	Number=Sing	5	flat	_	start_char=742|end_char=747|SpaceAfter=No
+7	,	,	PUNCT	,	_	1	punct	_	start_char=747|end_char=748
+8	took	take	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=749|end_char=753
+9	risks	risk	NOUN	NNS	Number=Plur	8	obj	_	start_char=754|end_char=759|SpaceAfter=No
+10	,	,	PUNCT	,	_	11	punct	_	start_char=759|end_char=760
+11	expanded	expand	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	8	conj	_	start_char=761|end_char=769
+12	in	in	ADP	IN	_	14	case	_	start_char=770|end_char=772
+13	new	new	ADJ	JJ	Degree=Pos	14	amod	_	start_char=773|end_char=776
+14	segments	segment	NOUN	NNS	Number=Plur	11	obl	_	start_char=777|end_char=785|SpaceAfter=No
+15	,	,	PUNCT	,	_	17	punct	_	start_char=785|end_char=786
+16	and	and	CCONJ	CC	_	17	cc	_	start_char=787|end_char=790
+17	became	become	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	8	conj	_	start_char=791|end_char=797
+18	a	a	DET	DT	Definite=Ind|PronType=Art	19	det	_	start_char=798|end_char=799
+19	juggernaut	juggernaut	NOUN	NN	Number=Sing	17	xcomp	_	start_char=800|end_char=810
+20	compared	compare	VERB	VBN	Tense=Past|VerbForm=Part	19	acl	_	start_char=811|end_char=819
+21	to	to	ADP	IN	_	22	case	_	start_char=820|end_char=822
+22	IBM	IBM	PROPN	NNP	Number=Sing	20	obl	_	start_char=823|end_char=826|SpaceAfter=No
+23	.	.	PUNCT	.	_	8	punct	_	start_char=826|end_char=827|SpacesAfter=\n\n\t
+
+# text = On the other hand, I do believe also that always trying new things and taking risks can be a dangerous proposition.
+# sent_id = 8
+1	On	on	ADP	IN	_	4	case	_	start_char=830|end_char=832
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=833|end_char=836
+3	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=837|end_char=842
+4	hand	hand	NOUN	NN	Number=Sing	8	obl	_	start_char=843|end_char=847|SpaceAfter=No
+5	,	,	PUNCT	,	_	8	punct	_	start_char=847|end_char=848
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=849|end_char=850
+7	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	aux	_	start_char=851|end_char=853
+8	believe	believe	VERB	VB	VerbForm=Inf	0	root	_	start_char=854|end_char=861
+9	also	also	ADV	RB	_	8	advmod	_	start_char=862|end_char=866
+10	that	that	SCONJ	IN	_	22	mark	_	start_char=867|end_char=871
+11	always	always	ADV	RB	_	12	advmod	_	start_char=872|end_char=878
+12	trying	try	VERB	VBG	VerbForm=Ger	22	csubj	_	start_char=879|end_char=885
+13	new	new	ADJ	JJ	Degree=Pos	14	amod	_	start_char=886|end_char=889
+14	things	thing	NOUN	NNS	Number=Plur	12	obj	_	start_char=890|end_char=896
+15	and	and	CCONJ	CC	_	16	cc	_	start_char=897|end_char=900
+16	taking	take	VERB	VBG	VerbForm=Ger	12	conj	_	start_char=901|end_char=907
+17	risks	risk	NOUN	NNS	Number=Plur	16	obj	_	start_char=908|end_char=913
+18	can	can	AUX	MD	VerbForm=Fin	22	aux	_	start_char=914|end_char=917
+19	be	be	AUX	VB	VerbForm=Inf	22	cop	_	start_char=918|end_char=920
+20	a	a	DET	DT	Definite=Ind|PronType=Art	22	det	_	start_char=921|end_char=922
+21	dangerous	dangerous	ADJ	JJ	Degree=Pos	22	amod	_	start_char=923|end_char=932
+22	proposition	proposition	NOUN	NN	Number=Sing	8	ccomp	_	start_char=933|end_char=944|SpaceAfter=No
+23	.	.	PUNCT	.	_	8	punct	_	start_char=944|end_char=945
+
+# text = An example of this comes from the automotive world.
+# sent_id = 9
+1	An	a	DET	DT	Definite=Ind|PronType=Art	2	det	_	start_char=946|end_char=948
+2	example	example	NOUN	NN	Number=Sing	5	nsubj	_	start_char=949|end_char=956
+3	of	of	ADP	IN	_	4	case	_	start_char=957|end_char=959
+4	this	this	PRON	DT	Number=Sing|PronType=Dem	2	nmod	_	start_char=960|end_char=964
+5	comes	come	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=965|end_char=970
+6	from	from	ADP	IN	_	9	case	_	start_char=971|end_char=975
+7	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=976|end_char=979
+8	automotive	automotive	ADJ	JJ	Degree=Pos	9	amod	_	start_char=980|end_char=990
+9	world	world	NOUN	NN	Number=Sing	5	obl	_	start_char=991|end_char=996|SpaceAfter=No
+10	.	.	PUNCT	.	_	5	punct	_	start_char=996|end_char=997
+
+# text = Jack Nasser, Ford's CEO at the time, wished to take Ford beyond automotive and transform it to a global consumer product company.
+# sent_id = 10
+1	Jack	Jack	PROPN	NNP	Number=Sing	11	nsubj	_	start_char=998|end_char=1002
+2	Nasser	Nasser	PROPN	NNP	Number=Sing	1	flat	_	start_char=1003|end_char=1009|SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	start_char=1009|end_char=1010
+4-5	Ford's	_	_	_	_	_	_	_	start_char=1011|end_char=1017
+4	Ford	Ford	PROPN	NNP	Number=Sing	6	nmod:poss	_	start_char=1011|end_char=1015
+5	's	's	PART	POS	_	4	case	_	start_char=1015|end_char=1017
+6	CEO	ceo	NOUN	NN	Number=Sing	1	appos	_	start_char=1018|end_char=1021
+7	at	at	ADP	IN	_	9	case	_	start_char=1022|end_char=1024
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1025|end_char=1028
+9	time	time	NOUN	NN	Number=Sing	6	nmod	_	start_char=1029|end_char=1033|SpaceAfter=No
+10	,	,	PUNCT	,	_	11	punct	_	start_char=1033|end_char=1034
+11	wished	wish	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1035|end_char=1041
+12	to	to	PART	TO	_	13	mark	_	start_char=1042|end_char=1044
+13	take	take	VERB	VB	VerbForm=Inf	11	xcomp	_	start_char=1045|end_char=1049
+14	Ford	Ford	PROPN	NNP	Number=Sing	13	obj	_	start_char=1050|end_char=1054
+15	beyond	beyond	ADP	IN	_	16	case	_	start_char=1055|end_char=1061
+16	automotive	automotive	NOUN	NN	Number=Sing	13	obl	_	start_char=1062|end_char=1072
+17	and	and	CCONJ	CC	_	18	cc	_	start_char=1073|end_char=1076
+18	transform	transform	VERB	VB	VerbForm=Inf	13	conj	_	start_char=1077|end_char=1086
+19	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	18	obj	_	start_char=1087|end_char=1089
+20	to	to	ADP	IN	_	25	case	_	start_char=1090|end_char=1092
+21	a	a	DET	DT	Definite=Ind|PronType=Art	25	det	_	start_char=1093|end_char=1094
+22	global	global	ADJ	JJ	Degree=Pos	25	amod	_	start_char=1095|end_char=1101
+23	consumer	consumer	NOUN	NN	Number=Sing	24	compound	_	start_char=1102|end_char=1110
+24	product	product	NOUN	NN	Number=Sing	25	compound	_	start_char=1111|end_char=1118
+25	company	company	NOUN	NN	Number=Sing	18	obl	_	start_char=1119|end_char=1126|SpaceAfter=No
+26	.	.	PUNCT	.	_	11	punct	_	start_char=1126|end_char=1127
+
+# text = Ford engaged and invested in different ventures.
+# sent_id = 11
+1	Ford	Ford	PROPN	NNP	Number=Sing	2	nsubj	_	start_char=1128|end_char=1132
+2	engaged	engage	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1133|end_char=1140
+3	and	and	CCONJ	CC	_	4	cc	_	start_char=1141|end_char=1144
+4	invested	invest	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	conj	_	start_char=1145|end_char=1153
+5	in	in	ADP	IN	_	7	case	_	start_char=1154|end_char=1156
+6	different	different	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1157|end_char=1166
+7	ventures	venture	NOUN	NNS	Number=Plur	2	obl	_	start_char=1167|end_char=1175|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=1175|end_char=1176
+
+# text = Eventually, this proved to be a distraction to the core business, automotive.
+# sent_id = 12
+1	Eventually	eventually	ADV	RB	_	4	advmod	_	start_char=1177|end_char=1187|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1187|end_char=1188
+3	this	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=1189|end_char=1193
+4	proved	prove	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1194|end_char=1200
+5	to	to	PART	TO	_	8	mark	_	start_char=1201|end_char=1203
+6	be	be	AUX	VB	VerbForm=Inf	8	cop	_	start_char=1204|end_char=1206
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=1207|end_char=1208
+8	distraction	distraction	NOUN	NN	Number=Sing	4	xcomp	_	start_char=1209|end_char=1220
+9	to	to	ADP	IN	_	12	case	_	start_char=1221|end_char=1223
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1224|end_char=1227
+11	core	core	NOUN	NN	Number=Sing	12	compound	_	start_char=1228|end_char=1232
+12	business	business	NOUN	NN	Number=Sing	8	nmod	_	start_char=1233|end_char=1241|SpaceAfter=No
+13	,	,	PUNCT	,	_	12	punct	_	start_char=1241|end_char=1242
+14	automotive	automotive	NOUN	NN	Number=Sing	12	appos	_	start_char=1243|end_char=1253|SpaceAfter=No
+15	.	.	PUNCT	.	_	4	punct	_	start_char=1253|end_char=1254
+
+# text = Insufficient investments were made in improving its product line.
+# sent_id = 13
+1	Insufficient	insufficient	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1255|end_char=1267
+2	investments	investment	NOUN	NNS	Number=Plur	4	nsubj:pass	_	start_char=1268|end_char=1279
+3	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	4	aux:pass	_	start_char=1280|end_char=1284
+4	made	make	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1285|end_char=1289
+5	in	in	SCONJ	IN	_	6	mark	_	start_char=1290|end_char=1292
+6	improving	improve	VERB	VBG	VerbForm=Ger	4	advcl	_	start_char=1293|end_char=1302
+7	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=1303|end_char=1306
+8	product	product	NOUN	NN	Number=Sing	9	compound	_	start_char=1307|end_char=1314
+9	line	line	NOUN	NN	Number=Sing	6	obj	_	start_char=1315|end_char=1319|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=1319|end_char=1320
+
+# text = And with so much focus on new ventures, Ford lost sight of the market forces changing the automotive landscape.
+# sent_id = 14
+1	And	and	CCONJ	CC	_	11	cc	_	start_char=1321|end_char=1324
+2	with	with	ADP	IN	_	5	case	_	start_char=1325|end_char=1329
+3	so	so	ADV	RB	_	4	advmod	_	start_char=1330|end_char=1332
+4	much	much	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1333|end_char=1337
+5	focus	focus	NOUN	NN	Number=Sing	11	obl	_	start_char=1338|end_char=1343
+6	on	on	ADP	IN	_	8	case	_	start_char=1344|end_char=1346
+7	new	new	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1347|end_char=1350
+8	ventures	venture	NOUN	NNS	Number=Plur	5	nmod	_	start_char=1351|end_char=1359|SpaceAfter=No
+9	,	,	PUNCT	,	_	5	punct	_	start_char=1359|end_char=1360
+10	Ford	Ford	PROPN	NNP	Number=Sing	11	nsubj	_	start_char=1361|end_char=1365
+11	lost	lose	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1366|end_char=1370
+12	sight	sight	NOUN	NN	Number=Sing	11	obj	_	start_char=1371|end_char=1376
+13	of	of	ADP	IN	_	16	case	_	start_char=1377|end_char=1379
+14	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1380|end_char=1383
+15	market	market	NOUN	NN	Number=Sing	16	compound	_	start_char=1384|end_char=1390
+16	forces	force	NOUN	NNS	Number=Plur	12	nmod	_	start_char=1391|end_char=1397
+17	changing	change	VERB	VBG	VerbForm=Ger	16	acl	_	start_char=1398|end_char=1406
+18	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=1407|end_char=1410
+19	automotive	automotive	ADJ	JJ	Degree=Pos	20	amod	_	start_char=1411|end_char=1421
+20	landscape	landscape	NOUN	NN	Number=Sing	17	obj	_	start_char=1422|end_char=1431|SpaceAfter=No
+21	.	.	PUNCT	.	_	11	punct	_	start_char=1431|end_char=1432
+
+# text = Ford had stopped producing the kinds of cars and trucks consumers wanted.
+# sent_id = 15
+1	Ford	Ford	PROPN	NNP	Number=Sing	3	nsubj	_	start_char=1433|end_char=1437
+2	had	have	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	aux	_	start_char=1438|end_char=1441
+3	stopped	stop	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=1442|end_char=1449
+4	producing	produce	VERB	VBG	VerbForm=Ger	3	xcomp	_	start_char=1450|end_char=1459
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1460|end_char=1463
+6	kinds	kind	NOUN	NNS	Number=Plur	4	obj	_	start_char=1464|end_char=1469
+7	of	of	ADP	IN	_	8	case	_	start_char=1470|end_char=1472
+8	cars	car	NOUN	NNS	Number=Plur	6	nmod	_	start_char=1473|end_char=1477
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=1478|end_char=1481
+10	trucks	truck	NOUN	NNS	Number=Plur	8	conj	_	start_char=1482|end_char=1488
+11	consumers	consumer	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=1489|end_char=1498
+12	wanted	want	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	8	acl:relcl	_	start_char=1499|end_char=1505|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=1505|end_char=1506
+
+# text = Toyota, on the other hand, focused its business on increased sales in the automotive sector only, and closed ranks to become a dangerous and growing competitor.
+# sent_id = 16
+1	Toyota	Toyota	PROPN	NNP	Number=Sing	8	nsubj	_	start_char=1507|end_char=1513|SpaceAfter=No
+2	,	,	PUNCT	,	_	8	punct	_	start_char=1513|end_char=1514
+3	on	on	ADP	IN	_	6	case	_	start_char=1515|end_char=1517
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1518|end_char=1521
+5	other	other	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1522|end_char=1527
+6	hand	hand	NOUN	NN	Number=Sing	8	obl	_	start_char=1528|end_char=1532|SpaceAfter=No
+7	,	,	PUNCT	,	_	6	punct	_	start_char=1532|end_char=1533
+8	focused	focus	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1534|end_char=1541
+9	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=1542|end_char=1545
+10	business	business	NOUN	NN	Number=Sing	8	obj	_	start_char=1546|end_char=1554
+11	on	on	ADP	IN	_	13	case	_	start_char=1555|end_char=1557
+12	increased	increase	VERB	VBN	Tense=Past|VerbForm=Part	13	amod	_	start_char=1558|end_char=1567
+13	sales	sale	NOUN	NNS	Number=Plur	8	obl	_	start_char=1568|end_char=1573
+14	in	in	ADP	IN	_	17	case	_	start_char=1574|end_char=1576
+15	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=1577|end_char=1580
+16	automotive	automotive	NOUN	NN	Number=Sing	17	compound	_	start_char=1581|end_char=1591
+17	sector	sector	NOUN	NN	Number=Sing	13	nmod	_	start_char=1592|end_char=1598
+18	only	only	ADV	RB	_	17	advmod	_	start_char=1599|end_char=1603|SpaceAfter=No
+19	,	,	PUNCT	,	_	21	punct	_	start_char=1603|end_char=1604
+20	and	and	CCONJ	CC	_	21	cc	_	start_char=1605|end_char=1608
+21	closed	close	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	8	conj	_	start_char=1609|end_char=1615
+22	ranks	rank	NOUN	NNS	Number=Plur	21	obj	_	start_char=1616|end_char=1621
+23	to	to	PART	TO	_	24	mark	_	start_char=1622|end_char=1624
+24	become	become	VERB	VB	VerbForm=Inf	21	advcl	_	start_char=1625|end_char=1631
+25	a	a	DET	DT	Definite=Ind|PronType=Art	29	det	_	start_char=1632|end_char=1633
+26	dangerous	dangerous	ADJ	JJ	Degree=Pos	29	amod	_	start_char=1634|end_char=1643
+27	and	and	CCONJ	CC	_	28	cc	_	start_char=1644|end_char=1647
+28	growing	grow	VERB	VBG	VerbForm=Ger	26	conj	_	start_char=1648|end_char=1655
+29	competitor	competitor	NOUN	NN	Number=Sing	24	xcomp	_	start_char=1656|end_char=1666|SpaceAfter=No
+30	.	.	PUNCT	.	_	8	punct	_	start_char=1666|end_char=1667|SpacesAfter=\n\n\t
+
+# text = I do believe either option can be relevant for different people or organizations at different phases of their life.
+# sent_id = 17
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=1670|end_char=1671
+2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=1672|end_char=1674
+3	believe	believe	VERB	VB	VerbForm=Inf	0	root	_	start_char=1675|end_char=1682
+4	either	either	DET	DT	_	5	det	_	start_char=1683|end_char=1689
+5	option	option	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1690|end_char=1696
+6	can	can	AUX	MD	VerbForm=Fin	8	aux	_	start_char=1697|end_char=1700
+7	be	be	AUX	VB	VerbForm=Inf	8	cop	_	start_char=1701|end_char=1703
+8	relevant	relevant	ADJ	JJ	Degree=Pos	3	ccomp	_	start_char=1704|end_char=1712
+9	for	for	ADP	IN	_	11	case	_	start_char=1713|end_char=1716
+10	different	different	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1717|end_char=1726
+11	people	person	NOUN	NNS	Number=Plur	8	obl	_	start_char=1727|end_char=1733
+12	or	or	CCONJ	CC	_	13	cc	_	start_char=1734|end_char=1736
+13	organizations	organization	NOUN	NNS	Number=Plur	11	conj	_	start_char=1737|end_char=1750
+14	at	at	ADP	IN	_	16	case	_	start_char=1751|end_char=1753
+15	different	different	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1754|end_char=1763
+16	phases	phase	NOUN	NNS	Number=Plur	8	obl	_	start_char=1764|end_char=1770
+17	of	of	ADP	IN	_	19	case	_	start_char=1771|end_char=1773
+18	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	19	nmod:poss	_	start_char=1774|end_char=1779
+19	life	life	NOUN	NN	Number=Sing	16	nmod	_	start_char=1780|end_char=1784|SpaceAfter=No
+20	.	.	PUNCT	.	_	3	punct	_	start_char=1784|end_char=1785
+
+# text = Sometimes, people can use something they do well but still take risks.
+# sent_id = 18
+1	Sometimes	sometimes	ADV	RB	_	5	advmod	_	start_char=1786|end_char=1795|SpaceAfter=No
+2	,	,	PUNCT	,	_	5	punct	_	start_char=1795|end_char=1796
+3	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1797|end_char=1803
+4	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1804|end_char=1807
+5	use	use	VERB	VB	VerbForm=Inf	0	root	_	start_char=1808|end_char=1811
+6	something	something	PRON	NN	Number=Sing|PronType=Ind	5	obj	_	start_char=1812|end_char=1821
+7	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	8	nsubj	_	start_char=1822|end_char=1826
+8	do	do	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	start_char=1827|end_char=1829
+9	well	well	ADV	RB	Degree=Pos	8	advmod	_	start_char=1830|end_char=1834
+10	but	but	CCONJ	CC	_	12	cc	_	start_char=1835|end_char=1838
+11	still	still	ADV	RB	_	12	advmod	_	start_char=1839|end_char=1844
+12	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	start_char=1845|end_char=1849
+13	risks	risk	NOUN	NNS	Number=Plur	12	obj	_	start_char=1850|end_char=1855|SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	start_char=1855|end_char=1856
+
+# text = I would cite the example of Apple, led by CEO Steve Jobs.
+# sent_id = 19
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=1857|end_char=1858
+2	would	would	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1859|end_char=1864
+3	cite	cite	VERB	VB	VerbForm=Inf	0	root	_	start_char=1865|end_char=1869
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1870|end_char=1873
+5	example	example	NOUN	NN	Number=Sing	3	obj	_	start_char=1874|end_char=1881
+6	of	of	ADP	IN	_	7	case	_	start_char=1882|end_char=1884
+7	Apple	Apple	PROPN	NNP	Number=Sing	5	nmod	_	start_char=1885|end_char=1890|SpaceAfter=No
+8	,	,	PUNCT	,	_	5	punct	_	start_char=1890|end_char=1891
+9	led	lead	VERB	VBN	Tense=Past|VerbForm=Part	5	acl	_	start_char=1892|end_char=1895
+10	by	by	ADP	IN	_	12	case	_	start_char=1896|end_char=1898
+11	CEO	ceo	NOUN	NN	Number=Sing	12	compound	_	start_char=1899|end_char=1902
+12	Steve	Steve	PROPN	NNP	Number=Sing	9	obl	_	start_char=1903|end_char=1908
+13	Jobs	Jobs	PROPN	NNP	Number=Sing	12	flat	_	start_char=1909|end_char=1913|SpaceAfter=No
+14	.	.	PUNCT	.	_	3	punct	_	start_char=1913|end_char=1914
+
+# text = While successful early on thanks primarily to its ease of use and its attractive design, Apple computers became largely irrelevant when other options came to the market.
+# sent_id = 20
+1	While	while	SCONJ	IN	_	2	mark	_	start_char=1915|end_char=1920
+2	successful	successful	ADJ	JJ	Degree=Pos	19	advcl	_	start_char=1921|end_char=1931
+3	early	early	ADV	RB	Degree=Pos	2	advmod	_	start_char=1932|end_char=1937
+4	on	on	ADP	IN	_	5	case	_	start_char=1938|end_char=1940
+5	thanks	thanks	NOUN	NNS	Number=Plur	2	obl	_	start_char=1941|end_char=1947
+6	primarily	primarily	ADV	RB	_	9	advmod	_	start_char=1948|end_char=1957
+7	to	to	ADP	IN	_	9	case	_	start_char=1958|end_char=1960
+8	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=1961|end_char=1964
+9	ease	ease	NOUN	NN	Number=Sing	5	nmod	_	start_char=1965|end_char=1969
+10	of	of	ADP	IN	_	11	case	_	start_char=1970|end_char=1972
+11	use	use	NOUN	NN	Number=Sing	9	nmod	_	start_char=1973|end_char=1976
+12	and	and	CCONJ	CC	_	15	cc	_	start_char=1977|end_char=1980
+13	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=1981|end_char=1984
+14	attractive	attractive	ADJ	JJ	Degree=Pos	15	amod	_	start_char=1985|end_char=1995
+15	design	design	NOUN	NN	Number=Sing	9	conj	_	start_char=1996|end_char=2002|SpaceAfter=No
+16	,	,	PUNCT	,	_	2	punct	_	start_char=2002|end_char=2003
+17	Apple	Apple	PROPN	NNP	Number=Sing	18	compound	_	start_char=2004|end_char=2009
+18	computers	computer	NOUN	NNS	Number=Plur	19	nsubj	_	start_char=2010|end_char=2019
+19	became	become	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=2020|end_char=2026
+20	largely	largely	ADV	RB	_	21	advmod	_	start_char=2027|end_char=2034
+21	irrelevant	irrelevant	ADJ	JJ	Degree=Pos	19	xcomp	_	start_char=2035|end_char=2045
+22	when	when	ADV	WRB	PronType=Int	25	advmod	_	start_char=2046|end_char=2050
+23	other	other	ADJ	JJ	Degree=Pos	24	amod	_	start_char=2051|end_char=2056
+24	options	option	NOUN	NNS	Number=Plur	25	nsubj	_	start_char=2057|end_char=2064
+25	came	come	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	21	advcl	_	start_char=2065|end_char=2069
+26	to	to	ADP	IN	_	28	case	_	start_char=2070|end_char=2072
+27	the	the	DET	DT	Definite=Def|PronType=Art	28	det	_	start_char=2073|end_char=2076
+28	market	market	NOUN	NN	Number=Sing	25	obl	_	start_char=2077|end_char=2083|SpaceAfter=No
+29	.	.	PUNCT	.	_	19	punct	_	start_char=2083|end_char=2084
+
+# text = Recently, Apple took advantage an emerging market in digital music downloads and designed the now famous iPod.
+# sent_id = 21
+1	Recently	recently	ADV	RB	_	4	advmod	_	start_char=2085|end_char=2093|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=2093|end_char=2094
+3	Apple	Apple	PROPN	NNP	Number=Sing	4	nsubj	_	start_char=2095|end_char=2100
+4	took	take	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=2101|end_char=2105
+5	advantage	advantage	NOUN	NN	Number=Sing	4	obj	_	start_char=2106|end_char=2115
+6	an	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=2116|end_char=2118
+7	emerging	emerge	ADJ	JJ	Degree=Pos	8	amod	_	start_char=2119|end_char=2127
+8	market	market	NOUN	NN	Number=Sing	4	obj	_	start_char=2128|end_char=2134
+9	in	in	ADP	IN	_	12	case	_	start_char=2135|end_char=2137
+10	digital	digital	ADJ	JJ	Degree=Pos	12	amod	_	start_char=2138|end_char=2145
+11	music	music	NOUN	NN	Number=Sing	12	compound	_	start_char=2146|end_char=2151
+12	downloads	download	NOUN	NNS	Number=Plur	8	nmod	_	start_char=2152|end_char=2161
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=2162|end_char=2165
+14	designed	design	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	conj	_	start_char=2166|end_char=2174
+15	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=2175|end_char=2178
+16	now	now	ADV	RB	_	17	advmod	_	start_char=2179|end_char=2182
+17	famous	famous	ADJ	JJ	Degree=Pos	18	amod	_	start_char=2183|end_char=2189
+18	iPod	ipod	NOUN	NN	Number=Sing	14	obj	_	start_char=2190|end_char=2194|SpaceAfter=No
+19	.	.	PUNCT	.	_	4	punct	_	start_char=2194|end_char=2195
+
+# text = The iPod leveraged Apple's legendary design and ease of use and became an unsurpassed competitor.
+# sent_id = 22
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=2196|end_char=2199
+2	iPod	ipod	NOUN	NN	Number=Sing	3	nsubj	_	start_char=2200|end_char=2204
+3	leveraged	leverage	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=2205|end_char=2214
+4-5	Apple's	_	_	_	_	_	_	_	start_char=2215|end_char=2222
+4	Apple	Apple	PROPN	NNP	Number=Sing	7	nmod:poss	_	start_char=2215|end_char=2220
+5	's	's	PART	POS	_	4	case	_	start_char=2220|end_char=2222
+6	legendary	legendary	ADJ	JJ	Degree=Pos	7	amod	_	start_char=2223|end_char=2232
+7	design	design	NOUN	NN	Number=Sing	3	obj	_	start_char=2233|end_char=2239
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=2240|end_char=2243
+9	ease	ease	NOUN	NN	Number=Sing	7	conj	_	start_char=2244|end_char=2248
+10	of	of	ADP	IN	_	11	case	_	start_char=2249|end_char=2251
+11	use	use	NOUN	NN	Number=Sing	9	nmod	_	start_char=2252|end_char=2255
+12	and	and	CCONJ	CC	_	13	cc	_	start_char=2256|end_char=2259
+13	became	become	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	conj	_	start_char=2260|end_char=2266
+14	an	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=2267|end_char=2269
+15	unsurpassed	unsurpassed	ADJ	JJ	Degree=Pos	16	amod	_	start_char=2270|end_char=2281
+16	competitor	competitor	NOUN	NN	Number=Sing	13	xcomp	_	start_char=2282|end_char=2292|SpaceAfter=No
+17	.	.	PUNCT	.	_	3	punct	_	start_char=2292|end_char=2293
+
+# text = In this case, Apple took something they knew how to do well (design, ease of use) and still took risks venturing on a completely new market (digital music download) beyond their core market.
+# sent_id = 23
+1	In	in	ADP	IN	_	3	case	_	start_char=2294|end_char=2296
+2	this	this	DET	DT	Number=Sing|PronType=Dem	3	det	_	start_char=2297|end_char=2301
+3	case	case	NOUN	NN	Number=Sing	6	obl	_	start_char=2302|end_char=2306|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=2306|end_char=2307
+5	Apple	Apple	PROPN	NNP	Number=Sing	6	nsubj	_	start_char=2308|end_char=2313
+6	took	take	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=2314|end_char=2318
+7	something	something	PRON	NN	Number=Sing|PronType=Ind	6	obj	_	start_char=2319|end_char=2328
+8	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	9	nsubj	_	start_char=2329|end_char=2333
+9	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	7	acl:relcl	_	start_char=2334|end_char=2338
+10	how	how	ADV	WRB	PronType=Int	9	obj	_	start_char=2339|end_char=2342
+11	to	to	PART	TO	_	12	mark	_	start_char=2343|end_char=2345
+12	do	do	VERB	VB	VerbForm=Inf	10	acl	_	start_char=2346|end_char=2348
+13	well	well	ADV	RB	Degree=Pos	12	advmod	_	start_char=2349|end_char=2353
+14	(	(	PUNCT	-LRB-	_	15	punct	_	start_char=2354|end_char=2355|SpaceAfter=No
+15	design	design	NOUN	NN	Number=Sing	7	parataxis	_	start_char=2355|end_char=2361|SpaceAfter=No
+16	,	,	PUNCT	,	_	17	punct	_	start_char=2361|end_char=2362
+17	ease	ease	NOUN	NN	Number=Sing	15	conj	_	start_char=2363|end_char=2367
+18	of	of	ADP	IN	_	19	case	_	start_char=2368|end_char=2370
+19	use	use	NOUN	NN	Number=Sing	17	nmod	_	start_char=2371|end_char=2374|SpaceAfter=No
+20	)	)	PUNCT	-RRB-	_	15	punct	_	start_char=2374|end_char=2375
+21	and	and	CCONJ	CC	_	23	cc	_	start_char=2376|end_char=2379
+22	still	still	ADV	RB	_	23	advmod	_	start_char=2380|end_char=2385
+23	took	take	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	6	conj	_	start_char=2386|end_char=2390
+24	risks	risk	NOUN	NNS	Number=Plur	23	obj	_	start_char=2391|end_char=2396
+25	venturing	venture	VERB	VBG	VerbForm=Ger	23	advcl	_	start_char=2397|end_char=2406
+26	on	on	ADP	IN	_	30	case	_	start_char=2407|end_char=2409
+27	a	a	DET	DT	Definite=Ind|PronType=Art	30	det	_	start_char=2410|end_char=2411
+28	completely	completely	ADV	RB	_	29	advmod	_	start_char=2412|end_char=2422
+29	new	new	ADJ	JJ	Degree=Pos	30	amod	_	start_char=2423|end_char=2426
+30	market	market	NOUN	NN	Number=Sing	25	obl	_	start_char=2427|end_char=2433
+31	(	(	PUNCT	-LRB-	_	34	punct	_	start_char=2434|end_char=2435|SpaceAfter=No
+32	digital	digital	ADJ	JJ	Degree=Pos	34	amod	_	start_char=2435|end_char=2442
+33	music	music	NOUN	NN	Number=Sing	34	compound	_	start_char=2443|end_char=2448
+34	download	download	NOUN	NN	Number=Sing	30	appos	_	start_char=2449|end_char=2457|SpaceAfter=No
+35	)	)	PUNCT	-RRB-	_	34	punct	_	start_char=2457|end_char=2458
+36	beyond	beyond	ADP	IN	_	39	case	_	start_char=2459|end_char=2465
+37	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	39	nmod:poss	_	start_char=2466|end_char=2471
+38	core	core	NOUN	NN	Number=Sing	39	compound	_	start_char=2472|end_char=2476
+39	market	market	NOUN	NN	Number=Sing	25	obl	_	start_char=2477|end_char=2483|SpaceAfter=No
+40	.	.	PUNCT	.	_	6	punct	_	start_char=2483|end_char=2484|SpaceAfter=No
+

@@ -1,0 +1,468 @@
+# text = I disagree with statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=10
+3	with	with	ADP	IN	_	4	case	_	start_char=11|end_char=15
+4	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=16|end_char=25|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	start_char=25|end_char=26
+
+# text = In my opinion the best way to travel is alone or in a small group of people that have approximately the same degree of knowledge of the region.
+# sent_id = 1
+1	In	in	ADP	IN	_	3	case	_	start_char=27|end_char=29
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=30|end_char=32
+3	opinion	opinion	NOUN	NN	Number=Sing	10	obl	_	start_char=33|end_char=40
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=41|end_char=44
+5	best	good	ADJ	JJS	Degree=Sup	6	amod	_	start_char=45|end_char=49
+6	way	way	NOUN	NN	Number=Sing	10	nsubj	_	start_char=50|end_char=53
+7	to	to	PART	TO	_	8	mark	_	start_char=54|end_char=56
+8	travel	travel	VERB	VB	VerbForm=Inf	6	acl	_	start_char=57|end_char=63
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=64|end_char=66
+10	alone	alone	ADJ	JJ	Degree=Pos	0	root	_	start_char=67|end_char=72
+11	or	or	CCONJ	CC	_	15	cc	_	start_char=73|end_char=75
+12	in	in	ADP	IN	_	15	case	_	start_char=76|end_char=78
+13	a	a	DET	DT	Definite=Ind|PronType=Art	15	det	_	start_char=79|end_char=80
+14	small	small	ADJ	JJ	Degree=Pos	15	amod	_	start_char=81|end_char=86
+15	group	group	NOUN	NN	Number=Sing	10	conj	_	start_char=87|end_char=92
+16	of	of	ADP	IN	_	17	case	_	start_char=93|end_char=95
+17	people	person	NOUN	NNS	Number=Plur	15	nmod	_	start_char=96|end_char=102
+18	that	that	PRON	WDT	PronType=Rel	19	nsubj	_	start_char=103|end_char=107
+19	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	acl:relcl	_	start_char=108|end_char=112
+20	approximately	approximately	ADV	RB	_	23	advmod	_	start_char=113|end_char=126
+21	the	the	DET	DT	Definite=Def|PronType=Art	23	det	_	start_char=127|end_char=130
+22	same	same	ADJ	JJ	Degree=Pos	23	amod	_	start_char=131|end_char=135
+23	degree	degree	NOUN	NN	Number=Sing	19	obj	_	start_char=136|end_char=142
+24	of	of	ADP	IN	_	25	case	_	start_char=143|end_char=145
+25	knowledge	knowledge	NOUN	NN	Number=Sing	23	nmod	_	start_char=146|end_char=155
+26	of	of	ADP	IN	_	28	case	_	start_char=156|end_char=158
+27	the	the	DET	DT	Definite=Def|PronType=Art	28	det	_	start_char=159|end_char=162
+28	region	region	NOUN	NN	Number=Sing	25	nmod	_	start_char=163|end_char=169|SpaceAfter=No
+29	.	.	PUNCT	.	_	10	punct	_	start_char=169|end_char=170|SpacesAfter=\s\n
+
+# text = There are several reasons for my belief.
+# sent_id = 2
+1	There	there	PRON	EX	_	2	expl	_	start_char=172|end_char=177
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=178|end_char=181
+3	several	several	ADJ	JJ	Degree=Pos	4	amod	_	start_char=182|end_char=189
+4	reasons	reason	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=190|end_char=197
+5	for	for	ADP	IN	_	7	case	_	start_char=198|end_char=201
+6	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=202|end_char=204
+7	belief	belief	NOUN	NN	Number=Sing	4	nmod	_	start_char=205|end_char=211|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=211|end_char=212
+
+# text = First of all, a tour guide will protect the traveller from most interaction with and exposure to the local inhabitants by organising transportation, accomodation, food etc.
+# sent_id = 3
+1	First	first	ADV	RB	NumType=Ord	9	advmod	_	start_char=213|end_char=218
+2	of	of	ADP	IN	_	3	case	_	start_char=219|end_char=221
+3	all	all	DET	DT	_	1	obl	_	start_char=222|end_char=225|SpaceAfter=No
+4	,	,	PUNCT	,	_	1	punct	_	start_char=225|end_char=226
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=227|end_char=228
+6	tour	tour	NOUN	NN	Number=Sing	7	compound	_	start_char=229|end_char=233
+7	guide	guide	NOUN	NN	Number=Sing	9	nsubj	_	start_char=234|end_char=239
+8	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=240|end_char=244
+9	protect	protect	VERB	VB	VerbForm=Inf	0	root	_	start_char=245|end_char=252
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=253|end_char=256
+11	traveller	traveller	NOUN	NN	Number=Sing	9	obj	_	start_char=257|end_char=266
+12	from	from	ADP	IN	_	14	case	_	start_char=267|end_char=271
+13	most	most	ADJ	JJS	Degree=Sup	14	amod	_	start_char=272|end_char=276
+14	interaction	interaction	NOUN	NN	Number=Sing	9	obl	_	start_char=277|end_char=288
+15	with	with	ADP	IN	_	14	nmod	_	start_char=289|end_char=293
+16	and	and	CCONJ	CC	_	17	cc	_	start_char=294|end_char=297
+17	exposure	exposure	NOUN	NN	Number=Sing	14	conj	_	start_char=298|end_char=306
+18	to	to	ADP	IN	_	21	case	_	start_char=307|end_char=309
+19	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=310|end_char=313
+20	local	local	ADJ	JJ	Degree=Pos	21	amod	_	start_char=314|end_char=319
+21	inhabitants	inhabitant	NOUN	NNS	Number=Plur	17	nmod	_	start_char=320|end_char=331
+22	by	by	SCONJ	IN	_	23	mark	_	start_char=332|end_char=334
+23	organising	organise	VERB	VBG	VerbForm=Ger	9	advcl	_	start_char=335|end_char=345
+24	transportation	transportation	NOUN	NN	Number=Sing	23	obj	_	start_char=346|end_char=360|SpaceAfter=No
+25	,	,	PUNCT	,	_	26	punct	_	start_char=360|end_char=361
+26	accomodation	accomodation	NOUN	NN	Number=Sing	24	conj	_	start_char=362|end_char=374|SpaceAfter=No
+27	,	,	PUNCT	,	_	28	punct	_	start_char=374|end_char=375
+28	food	food	NOUN	NN	Number=Sing	24	conj	_	start_char=376|end_char=380
+29	etc	etc.	NOUN	FW	Abbr=Yes|Number=Plur	24	conj	_	start_char=381|end_char=384|SpaceAfter=No
+30	.	.	PUNCT	.	_	9	punct	_	start_char=384|end_char=385
+
+# text = This is, of course, convenient and efficient but it often means that the traveller will not use the local language nor will he encounter local customs of communication and everyday life.
+# sent_id = 4
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	7	nsubj	_	start_char=386|end_char=390
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=391|end_char=393|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=393|end_char=394
+4	of	of	ADV	IN	_	7	advmod	_	start_char=395|end_char=397
+5	course	course	NOUN	NN	Number=Sing	4	fixed	_	start_char=398|end_char=404|SpaceAfter=No
+6	,	,	PUNCT	,	_	7	punct	_	start_char=404|end_char=405
+7	convenient	convenient	ADJ	JJ	Degree=Pos	0	root	_	start_char=406|end_char=416
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=417|end_char=420
+9	efficient	efficient	ADJ	JJ	Degree=Pos	7	conj	_	start_char=421|end_char=430
+10	but	but	CCONJ	CC	_	13	cc	_	start_char=431|end_char=434
+11	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	start_char=435|end_char=437
+12	often	often	ADV	RB	Degree=Pos	13	advmod	_	start_char=438|end_char=443
+13	means	mean	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	start_char=444|end_char=449
+14	that	that	SCONJ	IN	_	19	mark	_	start_char=450|end_char=454
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=455|end_char=458
+16	traveller	traveller	NOUN	NN	Number=Sing	19	nsubj	_	start_char=459|end_char=468
+17	will	will	AUX	MD	VerbForm=Fin	19	aux	_	start_char=469|end_char=473
+18	not	not	PART	RB	_	19	advmod	_	start_char=474|end_char=477
+19	use	use	VERB	VB	VerbForm=Inf	13	ccomp	_	start_char=478|end_char=481
+20	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=482|end_char=485
+21	local	local	ADJ	JJ	Degree=Pos	22	amod	_	start_char=486|end_char=491
+22	language	language	NOUN	NN	Number=Sing	19	obj	_	start_char=492|end_char=500
+23	nor	nor	CCONJ	CC	_	26	cc	_	start_char=501|end_char=504
+24	will	will	AUX	MD	VerbForm=Fin	26	aux	_	start_char=505|end_char=509
+25	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	26	nsubj	_	start_char=510|end_char=512
+26	encounter	encounter	VERB	VB	VerbForm=Inf	19	conj	_	start_char=513|end_char=522
+27	local	local	ADJ	JJ	Degree=Pos	28	amod	_	start_char=523|end_char=528
+28	customs	custom	NOUN	NNS	Number=Plur	26	obj	_	start_char=529|end_char=536
+29	of	of	ADP	IN	_	30	case	_	start_char=537|end_char=539
+30	communication	communication	NOUN	NN	Number=Sing	28	nmod	_	start_char=540|end_char=553
+31	and	and	CCONJ	CC	_	33	cc	_	start_char=554|end_char=557
+32	everyday	everyday	ADJ	JJ	Degree=Pos	33	amod	_	start_char=558|end_char=566
+33	life	life	NOUN	NN	Number=Sing	30	conj	_	start_char=567|end_char=571|SpaceAfter=No
+34	.	.	PUNCT	.	_	7	punct	_	start_char=571|end_char=572
+
+# text = Thus, he misses out on many new experiences and cultural insights.
+# sent_id = 5
+1	Thus	thus	ADV	RB	_	4	advmod	_	start_char=573|end_char=577|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=577|end_char=578
+3	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=579|end_char=581
+4	misses	miss	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=582|end_char=588
+5	out	out	ADP	RP	_	4	compound:prt	_	start_char=589|end_char=592
+6	on	on	ADP	IN	_	9	case	_	start_char=593|end_char=595
+7	many	many	ADJ	JJ	Degree=Pos	9	amod	_	start_char=596|end_char=600
+8	new	new	ADJ	JJ	Degree=Pos	9	amod	_	start_char=601|end_char=604
+9	experiences	experience	NOUN	NNS	Number=Plur	4	obl	_	start_char=605|end_char=616
+10	and	and	CCONJ	CC	_	12	cc	_	start_char=617|end_char=620
+11	cultural	cultural	ADJ	JJ	Degree=Pos	12	amod	_	start_char=621|end_char=629
+12	insights	insight	NOUN	NNS	Number=Plur	9	conj	_	start_char=630|end_char=638|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=638|end_char=639
+
+# text = For example, when a friend and I were travelling in Turkey on our own, we had to learn a couple of Turkish phrases in order to communicate with local peasants, and the priceless reward was that we were invited to stay with the family for a couple of days and experience how life in rural Turkey really is like.
+# sent_id = 6
+1	For	for	ADP	IN	_	2	case	_	start_char=640|end_char=643
+2	example	example	NOUN	NN	Number=Sing	18	obl	_	start_char=644|end_char=651|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=651|end_char=652
+4	when	when	ADV	WRB	PronType=Int	10	advmod	_	start_char=653|end_char=657
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=658|end_char=659
+6	friend	friend	NOUN	NN	Number=Sing	10	nsubj	_	start_char=660|end_char=666
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=667|end_char=670
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	conj	_	start_char=671|end_char=672
+9	were	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	aux	_	start_char=673|end_char=677
+10	travelling	travel	VERB	VBG	Tense=Pres|VerbForm=Part	18	advcl	_	start_char=678|end_char=688
+11	in	in	ADP	IN	_	12	case	_	start_char=689|end_char=691
+12	Turkey	Turkey	PROPN	NNP	Number=Sing	10	obl	_	start_char=692|end_char=698
+13	on	on	ADP	IN	_	15	case	_	start_char=699|end_char=701
+14	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=702|end_char=705
+15	own	own	ADJ	JJ	Degree=Pos	10	obl	_	start_char=706|end_char=709|SpaceAfter=No
+16	,	,	PUNCT	,	_	10	punct	_	start_char=709|end_char=710
+17	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	18	nsubj	_	start_char=711|end_char=713
+18	had	have	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=714|end_char=717
+19	to	to	PART	TO	_	20	mark	_	start_char=718|end_char=720
+20	learn	learn	VERB	VB	VerbForm=Inf	18	xcomp	_	start_char=721|end_char=726
+21	a	a	DET	DT	Definite=Ind|PronType=Art	22	det	_	start_char=727|end_char=728
+22	couple	couple	NOUN	NN	Number=Sing	20	obj	_	start_char=729|end_char=735
+23	of	of	ADP	IN	_	25	case	_	start_char=736|end_char=738
+24	Turkish	Turkish	ADJ	JJ	Degree=Pos	25	amod	_	start_char=739|end_char=746
+25	phrases	phrase	NOUN	NNS	Number=Plur	22	nmod	_	start_char=747|end_char=754
+26	in	in	ADP	IN	_	29	mark	_	start_char=755|end_char=757
+27	order	order	NOUN	NN	Number=Sing	26	fixed	_	start_char=758|end_char=763
+28	to	to	PART	TO	_	29	mark	_	start_char=764|end_char=766
+29	communicate	communicate	VERB	VB	VerbForm=Inf	20	advcl	_	start_char=767|end_char=778
+30	with	with	ADP	IN	_	32	case	_	start_char=779|end_char=783
+31	local	local	ADJ	JJ	Degree=Pos	32	amod	_	start_char=784|end_char=789
+32	peasants	peasant	NOUN	NNS	Number=Plur	29	obl	_	start_char=790|end_char=798|SpaceAfter=No
+33	,	,	PUNCT	,	_	42	punct	_	start_char=798|end_char=799
+34	and	and	CCONJ	CC	_	42	cc	_	start_char=800|end_char=803
+35	the	the	DET	DT	Definite=Def|PronType=Art	37	det	_	start_char=804|end_char=807
+36	priceless	priceless	ADJ	JJ	Degree=Pos	37	amod	_	start_char=808|end_char=817
+37	reward	reward	NOUN	NN	Number=Sing	42	nsubj:outer	_	start_char=818|end_char=824
+38	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	42	cop	_	start_char=825|end_char=828
+39	that	that	SCONJ	IN	_	42	mark	_	start_char=829|end_char=833
+40	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	42	nsubj:pass	_	start_char=834|end_char=836
+41	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	42	aux:pass	_	start_char=837|end_char=841
+42	invited	invite	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	18	conj	_	start_char=842|end_char=849
+43	to	to	PART	TO	_	44	mark	_	start_char=850|end_char=852
+44	stay	stay	VERB	VB	VerbForm=Inf	42	xcomp	_	start_char=853|end_char=857
+45	with	with	ADP	IN	_	47	case	_	start_char=858|end_char=862
+46	the	the	DET	DT	Definite=Def|PronType=Art	47	det	_	start_char=863|end_char=866
+47	family	family	NOUN	NN	Number=Sing	44	obl	_	start_char=867|end_char=873
+48	for	for	ADP	IN	_	50	case	_	start_char=874|end_char=877
+49	a	a	DET	DT	Definite=Ind|PronType=Art	50	det	_	start_char=878|end_char=879
+50	couple	couple	NOUN	NN	Number=Sing	44	obl	_	start_char=880|end_char=886
+51	of	of	ADP	IN	_	52	case	_	start_char=887|end_char=889
+52	days	day	NOUN	NNS	Number=Plur	50	nmod	_	start_char=890|end_char=894
+53	and	and	CCONJ	CC	_	54	cc	_	start_char=895|end_char=898
+54	experience	experience	VERB	VB	VerbForm=Inf	44	conj	_	start_char=899|end_char=909
+55	how	how	ADV	WRB	PronType=Int	56	advmod	_	start_char=910|end_char=913
+56	life	life	NOUN	NN	Number=Sing	61	nsubj	_	start_char=914|end_char=918
+57	in	in	ADP	IN	_	59	case	_	start_char=919|end_char=921
+58	rural	rural	ADJ	JJ	Degree=Pos	59	amod	_	start_char=922|end_char=927
+59	Turkey	Turkey	PROPN	NNP	Number=Sing	56	nmod	_	start_char=928|end_char=934
+60	really	really	ADV	RB	_	61	advmod	_	start_char=935|end_char=941
+61	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	54	ccomp	_	start_char=942|end_char=944
+62	like	like	INTJ	UH	_	61	compound:prt	_	start_char=945|end_char=949|SpaceAfter=No
+63	.	.	PUNCT	.	_	18	punct	_	start_char=949|end_char=950
+
+# text = This would not happen when travelling with a tour guide, using prearranged facilities and no need to talk to the local people.
+# sent_id = 7
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=951|end_char=955
+2	would	would	AUX	MD	VerbForm=Fin	4	aux	_	start_char=956|end_char=961
+3	not	not	PART	RB	_	4	advmod	_	start_char=962|end_char=965
+4	happen	happen	VERB	VB	VerbForm=Inf	0	root	_	start_char=966|end_char=972
+5	when	when	ADV	WRB	PronType=Int	6	advmod	_	start_char=973|end_char=977
+6	travelling	travel	VERB	VBG	VerbForm=Ger	4	advcl	_	start_char=978|end_char=988
+7	with	with	ADP	IN	_	10	case	_	start_char=989|end_char=993
+8	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=994|end_char=995
+9	tour	tour	NOUN	NN	Number=Sing	10	compound	_	start_char=996|end_char=1000
+10	guide	guide	NOUN	NN	Number=Sing	6	obl	_	start_char=1001|end_char=1006|SpaceAfter=No
+11	,	,	PUNCT	,	_	12	punct	_	start_char=1006|end_char=1007
+12	using	use	VERB	VBG	VerbForm=Ger	6	advcl	_	start_char=1008|end_char=1013
+13	prearranged	prearrange	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1014|end_char=1025
+14	facilities	facility	NOUN	NNS	Number=Plur	12	obj	_	start_char=1026|end_char=1036
+15	and	and	CCONJ	CC	_	17	cc	_	start_char=1037|end_char=1040
+16	no	no	DET	DT	_	17	det	_	start_char=1041|end_char=1043
+17	need	need	NOUN	NN	Number=Sing	14	conj	_	start_char=1044|end_char=1048
+18	to	to	PART	TO	_	19	mark	_	start_char=1049|end_char=1051
+19	talk	talk	VERB	VB	VerbForm=Inf	17	acl	_	start_char=1052|end_char=1056
+20	to	to	ADP	IN	_	23	case	_	start_char=1057|end_char=1059
+21	the	the	DET	DT	Definite=Def|PronType=Art	23	det	_	start_char=1060|end_char=1063
+22	local	local	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1064|end_char=1069
+23	people	person	NOUN	NNS	Number=Plur	19	obl	_	start_char=1070|end_char=1076|SpaceAfter=No
+24	.	.	PUNCT	.	_	4	punct	_	start_char=1076|end_char=1077|SpacesAfter=\n
+
+# text = Second, a tour guide will have specific ideas on what to show and what to hide of a country.
+# sent_id = 8
+1	Second	second	ADV	RB	NumType=Ord	7	advmod	_	start_char=1078|end_char=1084|SpaceAfter=No
+2	,	,	PUNCT	,	_	7	punct	_	start_char=1084|end_char=1085
+3	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1086|end_char=1087
+4	tour	tour	NOUN	NN	Number=Sing	5	compound	_	start_char=1088|end_char=1092
+5	guide	guide	NOUN	NN	Number=Sing	7	nsubj	_	start_char=1093|end_char=1098
+6	will	will	AUX	MD	VerbForm=Fin	7	aux	_	start_char=1099|end_char=1103
+7	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=1104|end_char=1108
+8	specific	specific	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1109|end_char=1117
+9	ideas	idea	NOUN	NNS	Number=Plur	7	obj	_	start_char=1118|end_char=1123
+10	on	on	ADP	IN	_	13	mark	_	start_char=1124|end_char=1126
+11	what	what	PRON	WP	PronType=Int	13	obj	_	start_char=1127|end_char=1131
+12	to	to	PART	TO	_	13	mark	_	start_char=1132|end_char=1134
+13	show	show	VERB	VB	VerbForm=Inf	9	acl	_	start_char=1135|end_char=1139
+14	and	and	CCONJ	CC	_	17	cc	_	start_char=1140|end_char=1143
+15	what	what	PRON	WP	PronType=Int	17	obj	_	start_char=1144|end_char=1148
+16	to	to	PART	TO	_	17	mark	_	start_char=1149|end_char=1151
+17	hide	hide	VERB	VB	VerbForm=Inf	13	conj	_	start_char=1152|end_char=1156
+18	of	of	ADP	IN	_	20	case	_	start_char=1157|end_char=1159
+19	a	a	DET	DT	Definite=Ind|PronType=Art	20	det	_	start_char=1160|end_char=1161
+20	country	country	NOUN	NN	Number=Sing	17	obl	_	start_char=1162|end_char=1169|SpaceAfter=No
+21	.	.	PUNCT	.	_	7	punct	_	start_char=1169|end_char=1170
+
+# text = The traveller will only see what is esteemed a cultural highlight, or entertaining, and he will follow the footsteps of many tourists before him.
+# sent_id = 9
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1171|end_char=1174
+2	traveller	traveller	NOUN	NN	Number=Sing	5	nsubj	_	start_char=1175|end_char=1184
+3	will	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1185|end_char=1189
+4	only	only	ADV	RB	_	5	advmod	_	start_char=1190|end_char=1194
+5	see	see	VERB	VB	VerbForm=Inf	0	root	_	start_char=1195|end_char=1198
+6	what	what	PRON	WP	PronType=Rel	5	obj	_	start_char=1199|end_char=1203
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=1204|end_char=1206
+8	esteemed	esteem	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	6	acl:relcl	_	start_char=1207|end_char=1215
+9	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=1216|end_char=1217
+10	cultural	cultural	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1218|end_char=1226
+11	highlight	highlight	NOUN	NN	Number=Sing	8	obj	_	start_char=1227|end_char=1236|SpaceAfter=No
+12	,	,	PUNCT	,	_	14	punct	_	start_char=1236|end_char=1237
+13	or	or	CCONJ	CC	_	14	cc	_	start_char=1238|end_char=1240
+14	entertaining	entertaining	ADJ	JJ	Degree=Pos	8	conj	_	start_char=1241|end_char=1253|SpaceAfter=No
+15	,	,	PUNCT	,	_	19	punct	_	start_char=1253|end_char=1254
+16	and	and	CCONJ	CC	_	19	cc	_	start_char=1255|end_char=1258
+17	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	start_char=1259|end_char=1261
+18	will	will	AUX	MD	VerbForm=Fin	19	aux	_	start_char=1262|end_char=1266
+19	follow	follow	VERB	VB	VerbForm=Inf	5	conj	_	start_char=1267|end_char=1273
+20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=1274|end_char=1277
+21	footsteps	footstep	NOUN	NNS	Number=Plur	19	obj	_	start_char=1278|end_char=1287
+22	of	of	ADP	IN	_	24	case	_	start_char=1288|end_char=1290
+23	many	many	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1291|end_char=1295
+24	tourists	tourist	NOUN	NNS	Number=Plur	21	nmod	_	start_char=1296|end_char=1304
+25	before	before	ADP	IN	_	26	case	_	start_char=1305|end_char=1311
+26	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	obl	_	start_char=1312|end_char=1315|SpaceAfter=No
+27	.	.	PUNCT	.	_	5	punct	_	start_char=1315|end_char=1316
+
+# text = If he travels on his own, he has the chance to leave the usual path and discover the new environment on his own.
+# sent_id = 10
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=1317|end_char=1319
+2	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=1320|end_char=1322
+3	travels	travel	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=1323|end_char=1330
+4	on	on	ADP	IN	_	6	case	_	start_char=1331|end_char=1333
+5	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=1334|end_char=1337
+6	own	own	ADJ	JJ	Degree=Pos	3	obl	_	start_char=1338|end_char=1341|SpaceAfter=No
+7	,	,	PUNCT	,	_	3	punct	_	start_char=1341|end_char=1342
+8	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=1343|end_char=1345
+9	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1346|end_char=1349
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1350|end_char=1353
+11	chance	chance	NOUN	NN	Number=Sing	9	obj	_	start_char=1354|end_char=1360
+12	to	to	PART	TO	_	13	mark	_	start_char=1361|end_char=1363
+13	leave	leave	VERB	VB	VerbForm=Inf	11	acl	_	start_char=1364|end_char=1369
+14	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1370|end_char=1373
+15	usual	usual	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1374|end_char=1379
+16	path	path	NOUN	NN	Number=Sing	13	obj	_	start_char=1380|end_char=1384
+17	and	and	CCONJ	CC	_	18	cc	_	start_char=1385|end_char=1388
+18	discover	discover	VERB	VB	VerbForm=Inf	13	conj	_	start_char=1389|end_char=1397
+19	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=1398|end_char=1401
+20	new	new	ADJ	JJ	Degree=Pos	21	amod	_	start_char=1402|end_char=1405
+21	environment	environment	NOUN	NN	Number=Sing	18	obj	_	start_char=1406|end_char=1417
+22	on	on	ADP	IN	_	24	case	_	start_char=1418|end_char=1420
+23	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	24	nmod:poss	_	start_char=1421|end_char=1424
+24	own	own	ADJ	JJ	Degree=Pos	21	nmod	_	start_char=1425|end_char=1428|SpaceAfter=No
+25	.	.	PUNCT	.	_	9	punct	_	start_char=1428|end_char=1429
+
+# text = He is likely to encounter nice as well as unpleasant things but his picture of the local culture will be more balanced and more complete.
+# sent_id = 11
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=1430|end_char=1432
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=1433|end_char=1435
+3	likely	likely	ADJ	JJ	Degree=Pos	0	root	_	start_char=1436|end_char=1442
+4	to	to	PART	TO	_	5	mark	_	start_char=1443|end_char=1445
+5	encounter	encounter	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=1446|end_char=1455
+6	nice	nice	ADJ	JJ	Degree=Pos	5	xcomp	_	start_char=1456|end_char=1460
+7	as	as	ADV	RB	_	11	cc	_	start_char=1461|end_char=1463
+8	well	well	ADV	RB	Degree=Pos	7	fixed	_	start_char=1464|end_char=1468
+9	as	as	ADP	IN	_	7	fixed	_	start_char=1469|end_char=1471
+10	unpleasant	unpleasant	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1472|end_char=1482
+11	things	thing	NOUN	NNS	Number=Plur	6	conj	_	start_char=1483|end_char=1489
+12	but	but	CCONJ	CC	_	22	cc	_	start_char=1490|end_char=1493
+13	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=1494|end_char=1497
+14	picture	picture	NOUN	NN	Number=Sing	22	nsubj	_	start_char=1498|end_char=1505
+15	of	of	ADP	IN	_	18	case	_	start_char=1506|end_char=1508
+16	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1509|end_char=1512
+17	local	local	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1513|end_char=1518
+18	culture	culture	NOUN	NN	Number=Sing	14	nmod	_	start_char=1519|end_char=1526
+19	will	will	AUX	MD	VerbForm=Fin	22	aux	_	start_char=1527|end_char=1531
+20	be	be	AUX	VB	VerbForm=Inf	22	cop	_	start_char=1532|end_char=1534
+21	more	more	ADV	RBR	Degree=Cmp	22	advmod	_	start_char=1535|end_char=1539
+22	balanced	balanced	ADJ	JJ	Degree=Pos	3	conj	_	start_char=1540|end_char=1548
+23	and	and	CCONJ	CC	_	25	cc	_	start_char=1549|end_char=1552
+24	more	more	ADV	RBR	Degree=Cmp	25	advmod	_	start_char=1553|end_char=1557
+25	complete	complete	ADJ	JJ	Degree=Pos	22	conj	_	start_char=1558|end_char=1566|SpaceAfter=No
+26	.	.	PUNCT	.	_	3	punct	_	start_char=1566|end_char=1567|SpacesAfter=\n
+
+# text = Similarly, travelling without a guide might be less effective in terms of "visited sights/day" but it will be a more thorough and individual experience.
+# sent_id = 12
+1	Similarly	similarly	ADV	RB	_	10	advmod	_	start_char=1568|end_char=1577|SpaceAfter=No
+2	,	,	PUNCT	,	_	10	punct	_	start_char=1577|end_char=1578
+3	travelling	travel	VERB	VBG	VerbForm=Ger	10	csubj	_	start_char=1579|end_char=1589
+4	without	without	ADP	IN	_	6	case	_	start_char=1590|end_char=1597
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1598|end_char=1599
+6	guide	guide	NOUN	NN	Number=Sing	3	obl	_	start_char=1600|end_char=1605
+7	might	might	AUX	MD	VerbForm=Fin	10	aux	_	start_char=1606|end_char=1611
+8	be	be	AUX	VB	VerbForm=Inf	10	cop	_	start_char=1612|end_char=1614
+9	less	less	ADV	RBR	Degree=Cmp	10	advmod	_	start_char=1615|end_char=1619
+10	effective	effective	ADJ	JJ	Degree=Pos	0	root	_	start_char=1620|end_char=1629
+11	in	in	ADP	IN	_	12	case	_	start_char=1630|end_char=1632
+12	terms	term	NOUN	NNS	Number=Plur	10	obl	_	start_char=1633|end_char=1638
+13	of	of	ADP	IN	_	16	case	_	start_char=1639|end_char=1641
+14	"	"	PUNCT	``	_	16	punct	_	start_char=1642|end_char=1643|SpaceAfter=No
+15	visited	visit	VERB	VBN	Tense=Past|VerbForm=Part	16	amod	_	start_char=1643|end_char=1650
+16	sights	sight	NOUN	NNS	Number=Plur	12	nmod	_	start_char=1651|end_char=1657|SpaceAfter=No
+17	/	/	SYM	,	_	18	cc	_	start_char=1657|end_char=1658|SpaceAfter=No
+18	day	day	NOUN	NN	Number=Sing	16	conj	_	start_char=1658|end_char=1661|SpaceAfter=No
+19	"	"	PUNCT	''	_	16	punct	_	start_char=1661|end_char=1662
+20	but	but	CCONJ	CC	_	29	cc	_	start_char=1663|end_char=1666
+21	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	29	nsubj	_	start_char=1667|end_char=1669
+22	will	will	AUX	MD	VerbForm=Fin	29	aux	_	start_char=1670|end_char=1674
+23	be	be	AUX	VB	VerbForm=Inf	29	cop	_	start_char=1675|end_char=1677
+24	a	a	DET	DT	Definite=Ind|PronType=Art	29	det	_	start_char=1678|end_char=1679
+25	more	more	ADV	RBR	Degree=Cmp	26	advmod	_	start_char=1680|end_char=1684
+26	thorough	thorough	ADJ	JJ	Degree=Pos	29	amod	_	start_char=1685|end_char=1693
+27	and	and	CCONJ	CC	_	28	cc	_	start_char=1694|end_char=1697
+28	individual	individual	ADJ	JJ	Degree=Pos	26	conj	_	start_char=1698|end_char=1708
+29	experience	experience	NOUN	NN	Number=Sing	10	conj	_	start_char=1709|end_char=1719|SpaceAfter=No
+30	.	.	PUNCT	.	_	10	punct	_	start_char=1719|end_char=1720
+
+# text = When travelling with a guide one faces the danger of falling into a passive, consuming position where prepared pieces of information are delivered.
+# sent_id = 13
+1	When	when	ADV	WRB	PronType=Int	2	advmod	_	start_char=1721|end_char=1725
+2	travelling	travel	VERB	VBG	VerbForm=Ger	7	advcl	_	start_char=1726|end_char=1736
+3	with	with	ADP	IN	_	5	case	_	start_char=1737|end_char=1741
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1742|end_char=1743
+5	guide	guide	NOUN	NN	Number=Sing	2	obl	_	start_char=1744|end_char=1749
+6	one	one	PRON	PRP	Number=Sing|Person=3|PronType=Prs	7	nsubj	_	start_char=1750|end_char=1753
+7	faces	face	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1754|end_char=1759
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1760|end_char=1763
+9	danger	danger	NOUN	NN	Number=Sing	7	obj	_	start_char=1764|end_char=1770
+10	of	of	SCONJ	IN	_	11	mark	_	start_char=1771|end_char=1773
+11	falling	fall	VERB	VBG	VerbForm=Ger	9	acl	_	start_char=1774|end_char=1781
+12	into	into	ADP	IN	_	17	case	_	start_char=1782|end_char=1786
+13	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	_	start_char=1787|end_char=1788
+14	passive	passive	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1789|end_char=1796|SpaceAfter=No
+15	,	,	PUNCT	,	_	14	punct	_	start_char=1796|end_char=1797
+16	consuming	consume	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1798|end_char=1807
+17	position	position	NOUN	NN	Number=Sing	11	obl	_	start_char=1808|end_char=1816
+18	where	where	ADV	WRB	PronType=Rel	24	advmod	_	start_char=1817|end_char=1822
+19	prepared	prepare	VERB	VBN	Tense=Past|VerbForm=Part	20	amod	_	start_char=1823|end_char=1831
+20	pieces	piece	NOUN	NNS	Number=Plur	24	nsubj:pass	_	start_char=1832|end_char=1838
+21	of	of	ADP	IN	_	22	case	_	start_char=1839|end_char=1841
+22	information	information	NOUN	NN	Number=Sing	20	nmod	_	start_char=1842|end_char=1853
+23	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	aux:pass	_	start_char=1854|end_char=1857
+24	delivered	deliver	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	17	acl:relcl	_	start_char=1858|end_char=1867|SpaceAfter=No
+25	.	.	PUNCT	.	_	7	punct	_	start_char=1867|end_char=1868|SpacesAfter=\s\n
+
+# text = In summary, travelling alone means active involvement, challenge and individual experience as opposed to the convenience and superficial screening of tourist attractions provided by most guided tours.
+# sent_id = 14
+1	In	in	ADP	IN	_	2	case	_	start_char=1870|end_char=1872
+2	summary	summary	NOUN	NN	Number=Sing	6	obl	_	start_char=1873|end_char=1880|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1880|end_char=1881
+4	travelling	travelling	NOUN	NN	Number=Sing	6	nsubj	_	start_char=1882|end_char=1892
+5	alone	alone	ADV	RB	_	4	advmod	_	start_char=1893|end_char=1898
+6	means	mean	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1899|end_char=1904
+7	active	active	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1905|end_char=1911
+8	involvement	involvement	NOUN	NN	Number=Sing	6	obj	_	start_char=1912|end_char=1923|SpaceAfter=No
+9	,	,	PUNCT	,	_	10	punct	_	start_char=1923|end_char=1924
+10	challenge	challenge	NOUN	NN	Number=Sing	8	conj	_	start_char=1925|end_char=1934
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=1935|end_char=1938
+12	individual	individual	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1939|end_char=1949
+13	experience	experience	NOUN	NN	Number=Sing	8	conj	_	start_char=1950|end_char=1960
+14	as	as	SCONJ	IN	_	18	case	_	start_char=1961|end_char=1963
+15	opposed	oppose	VERB	VBN	Tense=Past|VerbForm=Part	14	fixed	_	start_char=1964|end_char=1971
+16	to	to	ADP	IN	_	14	fixed	_	start_char=1972|end_char=1974
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1975|end_char=1978
+18	convenience	convenience	NOUN	NN	Number=Sing	6	obl	_	start_char=1979|end_char=1990
+19	and	and	CCONJ	CC	_	21	cc	_	start_char=1991|end_char=1994
+20	superficial	superficial	ADJ	JJ	Degree=Pos	21	amod	_	start_char=1995|end_char=2006
+21	screening	screen	NOUN	NN	Number=Sing	18	conj	_	start_char=2007|end_char=2016
+22	of	of	ADP	IN	_	24	case	_	start_char=2017|end_char=2019
+23	tourist	tourist	NOUN	NN	Number=Sing	24	compound	_	start_char=2020|end_char=2027
+24	attractions	attraction	NOUN	NNS	Number=Plur	18	nmod	_	start_char=2028|end_char=2039
+25	provided	provide	VERB	VBN	Tense=Past|VerbForm=Part	24	acl	_	start_char=2040|end_char=2048
+26	by	by	ADP	IN	_	29	case	_	start_char=2049|end_char=2051
+27	most	most	ADV	RBS	Degree=Sup	28	advmod	_	start_char=2052|end_char=2056
+28	guided	guide	VERB	VBN	Tense=Past|VerbForm=Part	29	amod	_	start_char=2057|end_char=2063
+29	tours	tour	NOUN	NNS	Number=Plur	25	obl:agent	_	start_char=2064|end_char=2069|SpaceAfter=No
+30	.	.	PUNCT	.	_	6	punct	_	start_char=2069|end_char=2070
+
+# text = It depends on the preference of the traveller which form of exploring a new region he chooses but I believe that without a guide the experience is much richer.
+# sent_id = 15
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=2071|end_char=2073
+2	depends	depend	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2074|end_char=2081
+3	on	on	ADP	IN	_	5	case	_	start_char=2082|end_char=2084
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=2085|end_char=2088
+5	preference	preference	NOUN	NN	Number=Sing	2	obl	_	start_char=2089|end_char=2099
+6	of	of	ADP	IN	_	8	case	_	start_char=2100|end_char=2102
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=2103|end_char=2106
+8	traveller	traveller	NOUN	NN	Number=Sing	5	nmod	_	start_char=2107|end_char=2116
+9	which	which	DET	WDT	PronType=Int	10	det	_	start_char=2117|end_char=2122
+10	form	form	NOUN	NN	Number=Sing	8	appos	_	start_char=2123|end_char=2127
+11	of	of	SCONJ	IN	_	12	mark	_	start_char=2128|end_char=2130
+12	exploring	explore	VERB	VBG	VerbForm=Ger	10	acl	_	start_char=2131|end_char=2140
+13	a	a	DET	DT	Definite=Ind|PronType=Art	15	det	_	start_char=2141|end_char=2142
+14	new	new	ADJ	JJ	Degree=Pos	15	amod	_	start_char=2143|end_char=2146
+15	region	region	NOUN	NN	Number=Sing	12	obj	_	start_char=2147|end_char=2153
+16	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	start_char=2154|end_char=2156
+17	chooses	choose	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	acl:relcl	_	start_char=2157|end_char=2164
+18	but	but	CCONJ	CC	_	20	cc	_	start_char=2165|end_char=2168
+19	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	20	nsubj	_	start_char=2169|end_char=2170
+20	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=2171|end_char=2178
+21	that	that	SCONJ	IN	_	29	mark	_	start_char=2179|end_char=2183
+22	without	without	ADP	IN	_	24	case	_	start_char=2184|end_char=2191
+23	a	a	DET	DT	Definite=Ind|PronType=Art	24	det	_	start_char=2192|end_char=2193
+24	guide	guide	NOUN	NN	Number=Sing	29	obl	_	start_char=2194|end_char=2199
+25	the	the	DET	DT	Definite=Def|PronType=Art	26	det	_	start_char=2200|end_char=2203
+26	experience	experience	NOUN	NN	Number=Sing	29	nsubj	_	start_char=2204|end_char=2214
+27	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	cop	_	start_char=2215|end_char=2217
+28	much	much	ADV	RB	_	29	advmod	_	start_char=2218|end_char=2222
+29	richer	richer	ADJ	JJR	Degree=Cmp	20	ccomp	_	start_char=2223|end_char=2229|SpaceAfter=No
+30	.	.	PUNCT	.	_	2	punct	_	start_char=2229|end_char=2230|SpaceAfter=No
+

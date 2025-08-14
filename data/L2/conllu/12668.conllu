@@ -1,0 +1,218 @@
+# text = I agree with this statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1|end_char=2|SpacesBefore=\s
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=8
+3	with	with	ADP	IN	_	5	case	_	start_char=9|end_char=13
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=14|end_char=18
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=19|end_char=28|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=28|end_char=29
+
+# text = Of course some people might say that learning facts is more impotant.
+# sent_id = 1
+1	Of	of	ADV	IN	_	6	advmod	_	start_char=30|end_char=32
+2	course	course	NOUN	NN	Number=Sing	1	fixed	_	start_char=33|end_char=39
+3	some	some	DET	DT	_	4	det	_	start_char=40|end_char=44
+4	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=45|end_char=51
+5	might	might	AUX	MD	VerbForm=Fin	6	aux	_	start_char=52|end_char=57
+6	say	say	VERB	VB	VerbForm=Inf	0	root	_	start_char=58|end_char=61
+7	that	that	SCONJ	IN	_	12	mark	_	start_char=62|end_char=66
+8	learning	learning	NOUN	NN	Number=Sing	9	compound	_	start_char=67|end_char=75
+9	facts	fact	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=76|end_char=81
+10	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=82|end_char=84
+11	more	more	ADV	RBR	Degree=Cmp	12	advmod	_	start_char=85|end_char=89
+12	impotant	impotant	ADJ	JJ	Degree=Pos	6	ccomp	_	start_char=90|end_char=98|SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	start_char=98|end_char=99
+
+# text = However, it is clear to me that understanding ideas and concepts outweight than learning facts.
+# sent_id = 2
+1	However	however	ADV	RB	_	5	advmod	_	start_char=100|end_char=107|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=107|end_char=108
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	expl	_	start_char=109|end_char=111
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=112|end_char=114
+5	clear	clear	ADJ	JJ	Degree=Pos	0	root	_	start_char=115|end_char=120
+6	to	to	ADP	IN	_	7	case	_	start_char=121|end_char=123
+7	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	5	obl	_	start_char=124|end_char=126
+8	that	that	SCONJ	IN	_	13	mark	_	start_char=127|end_char=131
+9	understanding	understanding	NOUN	NN	Number=Sing	10	amod	_	start_char=132|end_char=145
+10	ideas	idea	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=146|end_char=151
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=152|end_char=155
+12	concepts	concept	NOUN	NNS	Number=Plur	10	conj	_	start_char=156|end_char=164
+13	outweight	outweight	ADJ	JJ	Degree=Pos	5	csubj	_	start_char=165|end_char=174
+14	than	than	ADP	IN	_	16	case	_	start_char=175|end_char=179
+15	learning	learning	NOUN	NN	Number=Sing	16	compound	_	start_char=180|end_char=188
+16	facts	fact	NOUN	NNS	Number=Plur	13	obl	_	start_char=189|end_char=194|SpaceAfter=No
+17	.	.	PUNCT	.	_	5	punct	_	start_char=194|end_char=195|SpacesAfter=\n\s
+
+# text = First of all, education is for improving capacity of student's thinking.
+# sent_id = 3
+1	First	first	ADV	RB	NumType=Ord	8	advmod	_	start_char=197|end_char=202
+2	of	of	ADP	IN	_	3	case	_	start_char=203|end_char=205
+3	all	all	DET	DT	_	1	obl	_	start_char=206|end_char=209|SpaceAfter=No
+4	,	,	PUNCT	,	_	1	punct	_	start_char=209|end_char=210
+5	education	education	NOUN	NN	Number=Sing	8	nsubj:outer	_	start_char=211|end_char=220
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=221|end_char=223
+7	for	for	SCONJ	IN	_	8	mark	_	start_char=224|end_char=227
+8	improving	improve	VERB	VBG	VerbForm=Ger	0	root	_	start_char=228|end_char=237
+9	capacity	capacity	NOUN	NN	Number=Sing	8	obj	_	start_char=238|end_char=246
+10	of	of	ADP	IN	_	13	case	_	start_char=247|end_char=249
+11-12	student's	_	_	_	_	_	_	_	start_char=250|end_char=259
+11	student	student	NOUN	NN	Number=Sing	13	nmod:poss	_	start_char=250|end_char=257
+12	's	's	PART	POS	_	11	case	_	start_char=257|end_char=259
+13	thinking	thinking	NOUN	NN	Number=Sing	9	nmod	_	start_char=260|end_char=268|SpaceAfter=No
+14	.	.	PUNCT	.	_	8	punct	_	start_char=268|end_char=269
+
+# text = If teachers stick their own idea, then students only can think teacher's way.
+# sent_id = 4
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=270|end_char=272
+2	teachers	teacher	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=273|end_char=281
+3	stick	stick	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	advcl	_	start_char=282|end_char=287
+4	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=288|end_char=293
+5	own	own	ADJ	JJ	Degree=Pos	6	amod	_	start_char=294|end_char=297
+6	idea	idea	NOUN	NN	Number=Sing	3	obj	_	start_char=298|end_char=302|SpaceAfter=No
+7	,	,	PUNCT	,	_	3	punct	_	start_char=302|end_char=303
+8	then	then	ADV	RB	PronType=Dem	12	advmod	_	start_char=304|end_char=308
+9	students	student	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=309|end_char=317
+10	only	only	ADV	RB	_	12	advmod	_	start_char=318|end_char=322
+11	can	can	AUX	MD	VerbForm=Fin	12	aux	_	start_char=323|end_char=326
+12	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=327|end_char=332
+13-14	teacher's	_	_	_	_	_	_	_	start_char=333|end_char=342
+13	teacher	teacher	NOUN	NN	Number=Sing	15	nmod:poss	_	start_char=333|end_char=340
+14	's	's	PART	POS	_	13	case	_	start_char=340|end_char=342
+15	way	way	NOUN	NN	Number=Sing	12	obj	_	start_char=343|end_char=346|SpaceAfter=No
+16	.	.	PUNCT	.	_	12	punct	_	start_char=346|end_char=347
+
+# text = That prevent increasing student's thinking.
+# sent_id = 5
+1	That	that	PRON	DT	Number=Sing|PronType=Dem	2	nsubj	_	start_char=348|end_char=352
+2	prevent	prevent	VERB	VB	VerbForm=Inf	0	root	_	start_char=353|end_char=360
+3	increasing	increase	VERB	VBG	VerbForm=Ger	4	amod	_	start_char=361|end_char=371
+4-5	student's	_	_	_	_	_	_	_	start_char=372|end_char=381
+4	student	student	NOUN	NN	Number=Sing	6	nmod:poss	_	start_char=372|end_char=379
+5	's	's	PART	POS	_	4	case	_	start_char=379|end_char=381
+6	thinking	thinking	NOUN	NN	Number=Sing	2	obj	_	start_char=382|end_char=390|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=390|end_char=391
+
+# text = And , also as we can see, nowadays many schools have student-centered classes to give student think more.
+# sent_id = 6
+1	And	and	CCONJ	CC	_	12	cc	_	start_char=392|end_char=395
+2	,	,	PUNCT	,	_	1	punct	_	start_char=396|end_char=397
+3	also	also	ADV	RB	_	12	advmod	_	start_char=398|end_char=402
+4	as	as	SCONJ	IN	_	7	mark	_	start_char=403|end_char=405
+5	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	start_char=406|end_char=408
+6	can	can	AUX	MD	VerbForm=Fin	7	aux	_	start_char=409|end_char=412
+7	see	see	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=413|end_char=416|SpaceAfter=No
+8	,	,	PUNCT	,	_	7	punct	_	start_char=416|end_char=417
+9	nowadays	nowadays	ADV	RB	_	12	advmod	_	start_char=418|end_char=426
+10	many	many	ADJ	JJ	Degree=Pos	11	amod	_	start_char=427|end_char=431
+11	schools	school	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=432|end_char=439
+12	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=440|end_char=444
+13	student	student	NOUN	NN	Number=Sing	15	compound	_	start_char=445|end_char=452|SpaceAfter=No
+14	-	-	PUNCT	HYPH	_	13	punct	_	start_char=452|end_char=453|SpaceAfter=No
+15	centered	center	VERB	VBN	Tense=Past|VerbForm=Part	16	amod	_	start_char=453|end_char=461
+16	classes	class	NOUN	NNS	Number=Plur	12	obj	_	start_char=462|end_char=469
+17	to	to	PART	TO	_	18	mark	_	start_char=470|end_char=472
+18	give	give	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=473|end_char=477
+19	student	student	NOUN	NN	Number=Sing	18	obj	_	start_char=478|end_char=485
+20	think	think	VERB	VB	VerbForm=Inf	18	xcomp	_	start_char=486|end_char=491
+21	more	more	ADJ	JJR	Degree=Cmp	20	obj	_	start_char=492|end_char=496|SpaceAfter=No
+22	.	.	PUNCT	.	_	12	punct	_	start_char=496|end_char=497|SpacesAfter=\n\s
+
+# text = In addition, In our country- South of Korea- , most of classes are only for leran facts.
+# sent_id = 7
+1	In	in	ADP	IN	_	2	case	_	start_char=499|end_char=501
+2	addition	addition	NOUN	NN	Number=Sing	19	obl	_	start_char=502|end_char=510|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=510|end_char=511
+4	In	in	ADP	IN	_	6	case	_	start_char=512|end_char=514
+5	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=515|end_char=518
+6	country	country	NOUN	NN	Number=Sing	19	obl	_	start_char=519|end_char=526|SpaceAfter=No
+7	-	-	PUNCT	HYPH	_	8	punct	_	start_char=526|end_char=527
+8	South	South	PROPN	NNP	Number=Sing	19	dislocated	_	start_char=528|end_char=533
+9	of	of	ADP	IN	_	10	case	_	start_char=534|end_char=536
+10	Korea-	Korea-	PROPN	NNP	Number=Sing	8	nmod	_	start_char=537|end_char=543
+11	,	,	PUNCT	,	_	19	punct	_	start_char=544|end_char=545
+12	most	most	ADJ	JJS	Degree=Sup	19	nsubj	_	start_char=546|end_char=550
+13	of	of	ADP	IN	_	14	case	_	start_char=551|end_char=553
+14	classes	class	NOUN	NNS	Number=Plur	12	nmod	_	start_char=554|end_char=561
+15	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	start_char=562|end_char=565
+16	only	only	ADV	RB	_	19	advmod	_	start_char=566|end_char=570
+17	for	for	ADP	IN	_	19	case	_	start_char=571|end_char=574
+18	leran	leran	NOUN	NN	Number=Sing	19	compound	_	start_char=575|end_char=580
+19	facts	fact	NOUN	NNS	Number=Plur	0	root	_	start_char=581|end_char=586|SpaceAfter=No
+20	.	.	PUNCT	.	_	19	punct	_	start_char=586|end_char=587
+
+# text = Teachers don't ask student's thinking, students only listen and write what teacher says.
+# sent_id = 8
+1	Teachers	teacher	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=588|end_char=596
+2-3	don't	_	_	_	_	_	_	_	start_char=597|end_char=602
+2	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=597|end_char=599
+3	n't	not	PART	RB	_	4	advmod	_	start_char=599|end_char=602
+4	ask	ask	VERB	VB	VerbForm=Inf	0	root	_	start_char=603|end_char=606
+5-6	student's	_	_	_	_	_	_	_	start_char=607|end_char=616
+5	student	student	NOUN	NN	Number=Sing	7	nmod:poss	_	start_char=607|end_char=614
+6	's	's	PART	POS	_	5	case	_	start_char=614|end_char=616
+7	thinking	thinking	NOUN	NN	Number=Sing	4	obj	_	start_char=617|end_char=625|SpaceAfter=No
+8	,	,	PUNCT	,	_	4	punct	_	start_char=625|end_char=626
+9	students	student	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=627|end_char=635
+10	only	only	ADV	RB	_	11	advmod	_	start_char=636|end_char=640
+11	listen	listen	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis	_	start_char=641|end_char=647
+12	and	and	CCONJ	CC	_	13	cc	_	start_char=648|end_char=651
+13	write	write	VERB	VBP	Mood=Ind|Number=Plur|Person=3|VerbForm=Fin	11	conj	_	start_char=652|end_char=657
+14	what	what	DET	WDT	PronType=Int	15	det	_	start_char=658|end_char=662
+15	teacher	teacher	NOUN	NN	Number=Sing	16	nsubj	_	start_char=663|end_char=670
+16	says	say	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	parataxis	_	start_char=671|end_char=675|SpaceAfter=No
+17	.	.	PUNCT	.	_	4	punct	_	start_char=675|end_char=676
+
+# text = So that my country's people weak of imagination.
+# sent_id = 9
+1	So	so	ADV	RB	_	7	advmod	_	start_char=677|end_char=679
+2	that	that	SCONJ	IN	_	7	mark	_	start_char=680|end_char=684
+3	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=685|end_char=687
+4-5	country's	_	_	_	_	_	_	_	start_char=688|end_char=697
+4	country	country	NOUN	NN	Number=Sing	6	nmod:poss	_	start_char=688|end_char=695
+5	's	's	PART	POS	_	4	case	_	start_char=695|end_char=697
+6	people	person	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=698|end_char=704
+7	weak	weak	ADJ	JJ	Degree=Pos	0	root	_	start_char=705|end_char=709
+8	of	of	ADP	IN	_	9	case	_	start_char=710|end_char=712
+9	imagination	imagination	NOUN	NN	Number=Sing	7	obl	_	start_char=713|end_char=724|SpaceAfter=No
+10	.	.	PUNCT	.	_	7	punct	_	start_char=724|end_char=725
+
+# text = But as you know, imagination is the power of future.
+# sent_id = 10
+1	But	but	CCONJ	CC	_	9	cc	_	start_char=726|end_char=729
+2	as	as	SCONJ	IN	_	4	mark	_	start_char=730|end_char=732
+3	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	4	nsubj	_	start_char=733|end_char=736
+4	know	know	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=737|end_char=741|SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	start_char=741|end_char=742
+6	imagination	imagination	NOUN	NN	Number=Sing	9	nsubj	_	start_char=743|end_char=754
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=755|end_char=757
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=758|end_char=761
+9	power	power	NOUN	NN	Number=Sing	0	root	_	start_char=762|end_char=767
+10	of	of	ADP	IN	_	11	case	_	start_char=768|end_char=770
+11	future	future	NOUN	NN	Number=Sing	9	nmod	_	start_char=771|end_char=777|SpaceAfter=No
+12	.	.	PUNCT	.	_	9	punct	_	start_char=777|end_char=778|SpacesAfter=\n\s
+
+# text = Finally, students can more concentrate on thier studies.
+# sent_id = 11
+1	Finally	finally	ADV	RB	_	6	advmod	_	start_char=780|end_char=787|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=787|end_char=788
+3	students	student	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=789|end_char=797
+4	can	can	AUX	MD	VerbForm=Fin	6	aux	_	start_char=798|end_char=801
+5	more	more	ADV	RBR	Degree=Cmp	6	advmod	_	start_char=802|end_char=806
+6	concentrate	concentrate	VERB	VB	VerbForm=Inf	0	root	_	start_char=807|end_char=818
+7	on	on	ADP	IN	_	9	case	_	start_char=819|end_char=821
+8	thier	thier	DET	DT	PronType=Dem	9	det	_	start_char=822|end_char=827
+9	studies	study	NOUN	NNS	Number=Plur	6	obl	_	start_char=828|end_char=835|SpaceAfter=No
+10	.	.	PUNCT	.	_	6	punct	_	start_char=835|end_char=836|SpaceAfter=No
+
+# text = Thinking something, imagne somethings are very interesting.
+# sent_id = 12
+1	Thinking	think	VERB	VBG	VerbForm=Ger	8	advcl	_	start_char=836|end_char=844
+2	something	something	PRON	NN	Number=Sing|PronType=Ind	1	obj	_	start_char=845|end_char=854|SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	start_char=854|end_char=855
+4	imagne	imagne	NOUN	NN	Number=Sing	5	compound	_	start_char=856|end_char=862
+5	somethings	something	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=863|end_char=873
+6	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=874|end_char=877
+7	very	very	ADV	RB	_	8	advmod	_	start_char=878|end_char=882
+8	interesting	interesting	ADJ	JJ	Degree=Pos	0	root	_	start_char=883|end_char=894|SpaceAfter=No
+9	.	.	PUNCT	.	_	8	punct	_	start_char=894|end_char=895|SpaceAfter=No
+

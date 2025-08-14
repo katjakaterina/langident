@@ -1,0 +1,188 @@
+# text = Some people can have broad knowledge of many academic subjects, other people can specialize in one specific subject.
+# sent_id = 0
+1	Some	some	DET	DT	_	2	det	_	start_char=4|end_char=8|SpacesBefore=\s\s\s\s
+2	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=9|end_char=15
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=16|end_char=19
+4	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=20|end_char=24
+5	broad	broad	ADJ	JJ	Degree=Pos	6	amod	_	start_char=25|end_char=30
+6	knowledge	knowledge	NOUN	NN	Number=Sing	4	obj	_	start_char=31|end_char=40
+7	of	of	ADP	IN	_	10	case	_	start_char=41|end_char=43
+8	many	many	ADJ	JJ	Degree=Pos	10	amod	_	start_char=44|end_char=48
+9	academic	academic	ADJ	JJ	Degree=Pos	10	amod	_	start_char=49|end_char=57
+10	subjects	subject	NOUN	NNS	Number=Plur	6	nmod	_	start_char=58|end_char=66|SpaceAfter=No
+11	,	,	PUNCT	,	_	4	punct	_	start_char=66|end_char=67
+12	other	other	ADJ	JJ	Degree=Pos	13	amod	_	start_char=68|end_char=73
+13	people	person	NOUN	NNS	Number=Plur	15	nsubj	_	start_char=74|end_char=80
+14	can	can	AUX	MD	VerbForm=Fin	15	aux	_	start_char=81|end_char=84
+15	specialize	specialize	VERB	VB	VerbForm=Inf	4	parataxis	_	start_char=85|end_char=95
+16	in	in	ADP	IN	_	19	case	_	start_char=96|end_char=98
+17	one	one	NUM	CD	NumForm=Word|NumType=Card	19	nummod	_	start_char=99|end_char=102
+18	specific	specific	ADJ	JJ	Degree=Pos	19	amod	_	start_char=103|end_char=111
+19	subject	subject	NOUN	NN	Number=Sing	15	obl	_	start_char=112|end_char=119|SpaceAfter=No
+20	.	.	PUNCT	.	_	4	punct	_	start_char=119|end_char=120|SpacesAfter=\s\n
+
+# text = I agree with that it is better to have broad knowledge of many academic subjects than to specialize in one specific subject.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=122|end_char=123
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=124|end_char=129
+3	with	with	ADP	IN	_	7	mark	_	start_char=130|end_char=134
+4	that	that	SCONJ	IN	_	7	mark	_	start_char=135|end_char=139
+5	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	expl	_	start_char=140|end_char=142
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=143|end_char=145
+7	better	good	ADJ	JJR	Degree=Cmp	2	ccomp	_	start_char=146|end_char=152
+8	to	to	PART	TO	_	9	mark	_	start_char=153|end_char=155
+9	have	have	VERB	VB	VerbForm=Inf	7	csubj	_	start_char=156|end_char=160
+10	broad	broad	ADJ	JJ	Degree=Pos	11	amod	_	start_char=161|end_char=166
+11	knowledge	knowledge	NOUN	NN	Number=Sing	9	obj	_	start_char=167|end_char=176
+12	of	of	ADP	IN	_	15	case	_	start_char=177|end_char=179
+13	many	many	ADJ	JJ	Degree=Pos	15	amod	_	start_char=180|end_char=184
+14	academic	academic	ADJ	JJ	Degree=Pos	15	amod	_	start_char=185|end_char=193
+15	subjects	subject	NOUN	NNS	Number=Plur	11	nmod	_	start_char=194|end_char=202
+16	than	than	SCONJ	IN	_	18	mark	_	start_char=203|end_char=207
+17	to	to	PART	TO	_	18	mark	_	start_char=208|end_char=210
+18	specialize	specialize	VERB	VB	VerbForm=Inf	9	advcl	_	start_char=211|end_char=221
+19	in	in	ADP	IN	_	22	case	_	start_char=222|end_char=224
+20	one	one	NUM	CD	NumForm=Word|NumType=Card	22	nummod	_	start_char=225|end_char=228
+21	specific	specific	ADJ	JJ	Degree=Pos	22	amod	_	start_char=229|end_char=237
+22	subject	subject	NOUN	NN	Number=Sing	18	obl	_	start_char=238|end_char=245|SpaceAfter=No
+23	.	.	PUNCT	.	_	2	punct	_	start_char=245|end_char=246|SpacesAfter=\n\s\s\s\s
+
+# text = First, to have broad knowledge of many academic subjects helps people think widely.
+# sent_id = 2
+1	First	first	ADV	RB	NumType=Ord	11	advmod	_	start_char=251|end_char=256|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=256|end_char=257
+3	to	to	PART	TO	_	4	mark	_	start_char=258|end_char=260
+4	have	have	VERB	VB	VerbForm=Inf	11	csubj	_	start_char=261|end_char=265
+5	broad	broad	ADJ	JJ	Degree=Pos	6	amod	_	start_char=266|end_char=271
+6	knowledge	knowledge	NOUN	NN	Number=Sing	4	obj	_	start_char=272|end_char=281
+7	of	of	ADP	IN	_	10	case	_	start_char=282|end_char=284
+8	many	many	ADJ	JJ	Degree=Pos	10	amod	_	start_char=285|end_char=289
+9	academic	academic	ADJ	JJ	Degree=Pos	10	amod	_	start_char=290|end_char=298
+10	subjects	subject	NOUN	NNS	Number=Plur	6	nmod	_	start_char=299|end_char=307
+11	helps	help	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=308|end_char=313
+12	people	person	NOUN	NNS	Number=Plur	11	obj	_	start_char=314|end_char=320
+13	think	think	VERB	VB	VerbForm=Inf	11	xcomp	_	start_char=321|end_char=326
+14	widely	widely	ADV	RB	_	13	advmod	_	start_char=327|end_char=333|SpaceAfter=No
+15	.	.	PUNCT	.	_	11	punct	_	start_char=333|end_char=334
+
+# text = When we have broad knowledge of many academic subjects, we can convine them in various ways.
+# sent_id = 3
+1	When	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=335|end_char=339
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=340|end_char=342
+3	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	13	advcl	_	start_char=343|end_char=347
+4	broad	broad	ADJ	JJ	Degree=Pos	5	amod	_	start_char=348|end_char=353
+5	knowledge	knowledge	NOUN	NN	Number=Sing	3	obj	_	start_char=354|end_char=363
+6	of	of	ADP	IN	_	9	case	_	start_char=364|end_char=366
+7	many	many	ADJ	JJ	Degree=Pos	9	amod	_	start_char=367|end_char=371
+8	academic	academic	ADJ	JJ	Degree=Pos	9	amod	_	start_char=372|end_char=380
+9	subjects	subject	NOUN	NNS	Number=Plur	5	nmod	_	start_char=381|end_char=389|SpaceAfter=No
+10	,	,	PUNCT	,	_	3	punct	_	start_char=389|end_char=390
+11	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	13	nsubj	_	start_char=391|end_char=393
+12	can	can	AUX	MD	VerbForm=Fin	13	aux	_	start_char=394|end_char=397
+13	convine	convine	VERB	VB	VerbForm=Inf	0	root	_	start_char=398|end_char=405
+14	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	13	obj	_	start_char=406|end_char=410
+15	in	in	ADP	IN	_	17	case	_	start_char=411|end_char=413
+16	various	various	ADJ	JJ	Degree=Pos	17	amod	_	start_char=414|end_char=421
+17	ways	way	NOUN	NNS	Number=Plur	13	obl	_	start_char=422|end_char=426|SpaceAfter=No
+18	.	.	PUNCT	.	_	13	punct	_	start_char=426|end_char=427
+
+# text = We can think more carefully about possibilities.
+# sent_id = 4
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=428|end_char=430
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=431|end_char=434
+3	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=435|end_char=440
+4	more	more	ADV	RBR	Degree=Cmp	5	advmod	_	start_char=441|end_char=445
+5	carefully	carefully	ADV	RB	_	3	advmod	_	start_char=446|end_char=455
+6	about	about	ADP	IN	_	7	case	_	start_char=456|end_char=461
+7	possibilities	possibility	NOUN	NNS	Number=Plur	3	obl	_	start_char=462|end_char=475|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=475|end_char=476|SpacesAfter=\n\s\s\s\s
+
+# text = Second, to have broad knowledge of many academic subjects helps people cooperate with each other.
+# sent_id = 5
+1	Second	second	ADV	RB	NumType=Ord	11	advmod	_	start_char=481|end_char=487|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=487|end_char=488
+3	to	to	PART	TO	_	4	mark	_	start_char=489|end_char=491
+4	have	have	VERB	VB	VerbForm=Inf	11	csubj	_	start_char=492|end_char=496
+5	broad	broad	ADJ	JJ	Degree=Pos	6	amod	_	start_char=497|end_char=502
+6	knowledge	knowledge	NOUN	NN	Number=Sing	4	obj	_	start_char=503|end_char=512
+7	of	of	ADP	IN	_	10	case	_	start_char=513|end_char=515
+8	many	many	ADJ	JJ	Degree=Pos	10	amod	_	start_char=516|end_char=520
+9	academic	academic	ADJ	JJ	Degree=Pos	10	amod	_	start_char=521|end_char=529
+10	subjects	subject	NOUN	NNS	Number=Plur	6	nmod	_	start_char=530|end_char=538
+11	helps	help	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=539|end_char=544
+12	people	person	NOUN	NNS	Number=Plur	11	obj	_	start_char=545|end_char=551
+13	cooperate	cooperate	VERB	VB	VerbForm=Inf	11	xcomp	_	start_char=552|end_char=561
+14	with	with	ADP	IN	_	15	case	_	start_char=562|end_char=566
+15	each	each	DET	DT	ExtPos=PRON|PronType=Rcp	13	obl	_	start_char=567|end_char=571
+16	other	other	ADJ	JJ	Degree=Pos	15	fixed	_	start_char=572|end_char=577|SpaceAfter=No
+17	.	.	PUNCT	.	_	11	punct	_	start_char=577|end_char=578
+
+# text = We can know about each other more.
+# sent_id = 6
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=579|end_char=581
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=582|end_char=585
+3	know	know	VERB	VB	VerbForm=Inf	0	root	_	start_char=586|end_char=590
+4	about	about	ADP	IN	_	7	case	_	start_char=591|end_char=596
+5	each	each	DET	DT	PronType=Rcp	6	det	_	start_char=597|end_char=601
+6	other	other	ADJ	JJ	Degree=Pos	7	obl	_	start_char=602|end_char=607
+7	more	more	ADJ	JJR	Degree=Cmp	3	obl	_	start_char=608|end_char=612|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=612|end_char=613
+
+# text = We have to help others.
+# sent_id = 7
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	start_char=614|end_char=616
+2	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=617|end_char=621
+3	to	to	PART	TO	_	4	mark	_	start_char=622|end_char=624
+4	help	help	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=625|end_char=629
+5	others	other	NOUN	NNS	Number=Plur	4	obj	_	start_char=630|end_char=636|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=636|end_char=637|SpacesAfter=\n\s\s\s\s
+
+# text = Third, to have broad knowledge of many academic subjects help people look many diversities.
+# sent_id = 8
+1	Third	third	ADV	RB	NumType=Ord	11	advmod	_	start_char=642|end_char=647|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=647|end_char=648
+3	to	to	PART	TO	_	4	mark	_	start_char=649|end_char=651
+4	have	have	VERB	VB	VerbForm=Inf	11	csubj	_	start_char=652|end_char=656
+5	broad	broad	ADJ	JJ	Degree=Pos	6	amod	_	start_char=657|end_char=662
+6	knowledge	knowledge	NOUN	NN	Number=Sing	4	obj	_	start_char=663|end_char=672
+7	of	of	ADP	IN	_	10	case	_	start_char=673|end_char=675
+8	many	many	ADJ	JJ	Degree=Pos	10	amod	_	start_char=676|end_char=680
+9	academic	academic	ADJ	JJ	Degree=Pos	10	amod	_	start_char=681|end_char=689
+10	subjects	subject	NOUN	NNS	Number=Plur	6	nmod	_	start_char=690|end_char=698
+11	help	help	VERB	VB	VerbForm=Fin	0	root	_	start_char=699|end_char=703
+12	people	person	NOUN	NNS	Number=Plur	11	obj	_	start_char=704|end_char=710
+13	look	look	VERB	VB	VerbForm=Inf	11	xcomp	_	start_char=711|end_char=715
+14	many	many	ADJ	JJ	Degree=Pos	15	amod	_	start_char=716|end_char=720
+15	diversities	diversity	NOUN	NNS	Number=Plur	13	obj	_	start_char=721|end_char=732|SpaceAfter=No
+16	.	.	PUNCT	.	_	11	punct	_	start_char=732|end_char=733|SpacesAfter=\n\s\s\s\s
+
+# text = In three reasons, I agree with that It is better to have broad knowledge of many academic subjects than to specialize in one specific subject.
+# sent_id = 9
+1	In	in	ADP	IN	_	3	case	_	start_char=738|end_char=740
+2	three	three	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=741|end_char=746
+3	reasons	reason	NOUN	NNS	Number=Plur	6	obl	_	start_char=747|end_char=754|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=754|end_char=755
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=756|end_char=757
+6	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=758|end_char=763
+7	with	with	ADP	IN	_	11	mark	_	start_char=764|end_char=768
+8	that	that	SCONJ	IN	_	11	mark	_	start_char=769|end_char=773
+9	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	11	expl	_	start_char=774|end_char=776
+10	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=777|end_char=779
+11	better	good	ADJ	JJR	Degree=Cmp	6	ccomp	_	start_char=780|end_char=786
+12	to	to	PART	TO	_	13	mark	_	start_char=787|end_char=789
+13	have	have	VERB	VB	VerbForm=Inf	11	csubj	_	start_char=790|end_char=794
+14	broad	broad	ADJ	JJ	Degree=Pos	15	amod	_	start_char=795|end_char=800
+15	knowledge	knowledge	NOUN	NN	Number=Sing	13	obj	_	start_char=801|end_char=810
+16	of	of	ADP	IN	_	19	case	_	start_char=811|end_char=813
+17	many	many	ADJ	JJ	Degree=Pos	19	amod	_	start_char=814|end_char=818
+18	academic	academic	ADJ	JJ	Degree=Pos	19	amod	_	start_char=819|end_char=827
+19	subjects	subject	NOUN	NNS	Number=Plur	15	nmod	_	start_char=828|end_char=836
+20	than	than	SCONJ	IN	_	22	mark	_	start_char=837|end_char=841
+21	to	to	PART	TO	_	22	mark	_	start_char=842|end_char=844
+22	specialize	specialize	VERB	VB	VerbForm=Inf	13	advcl	_	start_char=845|end_char=855
+23	in	in	ADP	IN	_	26	case	_	start_char=856|end_char=858
+24	one	one	NUM	CD	NumForm=Word|NumType=Card	26	nummod	_	start_char=859|end_char=862
+25	specific	specific	ADJ	JJ	Degree=Pos	26	amod	_	start_char=863|end_char=871
+26	subject	subject	NOUN	NN	Number=Sing	22	obl	_	start_char=872|end_char=879|SpaceAfter=No
+27	.	.	PUNCT	.	_	6	punct	_	start_char=879|end_char=880|SpaceAfter=No
+

@@ -1,0 +1,424 @@
+# text = There are two different things which are idea and fact.
+# sent_id = 0
+1	There	there	PRON	EX	_	2	expl	_	start_char=1|end_char=6|SpacesBefore=\t
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=7|end_char=10
+3	two	two	NUM	CD	NumForm=Word|NumType=Card	5	nummod	_	start_char=11|end_char=14
+4	different	different	ADJ	JJ	Degree=Pos	5	amod	_	start_char=15|end_char=24
+5	things	thing	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=25|end_char=31
+6	which	which	PRON	WDT	PronType=Rel	8	nsubj	_	start_char=32|end_char=37
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=38|end_char=41
+8	idea	idea	NOUN	NN	Number=Sing	5	acl:relcl	_	start_char=42|end_char=46
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=47|end_char=50
+10	fact	fact	NOUN	NN	Number=Sing	8	conj	_	start_char=51|end_char=55|SpaceAfter=No
+11	.	.	PUNCT	.	_	2	punct	_	start_char=55|end_char=56
+
+# text = Those are seems like so simular, however, it is so different.
+# sent_id = 1
+1	Those	that	PRON	DT	Number=Plur|PronType=Dem	3	nsubj	_	start_char=57|end_char=62
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=63|end_char=66
+3	seems	seem	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=67|end_char=72
+4	like	like	ADP	IN	_	6	case	_	start_char=73|end_char=77
+5	so	so	ADV	RB	_	6	advmod	_	start_char=78|end_char=80
+6	simular	simular	ADJ	JJ	Degree=Pos	3	obl	_	start_char=81|end_char=88|SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	start_char=88|end_char=89
+8	however	however	ADV	RB	_	13	advmod	_	start_char=90|end_char=97|SpaceAfter=No
+9	,	,	PUNCT	,	_	8	punct	_	start_char=97|end_char=98
+10	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	start_char=99|end_char=101
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=102|end_char=104
+12	so	so	ADV	RB	_	13	advmod	_	start_char=105|end_char=107
+13	different	different	ADJ	JJ	Degree=Pos	3	parataxis	_	start_char=108|end_char=117|SpaceAfter=No
+14	.	.	PUNCT	.	_	3	punct	_	start_char=117|end_char=118
+
+# text = Some people think fact is truth, however in my opinion, it is not true.
+# sent_id = 2
+1	Some	some	DET	DT	_	2	det	_	start_char=119|end_char=123
+2	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=124|end_char=130
+3	think	think	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=131|end_char=136
+4	fact	fact	NOUN	NN	Number=Sing	6	nsubj	_	start_char=137|end_char=141
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=142|end_char=144
+6	truth	truth	NOUN	NN	Number=Sing	3	ccomp	_	start_char=145|end_char=150|SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	start_char=150|end_char=151
+8	however	however	ADV	RB	_	16	advmod	_	start_char=152|end_char=159
+9	in	in	ADP	IN	_	11	case	_	start_char=160|end_char=162
+10	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	11	nmod:poss	_	start_char=163|end_char=165
+11	opinion	opinion	NOUN	NN	Number=Sing	16	obl	_	start_char=166|end_char=173|SpaceAfter=No
+12	,	,	PUNCT	,	_	16	punct	_	start_char=173|end_char=174
+13	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	start_char=175|end_char=177
+14	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	start_char=178|end_char=180
+15	not	not	PART	RB	_	16	advmod	_	start_char=181|end_char=184
+16	true	true	ADJ	JJ	Degree=Pos	3	parataxis	_	start_char=185|end_char=189|SpaceAfter=No
+17	.	.	PUNCT	.	_	3	punct	_	start_char=189|end_char=190
+
+# text = What is fact?
+# sent_id = 3
+1	What	what	PRON	WP	PronType=Int	3	nsubj	_	start_char=191|end_char=195
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=196|end_char=198
+3	fact	fact	NOUN	NN	Number=Sing	0	root	_	start_char=199|end_char=203|SpaceAfter=No
+4	?	?	PUNCT	.	_	3	punct	_	start_char=203|end_char=204
+
+# text = It is the thing that we believe it is true.
+# sent_id = 4
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=205|end_char=207
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=208|end_char=210
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=211|end_char=214
+4	thing	thing	NOUN	NN	Number=Sing	0	root	_	start_char=215|end_char=220
+5	that	that	PRON	WDT	PronType=Rel	10	mark	_	start_char=221|end_char=225
+6	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	start_char=226|end_char=228
+7	believe	believe	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=229|end_char=236
+8	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	start_char=237|end_char=239
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=240|end_char=242
+10	true	true	ADJ	JJ	Degree=Pos	7	ccomp	_	start_char=243|end_char=247|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=247|end_char=248
+
+# text = For example, before Galileo believed Earth is one, no one believed his opinion.
+# sent_id = 5
+1	For	for	ADP	IN	_	2	case	_	start_char=249|end_char=252
+2	example	example	NOUN	NN	Number=Sing	13	obl	_	start_char=253|end_char=260|SpaceAfter=No
+3	,	,	PUNCT	,	_	13	punct	_	start_char=260|end_char=261
+4	before	before	SCONJ	IN	_	6	mark	_	start_char=262|end_char=268
+5	Galileo	Galileo	PROPN	NNP	Number=Sing	6	nsubj	_	start_char=269|end_char=276
+6	believed	believe	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	13	advcl	_	start_char=277|end_char=285
+7	Earth	Earth	PROPN	NNP	Number=Sing	9	nsubj	_	start_char=286|end_char=291
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=292|end_char=294
+9	one	one	NUM	CD	NumForm=Word|NumType=Card	6	ccomp	_	start_char=295|end_char=298|SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	start_char=298|end_char=299
+11	no	no	DET	DT	_	12	det	_	start_char=300|end_char=302
+12	one	one	PRON	NN	Number=Sing|PronType=Neg	13	nsubj	_	start_char=303|end_char=306
+13	believed	believe	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=307|end_char=315
+14	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=316|end_char=319
+15	opinion	opinion	NOUN	NN	Number=Sing	13	obj	_	start_char=320|end_char=327|SpaceAfter=No
+16	.	.	PUNCT	.	_	13	punct	_	start_char=327|end_char=328
+
+# text = Facts are usually confined in one paradiam when people are belong in there.
+# sent_id = 6
+1	Facts	fact	NOUN	NNS	Number=Plur	4	nsubj:pass	_	start_char=329|end_char=334
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	start_char=335|end_char=338
+3	usually	usually	ADV	RB	_	4	advmod	_	start_char=339|end_char=346
+4	confined	confine	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=347|end_char=355
+5	in	in	ADP	IN	_	7	case	_	start_char=356|end_char=358
+6	one	one	NUM	CD	NumForm=Word|NumType=Card	7	nummod	_	start_char=359|end_char=362
+7	paradiam	paradiam	NOUN	NN	Number=Sing	4	obl	_	start_char=363|end_char=371
+8	when	when	ADV	WRB	PronType=Int	11	advmod	_	start_char=372|end_char=376
+9	people	person	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=377|end_char=383
+10	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	aux	_	start_char=384|end_char=387
+11	belong	belong	VERB	VB	VerbForm=Inf	4	advcl	_	start_char=388|end_char=394
+12	in	in	ADP	IN	_	13	case	_	start_char=395|end_char=397
+13	there	there	ADV	RB	PronType=Dem	11	obl	_	start_char=398|end_char=403|SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	start_char=403|end_char=404|SpacesAfter=\t\n\t
+
+# text = Campare with fact, idea or concept suggest people to think about different way.
+# sent_id = 7
+1	Campare	campare	NOUN	NN	Number=Sing	8	nsubj	_	start_char=407|end_char=414
+2	with	with	ADP	IN	_	3	case	_	start_char=415|end_char=419
+3	fact	fact	NOUN	NN	Number=Sing	1	nmod	_	start_char=420|end_char=424|SpaceAfter=No
+4	,	,	PUNCT	,	_	5	punct	_	start_char=424|end_char=425
+5	idea	idea	NOUN	NN	Number=Sing	3	conj	_	start_char=426|end_char=430
+6	or	or	CCONJ	CC	_	7	cc	_	start_char=431|end_char=433
+7	concept	concept	NOUN	NN	Number=Sing	3	conj	_	start_char=434|end_char=441
+8	suggest	suggest	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=442|end_char=449
+9	people	person	NOUN	NNS	Number=Plur	8	obj	_	start_char=450|end_char=456
+10	to	to	PART	TO	_	11	mark	_	start_char=457|end_char=459
+11	think	think	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=460|end_char=465
+12	about	about	ADP	IN	_	14	case	_	start_char=466|end_char=471
+13	different	different	ADJ	JJ	Degree=Pos	14	amod	_	start_char=472|end_char=481
+14	way	way	NOUN	NN	Number=Sing	11	obl	_	start_char=482|end_char=485|SpaceAfter=No
+15	.	.	PUNCT	.	_	8	punct	_	start_char=485|end_char=486
+
+# text = For example, the fact which was believed that the Earth is flat, it made people stuck on the thought.
+# sent_id = 8
+1	For	for	ADP	IN	_	2	case	_	start_char=487|end_char=490
+2	example	example	NOUN	NN	Number=Sing	16	obl	_	start_char=491|end_char=498|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=498|end_char=499
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=500|end_char=503
+5	fact	fact	NOUN	NN	Number=Sing	16	nsubj:outer	_	start_char=504|end_char=508
+6	which	which	PRON	WDT	PronType=Rel	8	nsubj	_	start_char=509|end_char=514
+7	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	8	cop	_	start_char=515|end_char=518
+8	believed	believe	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	5	acl:relcl	_	start_char=519|end_char=527
+9	that	that	SCONJ	IN	_	13	mark	_	start_char=528|end_char=532
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=533|end_char=536
+11	Earth	Earth	PROPN	NNP	Number=Sing	13	nsubj	_	start_char=537|end_char=542
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=543|end_char=545
+13	flat	flat	ADJ	JJ	Degree=Pos	8	ccomp	_	start_char=546|end_char=550|SpaceAfter=No
+14	,	,	PUNCT	,	_	5	punct	_	start_char=550|end_char=551
+15	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	start_char=552|end_char=554
+16	made	make	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=555|end_char=559
+17	people	person	NOUN	NNS	Number=Plur	16	obj	_	start_char=560|end_char=566
+18	stuck	stuck	ADJ	JJ	Degree=Pos	16	xcomp	_	start_char=567|end_char=572
+19	on	on	ADP	IN	_	21	case	_	start_char=573|end_char=575
+20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=576|end_char=579
+21	thought	thought	NOUN	NN	Number=Sing	18	obl	_	start_char=580|end_char=587|SpaceAfter=No
+22	.	.	PUNCT	.	_	16	punct	_	start_char=587|end_char=588
+
+# text = However, the idea which was believed the Earth is one, made Galileo to think about that and research about Earth.
+# sent_id = 9
+1	However	however	ADV	RB	_	13	advmod	_	start_char=589|end_char=596|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=596|end_char=597
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=598|end_char=601
+4	idea	idea	NOUN	NN	Number=Sing	13	nsubj	_	start_char=602|end_char=606
+5	which	which	PRON	WDT	PronType=Rel	7	nsubj	_	start_char=607|end_char=612
+6	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	cop	_	start_char=613|end_char=616
+7	believed	believe	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	4	acl:relcl	_	start_char=617|end_char=625
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=626|end_char=629
+9	Earth	Earth	PROPN	NNP	Number=Sing	11	nsubj	_	start_char=630|end_char=635
+10	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=636|end_char=638
+11	one	one	NUM	CD	NumForm=Word|NumType=Card	7	ccomp	_	start_char=639|end_char=642|SpaceAfter=No
+12	,	,	PUNCT	,	_	4	punct	_	start_char=642|end_char=643
+13	made	make	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=644|end_char=648
+14	Galileo	Galileo	PROPN	NNP	Number=Sing	13	obj	_	start_char=649|end_char=656
+15	to	to	PART	TO	_	16	mark	_	start_char=657|end_char=659
+16	think	think	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=660|end_char=665
+17	about	about	ADP	IN	_	18	case	_	start_char=666|end_char=671
+18	that	that	PRON	DT	Number=Sing|PronType=Dem	16	obl	_	start_char=672|end_char=676
+19	and	and	CCONJ	CC	_	20	cc	_	start_char=677|end_char=680
+20	research	research	NOUN	NN	Number=Sing	18	conj	_	start_char=681|end_char=689
+21	about	about	ADP	IN	_	22	case	_	start_char=690|end_char=695
+22	Earth	Earth	PROPN	NNP	Number=Sing	20	nmod	_	start_char=696|end_char=701|SpaceAfter=No
+23	.	.	PUNCT	.	_	13	punct	_	start_char=701|end_char=702
+
+# text = Idea makes people to have more creative ways and method about thought or solution.
+# sent_id = 10
+1	Idea	idea	NOUN	NN	Number=Sing	2	nsubj	_	start_char=703|end_char=707
+2	makes	make	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=708|end_char=713
+3	people	person	NOUN	NNS	Number=Plur	2	obj	_	start_char=714|end_char=720
+4	to	to	PART	TO	_	5	mark	_	start_char=721|end_char=723
+5	have	have	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=724|end_char=728
+6	more	more	ADJ	JJR	Degree=Cmp	8	amod	_	start_char=729|end_char=733
+7	creative	creative	ADJ	JJ	Degree=Pos	8	amod	_	start_char=734|end_char=742
+8	ways	way	NOUN	NNS	Number=Plur	5	obj	_	start_char=743|end_char=747
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=748|end_char=751
+10	method	method	NOUN	NN	Number=Sing	8	conj	_	start_char=752|end_char=758
+11	about	about	ADP	IN	_	12	case	_	start_char=759|end_char=764
+12	thought	thought	NOUN	NN	Number=Sing	8	nmod	_	start_char=765|end_char=772
+13	or	or	CCONJ	CC	_	14	cc	_	start_char=773|end_char=775
+14	solution	solution	NOUN	NN	Number=Sing	12	conj	_	start_char=776|end_char=784|SpaceAfter=No
+15	.	.	PUNCT	.	_	2	punct	_	start_char=784|end_char=785|SpacesAfter=\n\t
+
+# text = Idea is motivation.
+# sent_id = 11
+1	Idea	idea	NOUN	NN	Number=Sing	3	nsubj	_	start_char=787|end_char=791
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=792|end_char=794
+3	motivation	motivation	NOUN	NN	Number=Sing	0	root	_	start_char=795|end_char=805|SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	start_char=805|end_char=806
+
+# text = When we were young, we underwent that we watched animation on TV.
+# sent_id = 12
+1	When	when	ADV	WRB	PronType=Int	4	advmod	_	start_char=807|end_char=811
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=812|end_char=814
+3	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	4	cop	_	start_char=815|end_char=819
+4	young	young	ADJ	JJ	Degree=Pos	7	advcl	_	start_char=820|end_char=825|SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	start_char=825|end_char=826
+6	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	start_char=827|end_char=829
+7	underwent	underwent	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=830|end_char=839
+8	that	that	SCONJ	IN	_	10	mark	_	start_char=840|end_char=844
+9	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	10	nsubj	_	start_char=845|end_char=847
+10	watched	watch	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	7	ccomp	_	start_char=848|end_char=855
+11	animation	animation	NOUN	NN	Number=Sing	10	obj	_	start_char=856|end_char=865
+12	on	on	ADP	IN	_	13	case	_	start_char=866|end_char=868
+13	TV	TV	NOUN	NN	Number=Sing	10	obl	_	start_char=869|end_char=871|SpaceAfter=No
+14	.	.	PUNCT	.	_	7	punct	_	start_char=871|end_char=872
+
+# text = Usaully the subject was about treaveling in the Universe.
+# sent_id = 13
+1	Usaully	usaully	INTJ	UH	_	6	discourse	_	start_char=873|end_char=880
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=881|end_char=884
+3	subject	subject	NOUN	NN	Number=Sing	6	nsubj:outer	_	start_char=885|end_char=892
+4	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	6	cop	_	start_char=893|end_char=896
+5	about	about	SCONJ	IN	_	6	mark	_	start_char=897|end_char=902
+6	treaveling	treavel	VERB	VBG	VerbForm=Ger	0	root	_	start_char=903|end_char=913
+7	in	in	ADP	IN	_	9	case	_	start_char=914|end_char=916
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=917|end_char=920
+9	Universe	Universe	PROPN	NNP	Number=Sing	6	obl	_	start_char=921|end_char=929|SpaceAfter=No
+10	.	.	PUNCT	.	_	6	punct	_	start_char=929|end_char=930
+
+# text = Now we read articles in newpaper that NASA succesed to reach the Moon or the other planet.
+# sent_id = 14
+1	Now	now	ADV	RB	_	3	advmod	_	start_char=931|end_char=934
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=935|end_char=937
+3	read	read	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=938|end_char=942
+4	articles	article	NOUN	NNS	Number=Plur	3	obj	_	start_char=943|end_char=951
+5	in	in	ADP	IN	_	6	case	_	start_char=952|end_char=954
+6	newpaper	newpaper	NOUN	NN	Number=Sing	4	nmod	_	start_char=955|end_char=963
+7	that	that	PRON	WDT	PronType=Rel	9	obj	_	start_char=964|end_char=968
+8	NASA	NASA	PROPN	NNP	Number=Sing	9	nsubj	_	start_char=969|end_char=973
+9	succesed	succese	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=974|end_char=982
+10	to	to	PART	TO	_	11	mark	_	start_char=983|end_char=985
+11	reach	reach	VERB	VB	VerbForm=Inf	9	advcl	_	start_char=986|end_char=991
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=992|end_char=995
+13	Moon	Moon	PROPN	NNP	Number=Sing	11	obj	_	start_char=996|end_char=1000
+14	or	or	CCONJ	CC	_	17	cc	_	start_char=1001|end_char=1003
+15	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=1004|end_char=1007
+16	other	other	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1008|end_char=1013
+17	planet	planet	NOUN	NN	Number=Sing	13	conj	_	start_char=1014|end_char=1020|SpaceAfter=No
+18	.	.	PUNCT	.	_	3	punct	_	start_char=1020|end_char=1021
+
+# text = These kind of ideas motivated people to estimate and reseach about something that we do not know yet.
+# sent_id = 15
+1	These	this	DET	DT	Number=Plur|PronType=Dem	2	det	_	start_char=1022|end_char=1027
+2	kind	kind	NOUN	NN	Number=Sing	5	nsubj	_	start_char=1028|end_char=1032
+3	of	of	ADP	IN	_	4	case	_	start_char=1033|end_char=1035
+4	ideas	idea	NOUN	NNS	Number=Plur	2	nmod	_	start_char=1036|end_char=1041
+5	motivated	motivate	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1042|end_char=1051
+6	people	person	NOUN	NNS	Number=Plur	5	obj	_	start_char=1052|end_char=1058
+7	to	to	PART	TO	_	8	mark	_	start_char=1059|end_char=1061
+8	estimate	estimate	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=1062|end_char=1070
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=1071|end_char=1074
+10	reseach	reseach	VERB	VB	VerbForm=Inf	8	conj	_	start_char=1075|end_char=1082
+11	about	about	ADP	IN	_	12	case	_	start_char=1083|end_char=1088
+12	something	something	PRON	NN	Number=Sing|PronType=Ind	8	obl	_	start_char=1089|end_char=1098
+13	that	that	PRON	WDT	PronType=Rel	17	obj	_	start_char=1099|end_char=1103
+14	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	17	nsubj	_	start_char=1104|end_char=1106
+15	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	17	aux	_	start_char=1107|end_char=1109
+16	not	not	PART	RB	_	17	advmod	_	start_char=1110|end_char=1113
+17	know	know	VERB	VB	VerbForm=Inf	12	acl:relcl	_	start_char=1114|end_char=1118
+18	yet	yet	ADV	RB	_	17	advmod	_	start_char=1119|end_char=1122|SpaceAfter=No
+19	.	.	PUNCT	.	_	5	punct	_	start_char=1122|end_char=1123|SpacesAfter=\s\n\t
+
+# text = We can also feel that idea and concept are more important than fact in the classroom.
+# sent_id = 16
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=1126|end_char=1128
+2	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1129|end_char=1132
+3	also	also	ADV	RB	_	4	advmod	_	start_char=1133|end_char=1137
+4	feel	feel	VERB	VB	VerbForm=Inf	0	root	_	start_char=1138|end_char=1142
+5	that	that	SCONJ	IN	_	11	mark	_	start_char=1143|end_char=1147
+6	idea	idea	NOUN	NN	Number=Sing	11	nsubj	_	start_char=1148|end_char=1152
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=1153|end_char=1156
+8	concept	concept	NOUN	NN	Number=Sing	6	conj	_	start_char=1157|end_char=1164
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=1165|end_char=1168
+10	more	more	ADV	RBR	Degree=Cmp	11	advmod	_	start_char=1169|end_char=1173
+11	important	important	ADJ	JJ	Degree=Pos	4	ccomp	_	start_char=1174|end_char=1183
+12	than	than	ADP	IN	_	13	case	_	start_char=1184|end_char=1188
+13	fact	fact	NOUN	NN	Number=Sing	11	obl	_	start_char=1189|end_char=1193
+14	in	in	ADP	IN	_	16	case	_	start_char=1194|end_char=1196
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1197|end_char=1200
+16	classroom	classroom	NOUN	NN	Number=Sing	13	nmod	_	start_char=1201|end_char=1210|SpaceAfter=No
+17	.	.	PUNCT	.	_	4	punct	_	start_char=1210|end_char=1211
+
+# text = Before 19C, especially during the War, school more taught about fact and physical things than idea or creative things.
+# sent_id = 17
+1	Before	before	ADP	IN	_	2	case	_	start_char=1212|end_char=1218
+2	19C	19c	NUM	CD	NumForm=Digit|NumType=Card	11	obl	_	start_char=1219|end_char=1222|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1222|end_char=1223
+4	especially	especially	ADV	RB	_	7	advmod	_	start_char=1224|end_char=1234
+5	during	during	ADP	IN	_	7	case	_	start_char=1235|end_char=1241
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1242|end_char=1245
+7	War	War	PROPN	NNP	Number=Sing	11	obl	_	start_char=1246|end_char=1249|SpaceAfter=No
+8	,	,	PUNCT	,	_	11	punct	_	start_char=1249|end_char=1250
+9	school	school	NOUN	NN	Number=Sing	11	nsubj:pass	_	start_char=1251|end_char=1257
+10	more	more	ADV	RBR	Degree=Cmp	11	advmod	_	start_char=1258|end_char=1262
+11	taught	teach	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=1263|end_char=1269
+12	about	about	ADP	IN	_	13	case	_	start_char=1270|end_char=1275
+13	fact	fact	NOUN	NN	Number=Sing	11	obl	_	start_char=1276|end_char=1280
+14	and	and	CCONJ	CC	_	16	cc	_	start_char=1281|end_char=1284
+15	physical	physical	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1285|end_char=1293
+16	things	thing	NOUN	NNS	Number=Plur	13	conj	_	start_char=1294|end_char=1300
+17	than	than	ADP	IN	_	18	case	_	start_char=1301|end_char=1305
+18	idea	idea	NOUN	NN	Number=Sing	11	obl	_	start_char=1306|end_char=1310
+19	or	or	CCONJ	CC	_	21	cc	_	start_char=1311|end_char=1313
+20	creative	creative	ADJ	JJ	Degree=Pos	21	amod	_	start_char=1314|end_char=1322
+21	things	thing	NOUN	NNS	Number=Plur	18	conj	_	start_char=1323|end_char=1329|SpaceAfter=No
+22	.	.	PUNCT	.	_	11	punct	_	start_char=1329|end_char=1330
+
+# text = However, nowadays, schools are changed to teach and encourage about idea and creative method, so they make student to learn about more creative thought.
+# sent_id = 18
+1	However	however	ADV	RB	_	7	advmod	_	start_char=1331|end_char=1338|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1338|end_char=1339
+3	nowadays	nowadays	ADV	RB	_	7	advmod	_	start_char=1340|end_char=1348|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=1348|end_char=1349
+5	schools	school	NOUN	NNS	Number=Plur	7	nsubj:pass	_	start_char=1350|end_char=1357
+6	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux:pass	_	start_char=1358|end_char=1361
+7	changed	change	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1362|end_char=1369
+8	to	to	PART	TO	_	9	mark	_	start_char=1370|end_char=1372
+9	teach	teach	VERB	VB	VerbForm=Inf	7	advcl	_	start_char=1373|end_char=1378
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=1379|end_char=1382
+11	encourage	encourage	VERB	VB	VerbForm=Inf	9	conj	_	start_char=1383|end_char=1392
+12	about	about	ADP	IN	_	13	case	_	start_char=1393|end_char=1398
+13	idea	idea	NOUN	NN	Number=Sing	9	obl	_	start_char=1399|end_char=1403
+14	and	and	CCONJ	CC	_	16	cc	_	start_char=1404|end_char=1407
+15	creative	creative	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1408|end_char=1416
+16	method	method	NOUN	NN	Number=Sing	13	conj	_	start_char=1417|end_char=1423|SpaceAfter=No
+17	,	,	PUNCT	,	_	20	punct	_	start_char=1423|end_char=1424
+18	so	so	ADV	RB	_	20	advmod	_	start_char=1425|end_char=1427
+19	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	20	nsubj	_	start_char=1428|end_char=1432
+20	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	parataxis	_	start_char=1433|end_char=1437
+21	student	student	NOUN	NN	Number=Sing	20	obj	_	start_char=1438|end_char=1445
+22	to	to	PART	TO	_	23	mark	_	start_char=1446|end_char=1448
+23	learn	learn	VERB	VB	VerbForm=Inf	20	xcomp	_	start_char=1449|end_char=1454
+24	about	about	ADP	IN	_	27	case	_	start_char=1455|end_char=1460
+25	more	more	ADV	RBR	Degree=Cmp	26	advmod	_	start_char=1461|end_char=1465
+26	creative	creative	ADJ	JJ	Degree=Pos	27	amod	_	start_char=1466|end_char=1474
+27	thought	thought	NOUN	NN	Number=Sing	23	obl	_	start_char=1475|end_char=1482|SpaceAfter=No
+28	.	.	PUNCT	.	_	7	punct	_	start_char=1482|end_char=1483|SpacesAfter=\s\n\t
+
+# text = We still live in industry revolution paradiam.
+# sent_id = 19
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=1486|end_char=1488
+2	still	still	ADV	RB	_	3	advmod	_	start_char=1489|end_char=1494
+3	live	live	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1495|end_char=1499
+4	in	in	ADP	IN	_	7	case	_	start_char=1500|end_char=1502
+5	industry	industry	NOUN	NN	Number=Sing	6	compound	_	start_char=1503|end_char=1511
+6	revolution	revolution	NOUN	NN	Number=Sing	7	compound	_	start_char=1512|end_char=1522
+7	paradiam	paradiam	NOUN	NN	Number=Sing	3	obl	_	start_char=1523|end_char=1531|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=1531|end_char=1532
+
+# text = We still leave to descover about Earth, Universe, or more about technology.
+# sent_id = 20
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=1533|end_char=1535
+2	still	still	ADV	RB	_	3	advmod	_	start_char=1536|end_char=1541
+3	leave	leave	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1542|end_char=1547
+4	to	to	PART	TO	_	5	mark	_	start_char=1548|end_char=1550
+5	descover	descover	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=1551|end_char=1559
+6	about	about	ADP	IN	_	7	case	_	start_char=1560|end_char=1565
+7	Earth	Earth	PROPN	NNP	Number=Sing	5	obl	_	start_char=1566|end_char=1571|SpaceAfter=No
+8	,	,	PUNCT	,	_	9	punct	_	start_char=1571|end_char=1572
+9	Universe	Universe	PROPN	NNP	Number=Sing	7	conj	_	start_char=1573|end_char=1581|SpaceAfter=No
+10	,	,	PUNCT	,	_	12	punct	_	start_char=1581|end_char=1582
+11	or	or	CCONJ	CC	_	12	cc	_	start_char=1583|end_char=1585
+12	more	more	ADJ	JJR	Degree=Cmp	7	conj	_	start_char=1586|end_char=1590
+13	about	about	ADP	IN	_	14	case	_	start_char=1591|end_char=1596
+14	technology	technology	NOUN	NN	Number=Sing	12	obl	_	start_char=1597|end_char=1607|SpaceAfter=No
+15	.	.	PUNCT	.	_	3	punct	_	start_char=1607|end_char=1608
+
+# text = Nowadays' society is getting to change so fast, so I believe it is better to teach student more about idea which can change to our next paradaim, than fact which might not be truth no more.
+# sent_id = 21
+1-2	Nowadays'	_	_	_	_	_	_	_	start_char=1609|end_char=1618
+1	Nowadays	nowadays	ADV	RB	_	5	advmod	_	start_char=1609|end_char=1617
+2	'	'	PUNCT	``	_	5	punct	_	start_char=1617|end_char=1618
+3	society	society	NOUN	NN	Number=Sing	5	nsubj	_	start_char=1619|end_char=1626
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=1627|end_char=1629
+5	getting	get	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1630|end_char=1637
+6	to	to	PART	TO	_	7	mark	_	start_char=1638|end_char=1640
+7	change	change	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=1641|end_char=1647
+8	so	so	ADV	RB	_	9	advmod	_	start_char=1648|end_char=1650
+9	fast	fast	ADV	RB	Degree=Pos	7	advmod	_	start_char=1651|end_char=1655|SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	start_char=1655|end_char=1656
+11	so	so	ADV	RB	_	13	advmod	_	start_char=1657|end_char=1659
+12	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	start_char=1660|end_char=1661
+13	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	parataxis	_	start_char=1662|end_char=1669
+14	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	16	expl	_	start_char=1670|end_char=1672
+15	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	start_char=1673|end_char=1675
+16	better	good	ADJ	JJR	Degree=Cmp	13	ccomp	_	start_char=1676|end_char=1682
+17	to	to	PART	TO	_	18	mark	_	start_char=1683|end_char=1685
+18	teach	teach	VERB	VB	VerbForm=Inf	16	csubj	_	start_char=1686|end_char=1691
+19	student	student	NOUN	NN	Number=Sing	18	iobj	_	start_char=1692|end_char=1699
+20	more	more	ADJ	JJR	Degree=Cmp	18	obj	_	start_char=1700|end_char=1704
+21	about	about	ADP	IN	_	22	case	_	start_char=1705|end_char=1710
+22	idea	idea	NOUN	NN	Number=Sing	20	obl	_	start_char=1711|end_char=1715
+23	which	which	PRON	WDT	PronType=Rel	25	nsubj	_	start_char=1716|end_char=1721
+24	can	can	AUX	MD	VerbForm=Fin	25	aux	_	start_char=1722|end_char=1725
+25	change	change	VERB	VB	VerbForm=Inf	22	acl:relcl	_	start_char=1726|end_char=1732
+26	to	to	ADP	IN	_	29	case	_	start_char=1733|end_char=1735
+27	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	29	nmod:poss	_	start_char=1736|end_char=1739
+28	next	next	ADJ	JJ	Degree=Pos	29	amod	_	start_char=1740|end_char=1744
+29	paradaim	paradaim	NOUN	NN	Number=Sing	25	obl	_	start_char=1745|end_char=1753|SpaceAfter=No
+30	,	,	PUNCT	,	_	32	punct	_	start_char=1753|end_char=1754
+31	than	than	ADP	IN	_	32	case	_	start_char=1755|end_char=1759
+32	fact	fact	NOUN	NN	Number=Sing	25	obl	_	start_char=1760|end_char=1764
+33	which	which	PRON	WDT	PronType=Rel	37	nsubj	_	start_char=1765|end_char=1770
+34	might	might	AUX	MD	VerbForm=Fin	37	aux	_	start_char=1771|end_char=1776
+35	not	not	PART	RB	_	37	advmod	_	start_char=1777|end_char=1780
+36	be	be	AUX	VB	VerbForm=Inf	37	cop	_	start_char=1781|end_char=1783
+37	truth	truth	NOUN	NN	Number=Sing	32	acl:relcl	_	start_char=1784|end_char=1789
+38	no	no	ADV	RB	_	39	advmod	_	start_char=1790|end_char=1792
+39	more	more	ADJ	JJR	Degree=Cmp	37	advmod	_	start_char=1793|end_char=1797|SpaceAfter=No
+40	.	.	PUNCT	.	_	5	punct	_	start_char=1797|end_char=1798|SpaceAfter=No
+

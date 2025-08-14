@@ -1,0 +1,662 @@
+# text = It is early in the morning.
+# sent_id = 0
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=3|end_char=5|SpacesBefore=\s\s\s
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=6|end_char=8
+3	early	early	ADJ	JJ	Degree=Pos	0	root	_	start_char=9|end_char=14
+4	in	in	ADP	IN	_	6	case	_	start_char=15|end_char=17
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=18|end_char=21
+6	morning	morning	NOUN	NN	Number=Sing	3	obl	_	start_char=22|end_char=29|SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	start_char=29|end_char=30
+
+# text = Sun shines showing us its beautiful, radiant bright.
+# sent_id = 1
+1	Sun	Sun	PROPN	NNP	Number=Sing	2	nsubj	_	start_char=31|end_char=34
+2	shines	shine	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=35|end_char=41
+3	showing	show	VERB	VBG	VerbForm=Ger	2	xcomp	_	start_char=42|end_char=49
+4	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	3	iobj	_	start_char=50|end_char=52
+5	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=53|end_char=56
+6	beautiful	beautiful	ADJ	JJ	Degree=Pos	9	amod	_	start_char=57|end_char=66|SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	start_char=66|end_char=67
+8	radiant	radiant	ADJ	JJ	Degree=Pos	9	amod	_	start_char=68|end_char=75
+9	bright	bright	ADJ	JJ	Degree=Pos	3	obj	_	start_char=76|end_char=82|SpaceAfter=No
+10	.	.	PUNCT	.	_	2	punct	_	start_char=82|end_char=83
+
+# text = Birds sing in melifluous sounds.
+# sent_id = 2
+1	Birds	bird	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=84|end_char=89
+2	sing	sing	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=90|end_char=94
+3	in	in	ADP	IN	_	5	case	_	start_char=95|end_char=97
+4	melifluous	melifluous	ADJ	JJ	Degree=Pos	5	amod	_	start_char=98|end_char=108
+5	sounds	sound	NOUN	NNS	Number=Plur	2	obl	_	start_char=109|end_char=115|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=115|end_char=116
+
+# text = But somewhere in this village, you hear constantly yawning sounds of students in a class.
+# sent_id = 3
+1	But	but	CCONJ	CC	_	8	cc	_	start_char=117|end_char=120
+2	somewhere	somewhere	ADV	RB	_	8	advmod	_	start_char=121|end_char=130
+3	in	in	ADP	IN	_	5	case	_	start_char=131|end_char=133
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=134|end_char=138
+5	village	village	NOUN	NN	Number=Sing	2	obl	_	start_char=139|end_char=146|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	start_char=146|end_char=147
+7	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	8	nsubj	_	start_char=148|end_char=151
+8	hear	hear	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=152|end_char=156
+9	constantly	constantly	ADV	RB	_	10	advmod	_	start_char=157|end_char=167
+10	yawning	yawn	VERB	VBG	VerbForm=Ger	11	amod	_	start_char=168|end_char=175
+11	sounds	sound	NOUN	NNS	Number=Plur	8	obj	_	start_char=176|end_char=182
+12	of	of	ADP	IN	_	13	case	_	start_char=183|end_char=185
+13	students	student	NOUN	NNS	Number=Plur	11	nmod	_	start_char=186|end_char=194
+14	in	in	ADP	IN	_	16	case	_	start_char=195|end_char=197
+15	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=198|end_char=199
+16	class	class	NOUN	NN	Number=Sing	8	obl	_	start_char=200|end_char=205|SpaceAfter=No
+17	.	.	PUNCT	.	_	8	punct	_	start_char=205|end_char=206
+
+# text = The teacher is filling the blackboard with stringent face.
+# sent_id = 4
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=207|end_char=210
+2	teacher	teacher	NOUN	NN	Number=Sing	4	nsubj	_	start_char=211|end_char=218
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=219|end_char=221
+4	filling	fill	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=222|end_char=229
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=230|end_char=233
+6	blackboard	blackboard	NOUN	NN	Number=Sing	4	obj	_	start_char=234|end_char=244
+7	with	with	ADP	IN	_	9	case	_	start_char=245|end_char=249
+8	stringent	stringent	ADJ	JJ	Degree=Pos	9	amod	_	start_char=250|end_char=259
+9	face	face	NOUN	NN	Number=Sing	4	obl	_	start_char=260|end_char=264|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=264|end_char=265
+
+# text = The words which are filled with balck board is all about the history of 'the hundred year war' over France and US.
+# sent_id = 5
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=266|end_char=269
+2	words	word	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=270|end_char=275
+3	which	which	PRON	WDT	PronType=Rel	5	nsubj:pass	_	start_char=276|end_char=281
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	start_char=282|end_char=285
+5	filled	fill	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	2	acl:relcl	_	start_char=286|end_char=292
+6	with	with	ADP	IN	_	8	case	_	start_char=293|end_char=297
+7	balck	balck	NOUN	NN	Number=Sing	8	compound	_	start_char=298|end_char=303
+8	board	board	NOUN	NN	Number=Sing	5	obl	_	start_char=304|end_char=309
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=310|end_char=312
+10	all	all	ADV	RB	_	13	advmod	_	start_char=313|end_char=316
+11	about	about	ADP	IN	_	13	case	_	start_char=317|end_char=322
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=323|end_char=326
+13	history	history	NOUN	NN	Number=Sing	0	root	_	start_char=327|end_char=334
+14	of	of	ADP	IN	_	19	case	_	start_char=335|end_char=337
+15	'	'	PUNCT	``	_	19	punct	_	start_char=338|end_char=339|SpaceAfter=No
+16	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=339|end_char=342
+17	hundred	hundred	NUM	CD	NumForm=Word|NumType=Card	18	nummod	_	start_char=343|end_char=350
+18	year	year	NOUN	NN	Number=Sing	19	compound	_	start_char=351|end_char=355
+19	war	war	NOUN	NN	Number=Sing	13	nmod	_	start_char=356|end_char=359|SpaceAfter=No
+20	'	'	PUNCT	''	_	19	punct	_	start_char=359|end_char=360
+21	over	over	ADP	IN	_	22	case	_	start_char=361|end_char=365
+22	France	France	PROPN	NNP	Number=Sing	19	nmod	_	start_char=366|end_char=372
+23	and	and	CCONJ	CC	_	24	cc	_	start_char=373|end_char=376
+24	US	US	PROPN	NNP	Number=Sing	22	conj	_	start_char=377|end_char=379|SpaceAfter=No
+25	.	.	PUNCT	.	_	13	punct	_	start_char=379|end_char=380
+
+# text = Students fall asleep subtly.
+# sent_id = 6
+1	Students	student	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=381|end_char=389
+2	fall	fall	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=390|end_char=394
+3	asleep	asleep	ADV	RB	_	2	advmod	_	start_char=395|end_char=401
+4	subtly	subtly	ADV	RB	_	2	advmod	_	start_char=402|end_char=408|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	start_char=408|end_char=409|SpacesAfter=\n\s\s\s
+
+# text = That was a brief description of a class in Korea.
+# sent_id = 7
+1	That	that	PRON	DT	Number=Sing|PronType=Dem	5	nsubj	_	start_char=413|end_char=417
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	cop	_	start_char=418|end_char=421
+3	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=422|end_char=423
+4	brief	brief	ADJ	JJ	Degree=Pos	5	amod	_	start_char=424|end_char=429
+5	description	description	NOUN	NN	Number=Sing	0	root	_	start_char=430|end_char=441
+6	of	of	ADP	IN	_	8	case	_	start_char=442|end_char=444
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=445|end_char=446
+8	class	class	NOUN	NN	Number=Sing	5	nmod	_	start_char=447|end_char=452
+9	in	in	ADP	IN	_	10	case	_	start_char=453|end_char=455
+10	Korea	Korea	PROPN	NNP	Number=Sing	8	nmod	_	start_char=456|end_char=461|SpaceAfter=No
+11	.	.	PUNCT	.	_	5	punct	_	start_char=461|end_char=462
+
+# text = I was born in Korea, and raised in Korea, and educated in Kroea.
+# sent_id = 8
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj:pass	_	start_char=463|end_char=464
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	aux:pass	_	start_char=465|end_char=468
+3	born	bear	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=469|end_char=473
+4	in	in	ADP	IN	_	5	case	_	start_char=474|end_char=476
+5	Korea	Korea	PROPN	NNP	Number=Sing	3	obl	_	start_char=477|end_char=482|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=482|end_char=483
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=484|end_char=487
+8	raised	raise	VERB	VBN	Tense=Past|VerbForm=Part	3	conj	_	start_char=488|end_char=494
+9	in	in	ADP	IN	_	10	case	_	start_char=495|end_char=497
+10	Korea	Korea	PROPN	NNP	Number=Sing	8	obl	_	start_char=498|end_char=503|SpaceAfter=No
+11	,	,	PUNCT	,	_	13	punct	_	start_char=503|end_char=504
+12	and	and	CCONJ	CC	_	13	cc	_	start_char=505|end_char=508
+13	educated	educate	VERB	VBN	Tense=Past|VerbForm=Part	8	conj	_	start_char=509|end_char=517
+14	in	in	ADP	IN	_	15	case	_	start_char=518|end_char=520
+15	Kroea	Kroea	PROPN	NNP	Number=Sing	13	obl	_	start_char=521|end_char=526|SpaceAfter=No
+16	.	.	PUNCT	.	_	3	punct	_	start_char=526|end_char=527
+
+# text = And now, in 2006, I am here in United States of America as sixteen years girl to experience American education which i've heard that is extremely different from the education that I've used to have.
+# sent_id = 9
+1	And	and	CCONJ	CC	_	9	cc	_	start_char=528|end_char=531
+2	now	now	ADV	RB	_	9	advmod	_	start_char=532|end_char=535|SpaceAfter=No
+3	,	,	PUNCT	,	_	9	punct	_	start_char=535|end_char=536
+4	in	in	ADP	IN	_	5	case	_	start_char=537|end_char=539
+5	2006	2006	NUM	CD	NumForm=Digit|NumType=Card	9	obl	_	start_char=540|end_char=544|SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	start_char=544|end_char=545
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=546|end_char=547
+8	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=548|end_char=550
+9	here	here	ADV	RB	PronType=Dem	0	root	_	start_char=551|end_char=555
+10	in	in	ADP	IN	_	12	case	_	start_char=556|end_char=558
+11	United	United	ADJ	NNP	Degree=Pos	12	amod	_	start_char=559|end_char=565
+12	States	State	PROPN	NNPS	Number=Plur	9	obl	_	start_char=566|end_char=572
+13	of	of	ADP	IN	_	14	case	_	start_char=573|end_char=575
+14	America	America	PROPN	NNP	Number=Sing	12	nmod	_	start_char=576|end_char=583
+15	as	as	ADP	IN	_	18	case	_	start_char=584|end_char=586
+16	sixteen	sixteen	NUM	CD	NumForm=Word|NumType=Card	17	nummod	_	start_char=587|end_char=594
+17	years	year	NOUN	NNS	Number=Plur	18	compound	_	start_char=595|end_char=600
+18	girl	girl	NOUN	NN	Number=Sing	9	obl	_	start_char=601|end_char=605
+19	to	to	PART	TO	_	20	mark	_	start_char=606|end_char=608
+20	experience	experience	VERB	VB	VerbForm=Inf	9	advcl	_	start_char=609|end_char=619
+21	American	American	ADJ	JJ	Degree=Pos	22	amod	_	start_char=620|end_char=628
+22	education	education	NOUN	NN	Number=Sing	20	obj	_	start_char=629|end_char=638
+23	which	which	PRON	WDT	PronType=Rel	26	obj	_	start_char=639|end_char=644
+24-25	i've	_	_	_	_	_	_	_	start_char=645|end_char=649
+24	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	26	nsubj	_	start_char=645|end_char=646
+25	've	have	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	26	aux	_	start_char=646|end_char=649
+26	heard	hear	VERB	VBN	Tense=Past|VerbForm=Part	22	acl:relcl	_	start_char=650|end_char=655
+27	that	that	PRON	WDT	PronType=Rel	30	nsubj	_	start_char=656|end_char=660
+28	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	30	cop	_	start_char=661|end_char=663
+29	extremely	extremely	ADV	RB	_	30	advmod	_	start_char=664|end_char=673
+30	different	different	ADJ	JJ	Degree=Pos	26	ccomp	_	start_char=674|end_char=683
+31	from	from	ADP	IN	_	33	case	_	start_char=684|end_char=688
+32	the	the	DET	DT	Definite=Def|PronType=Art	33	det	_	start_char=689|end_char=692
+33	education	education	NOUN	NN	Number=Sing	30	obl	_	start_char=693|end_char=702
+34	that	that	PRON	WDT	PronType=Rel	39	obj	_	start_char=703|end_char=707
+35-36	I've	_	_	_	_	_	_	_	start_char=708|end_char=712
+35	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	37	nsubj	_	start_char=708|end_char=709
+36	've	have	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	37	aux	_	start_char=709|end_char=712
+37	used	use	VERB	VBN	Tense=Past|VerbForm=Part	33	acl:relcl	_	start_char=713|end_char=717
+38	to	to	PART	TO	_	39	mark	_	start_char=718|end_char=720
+39	have	have	VERB	VB	VerbForm=Inf	37	xcomp	_	start_char=721|end_char=725|SpaceAfter=No
+40	.	.	PUNCT	.	_	9	punct	_	start_char=725|end_char=726|SpacesAfter=\n\s\s\s\s\s
+
+# text = The first class I had in American high school was biology.
+# sent_id = 10
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=732|end_char=735
+2	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	3	amod	_	start_char=736|end_char=741
+3	class	class	NOUN	NN	Number=Sing	11	nsubj	_	start_char=742|end_char=747
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=748|end_char=749
+5	had	have	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	3	acl:relcl	_	start_char=750|end_char=753
+6	in	in	ADP	IN	_	9	case	_	start_char=754|end_char=756
+7	American	American	ADJ	JJ	Degree=Pos	9	amod	_	start_char=757|end_char=765
+8	high	high	ADJ	JJ	Degree=Pos	9	amod	_	start_char=766|end_char=770
+9	school	school	NOUN	NN	Number=Sing	5	obl	_	start_char=771|end_char=777
+10	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	11	cop	_	start_char=778|end_char=781
+11	biology	biology	NOUN	NN	Number=Sing	0	root	_	start_char=782|end_char=789|SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	start_char=789|end_char=790
+
+# text = It was "literally" different.
+# sent_id = 11
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=791|end_char=793
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	6	cop	_	start_char=794|end_char=797
+3	"	"	PUNCT	``	_	6	punct	_	start_char=798|end_char=799|SpaceAfter=No
+4	literally	literally	ADV	RB	_	6	advmod	_	start_char=799|end_char=808|SpaceAfter=No
+5	"	"	PUNCT	''	_	6	punct	_	start_char=808|end_char=809
+6	different	different	ADJ	JJ	Degree=Pos	0	root	_	start_char=810|end_char=819|SpaceAfter=No
+7	.	.	PUNCT	.	_	6	punct	_	start_char=819|end_char=820
+
+# text = I was shocked in pleasure.
+# sent_id = 12
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=821|end_char=822
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	cop	_	start_char=823|end_char=826
+3	shocked	shocked	ADJ	JJ	Degree=Pos	0	root	_	start_char=827|end_char=834
+4	in	in	ADP	IN	_	5	case	_	start_char=835|end_char=837
+5	pleasure	pleasure	NOUN	NN	Number=Sing	3	obl	_	start_char=838|end_char=846|SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	start_char=846|end_char=847
+
+# text = The new learning about biology was a fresh catharsis for me.
+# sent_id = 13
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=848|end_char=851
+2	new	new	ADJ	JJ	Degree=Pos	3	amod	_	start_char=852|end_char=855
+3	learning	learning	NOUN	NN	Number=Sing	9	nsubj	_	start_char=856|end_char=864
+4	about	about	ADP	IN	_	5	case	_	start_char=865|end_char=870
+5	biology	biology	NOUN	NN	Number=Sing	3	nmod	_	start_char=871|end_char=878
+6	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	cop	_	start_char=879|end_char=882
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=883|end_char=884
+8	fresh	fresh	ADJ	JJ	Degree=Pos	9	amod	_	start_char=885|end_char=890
+9	catharsis	catharsis	NOUN	NN	Number=Sing	0	root	_	start_char=891|end_char=900
+10	for	for	ADP	IN	_	11	case	_	start_char=901|end_char=904
+11	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	9	nmod	_	start_char=905|end_char=907|SpaceAfter=No
+12	.	.	PUNCT	.	_	9	punct	_	start_char=907|end_char=908
+
+# text = I learnedabout the system of the cell.
+# sent_id = 14
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=909|end_char=910
+2	learnedabout	learnedabout	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=911|end_char=923
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=924|end_char=927
+4	system	system	NOUN	NN	Number=Sing	2	obj	_	start_char=928|end_char=934
+5	of	of	ADP	IN	_	7	case	_	start_char=935|end_char=937
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=938|end_char=941
+7	cell	cell	NOUN	NN	Number=Sing	4	nmod	_	start_char=942|end_char=946|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=946|end_char=947
+
+# text = Actually, I've learned about it in Korea too.
+# sent_id = 15
+1	Actually	actually	ADV	RB	_	5	advmod	_	start_char=948|end_char=956|SpaceAfter=No
+2	,	,	PUNCT	,	_	5	punct	_	start_char=956|end_char=957
+3-4	I've	_	_	_	_	_	_	_	start_char=958|end_char=962
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=958|end_char=959
+4	've	have	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=959|end_char=962
+5	learned	learn	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=963|end_char=970
+6	about	about	ADP	IN	_	7	case	_	start_char=971|end_char=976
+7	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	obl	_	start_char=977|end_char=979
+8	in	in	ADP	IN	_	9	case	_	start_char=980|end_char=982
+9	Korea	Korea	PROPN	NNP	Number=Sing	5	obl	_	start_char=983|end_char=988
+10	too	too	ADV	RB	_	5	advmod	_	start_char=989|end_char=992|SpaceAfter=No
+11	.	.	PUNCT	.	_	5	punct	_	start_char=992|end_char=993
+
+# text = but the difference between that same concept is this;my Korean teacher taught me the "fact" and my American teacher taught me and helped me the process of understanding ideas and concepts.
+# sent_id = 16
+1	but	but	CCONJ	CC	_	9	cc	_	start_char=994|end_char=997
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=998|end_char=1001
+3	difference	difference	NOUN	NN	Number=Sing	9	nsubj	_	start_char=1002|end_char=1012
+4	between	between	ADP	IN	_	7	case	_	start_char=1013|end_char=1020
+5	that	that	DET	DT	Number=Sing|PronType=Dem	7	det	_	start_char=1021|end_char=1025
+6	same	same	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1026|end_char=1030
+7	concept	concept	NOUN	NN	Number=Sing	3	nmod	_	start_char=1031|end_char=1038
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1039|end_char=1041
+9	this	this	PRON	DT	Number=Sing|PronType=Dem	0	root	_	start_char=1042|end_char=1046|SpaceAfter=No
+10	;	;	PUNCT	:	_	9	punct	_	start_char=1046|end_char=1047|SpaceAfter=No
+11	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=1047|end_char=1049
+12	Korean	Korean	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1050|end_char=1056
+13	teacher	teacher	NOUN	NN	Number=Sing	14	nsubj	_	start_char=1057|end_char=1064
+14	taught	teach	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	parataxis	_	start_char=1065|end_char=1071
+15	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	14	iobj	_	start_char=1072|end_char=1074
+16	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1075|end_char=1078
+17	"	"	PUNCT	``	_	18	punct	_	start_char=1079|end_char=1080|SpaceAfter=No
+18	fact	fact	NOUN	NN	Number=Sing	14	obj	_	start_char=1080|end_char=1084|SpaceAfter=No
+19	"	"	PUNCT	''	_	18	punct	_	start_char=1084|end_char=1085
+20	and	and	CCONJ	CC	_	24	cc	_	start_char=1086|end_char=1089
+21	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	23	nmod:poss	_	start_char=1090|end_char=1092
+22	American	American	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1093|end_char=1101
+23	teacher	teacher	NOUN	NN	Number=Sing	24	nsubj	_	start_char=1102|end_char=1109
+24	taught	teach	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	14	conj	_	start_char=1110|end_char=1116
+25	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	24	iobj	_	start_char=1117|end_char=1119
+26	and	and	CCONJ	CC	_	27	cc	_	start_char=1120|end_char=1123
+27	helped	help	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	24	conj	_	start_char=1124|end_char=1130
+28	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	27	iobj	_	start_char=1131|end_char=1133
+29	the	the	DET	DT	Definite=Def|PronType=Art	30	det	_	start_char=1134|end_char=1137
+30	process	process	NOUN	NN	Number=Sing	27	obj	_	start_char=1138|end_char=1145
+31	of	of	SCONJ	IN	_	32	mark	_	start_char=1146|end_char=1148
+32	understanding	understand	VERB	VBG	VerbForm=Ger	30	acl	_	start_char=1149|end_char=1162
+33	ideas	idea	NOUN	NNS	Number=Plur	32	obj	_	start_char=1163|end_char=1168
+34	and	and	CCONJ	CC	_	35	cc	_	start_char=1169|end_char=1172
+35	concepts	concept	NOUN	NNS	Number=Plur	33	conj	_	start_char=1173|end_char=1181|SpaceAfter=No
+36	.	.	PUNCT	.	_	9	punct	_	start_char=1181|end_char=1182
+
+# text = She did not force me to memorize facts that I used to do in Korea.
+# sent_id = 17
+1	She	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=1183|end_char=1186
+2	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	aux	_	start_char=1187|end_char=1190
+3	not	not	PART	RB	_	4	advmod	_	start_char=1191|end_char=1194
+4	force	force	VERB	VB	VerbForm=Inf	0	root	_	start_char=1195|end_char=1200
+5	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	4	obj	_	start_char=1201|end_char=1203
+6	to	to	PART	TO	_	7	mark	_	start_char=1204|end_char=1206
+7	memorize	memorize	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=1207|end_char=1215
+8	facts	fact	NOUN	NNS	Number=Plur	7	obj	_	start_char=1216|end_char=1221
+9	that	that	PRON	WDT	PronType=Rel	13	obj	_	start_char=1222|end_char=1226
+10	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	start_char=1227|end_char=1228
+11	used	use	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	8	acl:relcl	_	start_char=1229|end_char=1233
+12	to	to	PART	TO	_	13	mark	_	start_char=1234|end_char=1236
+13	do	do	VERB	VB	VerbForm=Inf	11	xcomp	_	start_char=1237|end_char=1239
+14	in	in	ADP	IN	_	15	case	_	start_char=1240|end_char=1242
+15	Korea	Korea	PROPN	NNP	Number=Sing	13	obl	_	start_char=1243|end_char=1248|SpaceAfter=No
+16	.	.	PUNCT	.	_	4	punct	_	start_char=1248|end_char=1249
+
+# text = Instead, she had a laboratory with me, Together, we made a model of Cell, and then that was definetely easy to understand.
+# sent_id = 18
+1	Instead	instead	ADV	RB	_	4	advmod	_	start_char=1250|end_char=1257|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1257|end_char=1258
+3	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=1259|end_char=1262
+4	had	have	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1263|end_char=1266
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1267|end_char=1268
+6	laboratory	laboratory	NOUN	NN	Number=Sing	4	obj	_	start_char=1269|end_char=1279
+7	with	with	ADP	IN	_	8	case	_	start_char=1280|end_char=1284
+8	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	4	obl	_	start_char=1285|end_char=1287|SpaceAfter=No
+9	,	,	PUNCT	,	_	13	punct	_	start_char=1287|end_char=1288
+10	Together	together	ADV	RB	_	13	advmod	_	start_char=1289|end_char=1297|SpaceAfter=No
+11	,	,	PUNCT	,	_	10	punct	_	start_char=1297|end_char=1298
+12	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	13	nsubj	_	start_char=1299|end_char=1301
+13	made	make	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	4	parataxis	_	start_char=1302|end_char=1306
+14	a	a	DET	DT	Definite=Ind|PronType=Art	15	det	_	start_char=1307|end_char=1308
+15	model	model	NOUN	NN	Number=Sing	13	obj	_	start_char=1309|end_char=1314
+16	of	of	ADP	IN	_	17	case	_	start_char=1315|end_char=1317
+17	Cell	cell	NOUN	NN	Number=Sing	15	nmod	_	start_char=1318|end_char=1322|SpaceAfter=No
+18	,	,	PUNCT	,	_	24	punct	_	start_char=1322|end_char=1323
+19	and	and	CCONJ	CC	_	24	cc	_	start_char=1324|end_char=1327
+20	then	then	ADV	RB	PronType=Dem	24	advmod	_	start_char=1328|end_char=1332
+21	that	that	PRON	DT	Number=Sing|PronType=Dem	24	nsubj	_	start_char=1333|end_char=1337
+22	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	24	cop	_	start_char=1338|end_char=1341
+23	definetely	definetely	ADV	RB	_	24	advmod	_	start_char=1342|end_char=1352
+24	easy	easy	ADJ	JJ	Degree=Pos	13	conj	_	start_char=1353|end_char=1357
+25	to	to	PART	TO	_	26	mark	_	start_char=1358|end_char=1360
+26	understand	understand	VERB	VB	VerbForm=Inf	24	ccomp	_	start_char=1361|end_char=1371|SpaceAfter=No
+27	.	.	PUNCT	.	_	4	punct	_	start_char=1371|end_char=1372
+
+# text = Furthermore, she finded the real video from the internet and then show me how it works and what its principles are.
+# sent_id = 19
+1	Furthermore	furthermore	ADV	RB	_	4	advmod	_	start_char=1373|end_char=1384|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1384|end_char=1385
+3	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=1386|end_char=1389
+4	finded	find	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1390|end_char=1396
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1397|end_char=1400
+6	real	real	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1401|end_char=1405
+7	video	video	NOUN	NN	Number=Sing	4	obj	_	start_char=1406|end_char=1411
+8	from	from	ADP	IN	_	10	case	_	start_char=1412|end_char=1416
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=1417|end_char=1420
+10	internet	internet	NOUN	NN	Number=Sing	4	obl	_	start_char=1421|end_char=1429
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=1430|end_char=1433
+12	then	then	ADV	RB	PronType=Dem	13	advmod	_	start_char=1434|end_char=1438
+13	show	show	VERB	VB	VerbForm=Inf	4	conj	_	start_char=1439|end_char=1443
+14	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	13	iobj	_	start_char=1444|end_char=1446
+15	how	how	ADV	WRB	PronType=Int	17	advmod	_	start_char=1447|end_char=1450
+16	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	start_char=1451|end_char=1453
+17	works	work	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	ccomp	_	start_char=1454|end_char=1459
+18	and	and	CCONJ	CC	_	19	cc	_	start_char=1460|end_char=1463
+19	what	what	PRON	WP	PronType=Rel	17	conj	_	start_char=1464|end_char=1468
+20	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	21	nmod:poss	_	start_char=1469|end_char=1472
+21	principles	principle	NOUN	NNS	Number=Plur	19	nsubj	_	start_char=1473|end_char=1483
+22	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	start_char=1484|end_char=1487|SpaceAfter=No
+23	.	.	PUNCT	.	_	4	punct	_	start_char=1487|end_char=1488|SpacesAfter=\n\s\s\s\s\s\s\s
+
+# text = It's been several months pasted since I learned about the system of the cell, however, I still clearly remember the video she showed me and each detailed structure we've made.
+# sent_id = 20
+1-2	It's	_	_	_	_	_	_	_	start_char=1496|end_char=1500
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=1496|end_char=1498
+2	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=1498|end_char=1500
+3	been	be	AUX	VBN	Tense=Past|VerbForm=Part	5	cop	_	start_char=1501|end_char=1505
+4	several	several	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1506|end_char=1513
+5	months	month	NOUN	NNS	Number=Plur	0	root	_	start_char=1514|end_char=1520
+6	pasted	paste	VERB	VBN	Tense=Past|VerbForm=Part	5	acl	_	start_char=1521|end_char=1527
+7	since	since	SCONJ	IN	_	9	mark	_	start_char=1528|end_char=1533
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=1534|end_char=1535
+9	learned	learn	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	6	advcl	_	start_char=1536|end_char=1543
+10	about	about	ADP	IN	_	12	case	_	start_char=1544|end_char=1549
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1550|end_char=1553
+12	system	system	NOUN	NN	Number=Sing	9	obl	_	start_char=1554|end_char=1560
+13	of	of	ADP	IN	_	15	case	_	start_char=1561|end_char=1563
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=1564|end_char=1567
+15	cell	cell	NOUN	NN	Number=Sing	12	nmod	_	start_char=1568|end_char=1572|SpaceAfter=No
+16	,	,	PUNCT	,	_	5	punct	_	start_char=1572|end_char=1573
+17	however	however	ADV	RB	_	22	advmod	_	start_char=1574|end_char=1581|SpaceAfter=No
+18	,	,	PUNCT	,	_	17	punct	_	start_char=1581|end_char=1582
+19	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	22	nsubj	_	start_char=1583|end_char=1584
+20	still	still	ADV	RB	_	22	advmod	_	start_char=1585|end_char=1590
+21	clearly	clearly	ADV	RB	_	22	advmod	_	start_char=1591|end_char=1598
+22	remember	remember	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	parataxis	_	start_char=1599|end_char=1607
+23	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=1608|end_char=1611
+24	video	video	NOUN	NN	Number=Sing	22	obj	_	start_char=1612|end_char=1617
+25	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	26	nsubj	_	start_char=1618|end_char=1621
+26	showed	show	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	24	acl:relcl	_	start_char=1622|end_char=1628
+27	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	26	iobj	_	start_char=1629|end_char=1631
+28	and	and	CCONJ	CC	_	31	cc	_	start_char=1632|end_char=1635
+29	each	each	DET	DT	_	31	det	_	start_char=1636|end_char=1640
+30	detailed	detailed	ADJ	JJ	Degree=Pos	31	amod	_	start_char=1641|end_char=1649
+31	structure	structure	NOUN	NN	Number=Sing	24	conj	_	start_char=1650|end_char=1659
+32-33	we've	_	_	_	_	_	_	_	start_char=1660|end_char=1665
+32	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	34	nsubj	_	start_char=1660|end_char=1662
+33	've	have	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	34	aux	_	start_char=1662|end_char=1665
+34	made	make	VERB	VBN	Tense=Past|VerbForm=Part	31	acl:relcl	_	start_char=1666|end_char=1670|SpaceAfter=No
+35	.	.	PUNCT	.	_	5	punct	_	start_char=1670|end_char=1671
+
+# text = No doubt I got a one hundred on that class.
+# sent_id = 21
+1	No	no	DET	DT	_	2	det	_	start_char=1672|end_char=1674
+2	doubt	doubt	ADV	RB	_	4	advmod	_	start_char=1675|end_char=1680
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1681|end_char=1682
+4	got	get	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1683|end_char=1686
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=1687|end_char=1688
+6	one	one	NUM	CD	NumForm=Word|NumType=Card	7	nummod	_	start_char=1689|end_char=1692
+7	hundred	hundred	NUM	CD	NumForm=Word|NumType=Card	4	obj	_	start_char=1693|end_char=1700
+8	on	on	ADP	IN	_	10	case	_	start_char=1701|end_char=1703
+9	that	that	DET	DT	Number=Sing|PronType=Dem	10	det	_	start_char=1704|end_char=1708
+10	class	class	NOUN	NN	Number=Sing	4	obl	_	start_char=1709|end_char=1714|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=1714|end_char=1715|SpacesAfter=\n\s\s\s\s\s\s
+
+# text = Learning facts is short-living.
+# sent_id = 22
+1	Learning	learning	NOUN	NN	Number=Sing	2	compound	_	start_char=1722|end_char=1730
+2	facts	fact	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=1731|end_char=1736
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=1737|end_char=1739
+4	short	short	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1740|end_char=1745|SpaceAfter=No
+5	-	-	PUNCT	HYPH	_	6	punct	_	start_char=1745|end_char=1746|SpaceAfter=No
+6	living	live	VERB	VBG	VerbForm=Ger	0	root	_	start_char=1746|end_char=1752|SpaceAfter=No
+7	.	.	PUNCT	.	_	6	punct	_	start_char=1752|end_char=1753
+
+# text = It will leave your head as soon as you learn other things.
+# sent_id = 23
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=1754|end_char=1756
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1757|end_char=1761
+3	leave	leave	VERB	VB	VerbForm=Inf	0	root	_	start_char=1762|end_char=1767
+4	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=1768|end_char=1772
+5	head	head	NOUN	NN	Number=Sing	3	obj	_	start_char=1773|end_char=1777
+6	as	as	ADV	RB	_	7	advmod	_	start_char=1778|end_char=1780
+7	soon	soon	ADV	RB	Degree=Pos	3	advmod	_	start_char=1781|end_char=1785
+8	as	as	SCONJ	IN	_	10	mark	_	start_char=1786|end_char=1788
+9	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	10	nsubj	_	start_char=1789|end_char=1792
+10	learn	learn	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	7	advcl	_	start_char=1793|end_char=1798
+11	other	other	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1799|end_char=1804
+12	things	thing	NOUN	NNS	Number=Plur	10	obj	_	start_char=1805|end_char=1811|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=1811|end_char=1812
+
+# text = You can not remember it unless you've translated that facts into your own language and solidified to "concepts".
+# sent_id = 24
+1	You	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	4	nsubj	_	start_char=1813|end_char=1816
+2	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1817|end_char=1820
+3	not	not	PART	RB	_	4	advmod	_	start_char=1821|end_char=1824
+4	remember	remember	VERB	VB	VerbForm=Inf	0	root	_	start_char=1825|end_char=1833
+5	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	obj	_	start_char=1834|end_char=1836
+6	unless	unless	SCONJ	IN	_	9	mark	_	start_char=1837|end_char=1843
+7-8	you've	_	_	_	_	_	_	_	start_char=1844|end_char=1850
+7	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	9	nsubj	_	start_char=1844|end_char=1847
+8	've	have	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=1847|end_char=1850
+9	translated	translate	VERB	VBN	Tense=Past|VerbForm=Part	4	advcl	_	start_char=1851|end_char=1861
+10	that	that	DET	DT	Number=Sing|PronType=Dem	11	det	_	start_char=1862|end_char=1866
+11	facts	fact	NOUN	NNS	Number=Plur	9	obj	_	start_char=1867|end_char=1872
+12	into	into	ADP	IN	_	15	case	_	start_char=1873|end_char=1877
+13	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=1878|end_char=1882
+14	own	own	ADJ	JJ	Degree=Pos	15	amod	_	start_char=1883|end_char=1886
+15	language	language	NOUN	NN	Number=Sing	9	obl	_	start_char=1887|end_char=1895
+16	and	and	CCONJ	CC	_	17	cc	_	start_char=1896|end_char=1899
+17	solidified	solidify	VERB	VBN	Tense=Past|VerbForm=Part	9	conj	_	start_char=1900|end_char=1910
+18	to	to	ADP	IN	_	20	case	_	start_char=1911|end_char=1913
+19	"	"	PUNCT	``	_	20	punct	_	start_char=1914|end_char=1915|SpaceAfter=No
+20	concepts	concept	NOUN	NNS	Number=Plur	17	obl	_	start_char=1915|end_char=1923|SpaceAfter=No
+21	"	"	PUNCT	''	_	20	punct	_	start_char=1923|end_char=1924|SpaceAfter=No
+22	.	.	PUNCT	.	_	4	punct	_	start_char=1924|end_char=1925
+
+# text = It takes amount of time to pass the process of turn facts into ideas.
+# sent_id = 25
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	expl	_	start_char=1926|end_char=1928
+2	takes	take	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1929|end_char=1934
+3	amount	amount	NOUN	NN	Number=Sing	2	obj	_	start_char=1935|end_char=1941
+4	of	of	ADP	IN	_	5	case	_	start_char=1942|end_char=1944
+5	time	time	NOUN	NN	Number=Sing	3	nmod	_	start_char=1945|end_char=1949
+6	to	to	PART	TO	_	7	mark	_	start_char=1950|end_char=1952
+7	pass	pass	VERB	VB	VerbForm=Inf	2	csubj	_	start_char=1953|end_char=1957
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1958|end_char=1961
+9	process	process	NOUN	NN	Number=Sing	7	obj	_	start_char=1962|end_char=1969
+10	of	of	ADP	IN	_	11	mark	_	start_char=1970|end_char=1972
+11	turn	turn	VERB	VB	VerbForm=Inf	9	acl	_	start_char=1973|end_char=1977
+12	facts	fact	NOUN	NNS	Number=Plur	11	obj	_	start_char=1978|end_char=1983
+13	into	into	ADP	IN	_	14	case	_	start_char=1984|end_char=1988
+14	ideas	idea	NOUN	NNS	Number=Plur	11	obl	_	start_char=1989|end_char=1994|SpaceAfter=No
+15	.	.	PUNCT	.	_	2	punct	_	start_char=1994|end_char=1995
+
+# text = You should find the way to clarify and figure it out.
+# sent_id = 26
+1	You	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=1996|end_char=1999
+2	should	should	AUX	MD	VerbForm=Fin	3	aux	_	start_char=2000|end_char=2006
+3	find	find	VERB	VB	VerbForm=Inf	0	root	_	start_char=2007|end_char=2011
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=2012|end_char=2015
+5	way	way	NOUN	NN	Number=Sing	3	obj	_	start_char=2016|end_char=2019
+6	to	to	PART	TO	_	7	mark	_	start_char=2020|end_char=2022
+7	clarify	clarify	VERB	VB	VerbForm=Inf	5	acl	_	start_char=2023|end_char=2030
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=2031|end_char=2034
+9	figure	figure	VERB	VB	VerbForm=Inf	7	conj	_	start_char=2035|end_char=2041
+10	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	9	obj	_	start_char=2042|end_char=2044
+11	out	out	ADP	RP	_	9	compound:prt	_	start_char=2045|end_char=2048|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=2048|end_char=2049
+
+# text = It might be burdensome.
+# sent_id = 27
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=2050|end_char=2052
+2	might	might	AUX	MD	VerbForm=Fin	4	aux	_	start_char=2053|end_char=2058
+3	be	be	AUX	VB	VerbForm=Inf	4	cop	_	start_char=2059|end_char=2061
+4	burdensome	burdensome	ADJ	JJ	Degree=Pos	0	root	_	start_char=2062|end_char=2072|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=2072|end_char=2073
+
+# text = But once you've figure it out, and you can clarify yourself that you understand the ideas, then it would be a genuine knowledge not just facts.
+# sent_id = 28
+1	But	but	CCONJ	CC	_	26	cc	_	start_char=2074|end_char=2077
+2	once	once	SCONJ	IN	_	5	mark	_	start_char=2078|end_char=2082
+3-4	you've	_	_	_	_	_	_	_	start_char=2083|end_char=2089
+3	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	5	nsubj	_	start_char=2083|end_char=2086
+4	've	have	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=2086|end_char=2089
+5	figure	figure	VERB	VBN	Tense=Past|VerbForm=Part	26	advcl	_	start_char=2090|end_char=2096
+6	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	obj	_	start_char=2097|end_char=2099
+7	out	out	ADP	RP	_	5	compound:prt	_	start_char=2100|end_char=2103|SpaceAfter=No
+8	,	,	PUNCT	,	_	12	punct	_	start_char=2103|end_char=2104
+9	and	and	CCONJ	CC	_	12	cc	_	start_char=2105|end_char=2108
+10	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	12	nsubj	_	start_char=2109|end_char=2112
+11	can	can	AUX	MD	VerbForm=Fin	12	aux	_	start_char=2113|end_char=2116
+12	clarify	clarify	VERB	VB	VerbForm=Inf	5	conj	_	start_char=2117|end_char=2124
+13	yourself	yourself	PRON	PRP	Case=Acc|Number=Sing|Person=2|PronType=Prs|Reflex=Yes	12	iobj	_	start_char=2125|end_char=2133
+14	that	that	SCONJ	IN	_	16	mark	_	start_char=2134|end_char=2138
+15	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	16	nsubj	_	start_char=2139|end_char=2142
+16	understand	understand	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	12	ccomp	_	start_char=2143|end_char=2153
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=2154|end_char=2157
+18	ideas	idea	NOUN	NNS	Number=Plur	16	obj	_	start_char=2158|end_char=2163|SpaceAfter=No
+19	,	,	PUNCT	,	_	5	punct	_	start_char=2163|end_char=2164
+20	then	then	ADV	RB	PronType=Dem	26	advmod	_	start_char=2165|end_char=2169
+21	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	26	nsubj	_	start_char=2170|end_char=2172
+22	would	would	AUX	MD	VerbForm=Fin	26	aux	_	start_char=2173|end_char=2178
+23	be	be	AUX	VB	VerbForm=Inf	26	cop	_	start_char=2179|end_char=2181
+24	a	a	DET	DT	Definite=Ind|PronType=Art	26	det	_	start_char=2182|end_char=2183
+25	genuine	genuine	ADJ	JJ	Degree=Pos	26	amod	_	start_char=2184|end_char=2191
+26	knowledge	knowledge	NOUN	NN	Number=Sing	0	root	_	start_char=2192|end_char=2201
+27	not	not	PART	RB	_	29	advmod	_	start_char=2202|end_char=2205
+28	just	just	ADV	RB	_	29	advmod	_	start_char=2206|end_char=2210
+29	facts	fact	NOUN	NNS	Number=Plur	26	conj	_	start_char=2211|end_char=2216|SpaceAfter=No
+30	.	.	PUNCT	.	_	26	punct	_	start_char=2216|end_char=2217|SpacesAfter=\n\s\s\s\s\s\s\s
+
+# text = I'm so glad to have topic.
+# sent_id = 29
+1-2	I'm	_	_	_	_	_	_	_	start_char=2225|end_char=2228
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=2225|end_char=2226
+2	'm	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=2226|end_char=2228
+3	so	so	ADV	RB	_	4	advmod	_	start_char=2229|end_char=2231
+4	glad	glad	ADJ	JJ	Degree=Pos	0	root	_	start_char=2232|end_char=2236
+5	to	to	PART	TO	_	6	mark	_	start_char=2237|end_char=2239
+6	have	have	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=2240|end_char=2244
+7	topic	topic	NOUN	NN	Number=Sing	6	obj	_	start_char=2245|end_char=2250|SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	start_char=2250|end_char=2251
+
+# text = Actually I was a sort of suprised to face this topic which reminds me the experience this American education gave me.
+# sent_id = 30
+1	Actually	actually	ADV	RB	_	5	advmod	_	start_char=2252|end_char=2260
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=2261|end_char=2262
+3	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	cop	_	start_char=2263|end_char=2266
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=2267|end_char=2268
+5	sort	sort	NOUN	NN	Number=Sing	0	root	_	start_char=2269|end_char=2273
+6	of	of	ADP	IN	_	7	case	_	start_char=2274|end_char=2276
+7	suprised	suprised	ADJ	JJ	Degree=Pos	5	nmod	_	start_char=2277|end_char=2285
+8	to	to	PART	TO	_	9	mark	_	start_char=2286|end_char=2288
+9	face	face	VERB	VB	VerbForm=Inf	7	acl	_	start_char=2289|end_char=2293
+10	this	this	DET	DT	Number=Sing|PronType=Dem	11	det	_	start_char=2294|end_char=2298
+11	topic	topic	NOUN	NN	Number=Sing	9	obj	_	start_char=2299|end_char=2304
+12	which	which	PRON	WDT	PronType=Rel	13	nsubj	_	start_char=2305|end_char=2310
+13	reminds	remind	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	advcl:relcl	_	start_char=2311|end_char=2318
+14	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	13	iobj	_	start_char=2319|end_char=2321
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=2322|end_char=2325
+16	experience	experience	NOUN	NN	Number=Sing	13	obj	_	start_char=2326|end_char=2336
+17	this	this	DET	DT	Number=Sing|PronType=Dem	19	det	_	start_char=2337|end_char=2341
+18	American	American	ADJ	JJ	Degree=Pos	19	amod	_	start_char=2342|end_char=2350
+19	education	education	NOUN	NN	Number=Sing	20	nsubj	_	start_char=2351|end_char=2360
+20	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	16	acl:relcl	_	start_char=2361|end_char=2365
+21	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	20	iobj	_	start_char=2366|end_char=2368|SpaceAfter=No
+22	.	.	PUNCT	.	_	5	punct	_	start_char=2368|end_char=2369
+
+# text = I can't wait to learn ideas and concepts and then understand it.
+# sent_id = 31
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=2370|end_char=2371
+2-3	can't	_	_	_	_	_	_	_	start_char=2372|end_char=2377
+2	ca	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=2372|end_char=2374
+3	n't	not	PART	RB	_	4	advmod	_	start_char=2374|end_char=2377
+4	wait	wait	VERB	VB	VerbForm=Inf	0	root	_	start_char=2378|end_char=2382
+5	to	to	PART	TO	_	6	mark	_	start_char=2383|end_char=2385
+6	learn	learn	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=2386|end_char=2391
+7	ideas	idea	NOUN	NNS	Number=Plur	6	obj	_	start_char=2392|end_char=2397
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=2398|end_char=2401
+9	concepts	concept	NOUN	NNS	Number=Plur	7	conj	_	start_char=2402|end_char=2410
+10	and	and	CCONJ	CC	_	12	cc	_	start_char=2411|end_char=2414
+11	then	then	ADV	RB	PronType=Dem	12	advmod	_	start_char=2415|end_char=2419
+12	understand	understand	VERB	VB	VerbForm=Inf	4	conj	_	start_char=2420|end_char=2430
+13	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	12	obj	_	start_char=2431|end_char=2433|SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	start_char=2433|end_char=2434
+
+# text = I didn't know or experience the joy of learning when I was in Korea.
+# sent_id = 32
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=2435|end_char=2436
+2-3	didn't	_	_	_	_	_	_	_	start_char=2437|end_char=2443
+2	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	4	aux	_	start_char=2437|end_char=2440
+3	n't	not	PART	RB	_	4	advmod	_	start_char=2440|end_char=2443
+4	know	know	VERB	VB	VerbForm=Inf	0	root	_	start_char=2444|end_char=2448
+5	or	or	CCONJ	CC	_	6	cc	_	start_char=2449|end_char=2451
+6	experience	experience	VERB	VB	VerbForm=Inf	4	conj	_	start_char=2452|end_char=2462
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=2463|end_char=2466
+8	joy	joy	NOUN	NN	Number=Sing	4	obj	_	start_char=2467|end_char=2470
+9	of	of	SCONJ	IN	_	10	case	_	start_char=2471|end_char=2473
+10	learning	learning	NOUN	NN	Number=Sing	8	acl	_	start_char=2474|end_char=2482
+11	when	when	ADV	WRB	PronType=Int	15	advmod	_	start_char=2483|end_char=2487
+12	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	start_char=2488|end_char=2489
+13	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	15	cop	_	start_char=2490|end_char=2493
+14	in	in	ADP	IN	_	15	case	_	start_char=2494|end_char=2496
+15	Korea	Korea	PROPN	NNP	Number=Sing	4	advcl	_	start_char=2497|end_char=2502|SpaceAfter=No
+16	.	.	PUNCT	.	_	4	punct	_	start_char=2502|end_char=2503
+
+# text = My eyes were always heavy and not active.
+# sent_id = 33
+1	My	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	nmod:poss	_	start_char=2504|end_char=2506
+2	eyes	eye	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=2507|end_char=2511
+3	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	5	cop	_	start_char=2512|end_char=2516
+4	always	always	ADV	RB	_	5	advmod	_	start_char=2517|end_char=2523
+5	heavy	heavy	ADJ	JJ	Degree=Pos	0	root	_	start_char=2524|end_char=2529
+6	and	and	CCONJ	CC	_	8	cc	_	start_char=2530|end_char=2533
+7	not	not	PART	RB	_	8	advmod	_	start_char=2534|end_char=2537
+8	active	active	ADJ	JJ	Degree=Pos	5	conj	_	start_char=2538|end_char=2544|SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	start_char=2544|end_char=2545
+
+# text = But in here, the eUnderstanding its genuine idea or concepts enable me to study with my volition, not by parents.
+# sent_id = 34
+1	But	but	CCONJ	CC	_	12	cc	_	start_char=2546|end_char=2549
+2	in	in	ADP	IN	_	3	case	_	start_char=2550|end_char=2552
+3	here	here	ADV	RB	PronType=Dem	12	obl	_	start_char=2553|end_char=2557|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=2557|end_char=2558
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=2559|end_char=2562
+6	eUnderstanding	eunderstand	VERB	VBG	VerbForm=Ger	12	nsubj	_	start_char=2563|end_char=2577
+7	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=2578|end_char=2581
+8	genuine	genuine	ADJ	JJ	Degree=Pos	9	amod	_	start_char=2582|end_char=2589
+9	idea	idea	NOUN	NN	Number=Sing	6	appos	_	start_char=2590|end_char=2594
+10	or	or	CCONJ	CC	_	11	cc	_	start_char=2595|end_char=2597
+11	concepts	concept	NOUN	NNS	Number=Plur	9	conj	_	start_char=2598|end_char=2606
+12	enable	enable	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2607|end_char=2613
+13	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	12	obj	_	start_char=2614|end_char=2616
+14	to	to	PART	TO	_	15	mark	_	start_char=2617|end_char=2619
+15	study	study	VERB	VB	VerbForm=Inf	12	xcomp	_	start_char=2620|end_char=2625
+16	with	with	ADP	IN	_	18	case	_	start_char=2626|end_char=2630
+17	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	18	nmod:poss	_	start_char=2631|end_char=2633
+18	volition	volition	NOUN	NN	Number=Sing	15	obl	_	start_char=2634|end_char=2642|SpaceAfter=No
+19	,	,	PUNCT	,	_	18	punct	_	start_char=2642|end_char=2643
+20	not	not	PART	RB	_	22	advmod	_	start_char=2644|end_char=2647
+21	by	by	ADP	IN	_	22	case	_	start_char=2648|end_char=2650
+22	parents	parent	NOUN	NNS	Number=Plur	18	nmod	_	start_char=2651|end_char=2658|SpaceAfter=No
+23	.	.	PUNCT	.	_	12	punct	_	start_char=2658|end_char=2659|SpaceAfter=No
+

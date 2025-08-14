@@ -1,0 +1,478 @@
+# text = Something about everything and everything about something.
+# sent_id = 0
+1	Something	something	PRON	NN	Number=Sing|PronType=Ind	0	root	_	start_char=0|end_char=9
+2	about	about	ADP	IN	_	3	case	_	start_char=10|end_char=15
+3	everything	everything	PRON	NN	Number=Sing|PronType=Tot	1	nmod	_	start_char=16|end_char=26
+4	and	and	CCONJ	CC	_	5	cc	_	start_char=27|end_char=30
+5	everything	everything	PRON	NN	Number=Sing|PronType=Tot	3	conj	_	start_char=31|end_char=41
+6	about	about	ADP	IN	_	7	case	_	start_char=42|end_char=47
+7	something	something	PRON	NN	Number=Sing|PronType=Ind	5	nmod	_	start_char=48|end_char=57|SpaceAfter=No
+8	.	.	PUNCT	.	_	1	punct	_	start_char=57|end_char=58|SpacesAfter=\n\n
+
+# text = That is my moto in life.
+# sent_id = 1
+1	That	that	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=60|end_char=64
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=65|end_char=67
+3	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=68|end_char=70
+4	moto	moto	NOUN	NN	Number=Sing	0	root	_	start_char=71|end_char=75
+5	in	in	ADP	IN	_	6	case	_	start_char=76|end_char=78
+6	life	life	NOUN	NN	Number=Sing	4	nmod	_	start_char=79|end_char=83|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=83|end_char=84
+
+# text = One cannot either deciede to take any one of the above, that simply wont be enough.
+# sent_id = 2
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	5	nsubj	_	start_char=85|end_char=88
+2-3	cannot	_	_	_	_	_	_	_	start_char=89|end_char=95
+2	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=89|end_char=92
+3	not	not	PART	RB	_	5	advmod	_	start_char=92|end_char=95
+4	either	either	CCONJ	CC	_	5	cc:preconj	_	start_char=96|end_char=102
+5	deciede	deciede	VERB	VB	VerbForm=Inf	0	root	_	start_char=103|end_char=110
+6	to	to	PART	TO	_	7	mark	_	start_char=111|end_char=113
+7	take	take	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=114|end_char=118
+8	any	any	DET	DT	_	9	det	_	start_char=119|end_char=122
+9	one	one	NUM	CD	NumForm=Word|NumType=Card	7	obj	_	start_char=123|end_char=126
+10	of	of	ADP	IN	_	12	case	_	start_char=127|end_char=129
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=130|end_char=133
+12	above	above	ADJ	JJ	Degree=Pos	9	nmod	_	start_char=134|end_char=139|SpaceAfter=No
+13	,	,	PUNCT	,	_	5	punct	_	start_char=139|end_char=140
+14	that	that	PRON	DT	Number=Sing|PronType=Dem	19	nsubj	_	start_char=141|end_char=145
+15	simply	simply	ADV	RB	_	19	advmod	_	start_char=146|end_char=152
+16-17	wont	_	_	_	_	_	_	_	start_char=153|end_char=157
+16	wo	will	AUX	MD	VerbForm=Fin	19	aux	_	start_char=153|end_char=155
+17	nt	not	PART	RB	_	19	advmod	_	start_char=155|end_char=157
+18	be	be	AUX	VB	VerbForm=Inf	19	cop	_	start_char=158|end_char=160
+19	enough	enough	ADJ	JJ	Degree=Pos	5	parataxis	_	start_char=161|end_char=167|SpaceAfter=No
+20	.	.	PUNCT	.	_	5	punct	_	start_char=167|end_char=168
+
+# text = As normal functioning humans in this day and age of information explosion, we cannot choose to be ignorant about anything.
+# sent_id = 3
+1	As	as	ADP	IN	_	4	case	_	start_char=169|end_char=171
+2	normal	normal	ADJ	JJ	Degree=Pos	4	amod	_	start_char=172|end_char=178
+3	functioning	function	VERB	VBG	VerbForm=Ger	4	amod	_	start_char=179|end_char=190
+4	humans	human	NOUN	NNS	Number=Plur	17	obl	_	start_char=191|end_char=197
+5	in	in	ADP	IN	_	7	case	_	start_char=198|end_char=200
+6	this	this	DET	DT	Number=Sing|PronType=Dem	7	det	_	start_char=201|end_char=205
+7	day	day	NOUN	NN	Number=Sing	4	nmod	_	start_char=206|end_char=209
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=210|end_char=213
+9	age	age	NOUN	NN	Number=Sing	7	conj	_	start_char=214|end_char=217
+10	of	of	ADP	IN	_	12	case	_	start_char=218|end_char=220
+11	information	information	NOUN	NN	Number=Sing	12	compound	_	start_char=221|end_char=232
+12	explosion	explosion	NOUN	NN	Number=Sing	9	nmod	_	start_char=233|end_char=242|SpaceAfter=No
+13	,	,	PUNCT	,	_	17	punct	_	start_char=242|end_char=243
+14	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	17	nsubj	_	start_char=244|end_char=246
+15-16	cannot	_	_	_	_	_	_	_	start_char=247|end_char=253
+15	can	can	AUX	MD	VerbForm=Fin	17	aux	_	start_char=247|end_char=250
+16	not	not	PART	RB	_	17	advmod	_	start_char=250|end_char=253
+17	choose	choose	VERB	VB	VerbForm=Inf	0	root	_	start_char=254|end_char=260
+18	to	to	PART	TO	_	20	mark	_	start_char=261|end_char=263
+19	be	be	AUX	VB	VerbForm=Inf	20	cop	_	start_char=264|end_char=266
+20	ignorant	ignorant	ADJ	JJ	Degree=Pos	17	xcomp	_	start_char=267|end_char=275
+21	about	about	ADP	IN	_	22	case	_	start_char=276|end_char=281
+22	anything	anything	PRON	NN	Number=Sing|PronType=Ind	20	obl	_	start_char=282|end_char=290|SpaceAfter=No
+23	.	.	PUNCT	.	_	17	punct	_	start_char=290|end_char=291
+
+# text = Also indepth knowledge about some particular subject is also very important for our own professional success.
+# sent_id = 4
+1	Also	also	ADV	RB	_	11	advmod	_	start_char=292|end_char=296
+2	indepth	indepth	NOUN	NN	Number=Sing	3	compound	_	start_char=297|end_char=304
+3	knowledge	knowledge	NOUN	NN	Number=Sing	11	nsubj	_	start_char=305|end_char=314
+4	about	about	ADP	IN	_	7	case	_	start_char=315|end_char=320
+5	some	some	DET	DT	_	7	det	_	start_char=321|end_char=325
+6	particular	particular	ADJ	JJ	Degree=Pos	7	amod	_	start_char=326|end_char=336
+7	subject	subject	NOUN	NN	Number=Sing	3	nmod	_	start_char=337|end_char=344
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=345|end_char=347
+9	also	also	ADV	RB	_	11	advmod	_	start_char=348|end_char=352
+10	very	very	ADV	RB	_	11	advmod	_	start_char=353|end_char=357
+11	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=358|end_char=367
+12	for	for	ADP	IN	_	16	case	_	start_char=368|end_char=371
+13	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	16	nmod:poss	_	start_char=372|end_char=375
+14	own	own	ADJ	JJ	Degree=Pos	16	amod	_	start_char=376|end_char=379
+15	professional	professional	ADJ	JJ	Degree=Pos	16	amod	_	start_char=380|end_char=392
+16	success	success	NOUN	NN	Number=Sing	11	obl	_	start_char=393|end_char=400|SpaceAfter=No
+17	.	.	PUNCT	.	_	11	punct	_	start_char=400|end_char=401|SpacesAfter=\n\n
+
+# text = As far as academic subjects are concerned, the key word here would be time.
+# sent_id = 5
+1	As	as	ADV	RB	_	2	advmod	_	start_char=403|end_char=405
+2	far	far	ADV	RB	Degree=Pos	15	advmod	_	start_char=406|end_char=409
+3	as	as	SCONJ	IN	_	7	mark	_	start_char=410|end_char=412
+4	academic	academic	ADJ	JJ	Degree=Pos	5	amod	_	start_char=413|end_char=421
+5	subjects	subject	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=422|end_char=430
+6	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=431|end_char=434
+7	concerned	concerned	ADJ	JJ	Degree=Pos	2	advcl	_	start_char=435|end_char=444|SpaceAfter=No
+8	,	,	PUNCT	,	_	15	punct	_	start_char=444|end_char=445
+9	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=446|end_char=449
+10	key	key	ADJ	JJ	Degree=Pos	11	amod	_	start_char=450|end_char=453
+11	word	word	NOUN	NN	Number=Sing	15	nsubj	_	start_char=454|end_char=458
+12	here	here	ADV	RB	PronType=Dem	11	advmod	_	start_char=459|end_char=463
+13	would	would	AUX	MD	VerbForm=Fin	15	aux	_	start_char=464|end_char=469
+14	be	be	AUX	VB	VerbForm=Inf	15	cop	_	start_char=470|end_char=472
+15	time	time	NOUN	NN	Number=Sing	0	root	_	start_char=473|end_char=477|SpaceAfter=No
+16	.	.	PUNCT	.	_	15	punct	_	start_char=477|end_char=478
+
+# text = When a person is in school, his subject study should be as broad as possible.
+# sent_id = 6
+1	When	when	ADV	WRB	PronType=Int	6	advmod	_	start_char=479|end_char=483
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=484|end_char=485
+3	person	person	NOUN	NN	Number=Sing	6	nsubj	_	start_char=486|end_char=492
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=493|end_char=495
+5	in	in	ADP	IN	_	6	case	_	start_char=496|end_char=498
+6	school	school	NOUN	NN	Number=Sing	14	advcl	_	start_char=499|end_char=505|SpaceAfter=No
+7	,	,	PUNCT	,	_	14	punct	_	start_char=505|end_char=506
+8	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=507|end_char=510
+9	subject	subject	NOUN	NN	Number=Sing	10	compound	_	start_char=511|end_char=518
+10	study	study	NOUN	NN	Number=Sing	14	nsubj	_	start_char=519|end_char=524
+11	should	should	AUX	MD	VerbForm=Fin	14	aux	_	start_char=525|end_char=531
+12	be	be	AUX	VB	VerbForm=Inf	14	cop	_	start_char=532|end_char=534
+13	as	as	ADV	RB	_	14	advmod	_	start_char=535|end_char=537
+14	broad	broad	ADJ	JJ	Degree=Pos	0	root	_	start_char=538|end_char=543
+15	as	as	SCONJ	IN	_	16	mark	_	start_char=544|end_char=546
+16	possible	possible	ADJ	JJ	Degree=Pos	14	advcl	_	start_char=547|end_char=555|SpaceAfter=No
+17	.	.	PUNCT	.	_	14	punct	_	start_char=555|end_char=556
+
+# text = He should learn literature, science, arts, maths and everything else which canbe covered in his curicullum.
+# sent_id = 7
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=557|end_char=559
+2	should	should	AUX	MD	VerbForm=Fin	3	aux	_	start_char=560|end_char=566
+3	learn	learn	VERB	VB	VerbForm=Inf	0	root	_	start_char=567|end_char=572
+4	literature	literature	NOUN	NN	Number=Sing	3	obj	_	start_char=573|end_char=583|SpaceAfter=No
+5	,	,	PUNCT	,	_	6	punct	_	start_char=583|end_char=584
+6	science	science	NOUN	NN	Number=Sing	4	conj	_	start_char=585|end_char=592|SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	start_char=592|end_char=593
+8	arts	art	NOUN	NNS	Number=Plur	4	conj	_	start_char=594|end_char=598|SpaceAfter=No
+9	,	,	PUNCT	,	_	10	punct	_	start_char=598|end_char=599
+10	maths	math	NOUN	NNS	Number=Plur	4	conj	_	start_char=600|end_char=605
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=606|end_char=609
+12	everything	everything	PRON	NN	Number=Sing|PronType=Tot	4	conj	_	start_char=610|end_char=620
+13	else	else	ADJ	JJ	Degree=Pos	12	amod	_	start_char=621|end_char=625
+14	which	which	PRON	WDT	PronType=Rel	16	obj	_	start_char=626|end_char=631
+15	canbe	canbe	NOUN	NN	Number=Sing	16	nsubj	_	start_char=632|end_char=637
+16	covered	cover	VERB	VBN	Tense=Past|VerbForm=Part	12	acl:relcl	_	start_char=638|end_char=645
+17	in	in	ADP	IN	_	19	case	_	start_char=646|end_char=648
+18	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	19	nmod:poss	_	start_char=649|end_char=652
+19	curicullum	curicullum	NOUN	NN	Number=Sing	16	obl	_	start_char=653|end_char=663|SpaceAfter=No
+20	.	.	PUNCT	.	_	3	punct	_	start_char=663|end_char=664
+
+# text = School is the time when the brain is developing and the mind is growing.
+# sent_id = 8
+1	School	school	NOUN	NN	Number=Sing	4	nsubj	_	start_char=665|end_char=671
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=672|end_char=674
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=675|end_char=678
+4	time	time	NOUN	NN	Number=Sing	0	root	_	start_char=679|end_char=683
+5	when	when	ADV	WRB	PronType=Int	9	advmod	_	start_char=684|end_char=688
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=689|end_char=692
+7	brain	brain	NOUN	NN	Number=Sing	9	nsubj	_	start_char=693|end_char=698
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=699|end_char=701
+9	developing	develop	VERB	VBG	Tense=Pres|VerbForm=Part	4	acl:relcl	_	start_char=702|end_char=712
+10	and	and	CCONJ	CC	_	14	cc	_	start_char=713|end_char=716
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=717|end_char=720
+12	mind	mind	NOUN	NN	Number=Sing	14	nsubj	_	start_char=721|end_char=725
+13	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=726|end_char=728
+14	growing	grow	VERB	VBG	Tense=Pres|VerbForm=Part	9	conj	_	start_char=729|end_char=736|SpaceAfter=No
+15	.	.	PUNCT	.	_	4	punct	_	start_char=736|end_char=737
+
+# text = The child in this time should get the widest exposure possible.
+# sent_id = 9
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=738|end_char=741
+2	child	child	NOUN	NN	Number=Sing	7	nsubj	_	start_char=742|end_char=747
+3	in	in	ADP	IN	_	5	case	_	start_char=748|end_char=750
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=751|end_char=755
+5	time	time	NOUN	NN	Number=Sing	2	nmod	_	start_char=756|end_char=760
+6	should	should	AUX	MD	VerbForm=Fin	7	aux	_	start_char=761|end_char=767
+7	get	get	VERB	VB	VerbForm=Inf	0	root	_	start_char=768|end_char=771
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=772|end_char=775
+9	widest	wide	ADJ	JJS	Degree=Sup	10	amod	_	start_char=776|end_char=782
+10	exposure	exposure	NOUN	NN	Number=Sing	7	obj	_	start_char=783|end_char=791
+11	possible	possible	ADJ	JJ	Degree=Pos	10	amod	_	start_char=792|end_char=800|SpaceAfter=No
+12	.	.	PUNCT	.	_	7	punct	_	start_char=800|end_char=801|SpacesAfter=\n\n
+
+# text = One in graduate college, the course he chooses should be more specific but also include subjects covering wider toipcs.
+# sent_id = 10
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	13	dislocated	_	start_char=803|end_char=806
+2	in	in	ADP	IN	_	4	case	_	start_char=807|end_char=809
+3	graduate	graduate	NOUN	NN	Number=Sing	4	compound	_	start_char=810|end_char=818
+4	college	college	NOUN	NN	Number=Sing	1	nmod	_	start_char=819|end_char=826|SpaceAfter=No
+5	,	,	PUNCT	,	_	13	punct	_	start_char=826|end_char=827
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=828|end_char=831
+7	course	course	NOUN	NN	Number=Sing	13	nsubj	_	start_char=832|end_char=838
+8	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=839|end_char=841
+9	chooses	choose	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	start_char=842|end_char=849
+10	should	should	AUX	MD	VerbForm=Fin	13	aux	_	start_char=850|end_char=856
+11	be	be	AUX	VB	VerbForm=Inf	13	cop	_	start_char=857|end_char=859
+12	more	more	ADV	RBR	Degree=Cmp	13	advmod	_	start_char=860|end_char=864
+13	specific	specific	ADJ	JJ	Degree=Pos	0	root	_	start_char=865|end_char=873
+14	but	but	CCONJ	CC	_	16	cc	_	start_char=874|end_char=877
+15	also	also	ADV	RB	_	16	advmod	_	start_char=878|end_char=882
+16	include	include	VERB	VB	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	13	conj	_	start_char=883|end_char=890
+17	subjects	subject	NOUN	NNS	Number=Plur	16	obj	_	start_char=891|end_char=899
+18	covering	cover	VERB	VBG	VerbForm=Ger	17	acl	_	start_char=900|end_char=908
+19	wider	wide	ADJ	JJR	Degree=Cmp	20	amod	_	start_char=909|end_char=914
+20	toipcs	toipcs	NOUN	NNS	Number=Plur	18	obj	_	start_char=915|end_char=921|SpaceAfter=No
+21	.	.	PUNCT	.	_	13	punct	_	start_char=921|end_char=922
+
+# text = A medical sciences students should be taught about digital circuitry too as should psychology be included in a course on engineering.
+# sent_id = 11
+1	A	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=923|end_char=924
+2	medical	medical	ADJ	JJ	Degree=Pos	3	amod	_	start_char=925|end_char=932
+3	sciences	science	NOUN	NNS	Number=Plur	4	compound	_	start_char=933|end_char=941
+4	students	student	NOUN	NNS	Number=Plur	7	nsubj:pass	_	start_char=942|end_char=950
+5	should	should	AUX	MD	VerbForm=Fin	7	aux	_	start_char=951|end_char=957
+6	be	be	AUX	VB	VerbForm=Inf	7	aux:pass	_	start_char=958|end_char=960
+7	taught	teach	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=961|end_char=967
+8	about	about	ADP	IN	_	10	case	_	start_char=968|end_char=973
+9	digital	digital	ADJ	JJ	Degree=Pos	10	amod	_	start_char=974|end_char=981
+10	circuitry	circuitry	NOUN	NN	Number=Sing	7	obl	_	start_char=982|end_char=991
+11	too	too	ADV	RB	_	7	advmod	_	start_char=992|end_char=995
+12	as	as	SCONJ	IN	_	16	mark	_	start_char=996|end_char=998
+13	should	should	AUX	MD	VerbForm=Fin	16	aux	_	start_char=999|end_char=1005
+14	psychology	psychology	NOUN	NN	Number=Sing	16	nsubj:pass	_	start_char=1006|end_char=1016
+15	be	be	AUX	VB	VerbForm=Inf	16	aux:pass	_	start_char=1017|end_char=1019
+16	included	include	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	7	advcl	_	start_char=1020|end_char=1028
+17	in	in	ADP	IN	_	19	case	_	start_char=1029|end_char=1031
+18	a	a	DET	DT	Definite=Ind|PronType=Art	19	det	_	start_char=1032|end_char=1033
+19	course	course	NOUN	NN	Number=Sing	16	obl	_	start_char=1034|end_char=1040
+20	on	on	ADP	IN	_	21	case	_	start_char=1041|end_char=1043
+21	engineering	engineering	NOUN	NN	Number=Sing	19	nmod	_	start_char=1044|end_char=1055|SpaceAfter=No
+22	.	.	PUNCT	.	_	7	punct	_	start_char=1055|end_char=1056
+
+# text = The student must have an option of branching out or even experimenting.
+# sent_id = 12
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1057|end_char=1060
+2	student	student	NOUN	NN	Number=Sing	4	nsubj	_	start_char=1061|end_char=1068
+3	must	must	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1069|end_char=1073
+4	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=1074|end_char=1078
+5	an	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1079|end_char=1081
+6	option	option	NOUN	NN	Number=Sing	4	obj	_	start_char=1082|end_char=1088
+7	of	of	SCONJ	IN	_	8	mark	_	start_char=1089|end_char=1091
+8	branching	branch	VERB	VBG	VerbForm=Ger	6	acl	_	start_char=1092|end_char=1101
+9	out	out	ADP	RP	_	8	compound:prt	_	start_char=1102|end_char=1105
+10	or	or	CCONJ	CC	_	12	cc	_	start_char=1106|end_char=1108
+11	even	even	ADV	RB	_	12	advmod	_	start_char=1109|end_char=1113
+12	experimenting	experiment	VERB	VBG	VerbForm=Ger	8	conj	_	start_char=1114|end_char=1127|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=1127|end_char=1128
+
+# text = Also having related knowledge only helps in understand how varied information canbe utilized to help in what would seem to be unrelated subjects.
+# sent_id = 13
+1	Also	also	ADV	RB	_	2	advmod	_	start_char=1129|end_char=1133
+2	having	have	VERB	VBG	VerbForm=Ger	6	csubj	_	start_char=1134|end_char=1140
+3	related	related	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1141|end_char=1148
+4	knowledge	knowledge	NOUN	NN	Number=Sing	2	obj	_	start_char=1149|end_char=1158
+5	only	only	ADV	RB	_	6	advmod	_	start_char=1159|end_char=1163
+6	helps	help	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1164|end_char=1169
+7	in	in	ADP	IN	_	8	mark	_	start_char=1170|end_char=1172
+8	understand	understand	VERB	VB	VerbForm=Inf	6	advcl	_	start_char=1173|end_char=1183
+9	how	how	ADV	WRB	PronType=Int	10	advmod	_	start_char=1184|end_char=1187
+10	varied	varied	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1188|end_char=1194
+11	information	information	NOUN	NN	Number=Sing	12	compound	_	start_char=1195|end_char=1206
+12	canbe	canbe	NOUN	NN	Number=Sing	13	nsubj	_	start_char=1207|end_char=1212
+13	utilized	utilize	VERB	VBN	Tense=Past|VerbForm=Part	8	ccomp	_	start_char=1213|end_char=1221
+14	to	to	PART	TO	_	15	mark	_	start_char=1222|end_char=1224
+15	help	help	VERB	VB	VerbForm=Inf	13	advcl	_	start_char=1225|end_char=1229
+16	in	in	ADP	IN	_	17	case	_	start_char=1230|end_char=1232
+17	what	what	PRON	WP	PronType=Rel	15	obl	_	start_char=1233|end_char=1237
+18	would	would	AUX	MD	VerbForm=Fin	19	aux	_	start_char=1238|end_char=1243
+19	seem	seem	VERB	VB	VerbForm=Inf	17	acl:relcl	_	start_char=1244|end_char=1248
+20	to	to	PART	TO	_	23	mark	_	start_char=1249|end_char=1251
+21	be	be	AUX	VB	VerbForm=Inf	23	cop	_	start_char=1252|end_char=1254
+22	unrelated	unrelated	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1255|end_char=1264
+23	subjects	subject	NOUN	NNS	Number=Plur	19	xcomp	_	start_char=1265|end_char=1273|SpaceAfter=No
+24	.	.	PUNCT	.	_	6	punct	_	start_char=1273|end_char=1274|SpacesAfter=\s\n\n
+
+# text = Then further on with post-graduate and research based study the students can aquire more specialized knowledge about the subjects of their interest.
+# sent_id = 14
+1	Then	then	ADV	RB	PronType=Dem	15	advmod	_	start_char=1277|end_char=1281
+2	further	further	ADV	RB	_	15	advmod	_	start_char=1282|end_char=1289
+3	on	on	ADP	IN	_	15	advmod	_	start_char=1290|end_char=1292
+4	with	with	ADP	IN	_	11	case	_	start_char=1293|end_char=1297
+5	post	post	NOUN	NN	Number=Sing	7	compound	_	start_char=1298|end_char=1302|SpaceAfter=No
+6	-	-	PUNCT	HYPH	_	7	punct	_	start_char=1302|end_char=1303|SpaceAfter=No
+7	graduate	graduate	NOUN	NN	Number=Sing	11	compound	_	start_char=1303|end_char=1311
+8	and	and	CCONJ	CC	_	10	cc	_	start_char=1312|end_char=1315
+9	research	research	NOUN	NN	Number=Sing	10	compound	_	start_char=1316|end_char=1324
+10	based	base	VERB	VBN	Tense=Past|VerbForm=Part	7	conj	_	start_char=1325|end_char=1330
+11	study	study	NOUN	NN	Number=Sing	15	obl	_	start_char=1331|end_char=1336
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1337|end_char=1340
+13	students	student	NOUN	NNS	Number=Plur	15	nsubj	_	start_char=1341|end_char=1349
+14	can	can	AUX	MD	VerbForm=Fin	15	aux	_	start_char=1350|end_char=1353
+15	aquire	aquire	VERB	VB	VerbForm=Inf	0	root	_	start_char=1354|end_char=1360
+16	more	more	ADV	RBR	Degree=Cmp	17	advmod	_	start_char=1361|end_char=1365
+17	specialized	specialized	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1366|end_char=1377
+18	knowledge	knowledge	NOUN	NN	Number=Sing	15	obj	_	start_char=1378|end_char=1387
+19	about	about	ADP	IN	_	21	case	_	start_char=1388|end_char=1393
+20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=1394|end_char=1397
+21	subjects	subject	NOUN	NNS	Number=Plur	18	nmod	_	start_char=1398|end_char=1406
+22	of	of	ADP	IN	_	24	case	_	start_char=1407|end_char=1409
+23	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	24	nmod:poss	_	start_char=1410|end_char=1415
+24	interest	interest	NOUN	NN	Number=Sing	21	nmod	_	start_char=1416|end_char=1424|SpaceAfter=No
+25	.	.	PUNCT	.	_	15	punct	_	start_char=1424|end_char=1425|SpacesAfter=\n\n
+
+# text = But as I stated earlier, the whole question about broad knowledge or specialized knowledge would depend upon the fact that when is the question being asked.
+# sent_id = 15
+1	But	but	CCONJ	CC	_	17	cc	_	start_char=1427|end_char=1430
+2	as	as	SCONJ	IN	_	4	mark	_	start_char=1431|end_char=1433
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1434|end_char=1435
+4	stated	state	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	17	advcl	_	start_char=1436|end_char=1442
+5	earlier	early	ADV	RBR	Degree=Cmp	4	advmod	_	start_char=1443|end_char=1450|SpaceAfter=No
+6	,	,	PUNCT	,	_	17	punct	_	start_char=1450|end_char=1451
+7	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1452|end_char=1455
+8	whole	whole	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1456|end_char=1461
+9	question	question	NOUN	NN	Number=Sing	17	nsubj	_	start_char=1462|end_char=1470
+10	about	about	ADP	IN	_	12	case	_	start_char=1471|end_char=1476
+11	broad	broad	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1477|end_char=1482
+12	knowledge	knowledge	NOUN	NN	Number=Sing	9	nmod	_	start_char=1483|end_char=1492
+13	or	or	CCONJ	CC	_	15	cc	_	start_char=1493|end_char=1495
+14	specialized	specialized	ADJ	JJ	Degree=Pos	15	amod	_	start_char=1496|end_char=1507
+15	knowledge	knowledge	NOUN	NN	Number=Sing	12	conj	_	start_char=1508|end_char=1517
+16	would	would	AUX	MD	VerbForm=Fin	17	aux	_	start_char=1518|end_char=1523
+17	depend	depend	VERB	VB	VerbForm=Inf	0	root	_	start_char=1524|end_char=1530
+18	upon	upon	ADP	IN	_	20	case	_	start_char=1531|end_char=1535
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=1536|end_char=1539
+20	fact	fact	NOUN	NN	Number=Sing	17	obl	_	start_char=1540|end_char=1544
+21	that	that	SCONJ	IN	_	27	mark	_	start_char=1545|end_char=1549
+22	when	when	ADV	WRB	PronType=Int	27	advmod	_	start_char=1550|end_char=1554
+23	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	aux:pass	_	start_char=1555|end_char=1557
+24	the	the	DET	DT	Definite=Def|PronType=Art	25	det	_	start_char=1558|end_char=1561
+25	question	question	NOUN	NN	Number=Sing	27	nsubj:pass	_	start_char=1562|end_char=1570
+26	being	be	AUX	VBG	VerbForm=Ger	27	aux:pass	_	start_char=1571|end_char=1576
+27	asked	ask	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	20	acl	_	start_char=1577|end_char=1582|SpaceAfter=No
+28	.	.	PUNCT	.	_	17	punct	_	start_char=1582|end_char=1583
+
+# text = In relation to a school student, broad subject study is essential and otherwise he would just be isolated from the many different things he could learn and become.
+# sent_id = 16
+1	In	in	ADP	IN	_	2	case	_	start_char=1584|end_char=1586
+2	relation	relation	NOUN	NN	Number=Sing	12	obl	_	start_char=1587|end_char=1595
+3	to	to	ADP	IN	_	6	case	_	start_char=1596|end_char=1598
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1599|end_char=1600
+5	school	school	NOUN	NN	Number=Sing	6	compound	_	start_char=1601|end_char=1607
+6	student	student	NOUN	NN	Number=Sing	2	nmod	_	start_char=1608|end_char=1615|SpaceAfter=No
+7	,	,	PUNCT	,	_	2	punct	_	start_char=1615|end_char=1616
+8	broad	broad	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1617|end_char=1622
+9	subject	subject	NOUN	NN	Number=Sing	10	compound	_	start_char=1623|end_char=1630
+10	study	study	NOUN	NN	Number=Sing	12	nsubj	_	start_char=1631|end_char=1636
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=1637|end_char=1639
+12	essential	essential	ADJ	JJ	Degree=Pos	0	root	_	start_char=1640|end_char=1649
+13	and	and	CCONJ	CC	_	19	cc	_	start_char=1650|end_char=1653
+14	otherwise	otherwise	ADV	RB	_	19	advmod	_	start_char=1654|end_char=1663
+15	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	start_char=1664|end_char=1666
+16	would	would	AUX	MD	VerbForm=Fin	19	aux	_	start_char=1667|end_char=1672
+17	just	just	ADV	RB	_	19	advmod	_	start_char=1673|end_char=1677
+18	be	be	AUX	VB	VerbForm=Inf	19	cop	_	start_char=1678|end_char=1680
+19	isolated	isolate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	12	conj	_	start_char=1681|end_char=1689
+20	from	from	ADP	IN	_	24	case	_	start_char=1690|end_char=1694
+21	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=1695|end_char=1698
+22	many	many	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1699|end_char=1703
+23	different	different	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1704|end_char=1713
+24	things	thing	NOUN	NNS	Number=Plur	19	obl	_	start_char=1714|end_char=1720
+25	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	27	nsubj	_	start_char=1721|end_char=1723
+26	could	could	AUX	MD	VerbForm=Fin	27	aux	_	start_char=1724|end_char=1729
+27	learn	learn	VERB	VB	VerbForm=Inf	24	acl:relcl	_	start_char=1730|end_char=1735
+28	and	and	CCONJ	CC	_	29	cc	_	start_char=1736|end_char=1739
+29	become	become	VERB	VB	VerbForm=Inf	27	conj	_	start_char=1740|end_char=1746|SpaceAfter=No
+30	.	.	PUNCT	.	_	12	punct	_	start_char=1746|end_char=1747|SpacesAfter=\n
+
+# text = In relation to agraduate student, the coursework needs to have a direction of flow but the coverage of topics should be wide as it shall allow experiment and improvisation.
+# sent_id = 17
+1	In	in	ADP	IN	_	2	case	_	start_char=1748|end_char=1750
+2	relation	relation	NOUN	NN	Number=Sing	9	obl	_	start_char=1751|end_char=1759
+3	to	to	ADP	IN	_	5	case	_	start_char=1760|end_char=1762
+4	agraduate	agraduate	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1763|end_char=1772
+5	student	student	NOUN	NN	Number=Sing	2	nmod	_	start_char=1773|end_char=1780|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	start_char=1780|end_char=1781
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1782|end_char=1785
+8	coursework	coursework	NOUN	NN	Number=Sing	9	nsubj	_	start_char=1786|end_char=1796
+9	needs	need	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1797|end_char=1802
+10	to	to	PART	TO	_	11	mark	_	start_char=1803|end_char=1805
+11	have	have	VERB	VB	VerbForm=Inf	9	xcomp	_	start_char=1806|end_char=1810
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=1811|end_char=1812
+13	direction	direction	NOUN	NN	Number=Sing	11	obj	_	start_char=1813|end_char=1822
+14	of	of	ADP	IN	_	15	case	_	start_char=1823|end_char=1825
+15	flow	flow	NOUN	NN	Number=Sing	13	nmod	_	start_char=1826|end_char=1830
+16	but	but	CCONJ	CC	_	23	cc	_	start_char=1831|end_char=1834
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1835|end_char=1838
+18	coverage	coverage	NOUN	NN	Number=Sing	23	nsubj	_	start_char=1839|end_char=1847
+19	of	of	ADP	IN	_	20	case	_	start_char=1848|end_char=1850
+20	topics	topic	NOUN	NNS	Number=Plur	18	nmod	_	start_char=1851|end_char=1857
+21	should	should	AUX	MD	VerbForm=Fin	23	aux	_	start_char=1858|end_char=1864
+22	be	be	AUX	VB	VerbForm=Inf	23	cop	_	start_char=1865|end_char=1867
+23	wide	wide	ADJ	JJ	Degree=Pos	9	conj	_	start_char=1868|end_char=1872
+24	as	as	SCONJ	IN	_	27	mark	_	start_char=1873|end_char=1875
+25	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	27	nsubj	_	start_char=1876|end_char=1878
+26	shall	shall	AUX	MD	VerbForm=Fin	27	aux	_	start_char=1879|end_char=1884
+27	allow	allow	VERB	VB	VerbForm=Inf	23	advcl	_	start_char=1885|end_char=1890
+28	experiment	experiment	NOUN	NN	Number=Sing	27	obj	_	start_char=1891|end_char=1901
+29	and	and	CCONJ	CC	_	30	cc	_	start_char=1902|end_char=1905
+30	improvisation	improvisation	NOUN	NN	Number=Sing	28	conj	_	start_char=1906|end_char=1919|SpaceAfter=No
+31	.	.	PUNCT	.	_	9	punct	_	start_char=1919|end_char=1920|SpacesAfter=\n
+
+# text = Then as post-graduate and then doctorial specializations come up the nature of knowledge should narrow down drastically.
+# sent_id = 18
+1	Then	then	ADV	RB	PronType=Dem	17	advmod	_	start_char=1921|end_char=1925
+2	as	as	ADP	IN	_	5	case	_	start_char=1926|end_char=1928
+3	post	post	NOUN	NN	Number=Sing	5	compound	_	start_char=1929|end_char=1933|SpaceAfter=No
+4	-	-	PUNCT	HYPH	_	5	punct	_	start_char=1933|end_char=1934|SpaceAfter=No
+5	graduate	graduate	NOUN	NN	Number=Sing	17	obl	_	start_char=1934|end_char=1942
+6	and	and	CCONJ	CC	_	10	cc	_	start_char=1943|end_char=1946
+7	then	then	ADV	RB	PronType=Dem	10	advmod	_	start_char=1947|end_char=1951
+8	doctorial	doctorial	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1952|end_char=1961
+9	specializations	specialization	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=1962|end_char=1977
+10	come	come	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	_	start_char=1978|end_char=1982
+11	up	up	ADP	RP	_	10	compound:prt	_	start_char=1983|end_char=1985
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1986|end_char=1989
+13	nature	nature	NOUN	NN	Number=Sing	10	obj	_	start_char=1990|end_char=1996
+14	of	of	ADP	IN	_	15	case	_	start_char=1997|end_char=1999
+15	knowledge	knowledge	NOUN	NN	Number=Sing	13	nmod	_	start_char=2000|end_char=2009
+16	should	should	AUX	MD	VerbForm=Fin	17	aux	_	start_char=2010|end_char=2016
+17	narrow	narrow	VERB	VB	VerbForm=Inf	0	root	_	start_char=2017|end_char=2023
+18	down	down	ADV	RB	_	17	advmod	_	start_char=2024|end_char=2028
+19	drastically	drastically	ADV	RB	_	17	advmod	_	start_char=2029|end_char=2040|SpaceAfter=No
+20	.	.	PUNCT	.	_	17	punct	_	start_char=2040|end_char=2041|SpacesAfter=\n\n
+
+# text = But as far as life is concerned, a combination of the two will be elementary to success.
+# sent_id = 19
+1	But	but	CCONJ	CC	_	16	cc	_	start_char=2043|end_char=2046
+2	as	as	ADV	RB	_	3	advmod	_	start_char=2047|end_char=2049
+3	far	far	ADV	RB	Degree=Pos	16	advmod	_	start_char=2050|end_char=2053
+4	as	as	SCONJ	IN	_	7	mark	_	start_char=2054|end_char=2056
+5	life	life	NOUN	NN	Number=Sing	7	nsubj	_	start_char=2057|end_char=2061
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=2062|end_char=2064
+7	concerned	concerned	ADJ	JJ	Degree=Pos	3	advcl	_	start_char=2065|end_char=2074|SpaceAfter=No
+8	,	,	PUNCT	,	_	16	punct	_	start_char=2074|end_char=2075
+9	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=2076|end_char=2077
+10	combination	combination	NOUN	NN	Number=Sing	16	nsubj	_	start_char=2078|end_char=2089
+11	of	of	ADP	IN	_	13	case	_	start_char=2090|end_char=2092
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=2093|end_char=2096
+13	two	two	NUM	CD	NumForm=Word|NumType=Card	10	nmod	_	start_char=2097|end_char=2100
+14	will	will	AUX	MD	VerbForm=Fin	16	aux	_	start_char=2101|end_char=2105
+15	be	be	AUX	VB	VerbForm=Inf	16	cop	_	start_char=2106|end_char=2108
+16	elementary	elementary	ADJ	JJ	Degree=Pos	0	root	_	start_char=2109|end_char=2119
+17	to	to	ADP	IN	_	18	case	_	start_char=2120|end_char=2122
+18	success	success	NOUN	NN	Number=Sing	16	obl	_	start_char=2123|end_char=2130|SpaceAfter=No
+19	.	.	PUNCT	.	_	16	punct	_	start_char=2130|end_char=2131
+
+# text = Moreover with increasing pressures on democracy, overpowering multinationals and a growing global marketplace, inormation and knowledge might just save the day.
+# sent_id = 20
+1	Moreover	moreover	ADV	RB	Degree=Pos	21	advmod	_	start_char=2132|end_char=2140
+2	with	with	ADP	IN	_	4	case	_	start_char=2141|end_char=2145
+3	increasing	increase	VERB	VBG	VerbForm=Ger	4	amod	_	start_char=2146|end_char=2156
+4	pressures	pressure	NOUN	NNS	Number=Plur	21	obl	_	start_char=2157|end_char=2166
+5	on	on	ADP	IN	_	6	case	_	start_char=2167|end_char=2169
+6	democracy	democracy	NOUN	NN	Number=Sing	4	nmod	_	start_char=2170|end_char=2179|SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	start_char=2179|end_char=2180
+8	overpowering	overpowering	ADJ	JJ	Degree=Pos	9	amod	_	start_char=2181|end_char=2193
+9	multinationals	multinational	NOUN	NNS	Number=Plur	21	nsubj	_	start_char=2194|end_char=2208
+10	and	and	CCONJ	CC	_	14	cc	_	start_char=2209|end_char=2212
+11	a	a	DET	DT	Definite=Ind|PronType=Art	14	det	_	start_char=2213|end_char=2214
+12	growing	grow	VERB	VBG	VerbForm=Ger	14	amod	_	start_char=2215|end_char=2222
+13	global	global	ADJ	JJ	Degree=Pos	14	amod	_	start_char=2223|end_char=2229
+14	marketplace	marketplace	NOUN	NN	Number=Sing	9	conj	_	start_char=2230|end_char=2241|SpaceAfter=No
+15	,	,	PUNCT	,	_	16	punct	_	start_char=2241|end_char=2242
+16	inormation	inormation	NOUN	NN	Number=Sing	9	conj	_	start_char=2243|end_char=2253
+17	and	and	CCONJ	CC	_	18	cc	_	start_char=2254|end_char=2257
+18	knowledge	knowledge	NOUN	NN	Number=Sing	6	conj	_	start_char=2258|end_char=2267
+19	might	might	AUX	MD	VerbForm=Fin	21	aux	_	start_char=2268|end_char=2273
+20	just	just	ADV	RB	_	21	advmod	_	start_char=2274|end_char=2278
+21	save	save	VERB	VB	VerbForm=Inf	0	root	_	start_char=2279|end_char=2283
+22	the	the	DET	DT	Definite=Def|PronType=Art	23	det	_	start_char=2284|end_char=2287
+23	day	day	NOUN	NN	Number=Sing	21	obj	_	start_char=2288|end_char=2291|SpaceAfter=No
+24	.	.	PUNCT	.	_	21	punct	_	start_char=2291|end_char=2292|SpaceAfter=No
+

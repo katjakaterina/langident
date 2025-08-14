@@ -1,0 +1,401 @@
+# text = Every statement has two sides one is negative and other is positive.
+# sent_id = 0
+1	Every	every	DET	DT	_	2	det	_	start_char=0|end_char=5
+2	statement	statement	NOUN	NN	Number=Sing	3	nsubj	_	start_char=6|end_char=15
+3	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=16|end_char=19
+4	two	two	NUM	CD	NumForm=Word|NumType=Card	5	nummod	_	start_char=20|end_char=23
+5	sides	side	NOUN	NNS	Number=Plur	3	obj	_	start_char=24|end_char=29
+6	one	one	NUM	CD	NumForm=Word|NumType=Card	8	nsubj	_	start_char=30|end_char=33
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=34|end_char=36
+8	negative	negative	ADJ	JJ	Degree=Pos	5	acl:relcl	_	start_char=37|end_char=45
+9	and	and	CCONJ	CC	_	12	cc	_	start_char=46|end_char=49
+10	other	other	ADJ	JJ	Degree=Pos	12	nsubj	_	start_char=50|end_char=55
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=56|end_char=58
+12	positive	positive	ADJ	JJ	Degree=Pos	3	conj	_	start_char=59|end_char=67|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=67|end_char=68|SpaceAfter=No
+
+# text = but i will take a balanced stand for the above statement.
+# sent_id = 1
+1	but	but	CCONJ	CC	_	4	cc	_	start_char=68|end_char=71
+2	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=72|end_char=73
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=74|end_char=78
+4	take	take	VERB	VB	VerbForm=Inf	0	root	_	start_char=79|end_char=83
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=84|end_char=85
+6	balanced	balanced	ADJ	JJ	Degree=Pos	7	amod	_	start_char=86|end_char=94
+7	stand	stand	NOUN	NN	Number=Sing	4	obj	_	start_char=95|end_char=100|SpacesAfter=\s\s
+8	for	for	ADP	IN	_	11	case	_	start_char=102|end_char=105
+9	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=106|end_char=109
+10	above	above	ADJ	JJ	Degree=Pos	11	amod	_	start_char=110|end_char=115
+11	statement	statement	NOUN	NN	Number=Sing	4	obl	_	start_char=116|end_char=125|SpaceAfter=No
+12	.	.	PUNCT	.	_	4	punct	_	start_char=125|end_char=126|SpaceAfter=No
+
+# text = In twenty years there will be few cars in use ,if technology advances as rapidly as one can think.
+# sent_id = 2
+1	In	in	ADP	IN	_	3	case	_	start_char=126|end_char=128
+2	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=129|end_char=135
+3	years	year	NOUN	NNS	Number=Plur	6	obl	_	start_char=136|end_char=141
+4	there	there	PRON	EX	_	6	expl	_	start_char=142|end_char=147
+5	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=148|end_char=152
+6	be	be	AUX	VB	VerbForm=Inf	0	root	_	start_char=153|end_char=155
+7	few	few	ADJ	JJ	Degree=Pos	8	amod	_	start_char=156|end_char=159
+8	cars	car	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=160|end_char=164
+9	in	in	ADP	IN	_	10	case	_	start_char=165|end_char=167
+10	use	use	NOUN	NN	Number=Sing	8	nmod	_	start_char=168|end_char=171
+11	,	,	PUNCT	,	_	14	punct	_	start_char=172|end_char=173|SpaceAfter=No
+12	if	if	SCONJ	IN	_	14	mark	_	start_char=173|end_char=175
+13	technology	technology	NOUN	NN	Number=Sing	14	nsubj	_	start_char=176|end_char=186
+14	advances	advance	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	_	start_char=187|end_char=195
+15	as	as	ADV	RB	_	16	advmod	_	start_char=196|end_char=198
+16	rapidly	rapidly	ADV	RB	Degree=Pos	14	advmod	_	start_char=199|end_char=206
+17	as	as	SCONJ	IN	_	20	mark	_	start_char=207|end_char=209
+18	one	one	PRON	PRP	Number=Sing|Person=3|PronType=Prs	20	nsubj	_	start_char=210|end_char=213
+19	can	can	AUX	MD	VerbForm=Fin	20	aux	_	start_char=214|end_char=217
+20	think	think	VERB	VB	VerbForm=Inf	16	advcl	_	start_char=218|end_char=223|SpaceAfter=No
+21	.	.	PUNCT	.	_	6	punct	_	start_char=223|end_char=224|SpaceAfter=No
+
+# text = on the other side,there will be more cars in use than today.
+# sent_id = 3
+1	on	on	ADP	IN	_	4	case	_	start_char=224|end_char=226
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=227|end_char=230
+3	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=231|end_char=236
+4	side	side	NOUN	NN	Number=Sing	8	obl	_	start_char=237|end_char=241|SpaceAfter=No
+5	,	,	PUNCT	,	_	8	punct	_	start_char=241|end_char=242|SpaceAfter=No
+6	there	there	PRON	EX	_	8	expl	_	start_char=242|end_char=247
+7	will	will	AUX	MD	VerbForm=Fin	8	aux	_	start_char=248|end_char=252
+8	be	be	VERB	VB	VerbForm=Inf	0	root	_	start_char=253|end_char=255
+9	more	more	ADJ	JJR	Degree=Cmp	10	amod	_	start_char=256|end_char=260
+10	cars	car	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=261|end_char=265
+11	in	in	ADP	IN	_	12	case	_	start_char=266|end_char=268
+12	use	use	NOUN	NN	Number=Sing	10	nmod	_	start_char=269|end_char=272
+13	than	than	ADP	IN	_	14	case	_	start_char=273|end_char=277
+14	today	today	NOUN	NN	Number=Sing	8	obl	_	start_char=278|end_char=283|SpaceAfter=No
+15	.	.	PUNCT	.	_	8	punct	_	start_char=283|end_char=284|SpacesAfter=\n
+
+# text = Firstly,if government tries to emphasize only on the profit making tasks then there will be very few cars in future.
+# sent_id = 4
+1	Firstly	firstly	ADV	RB	_	17	advmod	_	start_char=285|end_char=292|SpaceAfter=No
+2	,	,	PUNCT	,	_	17	punct	_	start_char=292|end_char=293|SpaceAfter=No
+3	if	if	SCONJ	IN	_	5	mark	_	start_char=293|end_char=295
+4	government	government	NOUN	NN	Number=Sing	5	nsubj	_	start_char=296|end_char=306
+5	tries	try	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	_	start_char=307|end_char=312
+6	to	to	PART	TO	_	7	mark	_	start_char=313|end_char=315
+7	emphasize	emphasize	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=316|end_char=325
+8	only	only	ADV	RB	_	13	advmod	_	start_char=326|end_char=330
+9	on	on	ADP	IN	_	13	case	_	start_char=331|end_char=333
+10	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=334|end_char=337
+11	profit	profit	NOUN	NN	Number=Sing	12	compound	_	start_char=338|end_char=344
+12	making	making	NOUN	NN	Number=Sing	13	compound	_	start_char=345|end_char=351
+13	tasks	task	NOUN	NNS	Number=Plur	7	obl	_	start_char=352|end_char=357
+14	then	then	ADV	RB	PronType=Dem	17	advmod	_	start_char=358|end_char=362
+15	there	there	PRON	EX	_	17	expl	_	start_char=363|end_char=368
+16	will	will	AUX	MD	VerbForm=Fin	17	aux	_	start_char=369|end_char=373
+17	be	be	VERB	VB	VerbForm=Inf	0	root	_	start_char=374|end_char=376
+18	very	very	ADV	RB	_	19	advmod	_	start_char=377|end_char=381
+19	few	few	ADJ	JJ	Degree=Pos	20	amod	_	start_char=382|end_char=385
+20	cars	car	NOUN	NNS	Number=Plur	17	nsubj	_	start_char=386|end_char=390
+21	in	in	ADP	IN	_	22	case	_	start_char=391|end_char=393
+22	future	future	NOUN	NN	Number=Sing	17	obl	_	start_char=394|end_char=400|SpaceAfter=No
+23	.	.	PUNCT	.	_	17	punct	_	start_char=400|end_char=401|SpaceAfter=No
+
+# text = the people who are already in power tries to overcome the middle class and low class people.
+# sent_id = 5
+1	the	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=401|end_char=404
+2	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=405|end_char=411
+3	who	who	PRON	WP	PronType=Rel	7	nsubj	_	start_char=412|end_char=415
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=416|end_char=419
+5	already	already	ADV	RB	_	7	advmod	_	start_char=420|end_char=427
+6	in	in	ADP	IN	_	7	case	_	start_char=428|end_char=430
+7	power	power	NOUN	NN	Number=Sing	2	acl:relcl	_	start_char=431|end_char=436
+8	tries	try	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=437|end_char=442
+9	to	to	PART	TO	_	10	mark	_	start_char=443|end_char=445
+10	overcome	overcome	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=446|end_char=454
+11	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=455|end_char=458
+12	middle	middle	ADJ	JJ	Degree=Pos	13	amod	_	start_char=459|end_char=465
+13	class	class	NOUN	NN	Number=Sing	10	obj	_	start_char=466|end_char=471
+14	and	and	CCONJ	CC	_	17	cc	_	start_char=472|end_char=475
+15	low	low	ADJ	JJ	Degree=Pos	16	amod	_	start_char=476|end_char=479
+16	class	class	NOUN	NN	Number=Sing	17	compound	_	start_char=480|end_char=485
+17	people	person	NOUN	NNS	Number=Plur	13	conj	_	start_char=486|end_char=492|SpaceAfter=No
+18	.	.	PUNCT	.	_	8	punct	_	start_char=492|end_char=493|SpaceAfter=No
+
+# text = they will try to be at the highest level.
+# sent_id = 6
+1	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=493|end_char=497
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=498|end_char=502
+3	try	try	VERB	VB	VerbForm=Inf	0	root	_	start_char=503|end_char=506
+4	to	to	PART	TO	_	9	mark	_	start_char=507|end_char=509
+5	be	be	AUX	VB	VerbForm=Inf	9	cop	_	start_char=510|end_char=512
+6	at	at	ADP	IN	_	9	case	_	start_char=513|end_char=515
+7	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=516|end_char=519
+8	highest	high	ADJ	JJS	Degree=Sup	9	amod	_	start_char=520|end_char=527
+9	level	level	NOUN	NN	Number=Sing	3	xcomp	_	start_char=528|end_char=533|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=533|end_char=534|SpaceAfter=No
+
+# text = on the other side of the coin,if goverment make some policy that rich people can own limited facilities.
+# sent_id = 7
+1	on	on	ADP	IN	_	4	case	_	start_char=534|end_char=536
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=537|end_char=540
+3	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=541|end_char=546
+4	side	side	NOUN	NN	Number=Sing	0	root	_	start_char=547|end_char=551
+5	of	of	ADP	IN	_	7	case	_	start_char=552|end_char=554
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=555|end_char=558
+7	coin	coin	NOUN	NN	Number=Sing	4	nmod	_	start_char=559|end_char=563|SpaceAfter=No
+8	,	,	PUNCT	,	_	4	punct	_	start_char=563|end_char=564|SpaceAfter=No
+9	if	if	SCONJ	IN	_	11	mark	_	start_char=564|end_char=566
+10	goverment	goverment	NOUN	NN	Number=Sing	11	nsubj	_	start_char=567|end_char=576
+11	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	acl	_	start_char=577|end_char=581
+12	some	some	DET	DT	_	13	det	_	start_char=582|end_char=586
+13	policy	policy	NOUN	NN	Number=Sing	11	obj	_	start_char=587|end_char=593
+14	that	that	SCONJ	IN	_	18	mark	_	start_char=594|end_char=598
+15	rich	rich	ADJ	JJ	Degree=Pos	16	amod	_	start_char=599|end_char=603
+16	people	person	NOUN	NNS	Number=Plur	18	nsubj	_	start_char=604|end_char=610
+17	can	can	AUX	MD	VerbForm=Fin	18	aux	_	start_char=611|end_char=614
+18	own	own	VERB	VB	VerbForm=Inf	13	acl	_	start_char=615|end_char=618
+19	limited	limited	ADJ	JJ	Degree=Pos	20	amod	_	start_char=619|end_char=626
+20	facilities	facility	NOUN	NNS	Number=Plur	18	obj	_	start_char=627|end_char=637|SpaceAfter=No
+21	.	.	PUNCT	.	_	4	punct	_	start_char=637|end_char=638|SpaceAfter=No
+
+# text = then other middle and low class people come into limelight.
+# sent_id = 8
+1	then	then	ADV	RB	PronType=Dem	8	advmod	_	start_char=638|end_char=642
+2	other	other	ADJ	JJ	Degree=Pos	7	amod	_	start_char=643|end_char=648
+3	middle	middle	ADJ	JJ	Degree=Pos	7	amod	_	start_char=649|end_char=655
+4	and	and	CCONJ	CC	_	6	cc	_	start_char=656|end_char=659
+5	low	low	ADJ	JJ	Degree=Pos	6	amod	_	start_char=660|end_char=663
+6	class	class	NOUN	NN	Number=Sing	7	compound	_	start_char=664|end_char=669
+7	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=670|end_char=676
+8	come	come	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=677|end_char=681
+9	into	into	ADP	IN	_	10	case	_	start_char=682|end_char=686
+10	limelight	limelight	NOUN	NN	Number=Sing	8	obl	_	start_char=687|end_char=696|SpaceAfter=No
+11	.	.	PUNCT	.	_	8	punct	_	start_char=696|end_char=697|SpaceAfter=No
+
+# text = So they can start thinking of facilitation.
+# sent_id = 9
+1	So	so	ADV	RB	_	4	advmod	_	start_char=697|end_char=699
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=700|end_char=704
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=705|end_char=708
+4	start	start	VERB	VB	VerbForm=Inf	0	root	_	start_char=709|end_char=714
+5	thinking	think	VERB	VBG	VerbForm=Ger	4	xcomp	_	start_char=715|end_char=723
+6	of	of	ADP	IN	_	7	case	_	start_char=724|end_char=726
+7	facilitation	facilitation	NOUN	NN	Number=Sing	5	obl	_	start_char=727|end_char=739|SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	start_char=739|end_char=740|SpacesAfter=\n
+
+# text = Secondly,if government concernd just with economy,then we can say that there will be fewer cars in the future.
+# sent_id = 10
+1	Secondly	secondly	ADV	RB	_	13	advmod	_	start_char=741|end_char=749|SpaceAfter=No
+2	,	,	PUNCT	,	_	13	punct	_	start_char=749|end_char=750|SpaceAfter=No
+3	if	if	SCONJ	IN	_	5	mark	_	start_char=750|end_char=752
+4	government	government	NOUN	NN	Number=Sing	5	compound	_	start_char=753|end_char=763
+5	concernd	concernd	NOUN	NN	Number=Sing	13	advcl	_	start_char=764|end_char=772
+6	just	just	ADV	RB	_	8	advmod	_	start_char=773|end_char=777
+7	with	with	ADP	IN	_	8	case	_	start_char=778|end_char=782
+8	economy	economy	NOUN	NN	Number=Sing	5	obl	_	start_char=783|end_char=790|SpaceAfter=No
+9	,	,	PUNCT	,	_	13	punct	_	start_char=790|end_char=791|SpaceAfter=No
+10	then	then	ADV	RB	PronType=Dem	13	advmod	_	start_char=791|end_char=795
+11	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	13	nsubj	_	start_char=796|end_char=798
+12	can	can	AUX	MD	VerbForm=Fin	13	aux	_	start_char=799|end_char=802
+13	say	say	VERB	VB	VerbForm=Inf	0	root	_	start_char=803|end_char=806
+14	that	that	SCONJ	IN	_	17	mark	_	start_char=807|end_char=811
+15	there	there	PRON	EX	_	17	expl	_	start_char=812|end_char=817
+16	will	will	AUX	MD	VerbForm=Fin	17	aux	_	start_char=818|end_char=822
+17	be	be	VERB	VB	VerbForm=Inf	13	ccomp	_	start_char=823|end_char=825
+18	fewer	few	ADJ	JJR	Degree=Cmp	19	amod	_	start_char=826|end_char=831
+19	cars	car	NOUN	NNS	Number=Plur	17	nsubj	_	start_char=832|end_char=836
+20	in	in	ADP	IN	_	22	case	_	start_char=837|end_char=839
+21	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=840|end_char=843
+22	future	future	NOUN	NN	Number=Sing	17	obl	_	start_char=844|end_char=850|SpaceAfter=No
+23	.	.	PUNCT	.	_	13	punct	_	start_char=850|end_char=851|SpaceAfter=No
+
+# text = To maintain the system ,government needs financial support also.
+# sent_id = 11
+1	To	to	PART	TO	_	2	mark	_	start_char=851|end_char=853
+2	maintain	maintain	VERB	VB	VerbForm=Inf	7	advcl	_	start_char=854|end_char=862
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=863|end_char=866
+4	system	system	NOUN	NN	Number=Sing	2	obj	_	start_char=867|end_char=873
+5	,	,	PUNCT	,	_	2	punct	_	start_char=874|end_char=875|SpaceAfter=No
+6	government	government	NOUN	NN	Number=Sing	7	nsubj	_	start_char=875|end_char=885
+7	needs	need	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=886|end_char=891
+8	financial	financial	ADJ	JJ	Degree=Pos	9	amod	_	start_char=892|end_char=901
+9	support	support	NOUN	NN	Number=Sing	7	obj	_	start_char=902|end_char=909
+10	also	also	ADV	RB	_	7	advmod	_	start_char=910|end_char=914|SpaceAfter=No
+11	.	.	PUNCT	.	_	7	punct	_	start_char=914|end_char=915|SpaceAfter=No
+
+# text = if every one tries to buy a car,then there must be lowest economy level.
+# sent_id = 12
+1	if	if	SCONJ	IN	_	4	mark	_	start_char=915|end_char=917
+2	every	every	DET	DT	_	3	det	_	start_char=918|end_char=923
+3	one	one	NOUN	NN	Number=Sing	4	nsubj	_	start_char=924|end_char=927
+4	tries	try	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	_	start_char=928|end_char=933
+5	to	to	PART	TO	_	6	mark	_	start_char=934|end_char=936
+6	buy	buy	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=937|end_char=940
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=941|end_char=942
+8	car	car	NOUN	NN	Number=Sing	6	obj	_	start_char=943|end_char=946|SpaceAfter=No
+9	,	,	PUNCT	,	_	4	punct	_	start_char=946|end_char=947|SpaceAfter=No
+10	then	then	ADV	RB	PronType=Dem	13	advmod	_	start_char=947|end_char=951
+11	there	there	PRON	EX	_	13	expl	_	start_char=952|end_char=957
+12	must	must	AUX	MD	VerbForm=Fin	13	aux	_	start_char=958|end_char=962
+13	be	be	AUX	VB	VerbForm=Inf	0	root	_	start_char=963|end_char=965
+14	lowest	low	ADJ	JJS	Degree=Sup	16	amod	_	start_char=966|end_char=972
+15	economy	economy	NOUN	NN	Number=Sing	16	compound	_	start_char=973|end_char=980
+16	level	level	NOUN	NN	Number=Sing	13	nsubj	_	start_char=981|end_char=986|SpaceAfter=No
+17	.	.	PUNCT	.	_	13	punct	_	start_char=986|end_char=987|SpaceAfter=No
+
+# text = it can cause the problem of valueless resources.
+# sent_id = 13
+1	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=987|end_char=989
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=990|end_char=993
+3	cause	cause	VERB	VB	VerbForm=Inf	0	root	_	start_char=994|end_char=999
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1000|end_char=1003
+5	problem	problem	NOUN	NN	Number=Sing	3	obj	_	start_char=1004|end_char=1011
+6	of	of	ADP	IN	_	8	case	_	start_char=1012|end_char=1014
+7	valueless	valueless	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1015|end_char=1024
+8	resources	resource	NOUN	NNS	Number=Plur	5	nmod	_	start_char=1025|end_char=1034|SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	start_char=1034|end_char=1035|SpacesAfter=\n
+
+# text = Thirdly, as the technology advances,rich people try to get the latest facilitation.
+# sent_id = 14
+1	Thirdly	thirdly	ADV	RB	_	10	advmod	_	start_char=1036|end_char=1043|SpaceAfter=No
+2	,	,	PUNCT	,	_	10	punct	_	start_char=1043|end_char=1044
+3	as	as	SCONJ	IN	_	6	mark	_	start_char=1045|end_char=1047
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1048|end_char=1051
+5	technology	technology	NOUN	NN	Number=Sing	6	nsubj	_	start_char=1052|end_char=1062
+6	advances	advance	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=1063|end_char=1071|SpaceAfter=No
+7	,	,	PUNCT	,	_	10	punct	_	start_char=1071|end_char=1072|SpaceAfter=No
+8	rich	rich	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1072|end_char=1076
+9	people	person	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=1077|end_char=1083
+10	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1084|end_char=1087
+11	to	to	PART	TO	_	12	mark	_	start_char=1088|end_char=1090
+12	get	get	VERB	VB	VerbForm=Inf	10	xcomp	_	start_char=1091|end_char=1094
+13	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=1095|end_char=1098
+14	latest	late	ADJ	JJS	Degree=Sup	15	amod	_	start_char=1099|end_char=1105
+15	facilitation	facilitation	NOUN	NN	Number=Sing	12	obj	_	start_char=1106|end_char=1118|SpaceAfter=No
+16	.	.	PUNCT	.	_	10	punct	_	start_char=1118|end_char=1119|SpaceAfter=No
+
+# text = but middle class people remain with their old cars.
+# sent_id = 15
+1	but	but	CCONJ	CC	_	5	cc	_	start_char=1119|end_char=1122
+2	middle	middle	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1123|end_char=1129
+3	class	class	NOUN	NN	Number=Sing	4	compound	_	start_char=1130|end_char=1135
+4	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1136|end_char=1142
+5	remain	remain	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1143|end_char=1149
+6	with	with	ADP	IN	_	9	case	_	start_char=1150|end_char=1154
+7	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=1155|end_char=1160
+8	old	old	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1161|end_char=1164
+9	cars	car	NOUN	NNS	Number=Plur	5	obl	_	start_char=1165|end_char=1169|SpaceAfter=No
+10	.	.	PUNCT	.	_	5	punct	_	start_char=1169|end_char=1170|SpaceAfter=No
+
+# text = this advancement can be in face of less expensive things.
+# sent_id = 16
+1	this	this	DET	DT	Number=Sing|PronType=Dem	2	det	_	start_char=1170|end_char=1174
+2	advancement	advancement	NOUN	NN	Number=Sing	6	nsubj	_	start_char=1175|end_char=1186
+3	can	can	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1187|end_char=1190
+4	be	be	AUX	VB	VerbForm=Inf	6	cop	_	start_char=1191|end_char=1193
+5	in	in	ADP	IN	_	6	case	_	start_char=1194|end_char=1196
+6	face	face	NOUN	NN	Number=Sing	0	root	_	start_char=1197|end_char=1201
+7	of	of	ADP	IN	_	10	case	_	start_char=1202|end_char=1204
+8	less	less	ADV	RBR	Degree=Cmp	9	advmod	_	start_char=1205|end_char=1209
+9	expensive	expensive	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1210|end_char=1219
+10	things	thing	NOUN	NNS	Number=Plur	6	nmod	_	start_char=1220|end_char=1226|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=1226|end_char=1227|SpaceAfter=No
+
+# text = so that other people can also purchase the same latest technology car.
+# sent_id = 17
+1	so	so	SCONJ	IN	_	7	mark	_	start_char=1227|end_char=1229
+2	that	that	SCONJ	IN	_	1	fixed	_	start_char=1230|end_char=1234
+3	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1235|end_char=1240
+4	people	person	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=1241|end_char=1247
+5	can	can	AUX	MD	VerbForm=Fin	7	aux	_	start_char=1248|end_char=1251
+6	also	also	ADV	RB	_	7	advmod	_	start_char=1252|end_char=1256
+7	purchase	purchase	VERB	VB	VerbForm=Inf	0	root	_	start_char=1257|end_char=1265
+8	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1266|end_char=1269
+9	same	same	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1270|end_char=1274
+10	latest	late	ADJ	JJS	Degree=Sup	12	amod	_	start_char=1275|end_char=1281
+11	technology	technology	NOUN	NN	Number=Sing	12	compound	_	start_char=1282|end_char=1292
+12	car	car	NOUN	NN	Number=Sing	7	obj	_	start_char=1293|end_char=1296|SpaceAfter=No
+13	.	.	PUNCT	.	_	7	punct	_	start_char=1296|end_char=1297|SpacesAfter=\s\n
+
+# text = In sum,i conclude that the number of cars will be fewer if currency value will be higher.
+# sent_id = 18
+1	In	in	ADP	IN	_	2	case	_	start_char=1299|end_char=1301
+2	sum	sum	NOUN	NN	Number=Sing	5	obl	_	start_char=1302|end_char=1305|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1305|end_char=1306|SpaceAfter=No
+4	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1306|end_char=1307
+5	conclude	conclude	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1308|end_char=1316
+6	that	that	SCONJ	IN	_	13	mark	_	start_char=1317|end_char=1321
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1322|end_char=1325
+8	number	number	NOUN	NN	Number=Sing	13	nsubj	_	start_char=1326|end_char=1332
+9	of	of	ADP	IN	_	10	case	_	start_char=1333|end_char=1335
+10	cars	car	NOUN	NNS	Number=Plur	8	nmod	_	start_char=1336|end_char=1340
+11	will	will	AUX	MD	VerbForm=Fin	13	aux	_	start_char=1341|end_char=1345
+12	be	be	AUX	VB	VerbForm=Inf	13	cop	_	start_char=1346|end_char=1348
+13	fewer	few	ADJ	JJR	Degree=Cmp	5	ccomp	_	start_char=1349|end_char=1354
+14	if	if	SCONJ	IN	_	19	mark	_	start_char=1355|end_char=1357
+15	currency	currency	NOUN	NN	Number=Sing	16	compound	_	start_char=1358|end_char=1366
+16	value	value	NOUN	NN	Number=Sing	19	nsubj	_	start_char=1367|end_char=1372
+17	will	will	AUX	MD	VerbForm=Fin	19	aux	_	start_char=1373|end_char=1377
+18	be	be	AUX	VB	VerbForm=Inf	19	cop	_	start_char=1378|end_char=1380
+19	higher	high	ADJ	JJR	Degree=Cmp	13	advcl	_	start_char=1381|end_char=1387|SpaceAfter=No
+20	.	.	PUNCT	.	_	5	punct	_	start_char=1387|end_char=1388|SpaceAfter=No
+
+# text = this number can be increased if currency value will be less.
+# sent_id = 19
+1	this	this	DET	DT	Number=Sing|PronType=Dem	2	det	_	start_char=1388|end_char=1392
+2	number	number	NOUN	NN	Number=Sing	5	nsubj:pass	_	start_char=1393|end_char=1399
+3	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1400|end_char=1403
+4	be	be	AUX	VB	VerbForm=Inf	5	aux:pass	_	start_char=1404|end_char=1406
+5	increased	increase	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1407|end_char=1416
+6	if	if	SCONJ	IN	_	11	mark	_	start_char=1417|end_char=1419
+7	currency	currency	NOUN	NN	Number=Sing	8	compound	_	start_char=1420|end_char=1428
+8	value	value	NOUN	NN	Number=Sing	11	nsubj	_	start_char=1429|end_char=1434
+9	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=1435|end_char=1439
+10	be	be	AUX	VB	VerbForm=Inf	11	cop	_	start_char=1440|end_char=1442
+11	less	less	ADJ	JJR	Degree=Cmp	5	advcl	_	start_char=1443|end_char=1447|SpaceAfter=No
+12	.	.	PUNCT	.	_	5	punct	_	start_char=1447|end_char=1448|SpaceAfter=No
+
+# text = So currency level is dependent upon the economical state of the country.
+# sent_id = 20
+1	So	so	ADV	RB	_	5	advmod	_	start_char=1448|end_char=1450
+2	currency	currency	NOUN	NN	Number=Sing	3	compound	_	start_char=1451|end_char=1459
+3	level	level	NOUN	NN	Number=Sing	5	nsubj	_	start_char=1460|end_char=1465
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1466|end_char=1468
+5	dependent	dependent	ADJ	JJ	Degree=Pos	0	root	_	start_char=1469|end_char=1478
+6	upon	upon	ADP	IN	_	9	case	_	start_char=1479|end_char=1483
+7	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1484|end_char=1487
+8	economical	economical	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1488|end_char=1498|SpacesAfter=\s\s
+9	state	state	NOUN	NN	Number=Sing	5	obl	_	start_char=1500|end_char=1505
+10	of	of	ADP	IN	_	12	case	_	start_char=1506|end_char=1508
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1509|end_char=1512
+12	country	country	NOUN	NN	Number=Sing	9	nmod	_	start_char=1513|end_char=1520|SpaceAfter=No
+13	.	.	PUNCT	.	_	5	punct	_	start_char=1520|end_char=1521|SpaceAfter=No
+
+# text = If the government is well concerned about the the growth and developement of the entire country then there will be higher numbers of cars in the furure.
+# sent_id = 21
+1	If	if	SCONJ	IN	_	6	mark	_	start_char=1521|end_char=1523
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1524|end_char=1527
+3	government	government	NOUN	NN	Number=Sing	6	nsubj	_	start_char=1528|end_char=1538
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=1539|end_char=1541
+5	well	well	ADV	RB	Degree=Pos	6	advmod	_	start_char=1542|end_char=1546
+6	concerned	concerned	ADJ	JJ	Degree=Pos	20	advcl	_	start_char=1547|end_char=1556
+7	about	about	ADP	IN	_	10	case	_	start_char=1557|end_char=1562
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=1563|end_char=1566
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=1567|end_char=1570
+10	growth	growth	NOUN	NN	Number=Sing	6	obl	_	start_char=1571|end_char=1577
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=1578|end_char=1581
+12	developement	developement	NOUN	NN	Number=Sing	10	conj	_	start_char=1582|end_char=1594
+13	of	of	ADP	IN	_	16	case	_	start_char=1595|end_char=1597
+14	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1598|end_char=1601
+15	entire	entire	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1602|end_char=1608
+16	country	country	NOUN	NN	Number=Sing	10	nmod	_	start_char=1609|end_char=1616
+17	then	then	ADV	RB	PronType=Dem	20	advmod	_	start_char=1617|end_char=1621
+18	there	there	PRON	EX	_	20	expl	_	start_char=1622|end_char=1627
+19	will	will	AUX	MD	VerbForm=Fin	20	aux	_	start_char=1628|end_char=1632
+20	be	be	VERB	VB	VerbForm=Inf	0	root	_	start_char=1633|end_char=1635
+21	higher	high	ADJ	JJR	Degree=Cmp	22	amod	_	start_char=1636|end_char=1642
+22	numbers	number	NOUN	NNS	Number=Plur	20	nsubj	_	start_char=1643|end_char=1650
+23	of	of	ADP	IN	_	24	case	_	start_char=1651|end_char=1653
+24	cars	car	NOUN	NNS	Number=Plur	22	nmod	_	start_char=1654|end_char=1658
+25	in	in	ADP	IN	_	27	case	_	start_char=1659|end_char=1661
+26	the	the	DET	DT	Definite=Def|PronType=Art	27	det	_	start_char=1662|end_char=1665
+27	furure	furure	NOUN	NN	Number=Sing	20	obl	_	start_char=1666|end_char=1672|SpaceAfter=No
+28	.	.	PUNCT	.	_	20	punct	_	start_char=1672|end_char=1673|SpaceAfter=No
+

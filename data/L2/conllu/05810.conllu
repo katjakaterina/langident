@@ -1,0 +1,220 @@
+# text = I am agree with this statement and there are several reasons in my opinion;
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=0|end_char=1
+2	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=2|end_char=4|SpacesAfter=\s\s
+3	agree	agree	VERB	VB	VerbForm=Inf	0	root	_	start_char=6|end_char=11
+4	with	with	ADP	IN	_	6	case	_	start_char=12|end_char=16
+5	this	this	DET	DT	Number=Sing|PronType=Dem	6	det	_	start_char=17|end_char=21
+6	statement	statement	NOUN	NN	Number=Sing	3	obl	_	start_char=22|end_char=31
+7	and	and	CCONJ	CC	_	9	cc	_	start_char=32|end_char=35
+8	there	there	PRON	EX	_	9	expl	_	start_char=36|end_char=41
+9	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=42|end_char=45
+10	several	several	ADJ	JJ	Degree=Pos	11	amod	_	start_char=46|end_char=53
+11	reasons	reason	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=54|end_char=61
+12	in	in	ADP	IN	_	14	case	_	start_char=62|end_char=64
+13	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=65|end_char=67
+14	opinion	opinion	NOUN	NN	Number=Sing	11	nmod	_	start_char=68|end_char=75|SpaceAfter=No
+15	;	;	PUNCT	:	_	3	punct	_	start_char=75|end_char=76|SpacesAfter=\n\n
+
+# text = First, young people thinks differently than older because they don`t have the same way of thinking.
+# sent_id = 1
+1	First	first	ADV	RB	NumType=Ord	5	advmod	_	start_char=78|end_char=83|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=83|end_char=84
+3	young	young	ADJ	JJ	Degree=Pos	4	amod	_	start_char=85|end_char=90
+4	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=91|end_char=97
+5	thinks	think	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=98|end_char=104
+6	differently	differently	ADV	RB	_	5	advmod	_	start_char=105|end_char=116
+7	than	than	ADP	IN	_	8	case	_	start_char=117|end_char=121
+8	older	old	ADJ	JJR	Degree=Cmp	6	obl	_	start_char=122|end_char=127
+9	because	because	SCONJ	IN	_	13	mark	_	start_char=128|end_char=135
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=136|end_char=140
+11-12	don`t	_	_	_	_	_	_	_	start_char=141|end_char=146
+11	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=141|end_char=143
+12	n`t	not	PART	RB	_	13	advmod	_	start_char=143|end_char=146
+13	have	have	VERB	VB	VerbForm=Inf	5	advcl	_	start_char=147|end_char=151
+14	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=152|end_char=155
+15	same	same	ADJ	JJ	Degree=Pos	16	amod	_	start_char=156|end_char=160
+16	way	way	NOUN	NN	Number=Sing	13	obj	_	start_char=161|end_char=164
+17	of	of	SCONJ	IN	_	18	mark	_	start_char=165|end_char=167
+18	thinking	think	VERB	VBG	VerbForm=Ger	16	acl	_	start_char=168|end_char=176|SpaceAfter=No
+19	.	.	PUNCT	.	_	5	punct	_	start_char=176|end_char=177|SpacesAfter=\n
+
+# text = Young people are not self consencious, they often prefer playing instead of work at school...
+# sent_id = 2
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=178|end_char=183
+2	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=184|end_char=190
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=191|end_char=194
+4	not	not	PART	RB	_	6	advmod	_	start_char=195|end_char=198
+5	self	self	NOUN	NN	Number=Sing	6	obl:npmod	_	start_char=199|end_char=203
+6	consencious	consencious	ADJ	JJ	Degree=Pos	0	root	_	start_char=204|end_char=215|SpaceAfter=No
+7	,	,	PUNCT	,	_	6	punct	_	start_char=215|end_char=216
+8	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	10	nsubj	_	start_char=217|end_char=221
+9	often	often	ADV	RB	_	10	advmod	_	start_char=222|end_char=227
+10	prefer	prefer	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	parataxis	_	start_char=228|end_char=234
+11	playing	play	VERB	VBG	VerbForm=Ger	10	xcomp	_	start_char=235|end_char=242
+12	instead	instead	ADV	RB	_	14	case	_	start_char=243|end_char=250
+13	of	of	ADP	IN	_	12	fixed	_	start_char=251|end_char=253
+14	work	work	NOUN	NN	Number=Sing	11	obl	_	start_char=254|end_char=258
+15	at	at	ADP	IN	_	16	case	_	start_char=259|end_char=261
+16	school	school	NOUN	NN	Number=Sing	11	obl	_	start_char=262|end_char=268|SpaceAfter=No
+17	...	...	PUNCT	.	_	6	punct	_	start_char=268|end_char=271
+
+# text = They don`t have the same p More they often don`t have responsability like work to win money and to live in good conditions, keep their children....
+# sent_id = 3
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=272|end_char=276
+2-3	don`t	_	_	_	_	_	_	_	start_char=277|end_char=282
+2	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=277|end_char=279
+3	n`t	not	PART	RB	_	4	advmod	_	start_char=279|end_char=282
+4	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=283|end_char=287
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=288|end_char=291
+6	same	same	ADJ	JJ	Degree=Pos	7	amod	_	start_char=292|end_char=296
+7	p	p	NOUN	NN	Number=Sing	4	obj	_	start_char=297|end_char=298|SpacesAfter=\n
+8	More	more	ADJ	JJR	Degree=Cmp	4	advmod	_	start_char=299|end_char=303
+9	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=304|end_char=308
+10	often	often	ADV	RB	_	13	advmod	_	start_char=309|end_char=314
+11-12	don`t	_	_	_	_	_	_	_	start_char=315|end_char=320
+11	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=315|end_char=317
+12	n`t	not	PART	RB	_	13	advmod	_	start_char=317|end_char=320
+13	have	have	VERB	VB	VerbForm=Inf	8	acl:relcl	_	start_char=321|end_char=325
+14	responsability	responsability	NOUN	NN	Number=Sing	13	obj	_	start_char=326|end_char=340
+15	like	like	ADP	IN	_	16	case	_	start_char=341|end_char=345
+16	work	work	NOUN	NN	Number=Sing	14	nmod	_	start_char=346|end_char=350
+17	to	to	PART	TO	_	18	mark	_	start_char=351|end_char=353
+18	win	win	VERB	VB	VerbForm=Inf	16	acl	_	start_char=354|end_char=357
+19	money	money	NOUN	NN	Number=Sing	18	obj	_	start_char=358|end_char=363
+20	and	and	CCONJ	CC	_	22	cc	_	start_char=364|end_char=367
+21	to	to	PART	TO	_	22	mark	_	start_char=368|end_char=370
+22	live	live	VERB	VB	VerbForm=Inf	18	conj	_	start_char=371|end_char=375
+23	in	in	ADP	IN	_	25	case	_	start_char=376|end_char=378
+24	good	good	ADJ	JJ	Degree=Pos	25	amod	_	start_char=379|end_char=383
+25	conditions	condition	NOUN	NNS	Number=Plur	22	obl	_	start_char=384|end_char=394|SpaceAfter=No
+26	,	,	PUNCT	,	_	27	punct	_	start_char=394|end_char=395
+27	keep	keep	VERB	VB	VerbForm=Inf	22	advcl	_	start_char=396|end_char=400
+28	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	29	nmod:poss	_	start_char=401|end_char=406
+29	children	child	NOUN	NNS	Number=Plur	27	obj	_	start_char=407|end_char=415|SpaceAfter=No
+30	....	....	PUNCT	.	_	4	punct	_	start_char=415|end_char=419|SpaceAfter=No
+
+# text = That`s why
+# sent_id = 4
+1-2	That`s	_	_	_	_	_	_	_	start_char=419|end_char=425
+1	That	that	PRON	DT	Number=Sing|PronType=Dem	3	nsubj	_	start_char=419|end_char=423
+2	`s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=423|end_char=425
+3	why	why	ADV	WRB	PronType=Int	0	root	_	start_char=426|end_char=429|SpacesAfter=\s\n\n
+
+# text = Then, young people are not responsable yet, contrary to their parents for exemple.
+# sent_id = 5
+1	Then	then	ADV	RB	PronType=Dem	7	advmod	_	start_char=432|end_char=436|SpaceAfter=No
+2	,	,	PUNCT	,	_	7	punct	_	start_char=436|end_char=437
+3	young	young	ADJ	JJ	Degree=Pos	4	amod	_	start_char=438|end_char=443
+4	people	person	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=444|end_char=450
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=451|end_char=454
+6	not	not	PART	RB	_	7	advmod	_	start_char=455|end_char=458
+7	responsable	responsable	ADJ	JJ	Degree=Pos	0	root	_	start_char=459|end_char=470
+8	yet	yet	ADV	RB	_	7	advmod	_	start_char=471|end_char=474|SpaceAfter=No
+9	,	,	PUNCT	,	_	7	punct	_	start_char=474|end_char=475
+10	contrary	contrary	ADJ	JJ	Degree=Pos	7	advcl	_	start_char=476|end_char=484
+11	to	to	ADP	IN	_	13	case	_	start_char=485|end_char=487
+12	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=488|end_char=493
+13	parents	parent	NOUN	NNS	Number=Plur	10	obl	_	start_char=494|end_char=501
+14	for	for	ADP	IN	_	15	case	_	start_char=502|end_char=505
+15	exemple	exemple	NOUN	NN	Number=Sing	10	obl	_	start_char=506|end_char=513|SpaceAfter=No
+16	.	.	PUNCT	.	_	7	punct	_	start_char=513|end_char=514
+
+# text = Generally they don`t have children.
+# sent_id = 6
+1	Generally	generally	ADV	RB	_	5	advmod	_	start_char=515|end_char=524
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=525|end_char=529
+3-4	don`t	_	_	_	_	_	_	_	start_char=530|end_char=535
+3	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=530|end_char=532
+4	n`t	not	PART	RB	_	5	advmod	_	start_char=532|end_char=535
+5	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=536|end_char=540
+6	children	child	NOUN	NNS	Number=Plur	5	obj	_	start_char=541|end_char=549|SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	start_char=549|end_char=550
+
+# text = So they often go in the club, go to the party with friends....
+# sent_id = 7
+1	So	so	ADV	RB	_	4	advmod	_	start_char=551|end_char=553
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=554|end_char=558
+3	often	often	ADV	RB	_	4	advmod	_	start_char=559|end_char=564
+4	go	go	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=565|end_char=567
+5	in	in	ADP	IN	_	7	case	_	start_char=568|end_char=570
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=571|end_char=574
+7	club	club	NOUN	NN	Number=Sing	4	obl	_	start_char=575|end_char=579|SpaceAfter=No
+8	,	,	PUNCT	,	_	9	punct	_	start_char=579|end_char=580
+9	go	go	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis	_	start_char=581|end_char=583
+10	to	to	ADP	IN	_	12	case	_	start_char=584|end_char=586
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=587|end_char=590
+12	party	party	NOUN	NN	Number=Sing	9	obl	_	start_char=591|end_char=596
+13	with	with	ADP	IN	_	14	case	_	start_char=597|end_char=601
+14	friends	friend	NOUN	NNS	Number=Plur	9	obl	_	start_char=602|end_char=609|SpaceAfter=No
+15	....	....	PUNCT	.	_	4	punct	_	start_char=609|end_char=613|SpacesAfter=\n\n
+
+# text = But we can say the contrary because sometimes , older people are enjoying life more than younger.
+# sent_id = 8
+1	But	but	CCONJ	CC	_	4	cc	_	start_char=615|end_char=618
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=619|end_char=621
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=622|end_char=625
+4	say	say	VERB	VB	VerbForm=Inf	0	root	_	start_char=626|end_char=629
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=630|end_char=633
+6	contrary	contrary	NOUN	NN	Number=Sing	4	obj	_	start_char=634|end_char=642
+7	because	because	SCONJ	IN	_	13	mark	_	start_char=643|end_char=650
+8	sometimes	sometimes	ADV	RB	_	13	advmod	_	start_char=651|end_char=660
+9	,	,	PUNCT	,	_	8	punct	_	start_char=661|end_char=662
+10	older	old	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=663|end_char=668
+11	people	person	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=669|end_char=675
+12	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=676|end_char=679
+13	enjoying	enjoy	VERB	VBG	Tense=Pres|VerbForm=Part	4	advcl	_	start_char=680|end_char=688
+14	life	life	NOUN	NN	Number=Sing	13	obj	_	start_char=689|end_char=693
+15	more	more	ADJ	JJR	Degree=Cmp	13	advmod	_	start_char=694|end_char=698
+16	than	than	ADP	IN	_	17	case	_	start_char=699|end_char=703
+17	younger	young	ADJ	JJR	Degree=Cmp	15	obl	_	start_char=704|end_char=711|SpaceAfter=No
+18	.	.	PUNCT	.	_	4	punct	_	start_char=711|end_char=712|SpacesAfter=\n
+
+# text = For exemple, when they finished to work, they often decide to make a trip, travel, do their garden, cooking...
+# sent_id = 9
+1	For	for	ADP	IN	_	2	case	_	start_char=713|end_char=716
+2	exemple	exemple	NOUN	NN	Number=Sing	12	obl	_	start_char=717|end_char=724|SpaceAfter=No
+3	,	,	PUNCT	,	_	12	punct	_	start_char=724|end_char=725
+4	when	when	ADV	WRB	PronType=Int	6	advmod	_	start_char=726|end_char=730
+5	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=731|end_char=735
+6	finished	finish	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	12	advcl	_	start_char=736|end_char=744
+7	to	to	PART	TO	_	8	mark	_	start_char=745|end_char=747
+8	work	work	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=748|end_char=752|SpaceAfter=No
+9	,	,	PUNCT	,	_	12	punct	_	start_char=752|end_char=753
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=754|end_char=758
+11	often	often	ADV	RB	_	12	advmod	_	start_char=759|end_char=764
+12	decide	decide	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=765|end_char=771
+13	to	to	PART	TO	_	14	mark	_	start_char=772|end_char=774
+14	make	make	VERB	VB	VerbForm=Inf	12	xcomp	_	start_char=775|end_char=779
+15	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=780|end_char=781
+16	trip	trip	NOUN	NN	Number=Sing	14	obj	_	start_char=782|end_char=786|SpaceAfter=No
+17	,	,	PUNCT	,	_	16	punct	_	start_char=786|end_char=787
+18	travel	travel	VERB	VB	VerbForm=Inf	16	conj	_	start_char=788|end_char=794|SpaceAfter=No
+19	,	,	PUNCT	,	_	20	punct	_	start_char=794|end_char=795
+20	do	do	VERB	VB	VerbForm=Inf	14	conj	_	start_char=796|end_char=798
+21	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	22	nmod:poss	_	start_char=799|end_char=804
+22	garden	garden	NOUN	NN	Number=Sing	20	obj	_	start_char=805|end_char=811|SpaceAfter=No
+23	,	,	PUNCT	,	_	16	punct	_	start_char=811|end_char=812
+24	cooking	cooking	NOUN	NN	Number=Sing	16	conj	_	start_char=813|end_char=820|SpaceAfter=No
+25	...	...	PUNCT	.	_	12	punct	_	start_char=820|end_char=823
+
+# text = They profite to realize some hobbies.
+# sent_id = 10
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=824|end_char=828
+2	profite	profite	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=829|end_char=836
+3	to	to	PART	TO	_	4	mark	_	start_char=837|end_char=839
+4	realize	realize	VERB	VB	VerbForm=Inf	2	advcl	_	start_char=840|end_char=847
+5	some	some	DET	DT	_	6	det	_	start_char=848|end_char=852
+6	hobbies	hobby	NOUN	NNS	Number=Plur	4	obj	_	start_char=853|end_char=860|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=860|end_char=861|SpacesAfter=\s\s
+
+# text = Because they won money during her life
+# sent_id = 11
+1	Because	because	SCONJ	IN	_	3	mark	_	start_char=863|end_char=870
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=871|end_char=875
+3	won	win	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=876|end_char=879
+4	money	money	NOUN	NN	Number=Sing	3	obj	_	start_char=880|end_char=885
+5	during	during	ADP	IN	_	7	case	_	start_char=886|end_char=892
+6	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=893|end_char=896
+7	life	life	NOUN	NN	Number=Sing	3	obl	_	start_char=897|end_char=901|SpaceAfter=No
+

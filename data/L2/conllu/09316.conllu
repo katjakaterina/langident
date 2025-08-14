@@ -1,0 +1,335 @@
+# text = Some people believe young people enjoy life more than older people do and others are not.
+# sent_id = 0
+1	Some	some	DET	DT	_	2	det	_	start_char=5|end_char=9|SpacesBefore=\s\s\s\s\s
+2	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=10|end_char=16
+3	believe	believe	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=17|end_char=24
+4	young	young	ADJ	JJ	Degree=Pos	5	amod	_	start_char=25|end_char=30
+5	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=31|end_char=37
+6	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	start_char=38|end_char=43
+7	life	life	NOUN	NN	Number=Sing	6	obj	_	start_char=44|end_char=48
+8	more	more	ADJ	JJR	Degree=Cmp	6	advmod	_	start_char=49|end_char=53
+9	than	than	ADP	IN	_	12	mark	_	start_char=54|end_char=58
+10	older	old	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=59|end_char=64
+11	people	person	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=65|end_char=71
+12	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	advcl	_	start_char=72|end_char=74
+13	and	and	CCONJ	CC	_	15	cc	_	start_char=75|end_char=78
+14	others	other	NOUN	NNS	Number=Plur	15	nsubj	_	start_char=79|end_char=85
+15	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	start_char=86|end_char=89
+16	not	not	PART	RB	_	15	advmod	_	start_char=90|end_char=93|SpaceAfter=No
+17	.	.	PUNCT	.	_	3	punct	_	start_char=93|end_char=94
+
+# text = I think I'm person who believes young people enjoy life more than older people do for many reasons.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=95|end_char=96
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=97|end_char=102
+3-4	I'm	_	_	_	_	_	_	_	start_char=103|end_char=106
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=103|end_char=104
+4	'm	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=104|end_char=106
+5	person	person	NOUN	NN	Number=Sing	2	ccomp	_	start_char=107|end_char=113
+6	who	who	PRON	WP	PronType=Rel	7	nsubj	_	start_char=114|end_char=117
+7	believes	believe	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	start_char=118|end_char=126
+8	young	young	ADJ	JJ	Degree=Pos	9	amod	_	start_char=127|end_char=132
+9	people	person	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=133|end_char=139
+10	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	ccomp	_	start_char=140|end_char=145
+11	life	life	NOUN	NN	Number=Sing	10	obj	_	start_char=146|end_char=150
+12	more	more	ADJ	JJR	Degree=Cmp	10	obj	_	start_char=151|end_char=155
+13	than	than	ADP	IN	_	16	mark	_	start_char=156|end_char=160
+14	older	old	ADJ	JJR	Degree=Cmp	15	amod	_	start_char=161|end_char=166
+15	people	person	NOUN	NNS	Number=Plur	16	nsubj	_	start_char=167|end_char=173
+16	do	do	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	advcl	_	start_char=174|end_char=176
+17	for	for	ADP	IN	_	19	case	_	start_char=177|end_char=180
+18	many	many	ADJ	JJ	Degree=Pos	19	amod	_	start_char=181|end_char=185
+19	reasons	reason	NOUN	NNS	Number=Plur	10	obl	_	start_char=186|end_char=193|SpaceAfter=No
+20	.	.	PUNCT	.	_	2	punct	_	start_char=193|end_char=194|SpacesAfter=\n\n\s\s\s\s\s\s
+
+# text = First, young people can work harder than old people.
+# sent_id = 2
+1	First	first	ADV	RB	NumType=Ord	6	advmod	_	start_char=202|end_char=207|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=207|end_char=208
+3	young	young	ADJ	JJ	Degree=Pos	4	amod	_	start_char=209|end_char=214
+4	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=215|end_char=221
+5	can	can	AUX	MD	VerbForm=Fin	6	aux	_	start_char=222|end_char=225
+6	work	work	VERB	VB	VerbForm=Inf	0	root	_	start_char=226|end_char=230
+7	harder	hard	ADJ	JJR	Degree=Cmp	6	xcomp	_	start_char=231|end_char=237
+8	than	than	ADP	IN	_	10	case	_	start_char=238|end_char=242
+9	old	old	ADJ	JJ	Degree=Pos	10	amod	_	start_char=243|end_char=246
+10	people	person	NOUN	NNS	Number=Plur	7	obl	_	start_char=247|end_char=253|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=253|end_char=254
+
+# text = Young people can work any time and any place.
+# sent_id = 3
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=255|end_char=260
+2	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=261|end_char=267
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=268|end_char=271
+4	work	work	VERB	VB	VerbForm=Inf	0	root	_	start_char=272|end_char=276
+5	any	any	DET	DT	_	6	det	_	start_char=277|end_char=280
+6	time	time	NOUN	NN	Number=Sing	4	obl:tmod	_	start_char=281|end_char=285
+7	and	and	CCONJ	CC	_	9	cc	_	start_char=286|end_char=289
+8	any	any	DET	DT	_	9	det	_	start_char=290|end_char=293
+9	place	place	NOUN	NN	Number=Sing	6	conj	_	start_char=294|end_char=299|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=299|end_char=300
+
+# text = Young people have more chance to work in differet places because most of the job needs young peole because they can do well but old people most of the time can not.
+# sent_id = 4
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=301|end_char=306
+2	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=307|end_char=313
+3	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=314|end_char=318
+4	more	more	ADJ	JJR	Degree=Cmp	5	amod	_	start_char=319|end_char=323
+5	chance	chance	NOUN	NN	Number=Sing	3	obj	_	start_char=324|end_char=330
+6	to	to	PART	TO	_	7	mark	_	start_char=331|end_char=333
+7	work	work	VERB	VB	VerbForm=Inf	5	acl	_	start_char=334|end_char=338
+8	in	in	ADP	IN	_	10	case	_	start_char=339|end_char=341
+9	differet	differet	ADJ	JJ	Degree=Pos	10	amod	_	start_char=342|end_char=350
+10	places	place	NOUN	NNS	Number=Plur	7	obl	_	start_char=351|end_char=357
+11	because	because	SCONJ	IN	_	16	mark	_	start_char=358|end_char=365
+12	most	most	ADJ	JJS	Degree=Sup	16	nsubj	_	start_char=366|end_char=370
+13	of	of	ADP	IN	_	15	case	_	start_char=371|end_char=373
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=374|end_char=377
+15	job	job	NOUN	NN	Number=Sing	12	nmod	_	start_char=378|end_char=381
+16	needs	need	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	start_char=382|end_char=387
+17	young	young	ADJ	JJ	Degree=Pos	18	amod	_	start_char=388|end_char=393
+18	peole	peole	NOUN	NNS	Number=Plur	16	obj	_	start_char=394|end_char=399
+19	because	because	SCONJ	IN	_	22	mark	_	start_char=400|end_char=407
+20	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	22	nsubj	_	start_char=408|end_char=412
+21	can	can	AUX	MD	VerbForm=Fin	22	aux	_	start_char=413|end_char=416
+22	do	do	VERB	VB	VerbForm=Inf	16	advcl	_	start_char=417|end_char=419
+23	well	well	ADV	RB	Degree=Pos	22	advmod	_	start_char=420|end_char=424
+24	but	but	CCONJ	CC	_	31	cc	_	start_char=425|end_char=428
+25	old	old	ADJ	JJ	Degree=Pos	26	amod	_	start_char=429|end_char=432
+26	people	person	NOUN	NNS	Number=Plur	31	nsubj	_	start_char=433|end_char=439
+27	most	most	ADJ	JJS	Degree=Sup	31	nsubj	_	start_char=440|end_char=444
+28	of	of	ADP	IN	_	30	case	_	start_char=445|end_char=447
+29	the	the	DET	DT	Definite=Def|PronType=Art	30	det	_	start_char=448|end_char=451
+30	time	time	NOUN	NN	Number=Sing	27	obl	_	start_char=452|end_char=456
+31	can	can	AUX	MD	VerbForm=Fin	22	conj	_	start_char=457|end_char=460
+32	not	not	PART	RB	_	31	advmod	_	start_char=461|end_char=464|SpaceAfter=No
+33	.	.	PUNCT	.	_	3	punct	_	start_char=464|end_char=465
+
+# text = As an example, I know two persons, one of them young and the other old.
+# sent_id = 5
+1	As	as	ADP	IN	_	3	case	_	start_char=466|end_char=468
+2	an	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=469|end_char=471
+3	example	example	NOUN	NN	Number=Sing	6	obl	_	start_char=472|end_char=479|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=479|end_char=480
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=481|end_char=482
+6	know	know	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=483|end_char=487
+7	two	two	NUM	CD	NumForm=Word|NumType=Card	8	nummod	_	start_char=488|end_char=491
+8	persons	person	NOUN	NNS	Number=Plur	6	obj	_	start_char=492|end_char=499|SpaceAfter=No
+9	,	,	PUNCT	,	_	8	punct	_	start_char=499|end_char=500
+10	one	one	NUM	CD	NumForm=Word|NumType=Card	13	nsubj	_	start_char=501|end_char=504
+11	of	of	ADP	IN	_	12	case	_	start_char=505|end_char=507
+12	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	10	nmod	_	start_char=508|end_char=512
+13	young	young	ADJ	JJ	Degree=Pos	8	acl:relcl	_	start_char=513|end_char=518
+14	and	and	CCONJ	CC	_	17	cc	_	start_char=519|end_char=522
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=523|end_char=526
+16	other	other	ADJ	JJ	Degree=Pos	17	nsubj	_	start_char=527|end_char=532
+17	old	old	ADJ	JJ	Degree=Pos	13	conj	_	start_char=533|end_char=536|SpaceAfter=No
+18	.	.	PUNCT	.	_	6	punct	_	start_char=536|end_char=537
+
+# text = When they try to find a job the young man find a job easilly but the old man did not find a job.
+# sent_id = 6
+1	When	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=538|end_char=542
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=543|end_char=547
+3	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	advcl	_	start_char=548|end_char=551
+4	to	to	PART	TO	_	5	mark	_	start_char=552|end_char=554
+5	find	find	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=555|end_char=559
+6	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=560|end_char=561
+7	job	job	NOUN	NN	Number=Sing	5	obj	_	start_char=562|end_char=565
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=566|end_char=569
+9	young	young	ADJ	JJ	Degree=Pos	10	amod	_	start_char=570|end_char=575
+10	man	man	NOUN	NN	Number=Sing	11	nsubj	_	start_char=576|end_char=579
+11	find	find	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=580|end_char=584
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=585|end_char=586
+13	job	job	NOUN	NN	Number=Sing	11	obj	_	start_char=587|end_char=590
+14	easilly	easilly	ADV	RB	_	11	advmod	_	start_char=591|end_char=598
+15	but	but	CCONJ	CC	_	21	cc	_	start_char=599|end_char=602
+16	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=603|end_char=606
+17	old	old	ADJ	JJ	Degree=Pos	18	amod	_	start_char=607|end_char=610
+18	man	man	NOUN	NN	Number=Sing	21	nsubj	_	start_char=611|end_char=614
+19	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	21	aux	_	start_char=615|end_char=618
+20	not	not	PART	RB	_	21	advmod	_	start_char=619|end_char=622
+21	find	find	VERB	VB	VerbForm=Inf	11	conj	_	start_char=623|end_char=627
+22	a	a	DET	DT	Definite=Ind|PronType=Art	23	det	_	start_char=628|end_char=629
+23	job	job	NOUN	NN	Number=Sing	21	obj	_	start_char=630|end_char=633|SpaceAfter=No
+24	.	.	PUNCT	.	_	11	punct	_	start_char=633|end_char=634|SpacesAfter=\n\n\s\s\s\s\s
+
+# text = Second, the young people can play many sports.
+# sent_id = 7
+1	Second	second	ADV	RB	NumType=Ord	7	advmod	_	start_char=641|end_char=647|SpaceAfter=No
+2	,	,	PUNCT	,	_	7	punct	_	start_char=647|end_char=648
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=649|end_char=652
+4	young	young	ADJ	JJ	Degree=Pos	5	amod	_	start_char=653|end_char=658
+5	people	person	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=659|end_char=665
+6	can	can	AUX	MD	VerbForm=Fin	7	aux	_	start_char=666|end_char=669
+7	play	play	VERB	VB	VerbForm=Inf	0	root	_	start_char=670|end_char=674
+8	many	many	ADJ	JJ	Degree=Pos	9	amod	_	start_char=675|end_char=679
+9	sports	sport	NOUN	NNS	Number=Plur	7	obj	_	start_char=680|end_char=686|SpaceAfter=No
+10	.	.	PUNCT	.	_	7	punct	_	start_char=686|end_char=687
+
+# text = Young people can play foot ball, basket ball and and different things.
+# sent_id = 8
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=688|end_char=693
+2	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=694|end_char=700
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=701|end_char=704
+4	play	play	VERB	VB	VerbForm=Inf	0	root	_	start_char=705|end_char=709
+5	foot	foot	NOUN	NN	Number=Sing	6	compound	_	start_char=710|end_char=714
+6	ball	ball	NOUN	NN	Number=Sing	4	obj	_	start_char=715|end_char=719|SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	start_char=719|end_char=720
+8	basket	basket	NOUN	NN	Number=Sing	9	compound	_	start_char=721|end_char=727
+9	ball	ball	NOUN	NN	Number=Sing	6	conj	_	start_char=728|end_char=732
+10	and	and	CCONJ	CC	_	13	cc	_	start_char=733|end_char=736
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=737|end_char=740
+12	different	different	ADJ	JJ	Degree=Pos	13	amod	_	start_char=741|end_char=750
+13	things	thing	NOUN	NNS	Number=Plur	6	conj	_	start_char=751|end_char=757|SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	start_char=757|end_char=758|SpacesAfter=\s\s
+
+# text = Young people have more vigor than old people, they can run and walk easier than old people.
+# sent_id = 9
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=760|end_char=765
+2	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=766|end_char=772
+3	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=773|end_char=777
+4	more	more	ADJ	JJR	Degree=Cmp	5	amod	_	start_char=778|end_char=782
+5	vigor	vigor	NOUN	NN	Number=Sing	3	obj	_	start_char=783|end_char=788
+6	than	than	ADP	IN	_	8	case	_	start_char=789|end_char=793
+7	old	old	ADJ	JJ	Degree=Pos	8	amod	_	start_char=794|end_char=797
+8	people	person	NOUN	NNS	Number=Plur	5	nmod	_	start_char=798|end_char=804|SpaceAfter=No
+9	,	,	PUNCT	,	_	3	punct	_	start_char=804|end_char=805
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=806|end_char=810
+11	can	can	AUX	MD	VerbForm=Fin	12	aux	_	start_char=811|end_char=814
+12	run	run	VERB	VB	VerbForm=Inf	3	parataxis	_	start_char=815|end_char=818
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=819|end_char=822
+14	walk	walk	VERB	VB	VerbForm=Inf	12	conj	_	start_char=823|end_char=827
+15	easier	easy	ADJ	JJR	Degree=Cmp	14	xcomp	_	start_char=828|end_char=834
+16	than	than	ADP	IN	_	18	case	_	start_char=835|end_char=839
+17	old	old	ADJ	JJ	Degree=Pos	18	amod	_	start_char=840|end_char=843
+18	people	person	NOUN	NNS	Number=Plur	15	obl	_	start_char=844|end_char=850|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=850|end_char=851
+
+# text = When you see the most sport games, you will see players which are young people .
+# sent_id = 10
+1	When	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=852|end_char=856
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=857|end_char=860
+3	see	see	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	11	advcl	_	start_char=861|end_char=864
+4	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=865|end_char=868
+5	most	most	ADJ	JJS	Degree=Sup	7	amod	_	start_char=869|end_char=873
+6	sport	sport	NOUN	NN	Number=Sing	7	compound	_	start_char=874|end_char=879
+7	games	game	NOUN	NNS	Number=Plur	3	obj	_	start_char=880|end_char=885|SpaceAfter=No
+8	,	,	PUNCT	,	_	3	punct	_	start_char=885|end_char=886
+9	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	11	nsubj	_	start_char=887|end_char=890
+10	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=891|end_char=895
+11	see	see	VERB	VB	VerbForm=Inf	0	root	_	start_char=896|end_char=899
+12	players	player	NOUN	NNS	Number=Plur	11	obj	_	start_char=900|end_char=907
+13	which	which	PRON	WDT	PronType=Rel	16	nsubj	_	start_char=908|end_char=913
+14	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	start_char=914|end_char=917
+15	young	young	ADJ	JJ	Degree=Pos	16	amod	_	start_char=918|end_char=923
+16	people	person	NOUN	NNS	Number=Plur	12	acl:relcl	_	start_char=924|end_char=930
+17	.	.	PUNCT	.	_	11	punct	_	start_char=931|end_char=932|SpacesAfter=\n\n\s\s\s\s
+
+# text = Finally, young people can travle any place.
+# sent_id = 11
+1	Finally	finally	ADV	RB	_	6	advmod	_	start_char=938|end_char=945|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=945|end_char=946
+3	young	young	ADJ	JJ	Degree=Pos	4	amod	_	start_char=947|end_char=952
+4	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=953|end_char=959
+5	can	can	AUX	MD	VerbForm=Fin	6	aux	_	start_char=960|end_char=963
+6	travle	travle	VERB	VB	VerbForm=Inf	0	root	_	start_char=964|end_char=970
+7	any	any	DET	DT	_	8	det	_	start_char=971|end_char=974
+8	place	place	NOUN	NN	Number=Sing	6	obj	_	start_char=975|end_char=980|SpaceAfter=No
+9	.	.	PUNCT	.	_	6	punct	_	start_char=980|end_char=981
+
+# text = Young people can travel to cold places or hot places because their health help them but old people are not.
+# sent_id = 12
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=982|end_char=987
+2	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=988|end_char=994
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=995|end_char=998
+4	travel	travel	VERB	VB	VerbForm=Inf	0	root	_	start_char=999|end_char=1005
+5	to	to	ADP	IN	_	7	case	_	start_char=1006|end_char=1008
+6	cold	cold	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1009|end_char=1013
+7	places	place	NOUN	NNS	Number=Plur	4	obl	_	start_char=1014|end_char=1020
+8	or	or	CCONJ	CC	_	10	cc	_	start_char=1021|end_char=1023
+9	hot	hot	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1024|end_char=1027
+10	places	place	NOUN	NNS	Number=Plur	7	conj	_	start_char=1028|end_char=1034
+11	because	because	SCONJ	IN	_	14	mark	_	start_char=1035|end_char=1042
+12	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=1043|end_char=1048
+13	health	health	NOUN	NN	Number=Sing	14	nsubj	_	start_char=1049|end_char=1055
+14	help	help	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	start_char=1056|end_char=1060
+15	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	14	obj	_	start_char=1061|end_char=1065
+16	but	but	CCONJ	CC	_	19	cc	_	start_char=1066|end_char=1069
+17	old	old	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1070|end_char=1073
+18	people	person	NOUN	NNS	Number=Plur	19	nsubj	_	start_char=1074|end_char=1080
+19	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	start_char=1081|end_char=1084
+20	not	not	PART	RB	_	19	advmod	_	start_char=1085|end_char=1088|SpaceAfter=No
+21	.	.	PUNCT	.	_	4	punct	_	start_char=1088|end_char=1089
+
+# text = I know some young people travle many places and they enjoy and I know others old people can not travel to many places.
+# sent_id = 13
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1090|end_char=1091
+2	know	know	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1092|end_char=1096
+3	some	some	DET	DT	_	5	det	_	start_char=1097|end_char=1101
+4	young	young	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1102|end_char=1107
+5	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=1108|end_char=1114
+6	travle	travle	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=1115|end_char=1121
+7	many	many	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1122|end_char=1126
+8	places	place	NOUN	NNS	Number=Plur	6	obj	_	start_char=1127|end_char=1133
+9	and	and	CCONJ	CC	_	11	cc	_	start_char=1134|end_char=1137
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=1138|end_char=1142
+11	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	start_char=1143|end_char=1148
+12	and	and	CCONJ	CC	_	14	cc	_	start_char=1149|end_char=1152
+13	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	14	nsubj	_	start_char=1153|end_char=1154
+14	know	know	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=1155|end_char=1159
+15	others	other	NOUN	NNS	Number=Plur	17	nmod:poss	_	start_char=1160|end_char=1166
+16	old	old	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1167|end_char=1170
+17	people	person	NOUN	NNS	Number=Plur	20	nsubj	_	start_char=1171|end_char=1177
+18	can	can	AUX	MD	VerbForm=Fin	20	aux	_	start_char=1178|end_char=1181
+19	not	not	PART	RB	_	20	advmod	_	start_char=1182|end_char=1185
+20	travel	travel	VERB	VB	VerbForm=Inf	14	ccomp	_	start_char=1186|end_char=1192
+21	to	to	ADP	IN	_	23	case	_	start_char=1193|end_char=1195
+22	many	many	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1196|end_char=1200
+23	places	place	NOUN	NNS	Number=Plur	20	obl	_	start_char=1201|end_char=1207|SpaceAfter=No
+24	.	.	PUNCT	.	_	2	punct	_	start_char=1207|end_char=1208|SpacesAfter=\n\n\s\s\s\s
+
+# text = Young people really enjoy life more than older people do.
+# sent_id = 14
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1214|end_char=1219
+2	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1220|end_char=1226
+3	really	really	ADV	RB	_	4	advmod	_	start_char=1227|end_char=1233
+4	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1234|end_char=1239
+5	life	life	NOUN	NN	Number=Sing	4	obj	_	start_char=1240|end_char=1244
+6	more	more	ADJ	JJR	Degree=Cmp	4	advmod	_	start_char=1245|end_char=1249
+7	than	than	ADP	IN	_	9	case	_	start_char=1250|end_char=1254
+8	older	old	ADJ	JJR	Degree=Cmp	9	amod	_	start_char=1255|end_char=1260
+9	people	person	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=1261|end_char=1267
+10	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	_	start_char=1268|end_char=1270|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=1270|end_char=1271
+
+# text = Young people can work hard, play many things and travle any place.
+# sent_id = 15
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1272|end_char=1277
+2	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1278|end_char=1284
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1285|end_char=1288
+4	work	work	VERB	VB	VerbForm=Inf	0	root	_	start_char=1289|end_char=1293
+5	hard	hard	ADV	RB	Degree=Pos	4	advmod	_	start_char=1294|end_char=1298|SpaceAfter=No
+6	,	,	PUNCT	,	_	7	punct	_	start_char=1298|end_char=1299
+7	play	play	VERB	VB	VerbForm=Inf	4	conj	_	start_char=1300|end_char=1304
+8	many	many	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1305|end_char=1309
+9	things	thing	NOUN	NNS	Number=Plur	7	obj	_	start_char=1310|end_char=1316
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=1317|end_char=1320
+11	travle	travle	VERB	VB	VerbForm=Inf	4	conj	_	start_char=1321|end_char=1327
+12	any	any	DET	DT	_	13	det	_	start_char=1328|end_char=1331
+13	place	place	NOUN	NN	Number=Sing	11	obj	_	start_char=1332|end_char=1337|SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	start_char=1337|end_char=1338
+
+# text = I think most of old people want their young back.
+# sent_id = 16
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1339|end_char=1340
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1341|end_char=1346
+3	most	most	ADJ	JJS	Degree=Sup	7	nsubj	_	start_char=1347|end_char=1351
+4	of	of	ADP	IN	_	6	case	_	start_char=1352|end_char=1354
+5	old	old	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1355|end_char=1358
+6	people	person	NOUN	NNS	Number=Plur	3	nmod	_	start_char=1359|end_char=1365
+7	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=1366|end_char=1370
+8	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=1371|end_char=1376
+9	young	young	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1377|end_char=1382
+10	back	back	NOUN	NN	Number=Sing	7	obj	_	start_char=1383|end_char=1387|SpaceAfter=No
+11	.	.	PUNCT	.	_	2	punct	_	start_char=1387|end_char=1388|SpaceAfter=No
+

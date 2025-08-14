@@ -1,0 +1,358 @@
+# text = The Number of Cars in 20 Years
+# sent_id = 0
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=4|end_char=7|SpacesBefore=\t\n\t\t
+2	Number	Number	PROPN	NNP	Number=Sing	0	root	_	start_char=8|end_char=14
+3	of	of	ADP	IN	_	4	case	_	start_char=15|end_char=17
+4	Cars	Car	PROPN	NNPS	Number=Plur	2	nmod	_	start_char=18|end_char=22
+5	in	in	ADP	IN	_	7	case	_	start_char=23|end_char=25
+6	20	20	NUM	CD	NumForm=Digit|NumType=Card	7	nummod	_	start_char=26|end_char=28
+7	Years	year	NOUN	NNS	Number=Plur	2	nmod	_	start_char=29|end_char=34|SpacesAfter=\s\n\n\t
+
+# text = Cars have been one of the most impressive invents of last centuries.
+# sent_id = 1
+1	Cars	Car	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=38|end_char=42
+2	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=43|end_char=47
+3	been	be	AUX	VBN	Tense=Past|VerbForm=Part	4	cop	_	start_char=48|end_char=52
+4	one	one	NUM	CD	NumForm=Word|NumType=Card	0	root	_	start_char=53|end_char=56
+5	of	of	ADP	IN	_	9	case	_	start_char=57|end_char=59
+6	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=60|end_char=63
+7	most	most	ADV	RBS	Degree=Sup	8	advmod	_	start_char=64|end_char=68
+8	impressive	impressive	ADJ	JJ	Degree=Pos	9	amod	_	start_char=69|end_char=79
+9	invents	invent	NOUN	NNS	Number=Plur	4	nmod	_	start_char=80|end_char=87
+10	of	of	ADP	IN	_	12	case	_	start_char=88|end_char=90
+11	last	last	ADJ	JJ	Degree=Pos	12	amod	_	start_char=91|end_char=95
+12	centuries	century	NOUN	NNS	Number=Plur	9	nmod	_	start_char=96|end_char=105|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=105|end_char=106
+
+# text = However, in twenty years, there will be fewer cars in use than there are today.
+# sent_id = 2
+1	However	however	ADV	RB	_	9	advmod	_	start_char=107|end_char=114|SpaceAfter=No
+2	,	,	PUNCT	,	_	9	punct	_	start_char=114|end_char=115
+3	in	in	ADP	IN	_	5	case	_	start_char=116|end_char=118
+4	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	5	nummod	_	start_char=119|end_char=125
+5	years	year	NOUN	NNS	Number=Plur	9	obl	_	start_char=126|end_char=131|SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	start_char=131|end_char=132
+7	there	there	PRON	EX	_	9	expl	_	start_char=133|end_char=138
+8	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=139|end_char=143
+9	be	be	VERB	VB	VerbForm=Inf	0	root	_	start_char=144|end_char=146
+10	fewer	few	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=147|end_char=152
+11	cars	car	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=153|end_char=157
+12	in	in	ADP	IN	_	13	case	_	start_char=158|end_char=160
+13	use	use	NOUN	NN	Number=Sing	11	nmod	_	start_char=161|end_char=164
+14	than	than	SCONJ	IN	_	16	mark	_	start_char=165|end_char=169
+15	there	there	PRON	EX	_	16	expl	_	start_char=170|end_char=175
+16	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=176|end_char=179
+17	today	today	NOUN	NN	Number=Sing	16	obl:tmod	_	start_char=180|end_char=185|SpaceAfter=No
+18	.	.	PUNCT	.	_	9	punct	_	start_char=185|end_char=186
+
+# text = Declining oil reserves and oil prices and the increasing level of traffic in the cities will decrease the amount of cars in use.
+# sent_id = 3
+1	Declining	decline	VERB	VBG	VerbForm=Ger	3	amod	_	start_char=187|end_char=196
+2	oil	oil	NOUN	NN	Number=Sing	3	compound	_	start_char=197|end_char=200
+3	reserves	reserve	NOUN	NNS	Number=Plur	17	nsubj	_	start_char=201|end_char=209
+4	and	and	CCONJ	CC	_	6	cc	_	start_char=210|end_char=213
+5	oil	oil	NOUN	NN	Number=Sing	6	compound	_	start_char=214|end_char=217
+6	prices	price	NOUN	NNS	Number=Plur	3	conj	_	start_char=218|end_char=224|SpacesAfter=\s\s
+7	and	and	CCONJ	CC	_	10	cc	_	start_char=226|end_char=229|SpacesAfter=\s\s
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=231|end_char=234
+9	increasing	increase	VERB	VBG	VerbForm=Ger	10	amod	_	start_char=235|end_char=245
+10	level	level	NOUN	NN	Number=Sing	3	conj	_	start_char=246|end_char=251
+11	of	of	ADP	IN	_	12	case	_	start_char=252|end_char=254
+12	traffic	traffic	NOUN	NN	Number=Sing	10	nmod	_	start_char=255|end_char=262
+13	in	in	ADP	IN	_	15	case	_	start_char=263|end_char=265
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=266|end_char=269
+15	cities	city	NOUN	NNS	Number=Plur	10	nmod	_	start_char=270|end_char=276
+16	will	will	AUX	MD	VerbForm=Fin	17	aux	_	start_char=277|end_char=281
+17	decrease	decrease	VERB	VB	VerbForm=Inf	0	root	_	start_char=282|end_char=290
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=291|end_char=294
+19	amount	amount	NOUN	NN	Number=Sing	17	obj	_	start_char=295|end_char=301
+20	of	of	ADP	IN	_	21	case	_	start_char=302|end_char=304
+21	cars	car	NOUN	NNS	Number=Plur	19	nmod	_	start_char=305|end_char=309
+22	in	in	ADP	IN	_	23	case	_	start_char=310|end_char=312
+23	use	use	NOUN	NN	Number=Sing	21	nmod	_	start_char=313|end_char=316|SpaceAfter=No
+24	.	.	PUNCT	.	_	17	punct	_	start_char=316|end_char=317|SpaceAfter=No
+
+# text = People will use public transportation instead of their cars.
+# sent_id = 4
+1	People	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=317|end_char=323
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=324|end_char=328
+3	use	use	VERB	VB	VerbForm=Inf	0	root	_	start_char=329|end_char=332
+4	public	public	ADJ	JJ	Degree=Pos	5	amod	_	start_char=333|end_char=339
+5	transportation	transportation	NOUN	NN	Number=Sing	3	obj	_	start_char=340|end_char=354
+6	instead	instead	ADV	RB	_	9	case	_	start_char=355|end_char=362
+7	of	of	ADP	IN	_	6	fixed	_	start_char=363|end_char=365
+8	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=366|end_char=371
+9	cars	car	NOUN	NNS	Number=Plur	3	obl	_	start_char=372|end_char=376|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=376|end_char=377|SpacesAfter=\s\n\n\t
+
+# text = Oil prices have increased dramatically since the invent of cars and other vehicles using it.
+# sent_id = 5
+1	Oil	oil	NOUN	NN	Number=Sing	2	compound	_	start_char=381|end_char=384
+2	prices	price	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=385|end_char=391
+3	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=392|end_char=396
+4	increased	increase	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=397|end_char=406
+5	dramatically	dramatically	ADV	RB	_	4	advmod	_	start_char=407|end_char=419
+6	since	since	ADP	IN	_	8	case	_	start_char=420|end_char=425
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=426|end_char=429
+8	invent	invent	NOUN	NN	Number=Sing	4	obl	_	start_char=430|end_char=436
+9	of	of	ADP	IN	_	10	case	_	start_char=437|end_char=439
+10	cars	car	NOUN	NNS	Number=Plur	8	nmod	_	start_char=440|end_char=444
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=445|end_char=448
+12	other	other	ADJ	JJ	Degree=Pos	13	amod	_	start_char=449|end_char=454
+13	vehicles	vehicle	NOUN	NNS	Number=Plur	10	conj	_	start_char=455|end_char=463
+14	using	use	VERB	VBG	VerbForm=Ger	13	acl	_	start_char=464|end_char=469
+15	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	14	obj	_	start_char=470|end_char=472|SpaceAfter=No
+16	.	.	PUNCT	.	_	4	punct	_	start_char=472|end_char=473
+
+# text = The amount of oil in the world is limited but on the other side the need for oil is increasing.
+# sent_id = 6
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=474|end_char=477
+2	amount	amount	NOUN	NN	Number=Sing	9	nsubj	_	start_char=478|end_char=484
+3	of	of	ADP	IN	_	4	case	_	start_char=485|end_char=487
+4	oil	oil	NOUN	NN	Number=Sing	2	nmod	_	start_char=488|end_char=491
+5	in	in	ADP	IN	_	7	case	_	start_char=492|end_char=494
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=495|end_char=498
+7	world	world	NOUN	NN	Number=Sing	4	nmod	_	start_char=499|end_char=504
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=505|end_char=507
+9	limited	limit	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=508|end_char=515
+10	but	but	CCONJ	CC	_	20	cc	_	start_char=516|end_char=519
+11	on	on	ADP	IN	_	14	case	_	start_char=520|end_char=522
+12	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=523|end_char=526
+13	other	other	ADJ	JJ	Degree=Pos	14	amod	_	start_char=527|end_char=532
+14	side	side	NOUN	NN	Number=Sing	20	obl	_	start_char=533|end_char=537
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=538|end_char=541
+16	need	need	NOUN	NN	Number=Sing	20	nsubj	_	start_char=542|end_char=546
+17	for	for	ADP	IN	_	18	case	_	start_char=547|end_char=550
+18	oil	oil	NOUN	NN	Number=Sing	16	nmod	_	start_char=551|end_char=554
+19	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux	_	start_char=555|end_char=557
+20	increasing	increase	VERB	VBG	Tense=Pres|VerbForm=Part	9	conj	_	start_char=558|end_char=568|SpaceAfter=No
+21	.	.	PUNCT	.	_	9	punct	_	start_char=568|end_char=569
+
+# text = Although the new explorations of oil fields can contribute to get additional reserves, the need for oil is increasing more rapidly than the explorations.
+# sent_id = 7
+1	Although	although	SCONJ	IN	_	9	mark	_	start_char=570|end_char=578
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=579|end_char=582
+3	new	new	ADJ	JJ	Degree=Pos	4	amod	_	start_char=583|end_char=586
+4	explorations	exploration	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=587|end_char=599
+5	of	of	ADP	IN	_	7	case	_	start_char=600|end_char=602
+6	oil	oil	NOUN	NN	Number=Sing	7	compound	_	start_char=603|end_char=606
+7	fields	field	NOUN	NNS	Number=Plur	4	nmod	_	start_char=607|end_char=613
+8	can	can	AUX	MD	VerbForm=Fin	9	aux	_	start_char=614|end_char=617
+9	contribute	contribute	VERB	VB	VerbForm=Inf	20	advcl	_	start_char=618|end_char=628
+10	to	to	PART	TO	_	11	mark	_	start_char=629|end_char=631
+11	get	get	VERB	VB	VerbForm=Inf	9	advcl	_	start_char=632|end_char=635
+12	additional	additional	ADJ	JJ	Degree=Pos	13	amod	_	start_char=636|end_char=646
+13	reserves	reserve	NOUN	NNS	Number=Plur	11	obj	_	start_char=647|end_char=655|SpaceAfter=No
+14	,	,	PUNCT	,	_	9	punct	_	start_char=655|end_char=656
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=657|end_char=660
+16	need	need	NOUN	NN	Number=Sing	20	nsubj	_	start_char=661|end_char=665
+17	for	for	ADP	IN	_	18	case	_	start_char=666|end_char=669
+18	oil	oil	NOUN	NN	Number=Sing	16	nmod	_	start_char=670|end_char=673
+19	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux	_	start_char=674|end_char=676
+20	increasing	increase	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=677|end_char=687
+21	more	more	ADV	RBR	Degree=Cmp	22	advmod	_	start_char=688|end_char=692
+22	rapidly	rapidly	ADV	RB	_	20	advmod	_	start_char=693|end_char=700
+23	than	than	ADP	IN	_	25	case	_	start_char=701|end_char=705
+24	the	the	DET	DT	Definite=Def|PronType=Art	25	det	_	start_char=706|end_char=709
+25	explorations	exploration	NOUN	NNS	Number=Plur	22	obl	_	start_char=710|end_char=722|SpaceAfter=No
+26	.	.	PUNCT	.	_	20	punct	_	start_char=722|end_char=723
+
+# text = With the increasing cost of drilling oil by these exploration the price of oil get higher day by day.
+# sent_id = 8
+1	With	with	ADP	IN	_	4	case	_	start_char=724|end_char=728
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=729|end_char=732
+3	increasing	increase	VERB	VBG	VerbForm=Ger	4	amod	_	start_char=733|end_char=743
+4	cost	cost	NOUN	NN	Number=Sing	15	obl	_	start_char=744|end_char=748
+5	of	of	ADP	IN	_	7	case	_	start_char=749|end_char=751
+6	drilling	drilling	NOUN	NN	Number=Sing	7	compound	_	start_char=752|end_char=760
+7	oil	oil	NOUN	NN	Number=Sing	4	nmod	_	start_char=761|end_char=764
+8	by	by	ADP	IN	_	10	case	_	start_char=765|end_char=767
+9	these	this	DET	DT	Number=Plur|PronType=Dem	10	det	_	start_char=768|end_char=773
+10	exploration	exploration	NOUN	NN	Number=Sing	4	nmod	_	start_char=774|end_char=785
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=786|end_char=789
+12	price	price	NOUN	NN	Number=Sing	15	nsubj	_	start_char=790|end_char=795
+13	of	of	ADP	IN	_	14	case	_	start_char=796|end_char=798
+14	oil	oil	NOUN	NN	Number=Sing	12	nmod	_	start_char=799|end_char=802
+15	get	get	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=803|end_char=806
+16	higher	high	ADJ	JJR	Degree=Cmp	15	xcomp	_	start_char=807|end_char=813
+17	day	day	NOUN	NN	Number=Sing	15	obl:tmod	_	start_char=814|end_char=817
+18	by	by	ADP	IN	_	19	case	_	start_char=818|end_char=820
+19	day	day	NOUN	NN	Number=Sing	15	obl	_	start_char=821|end_char=824|SpaceAfter=No
+20	.	.	PUNCT	.	_	15	punct	_	start_char=824|end_char=825
+
+# text = The cost of driving a car is really becoming a big burden for family and country budgets.
+# sent_id = 9
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=826|end_char=829
+2	cost	cost	NOUN	NN	Number=Sing	9	nsubj	_	start_char=830|end_char=834
+3	of	of	SCONJ	IN	_	4	mark	_	start_char=835|end_char=837
+4	driving	drive	VERB	VBG	VerbForm=Ger	2	acl	_	start_char=838|end_char=845
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=846|end_char=847
+6	car	car	NOUN	NN	Number=Sing	4	obj	_	start_char=848|end_char=851
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=852|end_char=854
+8	really	really	ADV	RB	_	9	advmod	_	start_char=855|end_char=861
+9	becoming	become	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=862|end_char=870
+10	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=871|end_char=872
+11	big	big	ADJ	JJ	Degree=Pos	12	amod	_	start_char=873|end_char=876
+12	burden	burden	NOUN	NN	Number=Sing	9	xcomp	_	start_char=877|end_char=883
+13	for	for	ADP	IN	_	17	case	_	start_char=884|end_char=887
+14	family	family	NOUN	NN	Number=Sing	17	compound	_	start_char=888|end_char=894
+15	and	and	CCONJ	CC	_	16	cc	_	start_char=895|end_char=898
+16	country	country	NOUN	NN	Number=Sing	14	conj	_	start_char=899|end_char=906
+17	budgets	budget	NOUN	NNS	Number=Plur	12	nmod	_	start_char=907|end_char=914|SpaceAfter=No
+18	.	.	PUNCT	.	_	9	punct	_	start_char=914|end_char=915|SpacesAfter=\n\n\t
+
+# text = By the increasing number of cars, the traffic in the cities becomes untolerable, people start to complain frequently about the the traffic jam they are experiencing.
+# sent_id = 10
+1	By	by	ADP	IN	_	4	case	_	start_char=918|end_char=920
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=921|end_char=924
+3	increasing	increase	VERB	VBG	VerbForm=Ger	4	amod	_	start_char=925|end_char=935
+4	number	number	NOUN	NN	Number=Sing	13	obl	_	start_char=936|end_char=942
+5	of	of	ADP	IN	_	6	case	_	start_char=943|end_char=945
+6	cars	car	NOUN	NNS	Number=Plur	4	nmod	_	start_char=946|end_char=950|SpaceAfter=No
+7	,	,	PUNCT	,	_	13	punct	_	start_char=950|end_char=951
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=952|end_char=955
+9	traffic	traffic	NOUN	NN	Number=Sing	13	nsubj	_	start_char=956|end_char=963
+10	in	in	ADP	IN	_	12	case	_	start_char=964|end_char=966
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=967|end_char=970
+12	cities	city	NOUN	NNS	Number=Plur	9	nmod	_	start_char=971|end_char=977
+13	becomes	become	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=978|end_char=985
+14	untolerable	untolerable	ADJ	JJ	Degree=Pos	13	xcomp	_	start_char=986|end_char=997|SpaceAfter=No
+15	,	,	PUNCT	,	_	13	punct	_	start_char=997|end_char=998
+16	people	person	NOUN	NNS	Number=Plur	17	nsubj	_	start_char=999|end_char=1005
+17	start	start	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	parataxis	_	start_char=1006|end_char=1011
+18	to	to	PART	TO	_	19	mark	_	start_char=1012|end_char=1014
+19	complain	complain	VERB	VB	VerbForm=Inf	17	xcomp	_	start_char=1015|end_char=1023
+20	frequently	frequently	ADV	RB	_	19	advmod	_	start_char=1024|end_char=1034
+21	about	about	ADP	IN	_	25	case	_	start_char=1035|end_char=1040
+22	the	the	DET	DT	Definite=Def|PronType=Art	25	det	_	start_char=1041|end_char=1044
+23	the	the	DET	DT	Definite=Def|PronType=Art	25	det	_	start_char=1045|end_char=1048
+24	traffic	traffic	NOUN	NN	Number=Sing	25	compound	_	start_char=1049|end_char=1056
+25	jam	jam	NOUN	NN	Number=Sing	19	obl	_	start_char=1057|end_char=1060
+26	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	28	nsubj	_	start_char=1061|end_char=1065
+27	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	28	aux	_	start_char=1066|end_char=1069
+28	experiencing	experience	VERB	VBG	Tense=Pres|VerbForm=Part	25	acl:relcl	_	start_char=1070|end_char=1082|SpaceAfter=No
+29	.	.	PUNCT	.	_	13	punct	_	start_char=1082|end_char=1083
+
+# text = You are buying cars and spending huge amount of money, but all you experience is getting tired in traffic.
+# sent_id = 11
+1	You	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=1084|end_char=1087
+2	are	be	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=1088|end_char=1091
+3	buying	buy	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1092|end_char=1098
+4	cars	car	NOUN	NNS	Number=Plur	3	obj	_	start_char=1099|end_char=1103
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=1104|end_char=1107
+6	spending	spend	VERB	VBG	Tense=Pres|VerbForm=Part	3	conj	_	start_char=1108|end_char=1116
+7	huge	huge	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1117|end_char=1121
+8	amount	amount	NOUN	NN	Number=Sing	6	obj	_	start_char=1122|end_char=1128
+9	of	of	ADP	IN	_	10	case	_	start_char=1129|end_char=1131
+10	money	money	NOUN	NN	Number=Sing	8	nmod	_	start_char=1132|end_char=1137|SpaceAfter=No
+11	,	,	PUNCT	,	_	17	punct	_	start_char=1137|end_char=1138
+12	but	but	CCONJ	CC	_	17	cc	_	start_char=1139|end_char=1142
+13	all	all	DET	DT	_	17	nsubj	_	start_char=1143|end_char=1146
+14	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	15	nsubj	_	start_char=1147|end_char=1150
+15	experience	experience	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	start_char=1151|end_char=1161
+16	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	aux	_	start_char=1162|end_char=1164
+17	getting	get	VERB	VBG	Tense=Pres|VerbForm=Part	3	conj	_	start_char=1165|end_char=1172
+18	tired	tired	ADJ	JJ	Degree=Pos	17	xcomp	_	start_char=1173|end_char=1178
+19	in	in	ADP	IN	_	20	case	_	start_char=1179|end_char=1181
+20	traffic	traffic	NOUN	NN	Number=Sing	18	obl	_	start_char=1182|end_char=1189|SpaceAfter=No
+21	.	.	PUNCT	.	_	3	punct	_	start_char=1189|end_char=1190|SpacesAfter=\n\n\t
+
+# text = Public transportation is improving.
+# sent_id = 12
+1	Public	Public	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1193|end_char=1199
+2	transportation	transportation	NOUN	NN	Number=Sing	4	nsubj	_	start_char=1200|end_char=1214
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=1215|end_char=1217
+4	improving	improve	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1218|end_char=1227|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=1227|end_char=1228
+
+# text = The comfortable subways and nicely organized services will persuade the car owners to get rid of their cars.
+# sent_id = 13
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1229|end_char=1232
+2	comfortable	comfortable	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1233|end_char=1244
+3	subways	subway	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=1245|end_char=1252
+4	and	and	CCONJ	CC	_	7	cc	_	start_char=1253|end_char=1256
+5	nicely	nicely	ADV	RB	_	6	advmod	_	start_char=1257|end_char=1263
+6	organized	organize	VERB	VBN	Tense=Past|VerbForm=Part	7	amod	_	start_char=1264|end_char=1273
+7	services	service	NOUN	NNS	Number=Plur	3	conj	_	start_char=1274|end_char=1282|SpacesAfter=\s\s
+8	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=1284|end_char=1288
+9	persuade	persuade	VERB	VB	VerbForm=Inf	0	root	_	start_char=1289|end_char=1297
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1298|end_char=1301
+11	car	car	NOUN	NN	Number=Sing	12	compound	_	start_char=1302|end_char=1305
+12	owners	owner	NOUN	NNS	Number=Plur	9	iobj	_	start_char=1306|end_char=1312
+13	to	to	PART	TO	_	14	mark	_	start_char=1313|end_char=1315
+14	get	get	VERB	VB	VerbForm=Inf	9	xcomp	_	start_char=1316|end_char=1319
+15	rid	rid	ADJ	JJ	Degree=Pos	14	xcomp	_	start_char=1320|end_char=1323
+16	of	of	ADP	IN	_	18	case	_	start_char=1324|end_char=1326
+17	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	18	nmod:poss	_	start_char=1327|end_char=1332
+18	cars	car	NOUN	NNS	Number=Plur	15	obl	_	start_char=1333|end_char=1337|SpaceAfter=No
+19	.	.	PUNCT	.	_	9	punct	_	start_char=1337|end_char=1338
+
+# text = They will save money and avoid driving in traffic jam.
+# sent_id = 14
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=1339|end_char=1343
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1344|end_char=1348
+3	save	save	VERB	VB	VerbForm=Inf	0	root	_	start_char=1349|end_char=1353
+4	money	money	NOUN	NN	Number=Sing	3	obj	_	start_char=1354|end_char=1359
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=1360|end_char=1363
+6	avoid	avoid	VERB	VB	VerbForm=Inf	3	conj	_	start_char=1364|end_char=1369
+7	driving	drive	VERB	VBG	VerbForm=Ger	6	xcomp	_	start_char=1370|end_char=1377
+8	in	in	ADP	IN	_	10	case	_	start_char=1378|end_char=1380
+9	traffic	traffic	NOUN	NN	Number=Sing	10	compound	_	start_char=1381|end_char=1388
+10	jam	jam	NOUN	NN	Number=Sing	7	obl	_	start_char=1389|end_char=1392|SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	start_char=1392|end_char=1393|SpacesAfter=\n\n\t
+
+# text = People will leave their cars and the number of cars in use will decline in twenty years.
+# sent_id = 15
+1	People	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=1396|end_char=1402
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1403|end_char=1407
+3	leave	leave	VERB	VB	VerbForm=Inf	0	root	_	start_char=1408|end_char=1413
+4	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=1414|end_char=1419
+5	cars	car	NOUN	NNS	Number=Plur	3	obj	_	start_char=1420|end_char=1424|SpacesAfter=\s\s
+6	and	and	CCONJ	CC	_	14	cc	_	start_char=1426|end_char=1429
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1430|end_char=1433
+8	number	number	NOUN	NN	Number=Sing	14	nsubj	_	start_char=1434|end_char=1440
+9	of	of	ADP	IN	_	10	case	_	start_char=1441|end_char=1443
+10	cars	car	NOUN	NNS	Number=Plur	8	nmod	_	start_char=1444|end_char=1448
+11	in	in	ADP	IN	_	12	case	_	start_char=1449|end_char=1451
+12	use	use	NOUN	NN	Number=Sing	10	nmod	_	start_char=1452|end_char=1455
+13	will	will	AUX	MD	VerbForm=Fin	14	aux	_	start_char=1456|end_char=1460
+14	decline	decline	VERB	VB	VerbForm=Inf	3	conj	_	start_char=1461|end_char=1468
+15	in	in	ADP	IN	_	17	case	_	start_char=1469|end_char=1471
+16	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	17	nummod	_	start_char=1472|end_char=1478
+17	years	year	NOUN	NNS	Number=Plur	14	obl	_	start_char=1479|end_char=1484|SpaceAfter=No
+18	.	.	PUNCT	.	_	3	punct	_	start_char=1484|end_char=1485
+
+# text = Considering the oil reserves and oil prices and the crowded traffic, they will substitute to public transportation for the sake of saving money and not affecting by the traffic.
+# sent_id = 16
+1	Considering	consider	VERB	VBG	VerbForm=Ger	15	advcl	_	start_char=1486|end_char=1497
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1498|end_char=1501
+3	oil	oil	NOUN	NN	Number=Sing	4	compound	_	start_char=1502|end_char=1505
+4	reserves	reserve	NOUN	NNS	Number=Plur	1	obj	_	start_char=1506|end_char=1514
+5	and	and	CCONJ	CC	_	7	cc	_	start_char=1515|end_char=1518
+6	oil	oil	NOUN	NN	Number=Sing	7	compound	_	start_char=1519|end_char=1522
+7	prices	price	NOUN	NNS	Number=Plur	4	conj	_	start_char=1523|end_char=1529
+8	and	and	CCONJ	CC	_	11	cc	_	start_char=1530|end_char=1533
+9	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1534|end_char=1537
+10	crowded	crowded	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1538|end_char=1545
+11	traffic	traffic	NOUN	NN	Number=Sing	4	conj	_	start_char=1546|end_char=1553|SpaceAfter=No
+12	,	,	PUNCT	,	_	1	punct	_	start_char=1553|end_char=1554
+13	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	15	nsubj	_	start_char=1555|end_char=1559
+14	will	will	AUX	MD	VerbForm=Fin	15	aux	_	start_char=1560|end_char=1564
+15	substitute	substitute	VERB	VB	VerbForm=Inf	0	root	_	start_char=1565|end_char=1575
+16	to	to	ADP	IN	_	18	case	_	start_char=1576|end_char=1578
+17	public	public	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1579|end_char=1585
+18	transportation	transportation	NOUN	NN	Number=Sing	15	obl	_	start_char=1586|end_char=1600
+19	for	for	ADP	IN	_	21	case	_	start_char=1601|end_char=1604
+20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=1605|end_char=1608
+21	sake	sake	NOUN	NN	Number=Sing	15	obl	_	start_char=1609|end_char=1613
+22	of	of	SCONJ	IN	_	23	mark	_	start_char=1614|end_char=1616
+23	saving	save	VERB	VBG	VerbForm=Ger	21	acl	_	start_char=1617|end_char=1623
+24	money	money	NOUN	NN	Number=Sing	23	obj	_	start_char=1624|end_char=1629
+25	and	and	CCONJ	CC	_	27	cc	_	start_char=1630|end_char=1633
+26	not	not	PART	RB	_	27	advmod	_	start_char=1634|end_char=1637
+27	affecting	affect	VERB	VBG	VerbForm=Ger	23	conj	_	start_char=1638|end_char=1647
+28	by	by	ADP	IN	_	30	case	_	start_char=1648|end_char=1650
+29	the	the	DET	DT	Definite=Def|PronType=Art	30	det	_	start_char=1651|end_char=1654
+30	traffic	traffic	NOUN	NN	Number=Sing	27	obl	_	start_char=1655|end_char=1662|SpaceAfter=No
+31	.	.	PUNCT	.	_	15	punct	_	start_char=1662|end_char=1663|SpaceAfter=No
+

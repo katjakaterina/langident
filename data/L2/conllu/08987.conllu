@@ -1,0 +1,395 @@
+# text = I agree with that statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=3|end_char=4|SpacesBefore=\s\s\s
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=5|end_char=10
+3	with	with	ADP	IN	_	5	case	_	start_char=11|end_char=15
+4	that	that	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=16|end_char=20
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=21|end_char=30|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=30|end_char=31
+
+# text = In the world, many successful people exist such as Bill Gates, Lee Gun-Hee who is Samsung's CEO.
+# sent_id = 1
+1	In	in	ADP	IN	_	3	case	_	start_char=32|end_char=34
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=35|end_char=38
+3	world	world	NOUN	NN	Number=Sing	8	obl	_	start_char=39|end_char=44|SpaceAfter=No
+4	,	,	PUNCT	,	_	8	punct	_	start_char=44|end_char=45
+5	many	many	ADJ	JJ	Degree=Pos	7	amod	_	start_char=46|end_char=50
+6	successful	successful	ADJ	JJ	Degree=Pos	7	amod	_	start_char=51|end_char=61
+7	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=62|end_char=68
+8	exist	exist	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=69|end_char=74
+9	such	such	ADJ	JJ	Degree=Pos	11	case	_	start_char=75|end_char=79
+10	as	as	ADP	IN	_	9	fixed	_	start_char=80|end_char=82
+11	Bill	Bill	PROPN	NNP	Number=Sing	8	obl	_	start_char=83|end_char=87
+12	Gates	Gates	PROPN	NNP	Number=Sing	11	flat	_	start_char=88|end_char=93|SpaceAfter=No
+13	,	,	PUNCT	,	_	14	punct	_	start_char=93|end_char=94|SpacesAfter=\s\s
+14	Lee	Lee	PROPN	NNP	Number=Sing	11	conj	_	start_char=96|end_char=99
+15	Gun-	Gun-	PROPN	NNP	Number=Sing	14	flat	_	start_char=100|end_char=104|SpaceAfter=No
+16	Hee	Hee	PROPN	NNP	Number=Sing	14	flat	_	start_char=104|end_char=107
+17	who	who	PRON	WP	PronType=Rel	21	nsubj	_	start_char=108|end_char=111
+18	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	cop	_	start_char=112|end_char=114
+19-20	Samsung's	_	_	_	_	_	_	_	start_char=115|end_char=124
+19	Samsung	Samsung	PROPN	NNP	Number=Sing	21	nmod:poss	_	start_char=115|end_char=122
+20	's	's	PART	POS	_	19	case	_	start_char=122|end_char=124
+21	CEO	ceo	NOUN	NN	Number=Sing	11	acl:relcl	_	start_char=125|end_char=128|SpaceAfter=No
+22	.	.	PUNCT	.	_	8	punct	_	start_char=128|end_char=129
+
+# text = So then if they didn't try new things, can we live now like this convenient life?
+# sent_id = 2
+1	So	so	ADV	RB	_	13	advmod	_	start_char=130|end_char=132
+2	then	then	ADV	RB	PronType=Dem	13	advmod	_	start_char=133|end_char=137
+3	if	if	SCONJ	IN	_	7	mark	_	start_char=138|end_char=140
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	start_char=141|end_char=145
+5-6	didn't	_	_	_	_	_	_	_	start_char=146|end_char=152
+5	did	do	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	7	aux	_	start_char=146|end_char=149
+6	n't	not	PART	RB	_	7	advmod	_	start_char=149|end_char=152
+7	try	try	VERB	VB	VerbForm=Inf	13	advcl	_	start_char=153|end_char=156
+8	new	new	ADJ	JJ	Degree=Pos	9	amod	_	start_char=157|end_char=160
+9	things	thing	NOUN	NNS	Number=Plur	7	obj	_	start_char=161|end_char=167|SpaceAfter=No
+10	,	,	PUNCT	,	_	7	punct	_	start_char=167|end_char=168|SpacesAfter=\s\s
+11	can	can	AUX	MD	VerbForm=Fin	13	aux	_	start_char=170|end_char=173
+12	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	13	nsubj	_	start_char=174|end_char=176
+13	live	live	VERB	VB	VerbForm=Inf	0	root	_	start_char=177|end_char=181
+14	now	now	ADV	RB	_	13	advmod	_	start_char=182|end_char=185
+15	like	like	ADP	IN	_	18	case	_	start_char=186|end_char=190
+16	this	this	DET	DT	Number=Sing|PronType=Dem	18	det	_	start_char=191|end_char=195
+17	convenient	convenient	ADJ	JJ	Degree=Pos	18	amod	_	start_char=196|end_char=206
+18	life	life	NOUN	NN	Number=Sing	13	obl	_	start_char=207|end_char=211|SpaceAfter=No
+19	?	?	PUNCT	.	_	13	punct	_	start_char=211|end_char=212
+
+# text = Of course not.
+# sent_id = 3
+1	Of	of	ADV	IN	_	3	advmod	_	start_char=213|end_char=215
+2	course	course	NOUN	NN	Number=Sing	1	fixed	_	start_char=216|end_char=222
+3	not	not	PART	RB	_	0	root	_	start_char=223|end_char=226|SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	start_char=226|end_char=227
+
+# text = The other example is soccer player who is Ronaldo.
+# sent_id = 4
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=228|end_char=231
+2	other	other	ADJ	JJ	Degree=Pos	3	amod	_	start_char=232|end_char=237
+3	example	example	NOUN	NN	Number=Sing	6	nsubj	_	start_char=238|end_char=245
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=246|end_char=248
+5	soccer	soccer	NOUN	NN	Number=Sing	6	compound	_	start_char=249|end_char=255
+6	player	player	NOUN	NN	Number=Sing	0	root	_	start_char=256|end_char=262
+7	who	who	PRON	WP	PronType=Rel	9	nsubj	_	start_char=263|end_char=266
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=267|end_char=269
+9	Ronaldo	Ronaldo	PROPN	NNP	Number=Sing	6	acl:relcl	_	start_char=270|end_char=277|SpaceAfter=No
+10	.	.	PUNCT	.	_	6	punct	_	start_char=277|end_char=278
+
+# text = If Ronaldo did not try new skills, can he become world star and get love of fans?
+# sent_id = 5
+1	If	if	SCONJ	IN	_	5	mark	_	start_char=279|end_char=281
+2	Ronaldo	Ronaldo	PROPN	NNP	Number=Sing	5	nsubj	_	start_char=282|end_char=289
+3	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	aux	_	start_char=290|end_char=293
+4	not	not	PART	RB	_	5	advmod	_	start_char=294|end_char=297
+5	try	try	VERB	VB	VerbForm=Inf	11	advcl	_	start_char=298|end_char=301
+6	new	new	ADJ	JJ	Degree=Pos	7	amod	_	start_char=302|end_char=305
+7	skills	skill	NOUN	NNS	Number=Plur	5	obj	_	start_char=306|end_char=312|SpaceAfter=No
+8	,	,	PUNCT	,	_	5	punct	_	start_char=312|end_char=313
+9	can	can	AUX	MD	VerbForm=Fin	11	aux	_	start_char=314|end_char=317
+10	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	start_char=318|end_char=320
+11	become	become	VERB	VB	VerbForm=Inf	0	root	_	start_char=321|end_char=327
+12	world	world	NOUN	NN	Number=Sing	13	compound	_	start_char=328|end_char=333
+13	star	star	NOUN	NN	Number=Sing	11	xcomp	_	start_char=334|end_char=338
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=339|end_char=342
+15	get	get	VERB	VB	VerbForm=Inf	13	conj	_	start_char=343|end_char=346
+16	love	love	NOUN	NN	Number=Sing	15	obj	_	start_char=347|end_char=351
+17	of	of	ADP	IN	_	18	case	_	start_char=352|end_char=354
+18	fans	fan	NOUN	NNS	Number=Plur	16	nmod	_	start_char=355|end_char=359|SpaceAfter=No
+19	?	?	PUNCT	.	_	11	punct	_	start_char=359|end_char=360
+
+# text = These quesions are based on my opnion that will be explained.
+# sent_id = 6
+1	These	this	DET	DT	Number=Plur|PronType=Dem	2	det	_	start_char=361|end_char=366
+2	quesions	quesion	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=367|end_char=375
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	start_char=376|end_char=379
+4	based	base	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=380|end_char=385
+5	on	on	ADP	IN	_	7	case	_	start_char=386|end_char=388
+6	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=389|end_char=391
+7	opnion	opnion	NOUN	NN	Number=Sing	4	obl	_	start_char=392|end_char=398
+8	that	that	PRON	WDT	PronType=Rel	11	nsubj:pass	_	start_char=399|end_char=403
+9	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=404|end_char=408
+10	be	be	AUX	VB	VerbForm=Inf	11	aux:pass	_	start_char=409|end_char=411
+11	explained	explain	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	7	acl:relcl	_	start_char=412|end_char=421|SpaceAfter=No
+12	.	.	PUNCT	.	_	4	punct	_	start_char=421|end_char=422|SpacesAfter=\n\s\s\s\s\s
+
+# text = Do you know proverb that "No pain, No gain"?
+# sent_id = 7
+1	Do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=428|end_char=430
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=431|end_char=434
+3	know	know	VERB	VB	VerbForm=Inf	0	root	_	start_char=435|end_char=439
+4	proverb	proverb	NOUN	NN	Number=Sing	3	obj	_	start_char=440|end_char=447
+5	that	that	SCONJ	IN	_	8	mark	_	start_char=448|end_char=452
+6	"	"	PUNCT	``	_	8	punct	_	start_char=453|end_char=454|SpaceAfter=No
+7	No	no	DET	DT	_	8	det	_	start_char=454|end_char=456
+8	pain	pain	NOUN	NN	Number=Sing	4	appos	_	start_char=457|end_char=461|SpaceAfter=No
+9	,	,	PUNCT	,	_	8	punct	_	start_char=461|end_char=462
+10	No	no	DET	DT	_	11	det	_	start_char=463|end_char=465
+11	gain	gain	NOUN	NN	Number=Sing	8	appos	_	start_char=466|end_char=470|SpaceAfter=No
+12	"	"	PUNCT	''	_	8	punct	_	start_char=470|end_char=471|SpaceAfter=No
+13	?	?	PUNCT	.	_	3	punct	_	start_char=471|end_char=472
+
+# text = It is the best sentence for me in my whole life.
+# sent_id = 8
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=473|end_char=475
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=476|end_char=478
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=479|end_char=482
+4	best	good	ADJ	JJS	Degree=Sup	5	amod	_	start_char=483|end_char=487
+5	sentence	sentence	NOUN	NN	Number=Sing	0	root	_	start_char=488|end_char=496
+6	for	for	ADP	IN	_	7	case	_	start_char=497|end_char=500
+7	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	5	nmod	_	start_char=501|end_char=503
+8	in	in	ADP	IN	_	11	case	_	start_char=504|end_char=506
+9	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	11	nmod:poss	_	start_char=507|end_char=509
+10	whole	whole	ADJ	JJ	Degree=Pos	11	amod	_	start_char=510|end_char=515
+11	life	life	NOUN	NN	Number=Sing	5	obl	_	start_char=516|end_char=520|SpaceAfter=No
+12	.	.	PUNCT	.	_	5	punct	_	start_char=520|end_char=521
+
+# text = If Successful people don't want to take risks, it is freedom of them.
+# sent_id = 9
+1	If	if	SCONJ	IN	_	6	mark	_	start_char=522|end_char=524
+2	Successful	successful	ADJ	JJ	Degree=Pos	3	amod	_	start_char=525|end_char=535
+3	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=536|end_char=542
+4-5	don't	_	_	_	_	_	_	_	start_char=543|end_char=548
+4	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=543|end_char=545
+5	n't	not	PART	RB	_	6	advmod	_	start_char=545|end_char=548
+6	want	want	VERB	VB	VerbForm=Inf	13	advcl	_	start_char=549|end_char=553
+7	to	to	PART	TO	_	8	mark	_	start_char=554|end_char=556
+8	take	take	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=557|end_char=561
+9	risks	risk	NOUN	NNS	Number=Plur	8	obj	_	start_char=562|end_char=567|SpaceAfter=No
+10	,	,	PUNCT	,	_	6	punct	_	start_char=567|end_char=568
+11	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	start_char=569|end_char=571
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=572|end_char=574
+13	freedom	freedom	NOUN	NN	Number=Sing	0	root	_	start_char=575|end_char=582
+14	of	of	ADP	IN	_	15	case	_	start_char=583|end_char=585
+15	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	13	nmod	_	start_char=586|end_char=590|SpaceAfter=No
+16	.	.	PUNCT	.	_	13	punct	_	start_char=590|end_char=591
+
+# text = But they can not get more fame or what they want.
+# sent_id = 10
+1	But	but	CCONJ	CC	_	5	cc	_	start_char=592|end_char=595
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=596|end_char=600
+3	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=601|end_char=604
+4	not	not	PART	RB	_	5	advmod	_	start_char=605|end_char=608
+5	get	get	VERB	VB	VerbForm=Inf	0	root	_	start_char=609|end_char=612
+6	more	more	ADJ	JJR	Degree=Cmp	7	amod	_	start_char=613|end_char=617
+7	fame	fame	NOUN	NN	Number=Sing	5	obj	_	start_char=618|end_char=622
+8	or	or	CCONJ	CC	_	9	cc	_	start_char=623|end_char=625
+9	what	what	PRON	WP	PronType=Rel	7	conj	_	start_char=626|end_char=630
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=631|end_char=635
+11	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	start_char=636|end_char=640|SpaceAfter=No
+12	.	.	PUNCT	.	_	5	punct	_	start_char=640|end_char=641
+
+# text = For example, Bill Gates became the richest in the world.
+# sent_id = 11
+1	For	for	ADP	IN	_	2	case	_	start_char=642|end_char=645
+2	example	example	NOUN	NN	Number=Sing	6	obl	_	start_char=646|end_char=653|SpaceAfter=No
+3	,	,	PUNCT	,	_	6	punct	_	start_char=653|end_char=654
+4	Bill	Bill	PROPN	NNP	Number=Sing	6	nsubj	_	start_char=655|end_char=659
+5	Gates	Gates	PROPN	NNP	Number=Sing	4	flat	_	start_char=660|end_char=665
+6	became	become	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=666|end_char=672
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=673|end_char=676
+8	richest	rich	ADJ	JJS	Degree=Sup	6	xcomp	_	start_char=677|end_char=684
+9	in	in	ADP	IN	_	11	case	_	start_char=685|end_char=687
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=688|end_char=691
+11	world	world	NOUN	NN	Number=Sing	8	obl	_	start_char=692|end_char=697|SpaceAfter=No
+12	.	.	PUNCT	.	_	6	punct	_	start_char=697|end_char=698
+
+# text = Because he makes Windows 95.
+# sent_id = 12
+1	Because	because	SCONJ	IN	_	3	mark	_	start_char=699|end_char=706
+2	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=707|end_char=709
+3	makes	make	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=710|end_char=715
+4	Windows	window	PROPN	NNP	Number=Sing	3	obj	_	start_char=716|end_char=723
+5	95	95	NUM	CD	NumForm=Digit|NumType=Card	4	nummod	_	start_char=724|end_char=726|SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	start_char=726|end_char=727
+
+# text = So did he stop deverlopment?
+# sent_id = 13
+1	So	so	ADV	RB	_	4	advmod	_	start_char=728|end_char=730
+2	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	aux	_	start_char=731|end_char=734
+3	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=735|end_char=737
+4	stop	stop	VERB	VB	VerbForm=Inf	0	root	_	start_char=738|end_char=742
+5	deverlopment	deverlopment	NOUN	NN	Number=Sing	4	obj	_	start_char=743|end_char=755|SpaceAfter=No
+6	?	?	PUNCT	.	_	4	punct	_	start_char=755|end_char=756
+
+# text = No, he is deverloping now such as Windows XP, Vista.
+# sent_id = 14
+1	No	no	INTJ	UH	Polarity=Neg	5	discourse	_	start_char=757|end_char=759|SpaceAfter=No
+2	,	,	PUNCT	,	_	5	punct	_	start_char=759|end_char=760
+3	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=761|end_char=763
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=764|end_char=766
+5	deverloping	deverlop	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=767|end_char=778
+6	now	now	ADV	RB	_	5	advmod	_	start_char=779|end_char=782
+7	such	such	ADJ	JJ	Degree=Pos	10	case	_	start_char=783|end_char=787
+8	as	as	ADP	IN	_	7	fixed	_	start_char=788|end_char=790
+9	Windows	window	PROPN	NNP	Number=Sing	5	obl	_	start_char=791|end_char=798
+10	XP	XP	PROPN	NNP	Number=Sing	9	flat	_	start_char=799|end_char=801|SpaceAfter=No
+11	,	,	PUNCT	,	_	10	punct	_	start_char=801|end_char=802
+12	Vista	Vista	PROPN	NNP	Number=Sing	10	appos	_	start_char=803|end_char=808|SpaceAfter=No
+13	.	.	PUNCT	.	_	5	punct	_	start_char=808|end_char=809
+
+# text = The other example is BMW and Mercedes BENZ.
+# sent_id = 15
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=810|end_char=813
+2	other	other	ADJ	JJ	Degree=Pos	3	amod	_	start_char=814|end_char=819
+3	example	example	NOUN	NN	Number=Sing	8	nsubj	_	start_char=820|end_char=827
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=828|end_char=830
+5	BMW	BMW	PROPN	NNP	Number=Sing	0	root	_	start_char=831|end_char=834
+6	and	and	CCONJ	CC	_	7	cc	_	start_char=835|end_char=838
+7	Mercedes	Mercede	PROPN	NNP	Number=Sing	8	compound	_	start_char=839|end_char=847
+8	BENZ	BENZ	PROPN	NNP	Number=Sing	5	conj	_	start_char=848|end_char=852|SpaceAfter=No
+9	.	.	PUNCT	.	_	8	punct	_	start_char=852|end_char=853
+
+# text = They are the best automobile company in the world.
+# sent_id = 16
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=854|end_char=858
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=859|end_char=862
+3	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=863|end_char=866
+4	best	good	ADJ	JJS	Degree=Sup	6	amod	_	start_char=867|end_char=871
+5	automobile	automobile	NOUN	NN	Number=Sing	6	compound	_	start_char=872|end_char=882
+6	company	company	NOUN	NN	Number=Sing	0	root	_	start_char=883|end_char=890
+7	in	in	ADP	IN	_	9	case	_	start_char=891|end_char=893
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=894|end_char=897
+9	world	world	NOUN	NN	Number=Sing	6	nmod	_	start_char=898|end_char=903|SpaceAfter=No
+10	.	.	PUNCT	.	_	6	punct	_	start_char=903|end_char=904
+
+# text = If they sell their cars, that cars became trend and symbol of rich.
+# sent_id = 17
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=905|end_char=907
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=908|end_char=912
+3	sell	sell	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=913|end_char=917
+4	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=918|end_char=923
+5	cars	car	NOUN	NNS	Number=Plur	3	obj	_	start_char=924|end_char=928|SpaceAfter=No
+6	,	,	PUNCT	,	_	3	punct	_	start_char=928|end_char=929
+7	that	that	SCONJ	IN	_	8	det	_	start_char=930|end_char=934
+8	cars	car	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=935|end_char=939
+9	became	become	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=940|end_char=946
+10	trend	trend	NOUN	NN	Number=Sing	9	xcomp	_	start_char=947|end_char=952
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=953|end_char=956
+12	symbol	symbol	NOUN	NN	Number=Sing	10	conj	_	start_char=957|end_char=963
+13	of	of	ADP	IN	_	14	case	_	start_char=964|end_char=966
+14	rich	rich	ADJ	JJ	Degree=Pos	10	nmod	_	start_char=967|end_char=971|SpaceAfter=No
+15	.	.	PUNCT	.	_	10	punct	_	start_char=971|end_char=972
+
+# text = But they don't stop development.
+# sent_id = 18
+1	But	but	CCONJ	CC	_	5	cc	_	start_char=973|end_char=976
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=977|end_char=981
+3-4	don't	_	_	_	_	_	_	_	start_char=982|end_char=987
+3	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=982|end_char=984
+4	n't	not	PART	RB	_	5	advmod	_	start_char=984|end_char=987
+5	stop	stop	VERB	VB	VerbForm=Inf	0	root	_	start_char=988|end_char=992
+6	development	development	NOUN	NN	Number=Sing	5	obj	_	start_char=993|end_char=1004|SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	start_char=1004|end_char=1005
+
+# text = They will make Hybrid Car for environment.
+# sent_id = 19
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=1006|end_char=1010
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1011|end_char=1015
+3	make	make	VERB	VB	VerbForm=Inf	0	root	_	start_char=1016|end_char=1020
+4	Hybrid	hybrid	PROPN	NNP	Number=Sing	5	compound	_	start_char=1021|end_char=1027
+5	Car	car	PROPN	NNP	Number=Sing	3	obj	_	start_char=1028|end_char=1031
+6	for	for	ADP	IN	_	7	case	_	start_char=1032|end_char=1035
+7	environment	environment	NOUN	NN	Number=Sing	3	obl	_	start_char=1036|end_char=1047|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=1047|end_char=1048
+
+# text = Nobody knows that Hybrid car will success.
+# sent_id = 20
+1	Nobody	nobody	PRON	NN	Number=Sing|PronType=Neg	2	nsubj	_	start_char=1049|end_char=1055
+2	knows	know	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1056|end_char=1061
+3	that	that	SCONJ	IN	_	7	mark	_	start_char=1062|end_char=1066
+4	Hybrid	hybrid	NOUN	NN	Number=Sing	5	compound	_	start_char=1067|end_char=1073
+5	car	car	NOUN	NN	Number=Sing	7	nsubj	_	start_char=1074|end_char=1077
+6	will	will	AUX	MD	VerbForm=Fin	7	aux	_	start_char=1078|end_char=1082
+7	success	success	VERB	VB	VerbForm=Inf	2	ccomp	_	start_char=1083|end_char=1090|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=1090|end_char=1091
+
+# text = Although BMW and Mercedes BENZ may be taken risks, they did.
+# sent_id = 21
+1	Although	although	SCONJ	IN	_	8	mark	_	start_char=1092|end_char=1100
+2	BMW	BMW	PROPN	NNP	Number=Sing	8	nsubj:pass	_	start_char=1101|end_char=1104
+3	and	and	CCONJ	CC	_	4	cc	_	start_char=1105|end_char=1108
+4	Mercedes	Mercede	PROPN	NNP	Number=Sing	5	compound	_	start_char=1109|end_char=1117
+5	BENZ	BENZ	PROPN	NNP	Number=Sing	2	conj	_	start_char=1118|end_char=1122
+6	may	may	AUX	MD	VerbForm=Fin	8	aux	_	start_char=1123|end_char=1126
+7	be	be	AUX	VB	VerbForm=Inf	8	aux:pass	_	start_char=1127|end_char=1129
+8	taken	take	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	12	advcl	_	start_char=1130|end_char=1135
+9	risks	risk	NOUN	NNS	Number=Plur	8	obj	_	start_char=1136|end_char=1141|SpaceAfter=No
+10	,	,	PUNCT	,	_	12	punct	_	start_char=1141|end_char=1142
+11	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=1143|end_char=1147
+12	did	do	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1148|end_char=1151|SpaceAfter=No
+13	.	.	PUNCT	.	_	12	punct	_	start_char=1151|end_char=1152
+
+# text = Even if they made purpose of commercial, they give life of convenience.
+# sent_id = 22
+1	Even	even	ADV	RB	_	4	advmod	_	start_char=1153|end_char=1157
+2	if	if	SCONJ	IN	_	4	mark	_	start_char=1158|end_char=1160
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=1161|end_char=1165
+4	made	make	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	10	advcl	_	start_char=1166|end_char=1170
+5	purpose	purpose	NOUN	NN	Number=Sing	4	obj	_	start_char=1171|end_char=1178
+6	of	of	ADP	IN	_	7	case	_	start_char=1179|end_char=1181
+7	commercial	commercial	ADJ	JJ	Degree=Pos	5	nmod	_	start_char=1182|end_char=1192|SpaceAfter=No
+8	,	,	PUNCT	,	_	10	punct	_	start_char=1192|end_char=1193
+9	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	10	nsubj	_	start_char=1194|end_char=1198
+10	give	give	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1199|end_char=1203
+11	life	life	NOUN	NN	Number=Sing	10	obj	_	start_char=1204|end_char=1208
+12	of	of	ADP	IN	_	13	case	_	start_char=1209|end_char=1211
+13	convenience	convenience	NOUN	NN	Number=Sing	11	nmod	_	start_char=1212|end_char=1223|SpaceAfter=No
+14	.	.	PUNCT	.	_	10	punct	_	start_char=1223|end_char=1224|SpacesAfter=\n\s\s
+
+# text = If nobody developed anything, our life is not convenience.
+# sent_id = 23
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=1227|end_char=1229
+2	nobody	nobody	PRON	NN	Number=Sing|PronType=Neg	3	nsubj	_	start_char=1230|end_char=1236
+3	developed	develop	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	advcl	_	start_char=1237|end_char=1246
+4	anything	anything	PRON	NN	Number=Sing|PronType=Ind	3	obj	_	start_char=1247|end_char=1255|SpaceAfter=No
+5	,	,	PUNCT	,	_	10	punct	_	start_char=1255|end_char=1256
+6	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=1257|end_char=1260
+7	life	life	NOUN	NN	Number=Sing	10	nsubj	_	start_char=1261|end_char=1265
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=1266|end_char=1268
+9	not	not	PART	RB	_	10	advmod	_	start_char=1269|end_char=1272
+10	convenience	convenience	NOUN	NN	Number=Sing	0	root	_	start_char=1273|end_char=1284|SpaceAfter=No
+11	.	.	PUNCT	.	_	10	punct	_	start_char=1284|end_char=1285
+
+# text = We may still ride old engine cars and use Windows 95.
+# sent_id = 24
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=1286|end_char=1288
+2	may	may	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1289|end_char=1292
+3	still	still	ADV	RB	_	4	advmod	_	start_char=1293|end_char=1298
+4	ride	ride	VERB	VB	VerbForm=Inf	0	root	_	start_char=1299|end_char=1303
+5	old	old	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1304|end_char=1307
+6	engine	engine	NOUN	NN	Number=Sing	7	compound	_	start_char=1308|end_char=1314
+7	cars	car	NOUN	NNS	Number=Plur	4	obj	_	start_char=1315|end_char=1319
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=1320|end_char=1323
+9	use	use	VERB	VB	VerbForm=Inf	4	conj	_	start_char=1324|end_char=1327
+10	Windows	window	PROPN	NNP	Number=Sing	9	obj	_	start_char=1328|end_char=1335
+11	95	95	NUM	CD	NumForm=Digit|NumType=Card	10	nummod	_	start_char=1336|end_char=1338|SpaceAfter=No
+12	.	.	PUNCT	.	_	4	punct	_	start_char=1338|end_char=1339
+
+# text = How is it terrible?
+# sent_id = 25
+1	How	how	ADV	WRB	PronType=Int	4	advmod	_	start_char=1340|end_char=1343
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=1344|end_char=1346
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=1347|end_char=1349
+4	terrible	terrible	ADJ	JJ	Degree=Pos	0	root	_	start_char=1350|end_char=1358|SpaceAfter=No
+5	?	?	PUNCT	.	_	4	punct	_	start_char=1358|end_char=1359|SpacesAfter=\n
+
+# text = We have to thank for them about making convenience.
+# sent_id = 26
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	start_char=1360|end_char=1362
+2	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1363|end_char=1367
+3	to	to	PART	TO	_	4	mark	_	start_char=1368|end_char=1370
+4	thank	thank	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=1371|end_char=1376
+5	for	for	ADP	IN	_	6	case	_	start_char=1377|end_char=1380
+6	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	obl	_	start_char=1381|end_char=1385
+7	about	about	SCONJ	IN	_	8	mark	_	start_char=1386|end_char=1391
+8	making	make	VERB	VBG	VerbForm=Ger	4	advcl	_	start_char=1392|end_char=1398
+9	convenience	convenience	NOUN	NN	Number=Sing	8	obj	_	start_char=1399|end_char=1410|SpaceAfter=No
+10	.	.	PUNCT	.	_	2	punct	_	start_char=1410|end_char=1411
+
+# text = And If we
+# sent_id = 27
+1	And	and	CCONJ	CC	_	3	cc	_	start_char=1412|end_char=1415
+2	If	if	SCONJ	IN	_	3	mark	_	start_char=1416|end_char=1418
+3	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	0	root	_	start_char=1419|end_char=1421|SpaceAfter=No
+

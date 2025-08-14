@@ -1,0 +1,440 @@
+# text = At first,There are a great people said that:
+# sent_id = 0
+1	At	at	ADP	IN	_	2	case	_	start_char=0|end_char=2
+2	first	first	ADV	RB	NumType=Ord	5	obl	_	start_char=3|end_char=8|SpaceAfter=No
+3	,	,	PUNCT	,	_	5	punct	_	start_char=8|end_char=9|SpaceAfter=No
+4	There	there	PRON	EX	_	5	expl	_	start_char=9|end_char=14
+5	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=15|end_char=18
+6	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=19|end_char=20
+7	great	great	ADJ	JJ	Degree=Pos	8	amod	_	start_char=21|end_char=26
+8	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=27|end_char=33
+9	said	say	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	8	acl	_	start_char=34|end_char=38
+10	that	that	SCONJ	IN	_	9	ccomp	_	start_char=39|end_char=43|SpaceAfter=No
+11	:	:	PUNCT	:	_	5	punct	_	start_char=43|end_char=44
+
+# text = To be or not to be ,That is a question.
+# sent_id = 1
+1	To	to	PART	TO	_	2	mark	_	start_char=45|end_char=47
+2	be	be	AUX	VB	VerbForm=Inf	11	advcl	_	start_char=48|end_char=50
+3	or	or	CCONJ	CC	_	4	cc	_	start_char=51|end_char=53
+4	not	not	PART	RB	_	2	conj	_	start_char=54|end_char=57
+5	to	to	PART	TO	_	6	mark	_	start_char=58|end_char=60
+6	be	be	AUX	VB	VerbForm=Inf	2	xcomp	_	start_char=61|end_char=63
+7	,	,	PUNCT	,	_	11	punct	_	start_char=64|end_char=65|SpaceAfter=No
+8	That	that	PRON	DT	Number=Sing|PronType=Dem	11	nsubj	_	start_char=65|end_char=69
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=70|end_char=72
+10	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=73|end_char=74
+11	question	question	NOUN	NN	Number=Sing	0	root	_	start_char=75|end_char=83|SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	start_char=83|end_char=84
+
+# text = I still remembered this words, It makesme do not be lazy and should be still work hard.
+# sent_id = 2
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=85|end_char=86
+2	still	still	ADV	RB	_	3	advmod	_	start_char=87|end_char=92
+3	remembered	remember	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=93|end_char=103
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=104|end_char=108
+5	words	word	NOUN	NNS	Number=Plur	3	obj	_	start_char=109|end_char=114|SpaceAfter=No
+6	,	,	PUNCT	,	_	3	punct	_	start_char=114|end_char=115
+7	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	start_char=116|end_char=118
+8	makesme	makesme	NOUN	NN	Number=Sing	12	nsubj	_	start_char=119|end_char=126
+9	do	do	AUX	VB	VerbForm=Fin	12	aux	_	start_char=127|end_char=129
+10	not	not	PART	RB	_	12	advmod	_	start_char=130|end_char=133
+11	be	be	AUX	VB	VerbForm=Inf	12	cop	_	start_char=134|end_char=136
+12	lazy	lazy	ADJ	JJ	Degree=Pos	3	parataxis	_	start_char=137|end_char=141
+13	and	and	CCONJ	CC	_	17	cc	_	start_char=142|end_char=145
+14	should	should	AUX	MD	VerbForm=Fin	17	aux	_	start_char=146|end_char=152
+15	be	be	AUX	VB	VerbForm=Inf	17	aux	_	start_char=153|end_char=155
+16	still	still	ADV	RB	_	17	advmod	_	start_char=156|end_char=161
+17	work	work	VERB	VB	VerbForm=Inf	12	conj	_	start_char=162|end_char=166
+18	hard	hard	ADV	RB	Degree=Pos	17	advmod	_	start_char=167|end_char=171|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=171|end_char=172
+
+# text = For my opinion I would like to say I agree the statement.
+# sent_id = 3
+1	For	for	ADP	IN	_	3	case	_	start_char=173|end_char=176
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=177|end_char=179
+3	opinion	opinion	NOUN	NN	Number=Sing	6	obl	_	start_char=180|end_char=187
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=188|end_char=189
+5	would	would	AUX	MD	VerbForm=Fin	6	aux	_	start_char=190|end_char=195
+6	like	like	VERB	VB	VerbForm=Inf	0	root	_	start_char=196|end_char=200
+7	to	to	PART	TO	_	8	mark	_	start_char=201|end_char=203
+8	say	say	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=204|end_char=207
+9	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	start_char=208|end_char=209
+10	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	ccomp	_	start_char=210|end_char=215
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=216|end_char=219
+12	statement	statement	NOUN	NN	Number=Sing	10	obj	_	start_char=220|end_char=229|SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	start_char=229|end_char=230|SpacesAfter=\n\n
+
+# text = There I would like to give ome short story.
+# sent_id = 4
+1	There	there	PRON	EX	_	4	advmod	_	start_char=232|end_char=237
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=238|end_char=239|SpacesAfter=\s\s
+3	would	would	AUX	MD	VerbForm=Fin	4	aux	_	start_char=241|end_char=246
+4	like	like	VERB	VB	VerbForm=Inf	0	root	_	start_char=247|end_char=251
+5	to	to	PART	TO	_	6	mark	_	start_char=252|end_char=254
+6	give	give	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=255|end_char=259
+7	ome	ome	ADV	RB	_	6	compound:prt	_	start_char=260|end_char=263
+8	short	short	ADJ	JJ	Degree=Pos	9	amod	_	start_char=264|end_char=269
+9	story	story	NOUN	NN	Number=Sing	6	obj	_	start_char=270|end_char=275|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=275|end_char=276|SpaceAfter=No
+
+# text = I do not konw whether the people had read a famose book name is " who touch my cheese?"
+# sent_id = 5
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=276|end_char=277
+2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=278|end_char=280
+3	not	not	PART	RB	_	4	advmod	_	start_char=281|end_char=284
+4	konw	konw	VERB	VB	VerbForm=Inf	0	root	_	start_char=285|end_char=289
+5	whether	whether	SCONJ	IN	_	9	mark	_	start_char=290|end_char=297
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=298|end_char=301
+7	people	person	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=302|end_char=308
+8	had	have	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	9	aux	_	start_char=309|end_char=312
+9	read	read	VERB	VBN	Tense=Past|VerbForm=Part	4	ccomp	_	start_char=313|end_char=317
+10	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=318|end_char=319
+11	famose	famose	NOUN	NN	Number=Sing	12	compound	_	start_char=320|end_char=326
+12	book	book	NOUN	NN	Number=Sing	13	compound	_	start_char=327|end_char=331
+13	name	name	NOUN	NN	Number=Sing	9	obj	_	start_char=332|end_char=336
+14	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	start_char=337|end_char=339
+15	"	"	PUNCT	``	_	17	punct	_	start_char=340|end_char=341
+16	who	who	PRON	WP	PronType=Rel	17	nsubj	_	start_char=342|end_char=345
+17	touch	touch	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	start_char=346|end_char=351
+18	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	19	nmod:poss	_	start_char=352|end_char=354
+19	cheese	cheese	NOUN	NN	Number=Sing	17	obj	_	start_char=355|end_char=361|SpaceAfter=No
+20	?	?	PUNCT	.	_	4	punct	_	start_char=361|end_char=362|SpaceAfter=No
+21	"	"	PUNCT	''	_	4	punct	_	start_char=362|end_char=363
+
+# text = If yes.
+# sent_id = 6
+1	If	if	SCONJ	IN	_	2	mark	_	start_char=364|end_char=366
+2	yes	yes	INTJ	UH	_	0	root	_	start_char=367|end_char=370|SpaceAfter=No
+3	.	.	PUNCT	.	_	2	punct	_	start_char=370|end_char=371
+
+# text = I think they will understand me.
+# sent_id = 7
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=372|end_char=373
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=374|end_char=379
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=380|end_char=384
+4	will	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=385|end_char=389
+5	understand	understand	VERB	VB	VerbForm=Inf	2	ccomp	_	start_char=390|end_char=400
+6	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	5	obj	_	start_char=401|end_char=403|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=403|end_char=404
+
+# text = The book talking about Two mouses and two small people they like ates cheese very much.
+# sent_id = 8
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=405|end_char=408
+2	book	book	NOUN	NN	Number=Sing	13	nsubj	_	start_char=409|end_char=413
+3	talking	talk	VERB	VBG	VerbForm=Ger	2	acl	_	start_char=414|end_char=421
+4	about	about	ADP	IN	_	6	case	_	start_char=422|end_char=427
+5	Two	two	NUM	CD	NumForm=Word|NumType=Card	6	nummod	_	start_char=428|end_char=431
+6	mouses	mouse	NOUN	NNS	Number=Plur	3	obl	_	start_char=432|end_char=438
+7	and	and	CCONJ	CC	_	10	cc	_	start_char=439|end_char=442
+8	two	two	NUM	CD	NumForm=Word|NumType=Card	10	nummod	_	start_char=443|end_char=446
+9	small	small	ADJ	JJ	Degree=Pos	10	amod	_	start_char=447|end_char=452
+10	people	person	NOUN	NNS	Number=Plur	6	conj	_	start_char=453|end_char=459
+11	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	start_char=460|end_char=464
+12	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	start_char=465|end_char=469
+13	ates	ate	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=470|end_char=474
+14	cheese	cheese	NOUN	NN	Number=Sing	13	obj	_	start_char=475|end_char=481
+15	very	very	ADV	RB	_	16	advmod	_	start_char=482|end_char=486
+16	much	much	ADV	RB	_	13	advmod	_	start_char=487|end_char=491|SpaceAfter=No
+17	.	.	PUNCT	.	_	13	punct	_	start_char=491|end_char=492
+
+# text = The mouses they are animals,so the only can smell.
+# sent_id = 9
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=493|end_char=496
+2	mouses	mouse	NOUN	NNS	Number=Plur	0	root	_	start_char=497|end_char=503
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=504|end_char=508
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=509|end_char=512
+5	animals	animal	NOUN	NNS	Number=Plur	2	acl:relcl	_	start_char=513|end_char=520|SpaceAfter=No
+6	,	,	PUNCT	,	_	11	punct	_	start_char=520|end_char=521|SpaceAfter=No
+7	so	so	ADV	RB	_	11	advmod	_	start_char=521|end_char=523
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=524|end_char=527
+9	only	only	ADJ	JJ	Degree=Pos	11	nsubj	_	start_char=528|end_char=532
+10	can	can	AUX	MD	VerbForm=Fin	11	aux	_	start_char=533|end_char=536
+11	smell	smell	VERB	VB	VerbForm=Inf	2	parataxis	_	start_char=537|end_char=542|SpaceAfter=No
+12	.	.	PUNCT	.	_	2	punct	_	start_char=542|end_char=543
+
+# text = But the people they are very claver.
+# sent_id = 10
+1	But	but	CCONJ	CC	_	3	cc	_	start_char=544|end_char=547
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=548|end_char=551
+3	people	person	NOUN	NNS	Number=Plur	0	root	_	start_char=552|end_char=558
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	start_char=559|end_char=563
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=564|end_char=567
+6	very	very	ADV	RB	_	7	advmod	_	start_char=568|end_char=572
+7	claver	clave	ADJ	JJ	Degree=Pos	3	acl:relcl	_	start_char=573|end_char=579|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=579|end_char=580
+
+# text = the can depends their mind to find where are the cheese.
+# sent_id = 11
+1	the	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=581|end_char=584
+2	can	can	NOUN	NN	Number=Sing	3	nsubj	_	start_char=585|end_char=588
+3	depends	depend	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=589|end_char=596
+4	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=597|end_char=602
+5	mind	mind	NOUN	NN	Number=Sing	3	obj	_	start_char=603|end_char=607
+6	to	to	PART	TO	_	7	mark	_	start_char=608|end_char=610
+7	find	find	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=611|end_char=615
+8	where	where	ADV	WRB	PronType=Int	7	obj	_	start_char=616|end_char=621
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=622|end_char=625
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=626|end_char=629
+11	cheese	cheese	NOUN	NN	Number=Sing	8	nsubj	_	start_char=630|end_char=636|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=636|end_char=637
+
+# text = One day .they were found the cheese will be finished .
+# sent_id = 12
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	2	nummod	_	start_char=638|end_char=641
+2	day	day	NOUN	NN	Number=Sing	6	obl:tmod	_	start_char=642|end_char=645
+3	.	.	PUNCT	.	_	2	punct	_	start_char=646|end_char=647|SpaceAfter=No
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=647|end_char=651
+5	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	6	aux:pass	_	start_char=652|end_char=656
+6	found	find	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=657|end_char=662
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=663|end_char=666
+8	cheese	cheese	NOUN	NN	Number=Sing	11	nsubj:pass	_	start_char=667|end_char=673
+9	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=674|end_char=678
+10	be	be	AUX	VB	VerbForm=Inf	11	aux:pass	_	start_char=679|end_char=681
+11	finished	finish	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	6	ccomp	_	start_char=682|end_char=690
+12	.	.	PUNCT	.	_	6	punct	_	start_char=691|end_char=692
+
+# text = The are tinking about the future what theycan eat.
+# sent_id = 13
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=693|end_char=696
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=697|end_char=700
+3	tinking	tink	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=701|end_char=708
+4	about	about	ADP	IN	_	6	case	_	start_char=709|end_char=714
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=715|end_char=718
+6	future	future	NOUN	NN	Number=Sing	3	obl	_	start_char=719|end_char=725
+7	what	what	PRON	WP	PronType=Rel	9	obj	_	start_char=726|end_char=730
+8	theycan	theycan	NOUN	NN	Number=Sing	9	nsubj	_	start_char=731|end_char=738
+9	eat	eat	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	start_char=739|end_char=742|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=742|end_char=743
+
+# text = The mouse immidietely left their house and go outside to looking foe there new house where have kinds of cheese when
+# sent_id = 14
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=744|end_char=747
+2	mouse	mouse	NOUN	NN	Number=Sing	4	nsubj	_	start_char=748|end_char=753
+3	immidietely	immidietely	ADV	RB	_	4	advmod	_	start_char=754|end_char=765
+4	left	leave	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=766|end_char=770
+5	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=771|end_char=776
+6	house	house	NOUN	NN	Number=Sing	4	obj	_	start_char=777|end_char=782
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=783|end_char=786
+8	go	go	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	start_char=787|end_char=789
+9	outside	outside	ADV	RB	_	8	advmod	_	start_char=790|end_char=797
+10	to	to	ADP	IN	_	12	case	_	start_char=798|end_char=800
+11	looking	look	VERB	VBG	VerbForm=Ger	8	advcl	_	start_char=801|end_char=808
+12	foe	foe	NOUN	NN	Number=Sing	11	obj	_	start_char=809|end_char=812
+13	there	there	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=813|end_char=818
+14	new	new	ADJ	JJ	Degree=Pos	15	amod	_	start_char=819|end_char=822
+15	house	house	NOUN	NN	Number=Sing	8	obl	_	start_char=823|end_char=828
+16	where	where	ADV	WRB	PronType=Rel	17	advmod	_	start_char=829|end_char=834
+17	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	acl:relcl	_	start_char=835|end_char=839
+18	kinds	kind	NOUN	NNS	Number=Plur	17	obj	_	start_char=840|end_char=845
+19	of	of	ADP	IN	_	20	case	_	start_char=846|end_char=848
+20	cheese	cheese	NOUN	NN	Number=Sing	18	nmod	_	start_char=849|end_char=855
+21	when	when	ADV	WRB	PronType=Int	17	advmod	_	start_char=856|end_char=860
+
+# text = They found the cheese not have anymore.
+# sent_id = 15
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=861|end_char=865
+2	found	find	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=866|end_char=871
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=872|end_char=875
+4	cheese	cheese	NOUN	NN	Number=Sing	2	obj	_	start_char=876|end_char=882
+5	not	not	PART	RB	_	6	advmod	_	start_char=883|end_char=886
+6	have	have	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=887|end_char=891
+7	anymore	anymore	ADV	RB	_	6	advmod	_	start_char=892|end_char=899|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=899|end_char=900
+
+# text = But the two people still set down the old place to waiting and dreaming.
+# sent_id = 16
+1	But	but	CCONJ	CC	_	6	cc	_	start_char=901|end_char=904
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=905|end_char=908
+3	two	two	NUM	CD	NumForm=Word|NumType=Card	4	nummod	_	start_char=909|end_char=912
+4	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=913|end_char=919
+5	still	still	ADV	RB	_	6	advmod	_	start_char=920|end_char=925
+6	set	set	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=926|end_char=929
+7	down	down	ADP	RP	_	6	compound:prt	_	start_char=930|end_char=934
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=935|end_char=938
+9	old	old	ADJ	JJ	Degree=Pos	10	amod	_	start_char=939|end_char=942
+10	place	place	NOUN	NN	Number=Sing	6	obj	_	start_char=943|end_char=948
+11	to	to	SCONJ	IN	_	12	mark	_	start_char=949|end_char=951
+12	waiting	wait	VERB	VBG	VerbForm=Ger	6	advcl	_	start_char=952|end_char=959
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=960|end_char=963
+14	dreaming	dream	VERB	VBG	VerbForm=Ger	12	conj	_	start_char=964|end_char=972|SpaceAfter=No
+15	.	.	PUNCT	.	_	6	punct	_	start_char=972|end_char=973
+
+# text = They dreaming for one day a lots of cheese appeard in the old house which the house they feels good.
+# sent_id = 17
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=974|end_char=978
+2	dreaming	dream	VERB	VBG	VerbForm=Ger	0	root	_	start_char=979|end_char=987
+3	for	for	ADP	IN	_	5	case	_	start_char=988|end_char=991
+4	one	one	NUM	CD	NumForm=Word|NumType=Card	5	nummod	_	start_char=992|end_char=995
+5	day	day	NOUN	NN	Number=Sing	2	obl	_	start_char=996|end_char=999
+6	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=1000|end_char=1001
+7	lots	lot	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=1002|end_char=1006
+8	of	of	ADP	IN	_	9	case	_	start_char=1007|end_char=1009
+9	cheese	cheese	NOUN	NN	Number=Sing	7	nmod	_	start_char=1010|end_char=1016
+10	appeard	appeard	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	2	ccomp	_	start_char=1017|end_char=1024
+11	in	in	ADP	IN	_	14	case	_	start_char=1025|end_char=1027
+12	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=1028|end_char=1031
+13	old	old	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1032|end_char=1035
+14	house	house	NOUN	NN	Number=Sing	10	obl	_	start_char=1036|end_char=1041
+15	which	which	PRON	WDT	PronType=Rel	19	obj	_	start_char=1042|end_char=1047
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=1048|end_char=1051
+17	house	house	NOUN	NN	Number=Sing	19	obj	_	start_char=1052|end_char=1057
+18	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	19	nsubj	_	start_char=1058|end_char=1062
+19	feels	feel	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	start_char=1063|end_char=1068
+20	good	good	ADJ	JJ	Degree=Pos	19	xcomp	_	start_char=1069|end_char=1073|SpaceAfter=No
+21	.	.	PUNCT	.	_	2	punct	_	start_char=1073|end_char=1074|SpaceAfter=No
+
+# text = They still fall in the beautiful memorise and lost the confidences to got out and looking foe the new place.
+# sent_id = 18
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=1074|end_char=1078
+2	still	still	ADV	RB	_	3	advmod	_	start_char=1079|end_char=1084
+3	fall	fall	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1085|end_char=1089
+4	in	in	ADP	IN	_	7	case	_	start_char=1090|end_char=1092
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1093|end_char=1096
+6	beautiful	beautiful	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1097|end_char=1106
+7	memorise	memorise	NOUN	NN	Number=Sing	3	obl	_	start_char=1107|end_char=1115
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=1116|end_char=1119
+9	lost	lose	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	3	conj	_	start_char=1120|end_char=1124
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1125|end_char=1128
+11	confidences	confidence	NOUN	NNS	Number=Plur	9	obj	_	start_char=1129|end_char=1140
+12	to	to	PART	TO	_	13	mark	_	start_char=1141|end_char=1143
+13	got	get	VERB	VB	Tense=Past|VerbForm=Part	11	acl	_	start_char=1144|end_char=1147
+14	out	out	ADV	RB	_	13	advmod	_	start_char=1148|end_char=1151
+15	and	and	CCONJ	CC	_	16	cc	_	start_char=1152|end_char=1155
+16	looking	look	VERB	VBG	VerbForm=Ger	13	conj	_	start_char=1156|end_char=1163
+17	foe	foe	VERB	VB	VerbForm=Inf	16	xcomp	_	start_char=1164|end_char=1167
+18	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=1168|end_char=1171
+19	new	new	ADJ	JJ	Degree=Pos	20	amod	_	start_char=1172|end_char=1175
+20	place	place	NOUN	NN	Number=Sing	17	obj	_	start_char=1176|end_char=1181|SpaceAfter=No
+21	.	.	PUNCT	.	_	3	punct	_	start_char=1181|end_char=1182|SpaceAfter=No
+
+# text = At the end .of course the mouses find a new place first.
+# sent_id = 19
+1	At	at	ADP	IN	_	3	case	_	start_char=1182|end_char=1184
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1185|end_char=1188
+3	end	end	NOUN	NN	Number=Sing	9	obl	_	start_char=1189|end_char=1192
+4	.	.	PUNCT	.	_	9	punct	_	start_char=1193|end_char=1194|SpaceAfter=No
+5	of	of	ADP	IN	ExtPos=ADV	9	advmod	_	start_char=1194|end_char=1196
+6	course	course	NOUN	NN	Number=Sing	5	fixed	_	start_char=1197|end_char=1203
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1204|end_char=1207
+8	mouses	mouse	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=1208|end_char=1214
+9	find	find	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1215|end_char=1219
+10	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=1220|end_char=1221
+11	new	new	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1222|end_char=1225
+12	place	place	NOUN	NN	Number=Sing	9	obj	_	start_char=1226|end_char=1231
+13	first	first	ADV	RB	NumType=Ord	9	advmod	_	start_char=1232|end_char=1237|SpaceAfter=No
+14	.	.	PUNCT	.	_	9	punct	_	start_char=1237|end_char=1238
+
+# text = and the one of the small people find another one .
+# sent_id = 20
+1	and	and	CCONJ	CC	_	8	cc	_	start_char=1239|end_char=1242
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1243|end_char=1246
+3	one	one	NUM	CD	NumForm=Word|NumType=Card	8	nsubj	_	start_char=1247|end_char=1250
+4	of	of	ADP	IN	_	7	case	_	start_char=1251|end_char=1253
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1254|end_char=1257
+6	small	small	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1258|end_char=1263
+7	people	person	NOUN	NNS	Number=Plur	3	nmod	_	start_char=1264|end_char=1270
+8	find	find	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1271|end_char=1275
+9	another	another	DET	DT	_	10	det	_	start_char=1276|end_char=1283
+10	one	one	NOUN	NN	Number=Sing	8	obj	_	start_char=1284|end_char=1287
+11	.	.	PUNCT	.	_	8	punct	_	start_char=1288|end_char=1289|SpaceAfter=No
+
+# text = The one people study a lot through the process .
+# sent_id = 21
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1289|end_char=1292
+2	one	one	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=1293|end_char=1296
+3	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1297|end_char=1303
+4	study	study	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1304|end_char=1309
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1310|end_char=1311
+6	lot	lot	NOUN	NN	Number=Sing	4	obj	_	start_char=1312|end_char=1315
+7	through	through	ADP	IN	_	9	case	_	start_char=1316|end_char=1323
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1324|end_char=1327
+9	process	process	NOUN	NN	Number=Sing	4	obl	_	start_char=1328|end_char=1335
+10	.	.	PUNCT	.	_	4	punct	_	start_char=1336|end_char=1337|SpaceAfter=No
+
+# text = He think do not be afriad the risk in the future, maybe still do not have cheese.
+# sent_id = 22
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1337|end_char=1339
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1340|end_char=1345
+3	do	do	AUX	VB	VerbForm=Fin	6	aux	_	start_char=1346|end_char=1348
+4	not	not	PART	RB	_	6	advmod	_	start_char=1349|end_char=1352
+5	be	be	AUX	VB	VerbForm=Inf	6	cop	_	start_char=1353|end_char=1355
+6	afriad	afriad	ADJ	JJ	Degree=Pos	2	ccomp	_	start_char=1356|end_char=1362
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1363|end_char=1366
+8	risk	risk	NOUN	NN	Number=Sing	6	obj	_	start_char=1367|end_char=1371
+9	in	in	ADP	IN	_	11	case	_	start_char=1372|end_char=1374
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1375|end_char=1378
+11	future	future	NOUN	NN	Number=Sing	8	nmod	_	start_char=1379|end_char=1385|SpaceAfter=No
+12	,	,	PUNCT	,	_	2	punct	_	start_char=1385|end_char=1386
+13	maybe	maybe	ADV	RB	_	17	advmod	_	start_char=1387|end_char=1392
+14	still	still	ADV	RB	_	17	advmod	_	start_char=1393|end_char=1398
+15	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux	_	start_char=1399|end_char=1401
+16	not	not	PART	RB	_	17	advmod	_	start_char=1402|end_char=1405
+17	have	have	VERB	VB	VerbForm=Inf	2	parataxis	_	start_char=1406|end_char=1410
+18	cheese	cheese	NOUN	NN	Number=Sing	17	obj	_	start_char=1411|end_char=1417|SpaceAfter=No
+19	.	.	PUNCT	.	_	2	punct	_	start_char=1417|end_char=1418
+
+# text = They will successed if they hold on their confidence.
+# sent_id = 23
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=1419|end_char=1423
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1424|end_char=1428
+3	successed	success	VERB	VB	VerbForm=Inf	0	root	_	start_char=1429|end_char=1438
+4	if	if	SCONJ	IN	_	6	mark	_	start_char=1439|end_char=1441
+5	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=1442|end_char=1446
+6	hold	hold	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	advcl	_	start_char=1447|end_char=1451
+7	on	on	ADP	IN	_	9	case	_	start_char=1452|end_char=1454
+8	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=1455|end_char=1460
+9	confidence	confidence	NOUN	NN	Number=Sing	6	obl	_	start_char=1461|end_char=1471|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=1471|end_char=1472|SpacesAfter=\n\n
+
+# text = The people can not stop when they already successed for something.
+# sent_id = 24
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1474|end_char=1477
+2	people	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1478|end_char=1484
+3	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1485|end_char=1488
+4	not	not	PART	RB	_	5	advmod	_	start_char=1489|end_char=1492
+5	stop	stop	VERB	VB	VerbForm=Inf	0	root	_	start_char=1493|end_char=1497
+6	when	when	ADV	WRB	PronType=Int	9	advmod	_	start_char=1498|end_char=1502
+7	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	9	nsubj	_	start_char=1503|end_char=1507
+8	already	already	ADV	RB	_	9	advmod	_	start_char=1508|end_char=1515
+9	successed	success	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	5	advcl	_	start_char=1516|end_char=1525
+10	for	for	ADP	IN	_	11	case	_	start_char=1526|end_char=1529
+11	something	something	PRON	NN	Number=Sing|PronType=Ind	9	obl	_	start_char=1530|end_char=1539|SpaceAfter=No
+12	.	.	PUNCT	.	_	5	punct	_	start_char=1539|end_char=1540
+
+# text = They still nedd work hard to continue, even there are tome risks in the future.
+# sent_id = 25
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=1541|end_char=1545
+2	still	still	ADV	RB	_	3	advmod	_	start_char=1546|end_char=1551
+3	nedd	nedd	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1552|end_char=1556
+4	work	work	NOUN	NN	Number=Sing	3	obj	_	start_char=1557|end_char=1561
+5	hard	hard	ADV	RB	Degree=Pos	3	advmod	_	start_char=1562|end_char=1566
+6	to	to	PART	TO	_	7	mark	_	start_char=1567|end_char=1569
+7	continue	continue	VERB	VB	VerbForm=Inf	5	advcl	_	start_char=1570|end_char=1578|SpaceAfter=No
+8	,	,	PUNCT	,	_	3	punct	_	start_char=1578|end_char=1579
+9	even	even	ADV	RB	_	11	advmod	_	start_char=1580|end_char=1584
+10	there	there	PRON	EX	_	11	expl	_	start_char=1585|end_char=1590
+11	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	parataxis	_	start_char=1591|end_char=1594
+12	tome	tome	NOUN	NN	Number=Sing	13	compound	_	start_char=1595|end_char=1599
+13	risks	risk	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=1600|end_char=1605
+14	in	in	ADP	IN	_	16	case	_	start_char=1606|end_char=1608|SpacesAfter=\s\s
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1610|end_char=1613
+16	future	future	NOUN	NN	Number=Sing	11	obl	_	start_char=1614|end_char=1620|SpaceAfter=No
+17	.	.	PUNCT	.	_	3	punct	_	start_char=1620|end_char=1621|SpaceAfter=No
+
+# text = But that can make people go the higher steps and more seccessful.
+# sent_id = 26
+1	But	but	CCONJ	CC	_	4	cc	_	start_char=1621|end_char=1624
+2	that	that	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=1625|end_char=1629
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1630|end_char=1633
+4	make	make	VERB	VB	VerbForm=Inf	0	root	_	start_char=1634|end_char=1638
+5	people	person	NOUN	NNS	Number=Plur	4	obj	_	start_char=1639|end_char=1645
+6	go	go	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=1646|end_char=1648|SpacesAfter=\s\s
+7	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1650|end_char=1653
+8	higher	high	ADJ	JJR	Degree=Cmp	9	amod	_	start_char=1654|end_char=1660
+9	steps	step	NOUN	NNS	Number=Plur	6	obj	_	start_char=1661|end_char=1666
+10	and	and	CCONJ	CC	_	12	cc	_	start_char=1667|end_char=1670
+11	more	more	ADV	RBR	Degree=Cmp	12	advmod	_	start_char=1671|end_char=1675
+12	seccessful	seccessful	ADJ	JJ	Degree=Pos	9	conj	_	start_char=1676|end_char=1686|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=1686|end_char=1687|SpaceAfter=No
+

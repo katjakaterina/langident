@@ -1,0 +1,411 @@
+# text = I neither agree, nor disagree with that statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=0|end_char=1
+2	neither	neither	DET	DT	_	3	advmod	_	start_char=2|end_char=9
+3	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=10|end_char=15|SpaceAfter=No
+4	,	,	PUNCT	,	_	6	punct	_	start_char=15|end_char=16
+5	nor	nor	CCONJ	CC	_	6	cc	_	start_char=17|end_char=20
+6	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=21|end_char=29
+7	with	with	ADP	IN	_	9	case	_	start_char=30|end_char=34
+8	that	that	DET	DT	Number=Sing|PronType=Dem	9	det	_	start_char=35|end_char=39
+9	statement	statement	NOUN	NN	Number=Sing	6	obl	_	start_char=40|end_char=49|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=49|end_char=50
+
+# text = I think actually both is important.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=51|end_char=52
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=53|end_char=58
+3	actually	actually	ADV	RB	_	6	advmod	_	start_char=59|end_char=67
+4	both	both	DET	DT	PronType=Art	6	nsubj	_	start_char=68|end_char=72
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=73|end_char=75
+6	important	important	ADJ	JJ	Degree=Pos	2	ccomp	_	start_char=76|end_char=85|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=85|end_char=86
+
+# text = Let me give a personal story that helped me getting a conclusion towards this question.
+# sent_id = 2
+1	Let	let	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=87|end_char=90
+2	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	1	obj	_	start_char=91|end_char=93
+3	give	give	VERB	VB	VerbForm=Inf	1	xcomp	_	start_char=94|end_char=98
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=99|end_char=100
+5	personal	personal	ADJ	JJ	Degree=Pos	6	amod	_	start_char=101|end_char=109
+6	story	story	NOUN	NN	Number=Sing	3	obj	_	start_char=110|end_char=115
+7	that	that	PRON	WDT	PronType=Rel	8	nsubj	_	start_char=116|end_char=120
+8	helped	help	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	6	acl:relcl	_	start_char=121|end_char=127
+9	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	8	obj	_	start_char=128|end_char=130
+10	getting	get	VERB	VBG	VerbForm=Ger	8	xcomp	_	start_char=131|end_char=138
+11	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=139|end_char=140
+12	conclusion	conclusion	NOUN	NN	Number=Sing	10	obj	_	start_char=141|end_char=151
+13	towards	towards	ADP	IN	_	15	case	_	start_char=152|end_char=159
+14	this	this	DET	DT	Number=Sing|PronType=Dem	15	det	_	start_char=160|end_char=164
+15	question	question	NOUN	NN	Number=Sing	12	nmod	_	start_char=165|end_char=173|SpaceAfter=No
+16	.	.	PUNCT	.	_	1	punct	_	start_char=173|end_char=174|SpacesAfter=\n\n
+
+# text = The problem is, if these days somebody is only sophisticated in facts and has not a lot of knowledge about the ideologically fundament among the facts he knows about, he will probably always have big problem to convince anyone else for a project or an idea.
+# sent_id = 3
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=176|end_char=179
+2	problem	problem	NOUN	NN	Number=Sing	36	nsubj:outer	_	start_char=180|end_char=187
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	cop	_	start_char=188|end_char=190|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=190|end_char=191
+5	if	if	SCONJ	IN	_	11	mark	_	start_char=192|end_char=194
+6	these	this	DET	DT	Number=Plur|PronType=Dem	7	det	_	start_char=195|end_char=200
+7	days	day	NOUN	NNS	Number=Plur	11	obl:tmod	_	start_char=201|end_char=205
+8	somebody	somebody	PRON	NN	Number=Sing|PronType=Ind	11	nsubj	_	start_char=206|end_char=214
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=215|end_char=217
+10	only	only	ADV	RB	_	11	advmod	_	start_char=218|end_char=222
+11	sophisticated	sophisticated	ADJ	JJ	Degree=Pos	36	advcl	_	start_char=223|end_char=236
+12	in	in	ADP	IN	_	13	case	_	start_char=237|end_char=239
+13	facts	fact	NOUN	NNS	Number=Plur	11	obl	_	start_char=240|end_char=245
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=246|end_char=249
+15	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	conj	_	start_char=250|end_char=253
+16	not	not	PART	RB	_	15	advmod	_	start_char=254|end_char=257
+17	a	a	DET	DT	Definite=Ind|PronType=Art	18	det	_	start_char=258|end_char=259
+18	lot	lot	NOUN	NN	Number=Sing	15	obj	_	start_char=260|end_char=263
+19	of	of	ADP	IN	_	20	case	_	start_char=264|end_char=266
+20	knowledge	knowledge	NOUN	NN	Number=Sing	18	nmod	_	start_char=267|end_char=276
+21	about	about	ADP	IN	_	24	case	_	start_char=277|end_char=282
+22	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=283|end_char=286
+23	ideologically	ideologically	ADV	RB	_	24	amod	_	start_char=287|end_char=300
+24	fundament	fundament	NOUN	NN	Number=Sing	20	nmod	_	start_char=301|end_char=310
+25	among	among	ADP	IN	_	27	case	_	start_char=311|end_char=316
+26	the	the	DET	DT	Definite=Def|PronType=Art	27	det	_	start_char=317|end_char=320
+27	facts	fact	NOUN	NNS	Number=Plur	24	nmod	_	start_char=321|end_char=326
+28	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	29	nsubj	_	start_char=327|end_char=329
+29	knows	know	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	acl:relcl	_	start_char=330|end_char=335
+30	about	about	ADP	IN	_	29	obl	_	start_char=336|end_char=341|SpaceAfter=No
+31	,	,	PUNCT	,	_	11	punct	_	start_char=341|end_char=342
+32	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	36	nsubj	_	start_char=343|end_char=345
+33	will	will	AUX	MD	VerbForm=Fin	36	aux	_	start_char=346|end_char=350
+34	probably	probably	ADV	RB	_	36	advmod	_	start_char=351|end_char=359
+35	always	always	ADV	RB	_	36	advmod	_	start_char=360|end_char=366
+36	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=367|end_char=371
+37	big	big	ADJ	JJ	Degree=Pos	38	amod	_	start_char=372|end_char=375
+38	problem	problem	NOUN	NN	Number=Sing	36	obj	_	start_char=376|end_char=383
+39	to	to	PART	TO	_	40	mark	_	start_char=384|end_char=386
+40	convince	convince	VERB	VB	VerbForm=Inf	38	acl	_	start_char=387|end_char=395
+41	anyone	anyone	PRON	NN	Number=Sing|PronType=Ind	40	iobj	_	start_char=396|end_char=402
+42	else	else	ADJ	JJ	Degree=Pos	41	amod	_	start_char=403|end_char=407
+43	for	for	ADP	IN	_	45	case	_	start_char=408|end_char=411
+44	a	a	DET	DT	Definite=Ind|PronType=Art	45	det	_	start_char=412|end_char=413
+45	project	project	NOUN	NN	Number=Sing	40	obl	_	start_char=414|end_char=421
+46	or	or	CCONJ	CC	_	48	cc	_	start_char=422|end_char=424
+47	an	a	DET	DT	Definite=Ind|PronType=Art	48	det	_	start_char=425|end_char=427
+48	idea	idea	NOUN	NN	Number=Sing	45	conj	_	start_char=428|end_char=432|SpaceAfter=No
+49	.	.	PUNCT	.	_	36	punct	_	start_char=432|end_char=433
+
+# text = The modern world leaves a lot of small niches to hide for people who pretend to have a lot of fact-knowledge and who in fact "did not red the newspapers".
+# sent_id = 4
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=434|end_char=437
+2	modern	modern	ADJ	JJ	Degree=Pos	3	amod	_	start_char=438|end_char=444
+3	world	world	NOUN	NN	Number=Sing	4	nsubj	_	start_char=445|end_char=450
+4	leaves	leave	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=451|end_char=457
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=458|end_char=459
+6	lot	lot	NOUN	NN	Number=Sing	4	obj	_	start_char=460|end_char=463
+7	of	of	ADP	IN	_	9	case	_	start_char=464|end_char=466
+8	small	small	ADJ	JJ	Degree=Pos	9	amod	_	start_char=467|end_char=472
+9	niches	niche	NOUN	NNS	Number=Plur	6	nmod	_	start_char=473|end_char=479
+10	to	to	PART	TO	_	11	mark	_	start_char=480|end_char=482
+11	hide	hide	VERB	VB	VerbForm=Inf	9	acl	_	start_char=483|end_char=487
+12	for	for	ADP	IN	_	13	case	_	start_char=488|end_char=491
+13	people	person	NOUN	NNS	Number=Plur	11	obl	_	start_char=492|end_char=498
+14	who	who	PRON	WP	PronType=Rel	15	nsubj	_	start_char=499|end_char=502
+15	pretend	pretend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	start_char=503|end_char=510
+16	to	to	PART	TO	_	17	mark	_	start_char=511|end_char=513
+17	have	have	VERB	VB	VerbForm=Inf	15	xcomp	_	start_char=514|end_char=518
+18	a	a	DET	DT	Definite=Ind|PronType=Art	19	det	_	start_char=519|end_char=520
+19	lot	lot	NOUN	NN	Number=Sing	17	obj	_	start_char=521|end_char=524
+20	of	of	ADP	IN	_	23	case	_	start_char=525|end_char=527
+21	fact	fact	NOUN	NN	Number=Sing	23	compound	_	start_char=528|end_char=532|SpaceAfter=No
+22	-	-	PUNCT	HYPH	_	23	punct	_	start_char=532|end_char=533|SpaceAfter=No
+23	knowledge	knowledge	NOUN	NN	Number=Sing	19	nmod	_	start_char=533|end_char=542
+24	and	and	CCONJ	CC	_	31	cc	_	start_char=543|end_char=546
+25	who	who	PRON	WP	PronType=Rel	31	nsubj	_	start_char=547|end_char=550
+26	in	in	ADP	IN	_	27	case	_	start_char=551|end_char=553
+27	fact	fact	NOUN	NN	Number=Sing	31	obl	_	start_char=554|end_char=558
+28	"	"	PUNCT	``	_	31	punct	_	start_char=559|end_char=560|SpaceAfter=No
+29	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	31	aux	_	start_char=560|end_char=563
+30	not	not	PART	RB	_	31	advmod	_	start_char=564|end_char=567
+31	red	red	VERB	VB	VerbForm=Inf	23	conj	_	start_char=568|end_char=571
+32	the	the	DET	DT	Definite=Def|PronType=Art	33	det	_	start_char=572|end_char=575
+33	newspapers	newspaper	NOUN	NNS	Number=Plur	31	obj	_	start_char=576|end_char=586|SpaceAfter=No
+34	"	"	PUNCT	''	_	31	punct	_	start_char=586|end_char=587|SpaceAfter=No
+35	.	.	PUNCT	.	_	4	punct	_	start_char=587|end_char=588|SpacesAfter=\s\n\n
+
+# text = Both cases are nothing to follow after.
+# sent_id = 5
+1	Both	both	DET	DT	_	2	det	_	start_char=591|end_char=595
+2	cases	case	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=596|end_char=601
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=602|end_char=605
+4	nothing	nothing	PRON	NN	Number=Sing|PronType=Neg	0	root	_	start_char=606|end_char=613
+5	to	to	PART	TO	_	6	mark	_	start_char=614|end_char=616
+6	follow	follow	VERB	VB	VerbForm=Inf	4	acl	_	start_char=617|end_char=623
+7	after	after	ADV	RB	_	6	advmod	_	start_char=624|end_char=629|SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	start_char=629|end_char=630
+
+# text = But, to tell this right at the beginning of the sentence, both cases are more theoretical-types of beings that in fact dont exist that way and I only use them to illuminate my point of view.
+# sent_id = 6
+1	But	but	CCONJ	CC	_	20	cc	_	start_char=631|end_char=634|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=634|end_char=635
+3	to	to	PART	TO	_	4	mark	_	start_char=636|end_char=638
+4	tell	tell	VERB	VB	VerbForm=Inf	20	advcl	_	start_char=639|end_char=643
+5	this	this	PRON	DT	Number=Sing|PronType=Dem	4	iobj	_	start_char=644|end_char=648
+6	right	right	ADV	RB	_	9	advmod	_	start_char=649|end_char=654
+7	at	at	ADP	IN	_	9	case	_	start_char=655|end_char=657
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=658|end_char=661
+9	beginning	beginning	NOUN	NN	Number=Sing	4	obl	_	start_char=662|end_char=671
+10	of	of	ADP	IN	_	12	case	_	start_char=672|end_char=674
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=675|end_char=678
+12	sentence	sentence	NOUN	NN	Number=Sing	9	nmod	_	start_char=679|end_char=687|SpaceAfter=No
+13	,	,	PUNCT	,	_	4	punct	_	start_char=687|end_char=688
+14	both	both	DET	DT	_	15	det	_	start_char=689|end_char=693
+15	cases	case	NOUN	NNS	Number=Plur	20	nsubj	_	start_char=694|end_char=699
+16	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	start_char=700|end_char=703
+17	more	more	ADV	RBR	Degree=Cmp	20	advmod	_	start_char=704|end_char=708
+18	theoretical	theoretical	ADJ	JJ	Degree=Pos	20	amod	_	start_char=709|end_char=720|SpaceAfter=No
+19	-	-	PUNCT	HYPH	_	20	punct	_	start_char=720|end_char=721|SpaceAfter=No
+20	types	type	NOUN	NNS	Number=Plur	0	root	_	start_char=721|end_char=726
+21	of	of	ADP	IN	_	22	case	_	start_char=727|end_char=729
+22	beings	being	NOUN	NNS	Number=Plur	20	nmod	_	start_char=730|end_char=736
+23	that	that	PRON	WDT	PronType=Rel	28	nsubj	_	start_char=737|end_char=741
+24	in	in	ADP	IN	_	25	case	_	start_char=742|end_char=744
+25	fact	fact	NOUN	NN	Number=Sing	28	obl	_	start_char=745|end_char=749
+26-27	dont	_	_	_	_	_	_	_	start_char=750|end_char=754
+26	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	28	aux	_	start_char=750|end_char=752
+27	nt	not	PART	RB	_	28	advmod	_	start_char=752|end_char=754
+28	exist	exist	VERB	VB	VerbForm=Inf	20	acl:relcl	_	start_char=755|end_char=760
+29	that	that	DET	DT	Number=Sing|PronType=Dem	30	det	_	start_char=761|end_char=765
+30	way	way	NOUN	NN	Number=Sing	28	obl:npmod	_	start_char=766|end_char=769
+31	and	and	CCONJ	CC	_	34	cc	_	start_char=770|end_char=773
+32	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	34	nsubj	_	start_char=774|end_char=775
+33	only	only	ADV	RB	_	34	advmod	_	start_char=776|end_char=780
+34	use	use	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	28	conj	_	start_char=781|end_char=784
+35	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	34	obj	_	start_char=785|end_char=789
+36	to	to	PART	TO	_	37	mark	_	start_char=790|end_char=792
+37	illuminate	illuminate	VERB	VB	VerbForm=Inf	34	advcl	_	start_char=793|end_char=803
+38	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	39	nmod:poss	_	start_char=804|end_char=806
+39	point	point	NOUN	NN	Number=Sing	37	obj	_	start_char=807|end_char=812
+40	of	of	ADP	IN	_	41	case	_	start_char=813|end_char=815
+41	view	view	NOUN	NN	Number=Sing	39	nmod	_	start_char=816|end_char=820|SpaceAfter=No
+42	.	.	PUNCT	.	_	20	punct	_	start_char=820|end_char=821
+
+# text = For example the former German Bundeskanzler Gerhard Schroeder was often called a big actor, a pretender.
+# sent_id = 7
+1	For	for	ADP	IN	_	2	case	_	start_char=822|end_char=825
+2	example	example	NOUN	NN	Number=Sing	11	obl	_	start_char=826|end_char=833
+3	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=834|end_char=837
+4	former	former	ADJ	JJ	Degree=Pos	6	amod	_	start_char=838|end_char=844
+5	German	German	ADJ	JJ	Degree=Pos	6	amod	_	start_char=845|end_char=851
+6	Bundeskanzler	Bundeskanzler	PROPN	NNP	Number=Sing	11	nsubj:pass	_	start_char=852|end_char=865
+7	Gerhard	Gerhard	PROPN	NNP	Number=Sing	6	flat	_	start_char=866|end_char=873
+8	Schroeder	Schroeder	PROPN	NNP	Number=Sing	6	flat	_	start_char=874|end_char=883
+9	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	11	aux:pass	_	start_char=884|end_char=887
+10	often	often	ADV	RB	_	11	advmod	_	start_char=888|end_char=893
+11	called	call	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=894|end_char=900
+12	a	a	DET	DT	Definite=Ind|PronType=Art	14	det	_	start_char=901|end_char=902
+13	big	big	ADJ	JJ	Degree=Pos	14	amod	_	start_char=903|end_char=906
+14	actor	actor	NOUN	NN	Number=Sing	11	xcomp	_	start_char=907|end_char=912|SpaceAfter=No
+15	,	,	PUNCT	,	_	17	punct	_	start_char=912|end_char=913
+16	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	_	start_char=914|end_char=915
+17	pretender	pretender	NOUN	NN	Number=Sing	14	appos	_	start_char=916|end_char=925|SpaceAfter=No
+18	.	.	PUNCT	.	_	11	punct	_	start_char=925|end_char=926
+
+# text = A lot of people where concinced, that he did not have much specific knowledge about political programms from his party or important parlamentary decisions.
+# sent_id = 8
+1	A	a	DET	DT	Definite=Ind|PronType=Art	2	det	_	start_char=927|end_char=928
+2	lot	lot	NOUN	NN	Number=Sing	0	root	_	start_char=929|end_char=932
+3	of	of	ADP	IN	_	4	case	_	start_char=933|end_char=935
+4	people	person	NOUN	NNS	Number=Plur	2	nmod	_	start_char=936|end_char=942
+5	where	where	ADV	WRB	PronType=Rel	6	advmod	_	start_char=943|end_char=948
+6	concinced	concinced	ADJ	JJ	Degree=Pos	4	acl:relcl	_	start_char=949|end_char=958|SpaceAfter=No
+7	,	,	PUNCT	,	_	12	punct	_	start_char=958|end_char=959
+8	that	that	SCONJ	IN	_	12	mark	_	start_char=960|end_char=964
+9	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	start_char=965|end_char=967
+10	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	12	aux	_	start_char=968|end_char=971|SpacesAfter=\s\s
+11	not	not	PART	RB	_	12	advmod	_	start_char=973|end_char=976|SpacesAfter=\s\s
+12	have	have	VERB	VB	VerbForm=Inf	2	parataxis	_	start_char=978|end_char=982
+13	much	much	ADJ	JJ	Degree=Pos	15	amod	_	start_char=983|end_char=987
+14	specific	specific	ADJ	JJ	Degree=Pos	15	amod	_	start_char=988|end_char=996
+15	knowledge	knowledge	NOUN	NN	Number=Sing	12	obj	_	start_char=997|end_char=1006
+16	about	about	ADP	IN	_	18	case	_	start_char=1007|end_char=1012
+17	political	political	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1013|end_char=1022
+18	programms	programm	NOUN	NNS	Number=Plur	15	nmod	_	start_char=1023|end_char=1032
+19	from	from	ADP	IN	_	21	case	_	start_char=1033|end_char=1037
+20	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	21	nmod:poss	_	start_char=1038|end_char=1041
+21	party	party	NOUN	NN	Number=Sing	18	nmod	_	start_char=1042|end_char=1047
+22	or	or	CCONJ	CC	_	25	cc	_	start_char=1048|end_char=1050
+23	important	important	ADJ	JJ	Degree=Pos	25	amod	_	start_char=1051|end_char=1060
+24	parlamentary	parlamentary	ADJ	JJ	Degree=Pos	25	amod	_	start_char=1061|end_char=1073
+25	decisions	decision	NOUN	NNS	Number=Plur	21	conj	_	start_char=1074|end_char=1083|SpaceAfter=No
+26	.	.	PUNCT	.	_	2	punct	_	start_char=1083|end_char=1084
+
+# text = And in fact, I often thaught similary - until I met him one day.
+# sent_id = 9
+1	And	and	CCONJ	CC	_	7	cc	_	start_char=1085|end_char=1088
+2	in	in	ADP	IN	_	3	case	_	start_char=1089|end_char=1091
+3	fact	fact	NOUN	NN	Number=Sing	7	obl	_	start_char=1092|end_char=1096|SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	start_char=1096|end_char=1097
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=1098|end_char=1099
+6	often	often	ADV	RB	_	7	advmod	_	start_char=1100|end_char=1105
+7	thaught	think	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1106|end_char=1113
+8	similary	similary	NOUN	NN	Number=Sing	7	obj	_	start_char=1114|end_char=1122
+9	-	-	PUNCT	,	_	7	punct	_	start_char=1123|end_char=1124
+10	until	until	SCONJ	IN	_	12	mark	_	start_char=1125|end_char=1130
+11	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	start_char=1131|end_char=1132
+12	met	meet	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	7	advcl	_	start_char=1133|end_char=1136
+13	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	obj	_	start_char=1137|end_char=1140
+14	one	one	NUM	CD	NumForm=Word|NumType=Card	15	nummod	_	start_char=1141|end_char=1144
+15	day	day	NOUN	NN	Number=Sing	12	obl:tmod	_	start_char=1145|end_char=1148|SpaceAfter=No
+16	.	.	PUNCT	.	_	7	punct	_	start_char=1148|end_char=1149|SpacesAfter=\n\n
+
+# text = It was a rainy sunday and some freinds of mine and me where walking through the bars of Berlin.
+# sent_id = 10
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=1151|end_char=1153
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	cop	_	start_char=1154|end_char=1157
+3	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1158|end_char=1159
+4	rainy	rainy	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1160|end_char=1165
+5	sunday	Sunday	NOUN	NN	Number=Sing	0	root	_	start_char=1166|end_char=1172
+6	and	and	CCONJ	CC	_	8	cc	_	start_char=1173|end_char=1176
+7	some	some	DET	DT	_	8	det	_	start_char=1177|end_char=1181
+8	freinds	freind	NOUN	NNS	Number=Plur	5	conj	_	start_char=1182|end_char=1189
+9	of	of	ADP	IN	_	10	case	_	start_char=1190|end_char=1192
+10	mine	mine	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	nmod	_	start_char=1193|end_char=1197
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=1198|end_char=1201
+12	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	10	conj	_	start_char=1202|end_char=1204
+13	where	where	ADV	WRB	PronType=Rel	14	advmod	_	start_char=1205|end_char=1210
+14	walking	walk	VERB	VBG	VerbForm=Ger	8	acl	_	start_char=1211|end_char=1218
+15	through	through	ADP	IN	_	17	case	_	start_char=1219|end_char=1226
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=1227|end_char=1230
+17	bars	bar	NOUN	NNS	Number=Plur	14	obl	_	start_char=1231|end_char=1235
+18	of	of	ADP	IN	_	19	case	_	start_char=1236|end_char=1238
+19	Berlin	Berlin	PROPN	NNP	Number=Sing	17	nmod	_	start_char=1239|end_char=1245|SpaceAfter=No
+20	.	.	PUNCT	.	_	5	punct	_	start_char=1245|end_char=1246
+
+# text = Than Mr Schroeder suddenly stood at our table and asked If we knew where the toilet was.
+# sent_id = 11
+1	Than	then	SCONJ	IN	_	5	advmod	_	start_char=1247|end_char=1251
+2	Mr	Mr	PROPN	NNP	Number=Sing	5	nsubj	_	start_char=1252|end_char=1254
+3	Schroeder	Schroeder	PROPN	NNP	Number=Sing	2	flat	_	start_char=1255|end_char=1264
+4	suddenly	suddenly	ADV	RB	_	5	advmod	_	start_char=1265|end_char=1273
+5	stood	stand	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1274|end_char=1279
+6	at	at	ADP	IN	_	8	case	_	start_char=1280|end_char=1282
+7	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=1283|end_char=1286
+8	table	table	NOUN	NN	Number=Sing	5	obl	_	start_char=1287|end_char=1292
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=1293|end_char=1296
+10	asked	ask	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	conj	_	start_char=1297|end_char=1302
+11	If	if	SCONJ	IN	_	13	mark	_	start_char=1303|end_char=1305
+12	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	13	nsubj	_	start_char=1306|end_char=1308|SpacesAfter=\s\s
+13	knew	know	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	10	ccomp	_	start_char=1310|end_char=1314
+14	where	where	ADV	WRB	PronType=Int	13	ccomp	_	start_char=1315|end_char=1320
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1321|end_char=1324
+16	toilet	toilet	NOUN	NN	Number=Sing	14	nsubj	_	start_char=1325|end_char=1331
+17	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	14	cop	_	start_char=1332|end_char=1335|SpaceAfter=No
+18	.	.	PUNCT	.	_	5	punct	_	start_char=1335|end_char=1336
+
+# text = It followed what always follows, we drank, we laughed and we where talking about politics, as soon as he was back from the restroom.
+# sent_id = 12
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1337|end_char=1339
+2	followed	follow	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1340|end_char=1348
+3	what	what	PRON	WP	PronType=Rel	2	obj	_	start_char=1349|end_char=1353
+4	always	always	ADV	RB	_	5	advmod	_	start_char=1354|end_char=1360
+5	follows	follow	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	start_char=1361|end_char=1368|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=1368|end_char=1369
+7	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	8	nsubj	_	start_char=1370|end_char=1372
+8	drank	drink	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	2	parataxis	_	start_char=1373|end_char=1378|SpaceAfter=No
+9	,	,	PUNCT	,	_	11	punct	_	start_char=1378|end_char=1379
+10	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	11	nsubj	_	start_char=1380|end_char=1382
+11	laughed	laugh	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	8	parataxis	_	start_char=1383|end_char=1390
+12	and	and	CCONJ	CC	_	15	cc	_	start_char=1391|end_char=1394
+13	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	15	nsubj	_	start_char=1395|end_char=1397
+14	where	be	AUX	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	15	aux	_	start_char=1398|end_char=1403
+15	talking	talk	VERB	VBG	Tense=Pres|VerbForm=Part	11	conj	_	start_char=1404|end_char=1411
+16	about	about	ADP	IN	_	17	case	_	start_char=1412|end_char=1417
+17	politics	politics	NOUN	NNS	Number=Plur	15	obl	_	start_char=1418|end_char=1426|SpaceAfter=No
+18	,	,	PUNCT	,	_	20	punct	_	start_char=1426|end_char=1427
+19	as	as	ADV	RB	_	20	advmod	_	start_char=1428|end_char=1430
+20	soon	soon	ADV	RB	Degree=Pos	2	advmod	_	start_char=1431|end_char=1435
+21	as	as	SCONJ	IN	_	24	mark	_	start_char=1436|end_char=1438
+22	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	24	nsubj	_	start_char=1439|end_char=1441
+23	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	24	cop	_	start_char=1442|end_char=1445
+24	back	back	ADV	RB	_	20	advcl	_	start_char=1446|end_char=1450
+25	from	from	ADP	IN	_	27	case	_	start_char=1451|end_char=1455
+26	the	the	DET	DT	Definite=Def|PronType=Art	27	det	_	start_char=1456|end_char=1459
+27	restroom	restroom	NOUN	NN	Number=Sing	24	obl	_	start_char=1460|end_char=1468|SpaceAfter=No
+28	.	.	PUNCT	.	_	2	punct	_	start_char=1468|end_char=1469
+
+# text = But my personally lesson from that meeting was -
+# sent_id = 13
+1	But	but	CCONJ	CC	_	8	cc	_	start_char=1470|end_char=1473
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=1474|end_char=1476
+3	personally	personally	ADV	RB	_	4	advmod	_	start_char=1477|end_char=1487
+4	lesson	lesson	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1488|end_char=1494
+5	from	from	ADP	IN	_	7	case	_	start_char=1495|end_char=1499
+6	that	that	DET	DT	Number=Sing|PronType=Dem	7	det	_	start_char=1500|end_char=1504
+7	meeting	meeting	NOUN	NN	Number=Sing	4	nmod	_	start_char=1505|end_char=1512
+8	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1513|end_char=1516
+9	-	-	PUNCT	,	_	8	punct	_	start_char=1517|end_char=1518
+
+# text = If somebody is able to make a successfull carreer, where ever that happens, he needs to understand fundamentall ideas and concepts at first - and than he has to know facts.
+# sent_id = 14
+1	If	if	SCONJ	IN	_	4	mark	_	start_char=1519|end_char=1521
+2	somebody	somebody	PRON	NN	Number=Sing|PronType=Ind	4	nsubj	_	start_char=1522|end_char=1530
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=1531|end_char=1533
+4	able	able	ADJ	JJ	Degree=Pos	17	advcl	_	start_char=1534|end_char=1538
+5	to	to	PART	TO	_	6	mark	_	start_char=1539|end_char=1541
+6	make	make	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=1542|end_char=1546
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=1547|end_char=1548
+8	successfull	successfull	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1549|end_char=1560
+9	carreer	carreer	NOUN	NN	Number=Sing	6	obj	_	start_char=1561|end_char=1568|SpaceAfter=No
+10	,	,	PUNCT	,	_	14	punct	_	start_char=1568|end_char=1569
+11	where	where	ADV	WRB	PronType=Int	14	advmod	_	start_char=1570|end_char=1575
+12	ever	ever	ADV	RB	_	14	advmod	_	start_char=1576|end_char=1580
+13	that	that	PRON	DT	Number=Sing|PronType=Dem	14	nsubj	_	start_char=1581|end_char=1585
+14	happens	happen	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	start_char=1586|end_char=1593|SpaceAfter=No
+15	,	,	PUNCT	,	_	4	punct	_	start_char=1593|end_char=1594
+16	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	start_char=1595|end_char=1597
+17	needs	need	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1598|end_char=1603
+18	to	to	PART	TO	_	19	mark	_	start_char=1604|end_char=1606
+19	understand	understand	VERB	VB	VerbForm=Inf	17	xcomp	_	start_char=1607|end_char=1617
+20	fundamentall	fundamentall	ADJ	JJ	Degree=Pos	21	amod	_	start_char=1618|end_char=1630
+21	ideas	idea	NOUN	NNS	Number=Plur	19	obj	_	start_char=1631|end_char=1636
+22	and	and	CCONJ	CC	_	23	cc	_	start_char=1637|end_char=1640
+23	concepts	concept	NOUN	NNS	Number=Plur	21	conj	_	start_char=1641|end_char=1649
+24	at	at	ADP	IN	_	25	case	_	start_char=1650|end_char=1652
+25	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	19	obl	_	start_char=1653|end_char=1658
+26	-	-	PUNCT	,	_	30	punct	_	start_char=1659|end_char=1660
+27	and	and	CCONJ	CC	_	30	cc	_	start_char=1661|end_char=1664
+28	than	than	SCONJ	IN	_	30	mark	_	start_char=1665|end_char=1669
+29	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	30	nsubj	_	start_char=1670|end_char=1672
+30	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	conj	_	start_char=1673|end_char=1676
+31	to	to	PART	TO	_	32	mark	_	start_char=1677|end_char=1679
+32	know	know	VERB	VB	VerbForm=Inf	30	xcomp	_	start_char=1680|end_char=1684
+33	facts	fact	NOUN	NNS	Number=Plur	32	obj	_	start_char=1685|end_char=1690|SpaceAfter=No
+34	.	.	PUNCT	.	_	17	punct	_	start_char=1690|end_char=1691
+
+# text = Mr Schroeder impressed us all absolutely because of his the huge flood of facts, that so called "pretender" could tell us about.
+# sent_id = 15
+1	Mr	Mr	PROPN	NNP	Number=Sing	3	nsubj	_	start_char=1692|end_char=1694
+2	Schroeder	Schroeder	PROPN	NNP	Number=Sing	1	flat	_	start_char=1695|end_char=1704
+3	impressed	impress	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1705|end_char=1714
+4	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	3	obj	_	start_char=1715|end_char=1717
+5	all	all	DET	DT	_	4	det	_	start_char=1718|end_char=1721
+6	absolutely	absolutely	ADV	RB	_	12	advmod	_	start_char=1722|end_char=1732
+7	because	because	ADP	IN	_	12	case	_	start_char=1733|end_char=1740
+8	of	of	ADP	IN	_	7	fixed	_	start_char=1741|end_char=1743
+9	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=1744|end_char=1747
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1748|end_char=1751
+11	huge	huge	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1752|end_char=1756
+12	flood	flood	NOUN	NN	Number=Sing	3	obl	_	start_char=1757|end_char=1762
+13	of	of	ADP	IN	_	14	case	_	start_char=1763|end_char=1765
+14	facts	fact	NOUN	NNS	Number=Plur	12	nmod	_	start_char=1766|end_char=1771|SpaceAfter=No
+15	,	,	PUNCT	,	_	23	punct	_	start_char=1771|end_char=1772
+16	that	that	SCONJ	IN	_	23	mark	_	start_char=1773|end_char=1777
+17	so	so	ADV	RB	_	18	advmod	_	start_char=1778|end_char=1780
+18	called	call	VERB	VBN	Tense=Past|VerbForm=Part	23	csubj	_	start_char=1781|end_char=1787
+19	"	"	PUNCT	``	_	20	punct	_	start_char=1788|end_char=1789|SpaceAfter=No
+20	pretender	pretender	NOUN	NN	Number=Sing	18	xcomp	_	start_char=1789|end_char=1798|SpaceAfter=No
+21	"	"	PUNCT	''	_	20	punct	_	start_char=1798|end_char=1799
+22	could	could	AUX	MD	VerbForm=Fin	23	aux	_	start_char=1800|end_char=1805
+23	tell	tell	VERB	VB	VerbForm=Inf	12	acl:relcl	_	start_char=1806|end_char=1810
+24	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	23	iobj	_	start_char=1811|end_char=1813
+25	about	about	ADP	IN	_	23	obl	_	start_char=1814|end_char=1819|SpaceAfter=No
+26	.	.	PUNCT	.	_	3	punct	_	start_char=1819|end_char=1820|SpaceAfter=No
+

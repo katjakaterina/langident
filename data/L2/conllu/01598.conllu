@@ -1,0 +1,610 @@
+# text = 'Failure is the stepping stone of success".
+# sent_id = 0
+1	'	'	PUNCT	``	_	6	punct	_	start_char=1|end_char=2|SpaceAfter=No|SpacesBefore=\t
+2	Failure	failure	NOUN	NN	Number=Sing	6	nsubj	_	start_char=2|end_char=9
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=10|end_char=12
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=13|end_char=16
+5	stepping	step	NOUN	NN	Number=Sing	6	amod	_	start_char=17|end_char=25
+6	stone	stone	NOUN	NN	Number=Sing	0	root	_	start_char=26|end_char=31
+7	of	of	ADP	IN	_	8	case	_	start_char=32|end_char=34
+8	success	success	NOUN	NN	Number=Sing	6	nmod	_	start_char=35|end_char=42|SpaceAfter=No
+9	"	"	PUNCT	''	_	6	punct	_	start_char=42|end_char=43|SpaceAfter=No
+10	.	.	PUNCT	.	_	6	punct	_	start_char=43|end_char=44
+
+# text = Success stands on four pillars.
+# sent_id = 1
+1	Success	success	NOUN	NN	Number=Sing	2	nsubj	_	start_char=45|end_char=52
+2	stands	stand	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=53|end_char=59
+3	on	on	ADP	IN	_	5	case	_	start_char=60|end_char=62
+4	four	four	NUM	CD	NumForm=Word|NumType=Card	5	nummod	_	start_char=63|end_char=67
+5	pillars	pillar	NOUN	NNS	Number=Plur	2	obl	_	start_char=68|end_char=75|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=75|end_char=76
+
+# text = They are efforts, risk, determination and dedication.
+# sent_id = 2
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=77|end_char=81
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=82|end_char=85|SpacesAfter=\s\s
+3	efforts	effort	NOUN	NNS	Number=Plur	0	root	_	start_char=87|end_char=94|SpaceAfter=No
+4	,	,	PUNCT	,	_	5	punct	_	start_char=94|end_char=95|SpacesAfter=\s\s
+5	risk	risk	NOUN	NN	Number=Sing	3	conj	_	start_char=97|end_char=101|SpaceAfter=No
+6	,	,	PUNCT	,	_	7	punct	_	start_char=101|end_char=102
+7	determination	determination	NOUN	NN	Number=Sing	3	conj	_	start_char=103|end_char=116
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=117|end_char=120
+9	dedication	dedication	NOUN	NN	Number=Sing	3	conj	_	start_char=121|end_char=131|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=131|end_char=132
+
+# text = Without these factors it cannot be achieved.
+# sent_id = 3
+1	Without	without	ADP	IN	_	3	case	_	start_char=133|end_char=140
+2	these	this	DET	DT	Number=Plur|PronType=Dem	3	det	_	start_char=141|end_char=146
+3	factors	factor	NOUN	NNS	Number=Plur	8	obl	_	start_char=147|end_char=154
+4	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	8	nsubj:pass	_	start_char=155|end_char=157
+5-6	cannot	_	_	_	_	_	_	_	start_char=158|end_char=164
+5	can	can	AUX	MD	VerbForm=Fin	8	aux	_	start_char=158|end_char=161
+6	not	not	PART	RB	_	8	advmod	_	start_char=161|end_char=164
+7	be	be	AUX	VB	VerbForm=Inf	8	aux:pass	_	start_char=165|end_char=167
+8	achieved	achieve	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=168|end_char=176|SpaceAfter=No
+9	.	.	PUNCT	.	_	8	punct	_	start_char=176|end_char=177|SpaceAfter=No
+
+# text = As a coin has two faces, even there are two faces to acheive success.
+# sent_id = 4
+1	As	as	SCONJ	IN	_	4	mark	_	start_char=177|end_char=179
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=180|end_char=181
+3	coin	coin	NOUN	NN	Number=Sing	4	nsubj	_	start_char=182|end_char=186
+4	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=187|end_char=190
+5	two	two	NUM	CD	NumForm=Word|NumType=Card	6	nummod	_	start_char=191|end_char=194
+6	faces	face	NOUN	NNS	Number=Plur	4	obj	_	start_char=195|end_char=200|SpaceAfter=No
+7	,	,	PUNCT	,	_	4	punct	_	start_char=200|end_char=201
+8	even	even	ADV	RB	_	10	advmod	_	start_char=202|end_char=206
+9	there	there	PRON	EX	_	10	expl	_	start_char=207|end_char=212
+10	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=213|end_char=216
+11	two	two	NUM	CD	NumForm=Word|NumType=Card	12	nummod	_	start_char=217|end_char=220
+12	faces	face	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=221|end_char=226
+13	to	to	PART	TO	_	14	mark	_	start_char=227|end_char=229
+14	acheive	acheive	VERB	VB	VerbForm=Inf	12	acl	_	start_char=230|end_char=237
+15	success	success	NOUN	NN	Number=Sing	14	obj	_	start_char=238|end_char=245|SpaceAfter=No
+16	.	.	PUNCT	.	_	10	punct	_	start_char=245|end_char=246|SpacesAfter=\s\n\s\s\s\s\s\s\s\s\s\s\s\s\s\s
+
+# text = One face of achieving success is by playing safe.
+# sent_id = 5
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	2	nummod	_	start_char=262|end_char=265
+2	face	face	NOUN	NN	Number=Sing	8	nsubj:outer	_	start_char=266|end_char=270
+3	of	of	SCONJ	IN	_	4	mark	_	start_char=271|end_char=273
+4	achieving	achieve	VERB	VBG	VerbForm=Ger	2	acl	_	start_char=274|end_char=283
+5	success	success	NOUN	NN	Number=Sing	4	obj	_	start_char=284|end_char=291
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=292|end_char=294
+7	by	by	SCONJ	IN	_	8	mark	_	start_char=295|end_char=297
+8	playing	play	VERB	VBG	VerbForm=Ger	0	root	_	start_char=298|end_char=305
+9	safe	safe	ADJ	JJ	Degree=Pos	8	xcomp	_	start_char=306|end_char=310|SpaceAfter=No
+10	.	.	PUNCT	.	_	8	punct	_	start_char=310|end_char=311
+
+# text = Look for the companies which have already flourished , became popular.
+# sent_id = 6
+1	Look	look	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=312|end_char=316
+2	for	for	ADP	IN	_	4	case	_	start_char=317|end_char=320
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=321|end_char=324
+4	companies	company	NOUN	NNS	Number=Plur	1	obl	_	start_char=325|end_char=334
+5	which	which	PRON	WDT	PronType=Rel	8	nsubj	_	start_char=335|end_char=340
+6	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	aux	_	start_char=341|end_char=345
+7	already	already	ADV	RB	_	8	advmod	_	start_char=346|end_char=353
+8	flourished	flourish	VERB	VBN	Tense=Past|VerbForm=Part	4	acl:relcl	_	start_char=354|end_char=364
+9	,	,	PUNCT	,	_	10	punct	_	start_char=365|end_char=366
+10	became	become	VERB	VBD	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	1	parataxis	_	start_char=367|end_char=373
+11	popular	popular	ADJ	JJ	Degree=Pos	10	xcomp	_	start_char=374|end_char=381|SpaceAfter=No
+12	.	.	PUNCT	.	_	1	punct	_	start_char=381|end_char=382
+
+# text = Obtain farchise of the company and open a new outlet.
+# sent_id = 7
+1	Obtain	obtain	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=383|end_char=389
+2	farchise	farchise	NOUN	NN	Number=Sing	1	obj	_	start_char=390|end_char=398
+3	of	of	ADP	IN	_	5	case	_	start_char=399|end_char=401
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=402|end_char=405
+5	company	company	NOUN	NN	Number=Sing	2	nmod	_	start_char=406|end_char=413
+6	and	and	CCONJ	CC	_	7	cc	_	start_char=414|end_char=417
+7	open	open	VERB	VB	Mood=Imp|VerbForm=Fin	1	conj	_	start_char=418|end_char=422
+8	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=423|end_char=424
+9	new	new	ADJ	JJ	Degree=Pos	10	amod	_	start_char=425|end_char=428
+10	outlet	outlet	NOUN	NN	Number=Sing	7	obj	_	start_char=429|end_char=435|SpaceAfter=No
+11	.	.	PUNCT	.	_	1	punct	_	start_char=435|end_char=436
+
+# text = By doing this we can not only get out of risk but also make profits as early as possible.
+# sent_id = 8
+1	By	by	SCONJ	IN	_	2	mark	_	start_char=437|end_char=439
+2	doing	do	VERB	VBG	VerbForm=Ger	8	advcl	_	start_char=440|end_char=445
+3	this	this	PRON	DT	Number=Sing|PronType=Dem	2	obj	_	start_char=446|end_char=450
+4	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	8	nsubj	_	start_char=451|end_char=453
+5	can	can	AUX	MD	VerbForm=Fin	8	aux	_	start_char=454|end_char=457
+6	not	not	PART	RB	_	8	advmod	_	start_char=458|end_char=461
+7	only	only	ADV	RB	_	8	advmod	_	start_char=462|end_char=466
+8	get	get	VERB	VB	VerbForm=Inf	0	root	_	start_char=467|end_char=470
+9	out	out	ADP	IN	_	11	case	_	start_char=471|end_char=474
+10	of	of	ADP	IN	_	11	case	_	start_char=475|end_char=477
+11	risk	risk	NOUN	NN	Number=Sing	8	obl	_	start_char=478|end_char=482
+12	but	but	CCONJ	CC	_	14	cc	_	start_char=483|end_char=486
+13	also	also	ADV	RB	_	14	advmod	_	start_char=487|end_char=491
+14	make	make	VERB	VB	VerbForm=Inf	8	conj	_	start_char=492|end_char=496
+15	profits	profit	NOUN	NNS	Number=Plur	14	obj	_	start_char=497|end_char=504
+16	as	as	ADV	RB	_	17	advmod	_	start_char=505|end_char=507
+17	early	early	ADV	RB	Degree=Pos	14	advmod	_	start_char=508|end_char=513
+18	as	as	SCONJ	IN	_	19	mark	_	start_char=514|end_char=516
+19	possible	possible	ADJ	JJ	Degree=Pos	17	advcl	_	start_char=517|end_char=525|SpaceAfter=No
+20	.	.	PUNCT	.	_	8	punct	_	start_char=525|end_char=526
+
+# text = But we need to follow some prerequisites requested by the original company.
+# sent_id = 9
+1	But	but	CCONJ	CC	_	3	cc	_	start_char=527|end_char=530
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=531|end_char=533
+3	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=534|end_char=538
+4	to	to	PART	TO	_	5	mark	_	start_char=539|end_char=541
+5	follow	follow	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=542|end_char=548
+6	some	some	DET	DT	_	7	det	_	start_char=549|end_char=553
+7	prerequisites	prerequisite	NOUN	NNS	Number=Plur	5	obj	_	start_char=554|end_char=567
+8	requested	request	VERB	VBN	Tense=Past|VerbForm=Part	7	acl	_	start_char=568|end_char=577
+9	by	by	ADP	IN	_	12	case	_	start_char=578|end_char=580
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=581|end_char=584
+11	original	original	ADJ	JJ	Degree=Pos	12	amod	_	start_char=585|end_char=593
+12	company	company	NOUN	NN	Number=Sing	8	obl	_	start_char=594|end_char=601|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=601|end_char=602
+
+# text = The office and the organisational structure should resemble the original company.
+# sent_id = 10
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=603|end_char=606
+2	office	office	NOUN	NN	Number=Sing	8	nsubj	_	start_char=607|end_char=613
+3	and	and	CCONJ	CC	_	6	cc	_	start_char=614|end_char=617
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=618|end_char=621
+5	organisational	organisational	ADJ	JJ	Degree=Pos	6	amod	_	start_char=622|end_char=636
+6	structure	structure	NOUN	NN	Number=Sing	2	conj	_	start_char=637|end_char=646
+7	should	should	AUX	MD	VerbForm=Fin	8	aux	_	start_char=647|end_char=653
+8	resemble	resemble	VERB	VB	VerbForm=Inf	0	root	_	start_char=654|end_char=662
+9	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=663|end_char=666
+10	original	original	ADJ	JJ	Degree=Pos	11	amod	_	start_char=667|end_char=675
+11	company	company	NOUN	NN	Number=Sing	8	obj	_	start_char=676|end_char=683|SpaceAfter=No
+12	.	.	PUNCT	.	_	8	punct	_	start_char=683|end_char=684|SpacesAfter=\n\t
+
+# text = For example Maruthi company taking the franchise of Suziki company of japan.
+# sent_id = 11
+1	For	for	ADP	IN	_	2	case	_	start_char=686|end_char=689
+2	example	example	NOUN	NN	Number=Sing	5	obl	_	start_char=690|end_char=697|SpacesAfter=\s\s
+3	Maruthi	Maruthi	PROPN	NNP	Number=Sing	4	compound	_	start_char=699|end_char=706
+4	company	company	NOUN	NN	Number=Sing	5	nsubj	_	start_char=707|end_char=714
+5	taking	take	VERB	VBG	VerbForm=Ger	0	root	_	start_char=715|end_char=721
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=722|end_char=725
+7	franchise	franchise	NOUN	NN	Number=Sing	5	obj	_	start_char=726|end_char=735
+8	of	of	ADP	IN	_	10	case	_	start_char=736|end_char=738
+9	Suziki	Suziki	PROPN	NNP	Number=Sing	10	compound	_	start_char=739|end_char=745
+10	company	company	NOUN	NN	Number=Sing	7	nmod	_	start_char=746|end_char=753
+11	of	of	ADP	IN	_	12	case	_	start_char=754|end_char=756
+12	japan	japan	PROPN	NNP	Number=Sing	10	nmod	_	start_char=757|end_char=762|SpaceAfter=No
+13	.	.	PUNCT	.	_	5	punct	_	start_char=762|end_char=763
+
+# text = As they used the brand name of Suzuki which was then the most reliable automobile in the world maruthi company bacame successful.
+# sent_id = 12
+1	As	as	SCONJ	IN	_	3	mark	_	start_char=764|end_char=766
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=767|end_char=771
+3	used	use	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	22	advcl	_	start_char=772|end_char=776
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=777|end_char=780
+5	brand	brand	NOUN	NN	Number=Sing	6	compound	_	start_char=781|end_char=786
+6	name	name	NOUN	NN	Number=Sing	3	obj	_	start_char=787|end_char=791
+7	of	of	ADP	IN	_	8	case	_	start_char=792|end_char=794
+8	Suzuki	Suzuki	PROPN	NNP	Number=Sing	6	nmod	_	start_char=795|end_char=801
+9	which	which	PRON	WDT	PronType=Rel	15	nsubj	_	start_char=802|end_char=807
+10	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	15	cop	_	start_char=808|end_char=811
+11	then	then	ADV	RB	PronType=Dem	15	advmod	_	start_char=812|end_char=816
+12	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=817|end_char=820
+13	most	most	ADV	RBS	Degree=Sup	14	advmod	_	start_char=821|end_char=825
+14	reliable	reliable	ADJ	JJ	Degree=Pos	15	amod	_	start_char=826|end_char=834
+15	automobile	automobile	NOUN	NN	Number=Sing	6	acl:relcl	_	start_char=835|end_char=845
+16	in	in	ADP	IN	_	18	case	_	start_char=846|end_char=848
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=849|end_char=852
+18	world	world	NOUN	NN	Number=Sing	15	nmod	_	start_char=853|end_char=858
+19	maruthi	maruthi	PROPN	NNP	Number=Sing	20	compound	_	start_char=859|end_char=866
+20	company	company	NOUN	NN	Number=Sing	21	compound	_	start_char=867|end_char=874
+21	bacame	bacame	NOUN	NN	Number=Sing	22	nsubj	_	start_char=875|end_char=881
+22	successful	successful	ADJ	JJ	Degree=Pos	0	root	_	start_char=882|end_char=892|SpaceAfter=No
+23	.	.	PUNCT	.	_	22	punct	_	start_char=892|end_char=893
+
+# text = They had introduced Indias first small car Maruthi Suzuki 800 which has beaten all existing models then.
+# sent_id = 13
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=894|end_char=898
+2	had	have	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	3	aux	_	start_char=899|end_char=902
+3	introduced	introduce	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=903|end_char=913
+4	Indias	Indias	PROPN	NNP	Number=Sing	7	compound	_	start_char=914|end_char=920
+5	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	7	amod	_	start_char=921|end_char=926
+6	small	small	ADJ	JJ	Degree=Pos	7	amod	_	start_char=927|end_char=932
+7	car	car	NOUN	NN	Number=Sing	8	compound	_	start_char=933|end_char=936
+8	Maruthi	Maruthi	PROPN	NNP	Number=Sing	3	obj	_	start_char=937|end_char=944
+9	Suzuki	Suzuki	PROPN	NNP	Number=Sing	8	flat	_	start_char=945|end_char=951
+10	800	800	NUM	CD	NumForm=Digit|NumType=Card	9	nummod	_	start_char=952|end_char=955
+11	which	which	PRON	WDT	PronType=Rel	13	nsubj	_	start_char=956|end_char=961
+12	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=962|end_char=965
+13	beaten	beat	VERB	VBN	Tense=Past|VerbForm=Part	9	acl:relcl	_	start_char=966|end_char=972
+14	all	all	DET	DT	_	16	det	_	start_char=973|end_char=976
+15	existing	exist	VERB	VBG	VerbForm=Ger	16	amod	_	start_char=977|end_char=985
+16	models	model	NOUN	NNS	Number=Plur	13	obj	_	start_char=986|end_char=992
+17	then	then	ADV	RB	PronType=Dem	13	advmod	_	start_char=993|end_char=997|SpaceAfter=No
+18	.	.	PUNCT	.	_	3	punct	_	start_char=997|end_char=998
+
+# text = Thus it can be said that successful people can acieve success by not taking risk.
+# sent_id = 14
+1	Thus	thus	ADV	RB	_	5	advmod	_	start_char=999|end_char=1003
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	expl	_	start_char=1004|end_char=1006
+3	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1007|end_char=1010
+4	be	be	AUX	VB	VerbForm=Inf	5	aux:pass	_	start_char=1011|end_char=1013
+5	said	say	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1014|end_char=1018
+6	that	that	SCONJ	IN	_	10	mark	_	start_char=1019|end_char=1023
+7	successful	successful	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1024|end_char=1034
+8	people	person	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=1035|end_char=1041
+9	can	can	AUX	MD	VerbForm=Fin	10	aux	_	start_char=1042|end_char=1045
+10	acieve	acieve	VERB	VB	VerbForm=Inf	5	csubj:pass	_	start_char=1046|end_char=1052
+11	success	success	NOUN	NN	Number=Sing	10	obj	_	start_char=1053|end_char=1060
+12	by	by	SCONJ	IN	_	14	mark	_	start_char=1061|end_char=1063
+13	not	not	PART	RB	_	14	advmod	_	start_char=1064|end_char=1067
+14	taking	take	VERB	VBG	VerbForm=Ger	10	advcl	_	start_char=1068|end_char=1074
+15	risk	risk	NOUN	NN	Number=Sing	14	obj	_	start_char=1075|end_char=1079|SpaceAfter=No
+16	.	.	PUNCT	.	_	5	punct	_	start_char=1079|end_char=1080|SpacesAfter=\n\t
+
+# text = Adding to the above example, one more example can be quoted.
+# sent_id = 15
+1	Adding	add	VERB	VBG	VerbForm=Ger	12	advcl	_	start_char=1082|end_char=1088
+2	to	to	ADP	IN	_	5	case	_	start_char=1089|end_char=1091
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1092|end_char=1095
+4	above	above	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1096|end_char=1101
+5	example	example	NOUN	NN	Number=Sing	1	obl	_	start_char=1102|end_char=1109|SpaceAfter=No
+6	,	,	PUNCT	,	_	1	punct	_	start_char=1109|end_char=1110
+7	one	one	NUM	CD	NumForm=Word|NumType=Card	9	nummod	_	start_char=1111|end_char=1114
+8	more	more	ADJ	JJR	Degree=Cmp	9	amod	_	start_char=1115|end_char=1119
+9	example	example	NOUN	NN	Number=Sing	12	nsubj:pass	_	start_char=1120|end_char=1127
+10	can	can	AUX	MD	VerbForm=Fin	12	aux	_	start_char=1128|end_char=1131
+11	be	be	AUX	VB	VerbForm=Inf	12	aux:pass	_	start_char=1132|end_char=1134
+12	quoted	quote	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1135|end_char=1141|SpaceAfter=No
+13	.	.	PUNCT	.	_	12	punct	_	start_char=1141|end_char=1142
+
+# text = let us take Pizza Hut.
+# sent_id = 16
+1	let	let	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=1143|end_char=1146
+2	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	1	obj	_	start_char=1147|end_char=1149
+3	take	take	VERB	VB	VerbForm=Inf	1	xcomp	_	start_char=1150|end_char=1154
+4	Pizza	Pizza	PROPN	NNP	Number=Sing	5	compound	_	start_char=1155|end_char=1160
+5	Hut	Hut	PROPN	NNP	Number=Sing	3	obj	_	start_char=1161|end_char=1164|SpaceAfter=No
+6	.	.	PUNCT	.	_	1	punct	_	start_char=1164|end_char=1165
+
+# text = The company is located in The United States.
+# sent_id = 17
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1166|end_char=1169
+2	company	company	NOUN	NN	Number=Sing	4	nsubj:pass	_	start_char=1170|end_char=1177
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	start_char=1178|end_char=1180
+4	located	locate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1181|end_char=1188
+5	in	in	ADP	IN	_	8	case	_	start_char=1189|end_char=1191
+6	The	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1192|end_char=1195
+7	United	United	ADJ	NNP	Degree=Pos	8	amod	_	start_char=1196|end_char=1202
+8	States	State	PROPN	NNPS	Number=Plur	4	obl	_	start_char=1203|end_char=1209|SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	start_char=1209|end_char=1210
+
+# text = The franchise has been taken to set up the same in India.
+# sent_id = 18
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1211|end_char=1214
+2	franchise	franchise	NOUN	NN	Number=Sing	5	nsubj:pass	_	start_char=1215|end_char=1224
+3	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=1225|end_char=1228
+4	been	be	AUX	VBN	Tense=Past|VerbForm=Part	5	aux:pass	_	start_char=1229|end_char=1233
+5	taken	take	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1234|end_char=1239
+6	to	to	PART	TO	_	7	mark	_	start_char=1240|end_char=1242
+7	set	set	VERB	VB	VerbForm=Inf	5	advcl	_	start_char=1243|end_char=1246
+8	up	up	ADP	RP	_	7	compound:prt	_	start_char=1247|end_char=1249
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=1250|end_char=1253
+10	same	same	ADJ	JJ	Degree=Pos	7	obj	_	start_char=1254|end_char=1258
+11	in	in	ADP	IN	_	12	case	_	start_char=1259|end_char=1261
+12	India	India	PROPN	NNP	Number=Sing	7	obl	_	start_char=1262|end_char=1267|SpaceAfter=No
+13	.	.	PUNCT	.	_	5	punct	_	start_char=1267|end_char=1268
+
+# text = Within two years of time, in all metrpolitan cities branches have been opened and they are running successfully.
+# sent_id = 19
+1	Within	within	ADP	IN	_	3	case	_	start_char=1269|end_char=1275
+2	two	two	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=1276|end_char=1279
+3	years	year	NOUN	NNS	Number=Plur	14	obl	_	start_char=1280|end_char=1285
+4	of	of	ADP	IN	_	5	case	_	start_char=1286|end_char=1288
+5	time	time	NOUN	NN	Number=Sing	3	nmod	_	start_char=1289|end_char=1293|SpaceAfter=No
+6	,	,	PUNCT	,	_	14	punct	_	start_char=1293|end_char=1294
+7	in	in	ADP	IN	_	11	case	_	start_char=1295|end_char=1297
+8	all	all	DET	DT	_	11	det	_	start_char=1298|end_char=1301
+9	metrpolitan	metrpolitan	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1302|end_char=1313
+10	cities	city	NOUN	NNS	Number=Plur	11	compound	_	start_char=1314|end_char=1320
+11	branches	branch	NOUN	NNS	Number=Plur	14	nsubj:pass	_	start_char=1321|end_char=1329
+12	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=1330|end_char=1334
+13	been	be	AUX	VBN	Tense=Past|VerbForm=Part	14	aux:pass	_	start_char=1335|end_char=1339
+14	opened	open	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1340|end_char=1346
+15	and	and	CCONJ	CC	_	18	cc	_	start_char=1347|end_char=1350
+16	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	18	nsubj	_	start_char=1351|end_char=1355
+17	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	aux	_	start_char=1356|end_char=1359
+18	running	run	VERB	VBG	Tense=Pres|VerbForm=Part	14	conj	_	start_char=1360|end_char=1367
+19	successfully	successfully	ADV	RB	_	18	advmod	_	start_char=1368|end_char=1380|SpaceAfter=No
+20	.	.	PUNCT	.	_	14	punct	_	start_char=1380|end_char=1381
+
+# text = So, we can say that franchise is one of the ways to achieve success without taking any risk.
+# sent_id = 20
+1	So	so	ADV	RB	_	5	advmod	_	start_char=1382|end_char=1384|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1384|end_char=1385
+3	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	start_char=1386|end_char=1388
+4	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1389|end_char=1392
+5	say	say	VERB	VB	VerbForm=Inf	0	root	_	start_char=1393|end_char=1396
+6	that	that	SCONJ	IN	_	9	mark	_	start_char=1397|end_char=1401
+7	franchise	franchise	NOUN	NN	Number=Sing	9	nsubj	_	start_char=1402|end_char=1411
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1412|end_char=1414
+9	one	one	NUM	CD	NumForm=Word|NumType=Card	5	ccomp	_	start_char=1415|end_char=1418
+10	of	of	ADP	IN	_	12	case	_	start_char=1419|end_char=1421
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1422|end_char=1425
+12	ways	way	NOUN	NNS	Number=Plur	9	nmod	_	start_char=1426|end_char=1430
+13	to	to	PART	TO	_	14	mark	_	start_char=1431|end_char=1433
+14	achieve	achieve	VERB	VB	VerbForm=Inf	12	acl	_	start_char=1434|end_char=1441
+15	success	success	NOUN	NN	Number=Sing	14	obj	_	start_char=1442|end_char=1449
+16	without	without	SCONJ	IN	_	17	mark	_	start_char=1450|end_char=1457
+17	taking	take	VERB	VBG	VerbForm=Ger	14	advcl	_	start_char=1458|end_char=1464
+18	any	any	DET	DT	_	19	det	_	start_char=1465|end_char=1468
+19	risk	risk	NOUN	NN	Number=Sing	17	obj	_	start_char=1469|end_char=1473|SpaceAfter=No
+20	.	.	PUNCT	.	_	5	punct	_	start_char=1473|end_char=1474|SpacesAfter=\n\t
+
+# text = Now the other face of achieving success is by taking risk.
+# sent_id = 21
+1	Now	now	ADV	RB	_	10	advmod	_	start_char=1476|end_char=1479
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1480|end_char=1483
+3	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1484|end_char=1489
+4	face	face	NOUN	NN	Number=Sing	10	nsubj:outer	_	start_char=1490|end_char=1494
+5	of	of	SCONJ	IN	_	6	mark	_	start_char=1495|end_char=1497
+6	achieving	achieve	VERB	VBG	VerbForm=Ger	4	acl	_	start_char=1498|end_char=1507
+7	success	success	NOUN	NN	Number=Sing	6	obj	_	start_char=1508|end_char=1515
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=1516|end_char=1518
+9	by	by	SCONJ	IN	_	10	mark	_	start_char=1519|end_char=1521
+10	taking	take	VERB	VBG	VerbForm=Ger	0	root	_	start_char=1522|end_char=1528
+11	risk	risk	NOUN	NN	Number=Sing	10	obj	_	start_char=1529|end_char=1533|SpaceAfter=No
+12	.	.	PUNCT	.	_	10	punct	_	start_char=1533|end_char=1534
+
+# text = Whenever we enter a new sector in businees arena to flourish risk must be taken.
+# sent_id = 22
+1	Whenever	whenever	ADV	WRB	PronType=Int	3	advmod	_	start_char=1535|end_char=1543
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=1544|end_char=1546
+3	enter	enter	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	15	advcl	_	start_char=1547|end_char=1552
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1553|end_char=1554
+5	new	new	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1555|end_char=1558
+6	sector	sector	NOUN	NN	Number=Sing	3	obj	_	start_char=1559|end_char=1565
+7	in	in	ADP	IN	_	9	case	_	start_char=1566|end_char=1568
+8	businees	businee	NOUN	NN	Number=Sing	9	compound	_	start_char=1569|end_char=1577
+9	arena	arena	NOUN	NN	Number=Sing	6	nmod	_	start_char=1578|end_char=1583
+10	to	to	PART	TO	_	11	mark	_	start_char=1584|end_char=1586
+11	flourish	flourish	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=1587|end_char=1595
+12	risk	risk	NOUN	NN	Number=Sing	11	obj	_	start_char=1596|end_char=1600
+13	must	must	AUX	MD	VerbForm=Fin	15	aux	_	start_char=1601|end_char=1605
+14	be	be	AUX	VB	VerbForm=Inf	15	aux:pass	_	start_char=1606|end_char=1608
+15	taken	take	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1609|end_char=1614|SpaceAfter=No
+16	.	.	PUNCT	.	_	15	punct	_	start_char=1614|end_char=1615
+
+# text = But there are people who were successful and there are people who couldnt not taste success.
+# sent_id = 23
+1	But	but	CCONJ	CC	_	3	cc	_	start_char=1616|end_char=1619
+2	there	there	PRON	EX	_	3	expl	_	start_char=1620|end_char=1625
+3	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1626|end_char=1629
+4	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=1630|end_char=1636
+5	who	who	PRON	WP	PronType=Rel	7	nsubj	_	start_char=1637|end_char=1640
+6	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	7	cop	_	start_char=1641|end_char=1645
+7	successful	successful	ADJ	JJ	Degree=Pos	4	acl:relcl	_	start_char=1646|end_char=1656
+8	and	and	CCONJ	CC	_	10	cc	_	start_char=1657|end_char=1660
+9	there	there	PRON	EX	_	10	expl	_	start_char=1661|end_char=1666
+10	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=1667|end_char=1670
+11	people	person	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=1671|end_char=1677
+12	who	who	PRON	WP	PronType=Rel	16	nsubj	_	start_char=1678|end_char=1681
+13-14	couldnt	_	_	_	_	_	_	_	start_char=1682|end_char=1689
+13	could	could	AUX	MD	VerbForm=Fin	16	aux	_	start_char=1682|end_char=1687
+14	nt	not	PART	RB	_	16	advmod	_	start_char=1687|end_char=1689
+15	not	not	PART	RB	_	16	advmod	_	start_char=1690|end_char=1693
+16	taste	taste	VERB	VB	VerbForm=Inf	11	acl:relcl	_	start_char=1694|end_char=1699
+17	success	success	NOUN	NN	Number=Sing	16	obj	_	start_char=1700|end_char=1707|SpaceAfter=No
+18	.	.	PUNCT	.	_	3	punct	_	start_char=1707|end_char=1708
+
+# text = Agressive marketting strategies, best quality products and customer satisfaction are the roots to achieve success in this arena.
+# sent_id = 24
+1	Agressive	agressive	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1709|end_char=1718
+2	marketting	marketting	NOUN	NN	Number=Sing	3	compound	_	start_char=1719|end_char=1729
+3	strategies	strategy	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=1730|end_char=1740|SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	start_char=1740|end_char=1741
+5	best	good	ADJ	JJS	Degree=Sup	7	amod	_	start_char=1742|end_char=1746
+6	quality	quality	NOUN	NN	Number=Sing	7	compound	_	start_char=1747|end_char=1754
+7	products	product	NOUN	NNS	Number=Plur	3	conj	_	start_char=1755|end_char=1763
+8	and	and	CCONJ	CC	_	10	cc	_	start_char=1764|end_char=1767
+9	customer	customer	NOUN	NN	Number=Sing	10	compound	_	start_char=1768|end_char=1776
+10	satisfaction	satisfaction	NOUN	NN	Number=Sing	3	conj	_	start_char=1777|end_char=1789
+11	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=1790|end_char=1793
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1794|end_char=1797
+13	roots	root	NOUN	NNS	Number=Plur	0	root	_	start_char=1798|end_char=1803
+14	to	to	PART	TO	_	15	mark	_	start_char=1804|end_char=1806
+15	achieve	achieve	VERB	VB	VerbForm=Inf	13	acl	_	start_char=1807|end_char=1814
+16	success	success	NOUN	NN	Number=Sing	15	obj	_	start_char=1815|end_char=1822
+17	in	in	ADP	IN	_	19	case	_	start_char=1823|end_char=1825
+18	this	this	DET	DT	Number=Sing|PronType=Dem	19	det	_	start_char=1826|end_char=1830
+19	arena	arena	NOUN	NN	Number=Sing	16	nmod	_	start_char=1831|end_char=1836|SpaceAfter=No
+20	.	.	PUNCT	.	_	13	punct	_	start_char=1836|end_char=1837|SpacesAfter=\n\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s
+
+# text = Reliance Industries tried to enter communications arena by introducing post pais mobile phones.
+# sent_id = 25
+1	Reliance	Reliance	PROPN	NNP	Number=Sing	2	compound	_	start_char=1854|end_char=1862
+2	Industries	Industry	PROPN	NNPS	Number=Plur	3	nsubj	_	start_char=1863|end_char=1873
+3	tried	try	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1874|end_char=1879
+4	to	to	PART	TO	_	5	mark	_	start_char=1880|end_char=1882
+5	enter	enter	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=1883|end_char=1888
+6	communications	communication	NOUN	NNS	Number=Plur	7	compound	_	start_char=1889|end_char=1903
+7	arena	arena	NOUN	NN	Number=Sing	5	obj	_	start_char=1904|end_char=1909
+8	by	by	SCONJ	IN	_	9	mark	_	start_char=1910|end_char=1912
+9	introducing	introduce	VERB	VBG	VerbForm=Ger	5	advcl	_	start_char=1913|end_char=1924
+10	post	post	NOUN	NN	Number=Sing	11	compound	_	start_char=1925|end_char=1929
+11	pais	pais	NOUN	NN	Number=Sing	13	compound	_	start_char=1930|end_char=1934
+12	mobile	mobile	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1935|end_char=1941
+13	phones	phone	NOUN	NNS	Number=Plur	9	obj	_	start_char=1942|end_char=1948|SpaceAfter=No
+14	.	.	PUNCT	.	_	3	punct	_	start_char=1948|end_char=1949
+
+# text = They have given the cheapest prices in those times.
+# sent_id = 26
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=1950|end_char=1954
+2	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=1955|end_char=1959
+3	given	give	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=1960|end_char=1965
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1966|end_char=1969
+5	cheapest	cheap	ADJ	JJS	Degree=Sup	6	amod	_	start_char=1970|end_char=1978
+6	prices	price	NOUN	NNS	Number=Plur	3	obj	_	start_char=1979|end_char=1985
+7	in	in	ADP	IN	_	9	case	_	start_char=1986|end_char=1988
+8	those	that	DET	DT	Number=Plur|PronType=Dem	9	det	_	start_char=1989|end_char=1994
+9	times	time	NOUN	NNS	Number=Plur	3	obl	_	start_char=1995|end_char=2000|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=2000|end_char=2001
+
+# text = Their campaigning strategies were creative.
+# sent_id = 27
+1	Their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=2002|end_char=2007
+2	campaigning	campaigning	NOUN	NN	Number=Sing	3	compound	_	start_char=2008|end_char=2019
+3	strategies	strategy	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=2020|end_char=2030
+4	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	5	cop	_	start_char=2031|end_char=2035
+5	creative	creative	ADJ	JJ	Degree=Pos	0	root	_	start_char=2036|end_char=2044|SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	start_char=2044|end_char=2045
+
+# text = People got attracted to their system.
+# sent_id = 28
+1	People	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=2046|end_char=2052
+2	got	get	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	3	aux:pass	_	start_char=2053|end_char=2056
+3	attracted	attract	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=2057|end_char=2066
+4	to	to	ADP	IN	_	6	case	_	start_char=2067|end_char=2069
+5	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=2070|end_char=2075
+6	system	system	NOUN	NN	Number=Sing	3	obl	_	start_char=2076|end_char=2082|SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	start_char=2082|end_char=2083
+
+# text = Within few years reliance bacame the best mabile in India.
+# sent_id = 29
+1	Within	within	ADP	IN	_	3	case	_	start_char=2084|end_char=2090
+2	few	few	ADJ	JJ	Degree=Pos	3	amod	_	start_char=2091|end_char=2094
+3	years	year	NOUN	NNS	Number=Plur	5	obl	_	start_char=2095|end_char=2100
+4	reliance	reliance	NOUN	NN	Number=Sing	5	nsubj	_	start_char=2101|end_char=2109
+5	bacame	bacome	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=2110|end_char=2116
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=2117|end_char=2120
+7	best	good	ADJ	JJS	Degree=Sup	8	amod	_	start_char=2121|end_char=2125
+8	mabile	mabile	NOUN	NN	Number=Sing	5	obj	_	start_char=2126|end_char=2132
+9	in	in	ADP	IN	_	10	case	_	start_char=2133|end_char=2135
+10	India	India	PROPN	NNP	Number=Sing	8	nmod	_	start_char=2136|end_char=2141|SpaceAfter=No
+11	.	.	PUNCT	.	_	5	punct	_	start_char=2141|end_char=2142|SpacesAfter=\n\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s
+
+# text = One more example is the founder of hotmail Mr.Bhatia.
+# sent_id = 30
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=2158|end_char=2161
+2	more	more	ADJ	JJR	Degree=Cmp	3	amod	_	start_char=2162|end_char=2166
+3	example	example	NOUN	NN	Number=Sing	6	nsubj	_	start_char=2167|end_char=2174
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=2175|end_char=2177
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=2178|end_char=2181
+6	founder	founder	NOUN	NN	Number=Sing	0	root	_	start_char=2182|end_char=2189
+7	of	of	ADP	IN	_	8	case	_	start_char=2190|end_char=2192
+8	hotmail	hotmail	NOUN	NN	Number=Sing	6	nmod	_	start_char=2193|end_char=2200
+9	Mr.	Mr.	PROPN	NNP	Number=Sing	8	flat	_	start_char=2201|end_char=2204|SpaceAfter=No
+10	Bhatia	Bhatia	PROPN	NNP	Number=Sing	9	flat	_	start_char=2204|end_char=2210|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=2210|end_char=2211
+
+# text = He was the first person who introdued Email to the world.
+# sent_id = 31
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=2212|end_char=2214
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	cop	_	start_char=2215|end_char=2218
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=2219|end_char=2222
+4	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	5	amod	_	start_char=2223|end_char=2228
+5	person	person	NOUN	NN	Number=Sing	0	root	_	start_char=2229|end_char=2235
+6	who	who	PRON	WP	PronType=Rel	7	nsubj	_	start_char=2236|end_char=2239
+7	introdued	introdue	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	acl:relcl	_	start_char=2240|end_char=2249
+8	Email	email	NOUN	NN	Number=Sing	7	obj	_	start_char=2250|end_char=2255
+9	to	to	ADP	IN	_	11	case	_	start_char=2256|end_char=2258
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=2259|end_char=2262
+11	world	world	NOUN	NN	Number=Sing	7	obl	_	start_char=2263|end_char=2268|SpaceAfter=No
+12	.	.	PUNCT	.	_	5	punct	_	start_char=2268|end_char=2269
+
+# text = He invested lot of money on his research and came up with fruitful results.
+# sent_id = 32
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=2270|end_char=2272
+2	invested	invest	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=2273|end_char=2281
+3	lot	lot	NOUN	NN	Number=Sing	2	obj	_	start_char=2282|end_char=2285
+4	of	of	ADP	IN	_	5	case	_	start_char=2286|end_char=2288
+5	money	money	NOUN	NN	Number=Sing	3	nmod	_	start_char=2289|end_char=2294
+6	on	on	ADP	IN	_	8	case	_	start_char=2295|end_char=2297
+7	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=2298|end_char=2301
+8	research	research	NOUN	NN	Number=Sing	2	obl	_	start_char=2302|end_char=2310
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=2311|end_char=2314
+10	came	come	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	conj	_	start_char=2315|end_char=2319
+11	up	up	ADP	RP	_	10	compound:prt	_	start_char=2320|end_char=2322
+12	with	with	ADP	IN	_	14	case	_	start_char=2323|end_char=2327
+13	fruitful	fruitful	ADJ	JJ	Degree=Pos	14	amod	_	start_char=2328|end_char=2336
+14	results	result	NOUN	NNS	Number=Plur	10	obl	_	start_char=2337|end_char=2344|SpaceAfter=No
+15	.	.	PUNCT	.	_	2	punct	_	start_char=2344|end_char=2345
+
+# text = Had he not taken the risk of investing such a huge amount he would hvae not become successful.
+# sent_id = 33
+1	Had	have	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	aux	_	start_char=2346|end_char=2349
+2	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=2350|end_char=2352
+3	not	not	PART	RB	_	4	advmod	_	start_char=2353|end_char=2356
+4	taken	take	VERB	VBN	Tense=Past|VerbForm=Part	17	advcl	_	start_char=2357|end_char=2362
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=2363|end_char=2366
+6	risk	risk	NOUN	NN	Number=Sing	4	obj	_	start_char=2367|end_char=2371
+7	of	of	SCONJ	IN	_	8	mark	_	start_char=2372|end_char=2374
+8	investing	invest	VERB	VBG	VerbForm=Ger	6	acl	_	start_char=2375|end_char=2384
+9	such	such	DET	PDT	_	12	det:predet	_	start_char=2385|end_char=2389
+10	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=2390|end_char=2391
+11	huge	huge	ADJ	JJ	Degree=Pos	12	amod	_	start_char=2392|end_char=2396
+12	amount	amount	NOUN	NN	Number=Sing	8	obj	_	start_char=2397|end_char=2403
+13	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	start_char=2404|end_char=2406
+14	would	would	AUX	MD	VerbForm=Fin	17	aux	_	start_char=2407|end_char=2412
+15	hvae	have	AUX	VB	VerbForm=Inf	17	aux	_	start_char=2413|end_char=2417
+16	not	not	PART	RB	_	17	advmod	_	start_char=2418|end_char=2421
+17	become	become	VERB	VB	VerbForm=Inf	0	root	_	start_char=2422|end_char=2428
+18	successful	successful	ADJ	JJ	Degree=Pos	17	xcomp	_	start_char=2429|end_char=2439|SpaceAfter=No
+19	.	.	PUNCT	.	_	18	punct	_	start_char=2439|end_char=2440
+
+# text = RIghtnow he is running in crores.
+# sent_id = 34
+1	RIghtnow	RIghtnow	PROPN	NNP	Number=Sing	4	vocative	_	start_char=2441|end_char=2449
+2	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=2450|end_char=2452
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=2453|end_char=2455
+4	running	run	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=2456|end_char=2463
+5	in	in	ADP	IN	_	6	case	_	start_char=2464|end_char=2466
+6	crores	crore	NOUN	NNS	Number=Plur	4	obl	_	start_char=2467|end_char=2473|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=2473|end_char=2474
+
+# text = He even expanded his business.
+# sent_id = 35
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=2475|end_char=2477
+2	even	even	ADV	RB	_	3	advmod	_	start_char=2478|end_char=2482
+3	expanded	expand	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=2483|end_char=2491
+4	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=2492|end_char=2495
+5	business	business	NOUN	NN	Number=Sing	3	obj	_	start_char=2496|end_char=2504|SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	start_char=2504|end_char=2505|SpacesAfter=\n\t
+
+# text = Hence I would like to be diplomatic with the given statement that successful people try new things and take risks rather than only doin what they already know how to do well.
+# sent_id = 36
+1	Hence	hence	ADV	RB	_	4	advmod	_	start_char=2507|end_char=2512
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=2513|end_char=2514
+3	would	would	AUX	MD	VerbForm=Fin	4	aux	_	start_char=2515|end_char=2520
+4	like	like	VERB	VB	VerbForm=Inf	0	root	_	start_char=2521|end_char=2525
+5	to	to	PART	TO	_	7	mark	_	start_char=2526|end_char=2528
+6	be	be	AUX	VB	VerbForm=Inf	7	cop	_	start_char=2529|end_char=2531
+7	diplomatic	diplomatic	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=2532|end_char=2542
+8	with	with	ADP	IN	_	11	case	_	start_char=2543|end_char=2547
+9	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=2548|end_char=2551
+10	given	give	VERB	VBN	Tense=Past|VerbForm=Part	11	amod	_	start_char=2552|end_char=2557
+11	statement	statement	NOUN	NN	Number=Sing	7	obl	_	start_char=2558|end_char=2567
+12	that	that	SCONJ	IN	_	15	mark	_	start_char=2568|end_char=2572
+13	successful	successful	ADJ	JJ	Degree=Pos	14	amod	_	start_char=2573|end_char=2583
+14	people	person	NOUN	NNS	Number=Plur	15	nsubj	_	start_char=2584|end_char=2590
+15	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	acl	_	start_char=2591|end_char=2594
+16	new	new	ADJ	JJ	Degree=Pos	17	amod	_	start_char=2595|end_char=2598
+17	things	thing	NOUN	NNS	Number=Plur	15	obj	_	start_char=2599|end_char=2605
+18	and	and	CCONJ	CC	_	19	cc	_	start_char=2606|end_char=2609
+19	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	conj	_	start_char=2610|end_char=2614
+20	risks	risk	NOUN	NNS	Number=Plur	19	obj	_	start_char=2615|end_char=2620
+21	rather	rather	ADV	RB	_	24	cc	_	start_char=2621|end_char=2627
+22	than	than	ADP	IN	_	21	fixed	_	start_char=2628|end_char=2632
+23	only	only	ADV	RB	_	24	advmod	_	start_char=2633|end_char=2637
+24	doin	doin	VERB	VB	VerbForm=Fin	15	conj	_	start_char=2638|end_char=2642
+25	what	what	PRON	WP	PronType=Rel	24	obj	_	start_char=2643|end_char=2647
+26	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	28	nsubj	_	start_char=2648|end_char=2652
+27	already	already	ADV	RB	_	28	advmod	_	start_char=2653|end_char=2660
+28	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	acl:relcl	_	start_char=2661|end_char=2665
+29	how	how	ADV	WRB	PronType=Int	31	advmod	_	start_char=2666|end_char=2669
+30	to	to	PART	TO	_	31	mark	_	start_char=2670|end_char=2672
+31	do	do	VERB	VB	VerbForm=Inf	28	xcomp	_	start_char=2673|end_char=2675
+32	well	well	ADV	RB	Degree=Pos	31	advmod	_	start_char=2676|end_char=2680|SpaceAfter=No
+33	.	.	PUNCT	.	_	4	punct	_	start_char=2680|end_char=2681|SpaceAfter=No
+

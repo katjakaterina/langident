@@ -1,0 +1,396 @@
+# text = It is quite an important question.
+# sent_id = 0
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=1|end_char=3|SpacesBefore=\t
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=4|end_char=6
+3	quite	quite	DET	PDT	_	6	det:predet	_	start_char=7|end_char=12
+4	an	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=13|end_char=15
+5	important	important	ADJ	JJ	Degree=Pos	6	amod	_	start_char=16|end_char=25
+6	question	question	NOUN	NN	Number=Sing	0	root	_	start_char=26|end_char=34|SpaceAfter=No
+7	.	.	PUNCT	.	_	6	punct	_	start_char=34|end_char=35|SpacesAfter=\n\t
+
+# text = I think it depends on the level of the studies.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=37|end_char=38
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=39|end_char=44
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=45|end_char=47
+4	depends	depend	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=48|end_char=55
+5	on	on	ADP	IN	_	7	case	_	start_char=56|end_char=58
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=59|end_char=62
+7	level	level	NOUN	NN	Number=Sing	4	obl	_	start_char=63|end_char=68
+8	of	of	ADP	IN	_	10	case	_	start_char=69|end_char=71
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=72|end_char=75
+10	studies	study	NOUN	NNS	Number=Plur	7	nmod	_	start_char=76|end_char=83|SpaceAfter=No
+11	.	.	PUNCT	.	_	2	punct	_	start_char=83|end_char=84|SpacesAfter=\n
+
+# text = Actually, if the student is a graduate student, it is quite different than if he is an undergraduate student.
+# sent_id = 2
+1	Actually	actually	ADV	RB	_	14	advmod	_	start_char=85|end_char=93|SpaceAfter=No
+2	,	,	PUNCT	,	_	14	punct	_	start_char=93|end_char=94
+3	if	if	SCONJ	IN	_	9	mark	_	start_char=95|end_char=97
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=98|end_char=101
+5	student	student	NOUN	NN	Number=Sing	9	nsubj	_	start_char=102|end_char=109
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=110|end_char=112
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=113|end_char=114
+8	graduate	graduate	NOUN	NN	Number=Sing	9	compound	_	start_char=115|end_char=123
+9	student	student	NOUN	NN	Number=Sing	14	advcl	_	start_char=124|end_char=131|SpaceAfter=No
+10	,	,	PUNCT	,	_	14	punct	_	start_char=131|end_char=132
+11	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	14	nsubj	_	start_char=133|end_char=135
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=136|end_char=138
+13	quite	quite	ADV	RB	_	14	advmod	_	start_char=139|end_char=144
+14	different	different	ADJ	JJ	Degree=Pos	0	root	_	start_char=145|end_char=154
+15	than	than	SCONJ	IN	_	21	mark	_	start_char=155|end_char=159
+16	if	if	SCONJ	IN	_	21	mark	_	start_char=160|end_char=162
+17	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	21	nsubj	_	start_char=163|end_char=165
+18	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	cop	_	start_char=166|end_char=168
+19	an	a	DET	DT	Definite=Ind|PronType=Art	21	det	_	start_char=169|end_char=171
+20	undergraduate	undergraduate	NOUN	NN	Number=Sing	21	compound	_	start_char=172|end_char=185
+21	student	student	NOUN	NN	Number=Sing	14	advcl	_	start_char=186|end_char=193|SpaceAfter=No
+22	.	.	PUNCT	.	_	14	punct	_	start_char=193|end_char=194|SpacesAfter=\n\t
+
+# text = In one hand, a broad knowledge of various subjects is important to aquire a good culture.
+# sent_id = 3
+1	In	in	ADP	IN	_	3	case	_	start_char=196|end_char=198
+2	one	one	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=199|end_char=202
+3	hand	hand	NOUN	NN	Number=Sing	12	obl	_	start_char=203|end_char=207|SpaceAfter=No
+4	,	,	PUNCT	,	_	12	punct	_	start_char=207|end_char=208
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=209|end_char=210
+6	broad	broad	ADJ	JJ	Degree=Pos	7	amod	_	start_char=211|end_char=216
+7	knowledge	knowledge	NOUN	NN	Number=Sing	12	nsubj	_	start_char=217|end_char=226
+8	of	of	ADP	IN	_	10	case	_	start_char=227|end_char=229
+9	various	various	ADJ	JJ	Degree=Pos	10	amod	_	start_char=230|end_char=237
+10	subjects	subject	NOUN	NNS	Number=Plur	7	nmod	_	start_char=238|end_char=246
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=247|end_char=249
+12	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=250|end_char=259
+13	to	to	PART	TO	_	14	mark	_	start_char=260|end_char=262
+14	aquire	aquire	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=263|end_char=269
+15	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	_	start_char=270|end_char=271
+16	good	good	ADJ	JJ	Degree=Pos	17	amod	_	start_char=272|end_char=276
+17	culture	culture	NOUN	NN	Number=Sing	14	obj	_	start_char=277|end_char=284|SpaceAfter=No
+18	.	.	PUNCT	.	_	12	punct	_	start_char=284|end_char=285
+
+# text = It allows the student to have interests in a lot of things.
+# sent_id = 4
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=286|end_char=288
+2	allows	allow	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=289|end_char=295
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=296|end_char=299
+4	student	student	NOUN	NN	Number=Sing	2	iobj	_	start_char=300|end_char=307
+5	to	to	PART	TO	_	6	mark	_	start_char=308|end_char=310
+6	have	have	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=311|end_char=315
+7	interests	interest	NOUN	NNS	Number=Plur	6	obj	_	start_char=316|end_char=325
+8	in	in	ADP	IN	_	10	case	_	start_char=326|end_char=328
+9	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=329|end_char=330
+10	lot	lot	NOUN	NN	Number=Sing	6	obl	_	start_char=331|end_char=334
+11	of	of	ADP	IN	_	12	case	_	start_char=335|end_char=337
+12	things	thing	NOUN	NNS	Number=Plur	10	nmod	_	start_char=338|end_char=344|SpaceAfter=No
+13	.	.	PUNCT	.	_	2	punct	_	start_char=344|end_char=345
+
+# text = Besides, if he does not know what he would like to do, it is a way for him, to hit various subjects upon, and why not, for what he will be passionate, or unless what he would do later.
+# sent_id = 5
+1	Besides	besides	ADV	RB	_	18	advmod	_	start_char=346|end_char=353|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=353|end_char=354
+3	if	if	SCONJ	IN	_	7	mark	_	start_char=355|end_char=357
+4	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	start_char=358|end_char=360
+5	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=361|end_char=365
+6	not	not	PART	RB	_	7	advmod	_	start_char=366|end_char=369
+7	know	know	VERB	VB	VerbForm=Inf	18	advcl	_	start_char=370|end_char=374
+8	what	what	PRON	WP	PronType=Rel	7	obj	_	start_char=375|end_char=379
+9	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	start_char=380|end_char=382
+10	would	would	AUX	MD	VerbForm=Fin	11	aux	_	start_char=383|end_char=388
+11	like	like	VERB	VB	VerbForm=Inf	8	acl:relcl	_	start_char=389|end_char=393
+12	to	to	PART	TO	_	13	mark	_	start_char=394|end_char=396
+13	do	do	VERB	VB	VerbForm=Inf	11	xcomp	_	start_char=397|end_char=399|SpaceAfter=No
+14	,	,	PUNCT	,	_	7	punct	_	start_char=399|end_char=400
+15	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	18	nsubj	_	start_char=401|end_char=403
+16	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	start_char=404|end_char=406
+17	a	a	DET	DT	Definite=Ind|PronType=Art	18	det	_	start_char=407|end_char=408
+18	way	way	NOUN	NN	Number=Sing	0	root	_	start_char=409|end_char=412
+19	for	for	ADP	IN	_	20	case	_	start_char=413|end_char=416
+20	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	nmod	_	start_char=417|end_char=420|SpaceAfter=No
+21	,	,	PUNCT	,	_	23	punct	_	start_char=420|end_char=421
+22	to	to	PART	TO	_	23	mark	_	start_char=422|end_char=424
+23	hit	hit	VERB	VB	VerbForm=Inf	18	csubj	_	start_char=425|end_char=428
+24	various	various	ADJ	JJ	Degree=Pos	25	amod	_	start_char=429|end_char=436
+25	subjects	subject	NOUN	NNS	Number=Plur	23	obj	_	start_char=437|end_char=445
+26	upon	upon	ADP	IN	_	23	obl	_	start_char=446|end_char=450|SpaceAfter=No
+27	,	,	PUNCT	,	_	28	punct	_	start_char=450|end_char=451
+28	and	and	CCONJ	CC	_	30	cc	_	start_char=452|end_char=455
+29	why	why	ADV	WRB	PronType=Int	30	advmod	_	start_char=456|end_char=459
+30	not	not	PART	RB	_	23	conj	_	start_char=460|end_char=463|SpaceAfter=No
+31	,	,	PUNCT	,	_	30	punct	_	start_char=463|end_char=464
+32	for	for	ADP	IN	_	33	case	_	start_char=465|end_char=468
+33	what	what	PRON	WP	PronType=Rel	23	obl	_	start_char=469|end_char=473
+34	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	37	nsubj	_	start_char=474|end_char=476
+35	will	will	AUX	MD	VerbForm=Fin	37	aux	_	start_char=477|end_char=481
+36	be	be	AUX	VB	VerbForm=Inf	37	cop	_	start_char=482|end_char=484
+37	passionate	passionate	ADJ	JJ	Degree=Pos	33	acl:relcl	_	start_char=485|end_char=495|SpaceAfter=No
+38	,	,	PUNCT	,	_	44	punct	_	start_char=495|end_char=496
+39	or	or	CCONJ	CC	_	44	cc	_	start_char=497|end_char=499
+40	unless	unless	SCONJ	IN	_	44	mark	_	start_char=500|end_char=506
+41	what	what	PRON	WP	PronType=Rel	44	obj	_	start_char=507|end_char=511
+42	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	44	nsubj	_	start_char=512|end_char=514
+43	would	would	AUX	MD	VerbForm=Fin	44	aux	_	start_char=515|end_char=520
+44	do	do	VERB	VB	VerbForm=Inf	37	conj	_	start_char=521|end_char=523
+45	later	late	ADV	RBR	Degree=Cmp	44	advmod	_	start_char=524|end_char=529|SpaceAfter=No
+46	.	.	PUNCT	.	_	18	punct	_	start_char=529|end_char=530|SpacesAfter=\n\t
+
+# text = In the other hand, to specialize in one more specific subject would be better for a student who knows for what he is interested, and who wants complete his knowledge, I mean, who wants aquire a deep knowledge.
+# sent_id = 6
+1	In	in	ADP	IN	_	4	case	_	start_char=532|end_char=534
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=535|end_char=538
+3	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=539|end_char=544
+4	hand	hand	NOUN	NN	Number=Sing	15	obl	_	start_char=545|end_char=549|SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	start_char=549|end_char=550
+6	to	to	PART	TO	_	7	mark	_	start_char=551|end_char=553
+7	specialize	specialize	VERB	VB	VerbForm=Inf	15	csubj	_	start_char=554|end_char=564
+8	in	in	ADP	IN	_	12	case	_	start_char=565|end_char=567
+9	one	one	NUM	CD	NumForm=Word|NumType=Card	12	nummod	_	start_char=568|end_char=571
+10	more	more	ADV	RBR	Degree=Cmp	11	advmod	_	start_char=572|end_char=576
+11	specific	specific	ADJ	JJ	Degree=Pos	12	amod	_	start_char=577|end_char=585
+12	subject	subject	NOUN	NN	Number=Sing	7	obl	_	start_char=586|end_char=593
+13	would	would	AUX	MD	VerbForm=Fin	15	aux	_	start_char=594|end_char=599
+14	be	be	AUX	VB	VerbForm=Inf	15	cop	_	start_char=600|end_char=602
+15	better	good	ADJ	JJR	Degree=Cmp	0	root	_	start_char=603|end_char=609
+16	for	for	ADP	IN	_	18	case	_	start_char=610|end_char=613
+17	a	a	DET	DT	Definite=Ind|PronType=Art	18	det	_	start_char=614|end_char=615
+18	student	student	NOUN	NN	Number=Sing	15	obl	_	start_char=616|end_char=623
+19	who	who	PRON	WP	PronType=Rel	20	nsubj	_	start_char=624|end_char=627
+20	knows	know	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	acl:relcl	_	start_char=628|end_char=633
+21	for	for	ADP	IN	_	25	mark	_	start_char=634|end_char=637
+22	what	what	PRON	WP	PronType=Rel	25	obj	_	start_char=638|end_char=642
+23	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	25	nsubj	_	start_char=643|end_char=645
+24	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	cop	_	start_char=646|end_char=648
+25	interested	interested	ADJ	JJ	Degree=Pos	20	advcl	_	start_char=649|end_char=659|SpaceAfter=No
+26	,	,	PUNCT	,	_	29	punct	_	start_char=659|end_char=660
+27	and	and	CCONJ	CC	_	29	cc	_	start_char=661|end_char=664
+28	who	who	PRON	WP	PronType=Rel	29	nsubj	_	start_char=665|end_char=668
+29	wants	want	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	conj	_	start_char=669|end_char=674
+30	complete	complete	ADJ	JJ	Degree=Pos	29	xcomp	_	start_char=675|end_char=683
+31	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	32	nmod:poss	_	start_char=684|end_char=687
+32	knowledge	knowledge	NOUN	NN	Number=Sing	29	obj	_	start_char=688|end_char=697|SpaceAfter=No
+33	,	,	PUNCT	,	_	35	punct	_	start_char=697|end_char=698
+34	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	35	nsubj	_	start_char=699|end_char=700
+35	mean	mean	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	38	parataxis	_	start_char=701|end_char=705|SpaceAfter=No
+36	,	,	PUNCT	,	_	35	punct	_	start_char=705|end_char=706
+37	who	who	PRON	WP	PronType=Rel	38	nsubj	_	start_char=707|end_char=710
+38	wants	want	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	parataxis	_	start_char=711|end_char=716
+39	aquire	aquire	VERB	VB	VerbForm=Inf	38	xcomp	_	start_char=717|end_char=723
+40	a	a	DET	DT	Definite=Ind|PronType=Art	42	det	_	start_char=724|end_char=725
+41	deep	deep	ADJ	JJ	Degree=Pos	42	amod	_	start_char=726|end_char=730
+42	knowledge	knowledge	NOUN	NN	Number=Sing	39	obj	_	start_char=731|end_char=740|SpaceAfter=No
+43	.	.	PUNCT	.	_	15	punct	_	start_char=740|end_char=741|SpacesAfter=\n
+
+# text = This student could get bored by the others subjects.
+# sent_id = 7
+1	This	this	DET	DT	Number=Sing|PronType=Dem	2	det	_	start_char=742|end_char=746
+2	student	student	NOUN	NN	Number=Sing	4	nsubj	_	start_char=747|end_char=754
+3	could	could	AUX	MD	VerbForm=Fin	4	aux	_	start_char=755|end_char=760
+4	get	get	VERB	VB	VerbForm=Inf	0	root	_	start_char=761|end_char=764
+5	bored	bored	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=765|end_char=770
+6	by	by	ADP	IN	_	9	case	_	start_char=771|end_char=773
+7	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=774|end_char=777
+8	others	other	NOUN	NNS	Number=Plur	9	compound	_	start_char=778|end_char=784
+9	subjects	subject	NOUN	NNS	Number=Plur	5	obl	_	start_char=785|end_char=793|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=793|end_char=794|SpacesAfter=\n
+
+# text = Even though, I own up, it would be a way to allow him to find interest in other things.
+# sent_id = 8
+1	Even	even	ADV	RB	_	5	advmod	_	start_char=795|end_char=799
+2	though	though	SCONJ	IN	_	5	mark	_	start_char=800|end_char=806|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=806|end_char=807
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=808|end_char=809
+5	own	own	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	advcl	_	start_char=810|end_char=813
+6	up	up	ADP	RP	_	5	compound:prt	_	start_char=814|end_char=816|SpaceAfter=No
+7	,	,	PUNCT	,	_	5	punct	_	start_char=816|end_char=817
+8	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	12	expl	_	start_char=818|end_char=820
+9	would	would	AUX	MD	VerbForm=Fin	12	aux	_	start_char=821|end_char=826
+10	be	be	AUX	VB	VerbForm=Inf	12	cop	_	start_char=827|end_char=829
+11	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=830|end_char=831
+12	way	way	NOUN	NN	Number=Sing	0	root	_	start_char=832|end_char=835
+13	to	to	PART	TO	_	14	mark	_	start_char=836|end_char=838
+14	allow	allow	VERB	VB	VerbForm=Inf	12	csubj	_	start_char=839|end_char=844
+15	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	iobj	_	start_char=845|end_char=848
+16	to	to	PART	TO	_	17	mark	_	start_char=849|end_char=851
+17	find	find	VERB	VB	VerbForm=Inf	14	xcomp	_	start_char=852|end_char=856
+18	interest	interest	NOUN	NN	Number=Sing	17	obj	_	start_char=857|end_char=865
+19	in	in	ADP	IN	_	21	case	_	start_char=866|end_char=868
+20	other	other	ADJ	JJ	Degree=Pos	21	amod	_	start_char=869|end_char=874
+21	things	thing	NOUN	NNS	Number=Plur	18	nmod	_	start_char=875|end_char=881|SpaceAfter=No
+22	.	.	PUNCT	.	_	12	punct	_	start_char=881|end_char=882|SpacesAfter=\n\t
+
+# text = Actually, as far I am concerned, I would rather praise for a progressive solution.
+# sent_id = 9
+1	Actually	actually	ADV	RB	_	11	advmod	_	start_char=884|end_char=892|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=892|end_char=893
+3	as	as	ADV	RB	_	4	advmod	_	start_char=894|end_char=896
+4	far	far	ADV	RB	Degree=Pos	12	advmod	_	start_char=897|end_char=900
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=901|end_char=902
+6	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=903|end_char=905
+7	concerned	concerned	ADJ	JJ	Degree=Pos	4	advcl:relcl	_	start_char=906|end_char=915|SpaceAfter=No
+8	,	,	PUNCT	,	_	4	punct	_	start_char=915|end_char=916
+9	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	start_char=917|end_char=918
+10	would	would	AUX	MD	VerbForm=Fin	12	aux	_	start_char=919|end_char=924
+11	rather	rather	ADV	RB	_	12	advmod	_	start_char=925|end_char=931
+12	praise	praise	VERB	VB	VerbForm=Inf	0	root	_	start_char=932|end_char=938
+13	for	for	ADP	IN	_	16	case	_	start_char=939|end_char=942
+14	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=943|end_char=944
+15	progressive	progressive	ADJ	JJ	Degree=Pos	16	amod	_	start_char=945|end_char=956
+16	solution	solution	NOUN	NN	Number=Sing	12	obl	_	start_char=957|end_char=965|SpaceAfter=No
+17	.	.	PUNCT	.	_	12	punct	_	start_char=965|end_char=966
+
+# text = And I think that it is what it happens in the universities.
+# sent_id = 10
+1	And	and	CCONJ	CC	_	3	cc	_	start_char=967|end_char=970
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=971|end_char=972
+3	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=973|end_char=978
+4	that	that	SCONJ	IN	_	7	mark	_	start_char=979|end_char=983
+5	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	start_char=984|end_char=986
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=987|end_char=989
+7	what	what	PRON	WP	PronType=Rel	3	ccomp	_	start_char=990|end_char=994
+8	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=995|end_char=997
+9	happens	happen	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	start_char=998|end_char=1005
+10	in	in	ADP	IN	_	12	case	_	start_char=1006|end_char=1008
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1009|end_char=1012
+12	universities	university	NOUN	NNS	Number=Plur	9	obl	_	start_char=1013|end_char=1025|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=1025|end_char=1026
+
+# text = I mean, I suppose it is better to have a broad knowledge at first, in order to specialize in one specific subject after that.
+# sent_id = 11
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1027|end_char=1028
+2	mean	mean	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	parataxis	_	start_char=1029|end_char=1033|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1033|end_char=1034
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1035|end_char=1036
+5	suppose	suppose	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1037|end_char=1044
+6	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	8	expl	_	start_char=1045|end_char=1047
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=1048|end_char=1050
+8	better	good	ADJ	JJR	Degree=Cmp	5	ccomp	_	start_char=1051|end_char=1057
+9	to	to	PART	TO	_	10	mark	_	start_char=1058|end_char=1060
+10	have	have	VERB	VB	VerbForm=Inf	8	csubj	_	start_char=1061|end_char=1065
+11	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=1066|end_char=1067
+12	broad	broad	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1068|end_char=1073
+13	knowledge	knowledge	NOUN	NN	Number=Sing	10	obj	_	start_char=1074|end_char=1083
+14	at	at	ADP	IN	_	15	case	_	start_char=1084|end_char=1086
+15	first	first	ADV	RB	NumType=Ord	10	obl	_	start_char=1087|end_char=1092|SpaceAfter=No
+16	,	,	PUNCT	,	_	20	punct	_	start_char=1092|end_char=1093
+17	in	in	ADP	IN	_	20	mark	_	start_char=1094|end_char=1096
+18	order	order	NOUN	NN	Number=Sing	17	fixed	_	start_char=1097|end_char=1102
+19	to	to	PART	TO	_	20	mark	_	start_char=1103|end_char=1105
+20	specialize	specialize	VERB	VB	VerbForm=Inf	10	advcl	_	start_char=1106|end_char=1116
+21	in	in	ADP	IN	_	24	case	_	start_char=1117|end_char=1119
+22	one	one	NUM	CD	NumForm=Word|NumType=Card	24	nummod	_	start_char=1120|end_char=1123
+23	specific	specific	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1124|end_char=1132
+24	subject	subject	NOUN	NN	Number=Sing	20	obl	_	start_char=1133|end_char=1140
+25	after	after	ADP	IN	_	26	case	_	start_char=1141|end_char=1146
+26	that	that	PRON	DT	Number=Sing|PronType=Dem	20	obl	_	start_char=1147|end_char=1151|SpaceAfter=No
+27	.	.	PUNCT	.	_	5	punct	_	start_char=1151|end_char=1152|SpacesAfter=\n
+
+# text = This is why I told about the undergraduate and the graduate students.
+# sent_id = 12
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	3	nsubj	_	start_char=1153|end_char=1157
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=1158|end_char=1160
+3	why	why	ADV	WRB	PronType=Rel	0	root	_	start_char=1161|end_char=1164
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1165|end_char=1166
+5	told	tell	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	3	advcl:relcl	_	start_char=1167|end_char=1171
+6	about	about	ADP	IN	_	8	case	_	start_char=1172|end_char=1177
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1178|end_char=1181
+8	undergraduate	undergraduate	NOUN	NN	Number=Sing	5	obl	_	start_char=1182|end_char=1195
+9	and	and	CCONJ	CC	_	12	cc	_	start_char=1196|end_char=1199
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1200|end_char=1203
+11	graduate	graduate	NOUN	NN	Number=Sing	12	compound	_	start_char=1204|end_char=1212
+12	students	student	NOUN	NNS	Number=Plur	8	conj	_	start_char=1213|end_char=1221|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=1221|end_char=1222|SpacesAfter=\n
+
+# text = An undergraduate student has a knowledge about various subject, unless a general knoledge, and when he become a graduate student, he can specialize.
+# sent_id = 13
+1	An	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=1223|end_char=1225
+2	undergraduate	undergraduate	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1226|end_char=1239
+3	student	student	NOUN	NN	Number=Sing	4	nsubj	_	start_char=1240|end_char=1247
+4	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1248|end_char=1251
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1252|end_char=1253
+6	knowledge	knowledge	NOUN	NN	Number=Sing	4	obj	_	start_char=1254|end_char=1263
+7	about	about	ADP	IN	_	9	case	_	start_char=1264|end_char=1269
+8	various	various	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1270|end_char=1277
+9	subject	subject	NOUN	NN	Number=Sing	6	nmod	_	start_char=1278|end_char=1285|SpaceAfter=No
+10	,	,	PUNCT	,	_	14	punct	_	start_char=1285|end_char=1286
+11	unless	unless	SCONJ	IN	_	14	mark	_	start_char=1287|end_char=1293
+12	a	a	DET	DT	Definite=Ind|PronType=Art	14	det	_	start_char=1294|end_char=1295
+13	general	general	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1296|end_char=1303
+14	knoledge	knoledge	NOUN	NN	Number=Sing	26	advcl	_	start_char=1304|end_char=1312|SpaceAfter=No
+15	,	,	PUNCT	,	_	26	punct	_	start_char=1312|end_char=1313
+16	and	and	CCONJ	CC	_	26	cc	_	start_char=1314|end_char=1317
+17	when	when	ADV	WRB	PronType=Int	19	advmod	_	start_char=1318|end_char=1322
+18	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	start_char=1323|end_char=1325
+19	become	become	VERB	VBP	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	advcl	_	start_char=1326|end_char=1332
+20	a	a	DET	DT	Definite=Ind|PronType=Art	22	det	_	start_char=1333|end_char=1334
+21	graduate	graduate	NOUN	NN	Number=Sing	22	amod	_	start_char=1335|end_char=1343
+22	student	student	NOUN	NN	Number=Sing	19	xcomp	_	start_char=1344|end_char=1351|SpaceAfter=No
+23	,	,	PUNCT	,	_	26	punct	_	start_char=1351|end_char=1352
+24	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	26	nsubj	_	start_char=1353|end_char=1355
+25	can	can	AUX	MD	VerbForm=Fin	26	aux	_	start_char=1356|end_char=1359
+26	specialize	specialize	VERB	VB	VerbForm=Inf	4	conj	_	start_char=1360|end_char=1370|SpaceAfter=No
+27	.	.	PUNCT	.	_	4	punct	_	start_char=1370|end_char=1371
+
+# text = It seems logical.
+# sent_id = 14
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1372|end_char=1374
+2	seems	seem	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1375|end_char=1380
+3	logical	logical	ADJ	JJ	Degree=Pos	2	xcomp	_	start_char=1381|end_char=1388|SpaceAfter=No
+4	.	.	PUNCT	.	_	2	punct	_	start_char=1388|end_char=1389|SpacesAfter=\n
+
+# text = A graduate student needs the whole time to concentrate and stress his subject as better than he can.
+# sent_id = 15
+1	A	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=1390|end_char=1391
+2	graduate	graduate	NOUN	NN	Number=Sing	3	compound	_	start_char=1392|end_char=1400
+3	student	student	NOUN	NN	Number=Sing	4	nsubj	_	start_char=1401|end_char=1408
+4	needs	need	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1409|end_char=1414
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1415|end_char=1418
+6	whole	whole	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1419|end_char=1424
+7	time	time	NOUN	NN	Number=Sing	4	obj	_	start_char=1425|end_char=1429
+8	to	to	PART	TO	_	9	mark	_	start_char=1430|end_char=1432
+9	concentrate	concentrate	VERB	VB	VerbForm=Inf	7	acl	_	start_char=1433|end_char=1444
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=1445|end_char=1448
+11	stress	stress	VERB	VB	VerbForm=Inf	9	conj	_	start_char=1449|end_char=1455
+12	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=1456|end_char=1459
+13	subject	subject	NOUN	NN	Number=Sing	9	obj	_	start_char=1460|end_char=1467
+14	as	as	ADV	RB	_	15	advmod	_	start_char=1468|end_char=1470
+15	better	good	ADJ	JJR	Degree=Cmp	9	advmod	_	start_char=1471|end_char=1477
+16	than	than	SCONJ	IN	_	18	mark	_	start_char=1478|end_char=1482
+17	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	nsubj	_	start_char=1483|end_char=1485
+18	can	can	AUX	MD	VerbForm=Fin	15	advcl	_	start_char=1486|end_char=1489|SpaceAfter=No
+19	.	.	PUNCT	.	_	4	punct	_	start_char=1489|end_char=1490|SpacesAfter=\n\n\t
+
+# text = Eventually we can also ask if the better was let the students choose.
+# sent_id = 16
+1	Eventually	eventually	ADV	RB	_	5	advmod	_	start_char=1493|end_char=1503
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	start_char=1504|end_char=1506
+3	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1507|end_char=1510
+4	also	also	ADV	RB	_	5	advmod	_	start_char=1511|end_char=1515
+5	ask	ask	VERB	VB	VerbForm=Inf	0	root	_	start_char=1516|end_char=1519
+6	if	if	SCONJ	IN	_	10	mark	_	start_char=1520|end_char=1522
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1523|end_char=1526
+8	better	good	ADJ	JJR	Degree=Cmp	10	nsubj	_	start_char=1527|end_char=1533
+9	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	aux	_	start_char=1534|end_char=1537
+10	let	let	VERB	VB	VerbForm=Inf	5	ccomp	_	start_char=1538|end_char=1541
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1542|end_char=1545
+12	students	student	NOUN	NNS	Number=Plur	10	obj	_	start_char=1546|end_char=1554
+13	choose	choose	VERB	VB	VerbForm=Inf	10	xcomp	_	start_char=1555|end_char=1561|SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	start_char=1561|end_char=1562|SpacesAfter=\n
+
+# text = Would it be possible imagine a personnal program which would match with the students plans ?
+# sent_id = 17
+1	Would	would	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1563|end_char=1568
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	expl	_	start_char=1569|end_char=1571
+3	be	be	AUX	VB	VerbForm=Inf	4	cop	_	start_char=1572|end_char=1574
+4	possible	possible	ADJ	JJ	Degree=Pos	0	root	_	start_char=1575|end_char=1583
+5	imagine	imagine	VERB	VB	VerbForm=Inf	4	csubj	_	start_char=1584|end_char=1591
+6	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=1592|end_char=1593
+7	personnal	personnal	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1594|end_char=1603
+8	program	program	NOUN	NN	Number=Sing	5	obj	_	start_char=1604|end_char=1611
+9	which	which	PRON	WDT	PronType=Rel	11	nsubj	_	start_char=1612|end_char=1617
+10	would	would	AUX	MD	VerbForm=Fin	11	aux	_	start_char=1618|end_char=1623
+11	match	match	VERB	VB	VerbForm=Inf	8	acl:relcl	_	start_char=1624|end_char=1629
+12	with	with	ADP	IN	_	15	case	_	start_char=1630|end_char=1634
+13	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=1635|end_char=1638
+14	students	student	NOUN	NNS	Number=Plur	15	compound	_	start_char=1639|end_char=1647
+15	plans	plan	NOUN	NNS	Number=Plur	11	obl	_	start_char=1648|end_char=1653
+16	?	?	PUNCT	.	_	4	punct	_	start_char=1654|end_char=1655|SpaceAfter=No
+

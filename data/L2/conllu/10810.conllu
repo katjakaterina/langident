@@ -1,0 +1,155 @@
+# text = Recant advertisements world's consists of marketing policies.
+# sent_id = 0
+1	Recant	recant	ADJ	JJ	Degree=Pos	3	amod	_	start_char=4|end_char=10|SpacesBefore=\s\s\s\s
+2	advertisements	advertisement	NOUN	NNS	Number=Plur	3	compound	_	start_char=11|end_char=25
+3-4	world's	_	_	_	_	_	_	_	start_char=26|end_char=33|SpacesAfter=\s\s\s
+3	world	world	NOUN	NN	Number=Sing	5	nsubj	_	start_char=26|end_char=31
+4	's	's	PART	POS	_	3	case	_	start_char=31|end_char=33
+5	consists	consist	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=36|end_char=44
+6	of	of	ADP	IN	_	8	case	_	start_char=45|end_char=47
+7	marketing	marketing	NOUN	NN	Number=Sing	8	compound	_	start_char=48|end_char=57
+8	policies	policy	NOUN	NNS	Number=Plur	5	obl	_	start_char=58|end_char=66|SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	start_char=66|end_char=67|SpacesAfter=\s\s\s\s\s\s
+
+# text = Marketing polisies' requarements are based on ''sell everyting to your clients if they need or do not''.
+# sent_id = 1
+1	Marketing	marketing	NOUN	NN	Number=Sing	2	compound	_	start_char=73|end_char=82
+2-3	polisies'	_	_	_	_	_	_	_	start_char=83|end_char=92|SpacesAfter=\s\s
+2	polisies	polisy	NOUN	NNS	Number=Plur	4	nmod:poss	_	start_char=83|end_char=91
+3	'	's	PART	POS	_	2	case	_	start_char=91|end_char=92
+4	requarements	requarement	NOUN	NNS	Number=Plur	6	nsubj:pass	_	start_char=94|end_char=106|SpacesAfter=\s\s
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux:pass	_	start_char=108|end_char=111
+6	based	base	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=112|end_char=117
+7	on	on	ADP	IN	_	10	case	_	start_char=118|end_char=120
+8	''	''	PUNCT	``	_	9	punct	_	start_char=121|end_char=123|SpaceAfter=No
+9	sell	sell	VERB	VB	VerbForm=Inf	6	obl	_	start_char=123|end_char=127
+10	everyting	everyting	NOUN	NN	Number=Sing	9	obj	_	start_char=128|end_char=137
+11	to	to	ADP	IN	_	13	case	_	start_char=138|end_char=140
+12	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=141|end_char=145
+13	clients	client	NOUN	NNS	Number=Plur	10	nmod	_	start_char=146|end_char=153
+14	if	if	SCONJ	IN	_	16	mark	_	start_char=154|end_char=156
+15	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	16	nsubj	_	start_char=157|end_char=161
+16	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	_	start_char=162|end_char=166
+17	or	or	CCONJ	CC	_	18	cc	_	start_char=167|end_char=169
+18	do	do	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	conj	_	start_char=170|end_char=172
+19	not	not	PART	RB	_	18	advmod	_	start_char=173|end_char=176|SpaceAfter=No
+20	''.	''.	PUNCT	.	_	6	punct	_	start_char=176|end_char=179|SpaceAfter=No
+
+# text = Therefore saler have to increase their sale amounts .
+# sent_id = 2
+1	Therefore	therefore	ADV	RB	_	3	advmod	_	start_char=179|end_char=188
+2	saler	saler	NOUN	NN	Number=Sing	3	nsubj	_	start_char=189|end_char=194
+3	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=195|end_char=199
+4	to	to	PART	TO	_	5	mark	_	start_char=200|end_char=202
+5	increase	increase	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=203|end_char=211
+6	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=212|end_char=217
+7	sale	sale	NOUN	NN	Number=Sing	8	compound	_	start_char=218|end_char=222
+8	amounts	amount	NOUN	NNS	Number=Plur	5	obj	_	start_char=223|end_char=230
+9	.	.	PUNCT	.	_	3	punct	_	start_char=231|end_char=232|SpacesAfter=\n\s\s\s
+
+# text = So how can saler do that?
+# sent_id = 3
+1	So	so	ADV	RB	_	5	advmod	_	start_char=236|end_char=238
+2	how	how	ADV	WRB	PronType=Int	5	advmod	_	start_char=239|end_char=242
+3	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=243|end_char=246
+4	saler	saler	NOUN	NN	Number=Sing	5	nsubj	_	start_char=247|end_char=252
+5	do	do	VERB	VB	VerbForm=Inf	0	root	_	start_char=253|end_char=255
+6	that	that	PRON	DT	Number=Sing|PronType=Dem	5	obj	_	start_char=256|end_char=260|SpaceAfter=No
+7	?	?	PUNCT	.	_	5	punct	_	start_char=260|end_char=261
+
+# text = As a way they must promote their product even they are not good.
+# sent_id = 4
+1	As	as	ADP	IN	_	3	case	_	start_char=262|end_char=264
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=265|end_char=266
+3	way	way	NOUN	NN	Number=Sing	13	obl	_	start_char=267|end_char=270
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=271|end_char=275
+5	must	must	AUX	MD	VerbForm=Fin	6	aux	_	start_char=276|end_char=280
+6	promote	promote	VERB	VB	VerbForm=Inf	3	acl:relcl	_	start_char=281|end_char=288
+7	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=289|end_char=294
+8	product	product	NOUN	NN	Number=Sing	6	obj	_	start_char=295|end_char=302
+9	even	even	ADV	RB	_	13	advmod	_	start_char=303|end_char=307
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=308|end_char=312
+11	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=313|end_char=316
+12	not	not	PART	RB	_	13	advmod	_	start_char=317|end_char=320
+13	good	good	ADJ	JJ	Degree=Pos	0	root	_	start_char=321|end_char=325|SpaceAfter=No
+14	.	.	PUNCT	.	_	13	punct	_	start_char=325|end_char=326|SpaceAfter=No
+
+# text = Sometimes they can say lie , sometimes they can make the people hopeful if they buy companies goods.
+# sent_id = 5
+1	Sometimes	sometimes	ADV	RB	_	4	advmod	_	start_char=326|end_char=335
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=336|end_char=340
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=341|end_char=344
+4	say	say	VERB	VB	VerbForm=Inf	0	root	_	start_char=345|end_char=348
+5	lie	lie	NOUN	NN	Number=Sing	4	obj	_	start_char=349|end_char=352
+6	,	,	PUNCT	,	_	4	punct	_	start_char=353|end_char=354
+7	sometimes	sometimes	ADV	RB	_	10	advmod	_	start_char=355|end_char=364
+8	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	10	nsubj	_	start_char=365|end_char=369
+9	can	can	AUX	MD	VerbForm=Fin	10	aux	_	start_char=370|end_char=373
+10	make	make	VERB	VB	VerbForm=Inf	4	parataxis	_	start_char=374|end_char=378
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=379|end_char=382
+12	people	person	NOUN	NNS	Number=Plur	10	obj	_	start_char=383|end_char=389
+13	hopeful	hopeful	ADJ	JJ	Degree=Pos	10	xcomp	_	start_char=390|end_char=397
+14	if	if	SCONJ	IN	_	16	mark	_	start_char=398|end_char=400
+15	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	16	nsubj	_	start_char=401|end_char=405
+16	buy	buy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	start_char=406|end_char=409
+17	companies	company	NOUN	NNS	Number=Plur	18	compound	_	start_char=410|end_char=419
+18	goods	goods	NOUN	NNS	Number=Plur	16	obj	_	start_char=420|end_char=425|SpaceAfter=No
+19	.	.	PUNCT	.	_	4	punct	_	start_char=425|end_char=426|SpacesAfter=\n\s\s\s\s
+
+# text = And people even they are really not sure about the goods they want to buy them for something mistic or phsicolojical thing, Off course sienctists try to explain what lys behind this behaviour.
+# sent_id = 6
+1	And	and	CCONJ	CC	_	8	cc	_	start_char=431|end_char=434
+2	people	person	NOUN	NNS	Number=Plur	8	vocative	_	start_char=435|end_char=441
+3	even	even	ADV	RB	_	2	advmod	_	start_char=442|end_char=446
+4	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	8	nsubj	_	start_char=447|end_char=451
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=452|end_char=455
+6	really	really	ADV	RB	_	8	advmod	_	start_char=456|end_char=462
+7	not	not	PART	RB	_	8	advmod	_	start_char=463|end_char=466
+8	sure	sure	ADJ	JJ	Degree=Pos	0	root	_	start_char=467|end_char=471
+9	about	about	ADP	IN	_	11	case	_	start_char=472|end_char=477
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=478|end_char=481
+11	goods	goods	NOUN	NNS	Number=Plur	8	obl	_	start_char=482|end_char=487
+12	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=488|end_char=492
+13	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	acl:relcl	_	start_char=493|end_char=497
+14	to	to	PART	TO	_	15	mark	_	start_char=498|end_char=500
+15	buy	buy	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=501|end_char=504
+16	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	15	iobj	_	start_char=505|end_char=509
+17	for	for	ADP	IN	_	18	case	_	start_char=510|end_char=513
+18	something	something	PRON	NN	Number=Sing|PronType=Ind	15	obl	_	start_char=514|end_char=523
+19	mistic	mistic	ADJ	JJ	Degree=Pos	22	amod	_	start_char=524|end_char=530
+20	or	or	CCONJ	CC	_	21	cc	_	start_char=531|end_char=533
+21	phsicolojical	phsicolojical	ADJ	JJ	Degree=Pos	19	conj	_	start_char=534|end_char=547
+22	thing	thing	NOUN	NN	Number=Sing	18	appos	_	start_char=548|end_char=553|SpaceAfter=No
+23	,	,	PUNCT	,	_	8	punct	_	start_char=553|end_char=554|SpacesAfter=\n
+24	Off	off	ADJ	JJ	Degree=Pos	26	amod	_	start_char=555|end_char=558
+25	course	course	NOUN	NN	Number=Sing	24	fixed	_	start_char=559|end_char=565
+26	sienctists	sienctist	NOUN	NNS	Number=Plur	27	nsubj	_	start_char=566|end_char=576
+27	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	parataxis	_	start_char=577|end_char=580
+28	to	to	PART	TO	_	29	mark	_	start_char=581|end_char=583
+29	explain	explain	VERB	VB	VerbForm=Inf	27	xcomp	_	start_char=584|end_char=591
+30	what	what	PRON	WP	PronType=Rel	29	obj	_	start_char=592|end_char=596
+31	lys	ly	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	30	acl:relcl	_	start_char=597|end_char=600
+32	behind	behind	ADP	IN	_	34	case	_	start_char=601|end_char=607
+33	this	this	DET	DT	Number=Sing|PronType=Dem	34	det	_	start_char=608|end_char=612
+34	behaviour	behaviour	NOUN	NN	Number=Sing	31	obl	_	start_char=613|end_char=622|SpaceAfter=No
+35	.	.	PUNCT	.	_	8	punct	_	start_char=622|end_char=623|SpacesAfter=\n
+
+# text = Unfourtunatly , human nature focused on consumer behaviour and big componies take advanteges from that.
+# sent_id = 7
+1	Unfourtunatly	unfourtunatly	ADV	RB	_	5	advmod	_	start_char=624|end_char=637
+2	,	,	PUNCT	,	_	1	punct	_	start_char=638|end_char=639
+3	human	human	ADJ	JJ	Degree=Pos	4	amod	_	start_char=640|end_char=645
+4	nature	nature	NOUN	NN	Number=Sing	5	nsubj	_	start_char=646|end_char=652|SpacesAfter=\s\s
+5	focused	focus	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=654|end_char=661
+6	on	on	ADP	IN	_	8	case	_	start_char=662|end_char=664
+7	consumer	consumer	NOUN	NN	Number=Sing	8	compound	_	start_char=665|end_char=673
+8	behaviour	behaviour	NOUN	NN	Number=Sing	5	obl	_	start_char=674|end_char=683
+9	and	and	CCONJ	CC	_	12	cc	_	start_char=684|end_char=687
+10	big	big	ADJ	JJ	Degree=Pos	11	amod	_	start_char=688|end_char=691
+11	componies	compony	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=692|end_char=701
+12	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	start_char=702|end_char=706
+13	advanteges	advantege	NOUN	NNS	Number=Plur	12	obj	_	start_char=707|end_char=717
+14	from	from	ADP	IN	_	15	case	_	start_char=718|end_char=722
+15	that	that	PRON	DT	Number=Sing|PronType=Dem	12	obl	_	start_char=723|end_char=727|SpaceAfter=No
+16	.	.	PUNCT	.	_	5	punct	_	start_char=727|end_char=728|SpaceAfter=No
+

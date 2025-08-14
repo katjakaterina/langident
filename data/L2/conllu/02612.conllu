@@ -1,0 +1,390 @@
+# text = I disagree with the given statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=10
+3	with	with	ADP	IN	_	6	case	_	start_char=11|end_char=15
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=16|end_char=19
+5	given	give	VERB	VBN	Tense=Past|VerbForm=Part	6	amod	_	start_char=20|end_char=25
+6	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=26|end_char=35|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=35|end_char=36
+
+# text = In my opinion, young people do their best to help their community and society.
+# sent_id = 1
+1	In	in	ADP	IN	_	3	case	_	start_char=37|end_char=39
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=40|end_char=42
+3	opinion	opinion	NOUN	NN	Number=Sing	7	obl	_	start_char=43|end_char=50|SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	start_char=50|end_char=51
+5	young	young	ADJ	JJ	Degree=Pos	6	amod	_	start_char=52|end_char=57
+6	people	person	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=58|end_char=64
+7	do	do	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=65|end_char=67
+8	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=68|end_char=73
+9	best	good	ADJ	JJS	Degree=Sup	7	obj	_	start_char=74|end_char=78
+10	to	to	PART	TO	_	11	mark	_	start_char=79|end_char=81
+11	help	help	VERB	VB	VerbForm=Inf	7	advcl	_	start_char=82|end_char=86
+12	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=87|end_char=92
+13	community	community	NOUN	NN	Number=Sing	11	obj	_	start_char=93|end_char=102
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=103|end_char=106
+15	society	society	NOUN	NN	Number=Sing	13	conj	_	start_char=107|end_char=114|SpaceAfter=No
+16	.	.	PUNCT	.	_	7	punct	_	start_char=114|end_char=115|SpaceAfter=No
+
+# text = I can say this with conviction because I myself have done my best to help society.
+# sent_id = 2
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=115|end_char=116
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=117|end_char=120
+3	say	say	VERB	VB	VerbForm=Inf	0	root	_	start_char=121|end_char=124
+4	this	this	PRON	DT	Number=Sing|PronType=Dem	3	obj	_	start_char=125|end_char=129
+5	with	with	ADP	IN	_	6	case	_	start_char=130|end_char=134
+6	conviction	conviction	NOUN	NN	Number=Sing	3	obl	_	start_char=135|end_char=145
+7	because	because	SCONJ	IN	_	11	mark	_	start_char=146|end_char=153
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	start_char=154|end_char=155
+9	myself	myself	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	11	nsubj	_	start_char=156|end_char=162
+10	have	have	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	11	aux	_	start_char=163|end_char=167
+11	done	do	VERB	VBN	Tense=Past|VerbForm=Part	3	advcl	_	start_char=168|end_char=172
+12	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=173|end_char=175
+13	best	good	ADJ	JJS	Degree=Sup	11	obj	_	start_char=176|end_char=180
+14	to	to	PART	TO	_	15	mark	_	start_char=181|end_char=183
+15	help	help	VERB	VB	VerbForm=Inf	11	advcl	_	start_char=184|end_char=188
+16	society	society	NOUN	NN	Number=Sing	15	obj	_	start_char=189|end_char=196|SpaceAfter=No
+17	.	.	PUNCT	.	_	3	punct	_	start_char=196|end_char=197|SpacesAfter=\n\s\n
+
+# text = My grandmother runs a primary school for children with limited means.
+# sent_id = 3
+1	My	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	nmod:poss	_	start_char=200|end_char=202
+2	grandmother	grandmother	NOUN	NN	Number=Sing	3	nsubj	_	start_char=203|end_char=214
+3	runs	run	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=215|end_char=219
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=220|end_char=221
+5	primary	primary	ADJ	JJ	Degree=Pos	6	amod	_	start_char=222|end_char=229
+6	school	school	NOUN	NN	Number=Sing	3	obj	_	start_char=230|end_char=236
+7	for	for	ADP	IN	_	8	case	_	start_char=237|end_char=240
+8	children	child	NOUN	NNS	Number=Plur	3	obl	_	start_char=241|end_char=249
+9	with	with	ADP	IN	_	11	case	_	start_char=250|end_char=254
+10	limited	limited	ADJ	JJ	Degree=Pos	11	amod	_	start_char=255|end_char=262
+11	means	means	NOUN	NNS	Number=Plur	8	nmod	_	start_char=263|end_char=268|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=268|end_char=269
+
+# text = Since I was about ten years old, I have been going to this school every summer to do voluteer work.
+# sent_id = 4
+1	Since	since	SCONJ	IN	_	7	mark	_	start_char=270|end_char=275
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=276|end_char=277
+3	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	cop	_	start_char=278|end_char=281
+4	about	about	ADV	RB	_	5	advmod	_	start_char=282|end_char=287
+5	ten	ten	NUM	CD	NumForm=Word|NumType=Card	6	nummod	_	start_char=288|end_char=291
+6	years	year	NOUN	NNS	Number=Plur	7	obl:tmod	_	start_char=292|end_char=297
+7	old	old	ADJ	JJ	Degree=Pos	12	advcl	_	start_char=298|end_char=301|SpaceAfter=No
+8	,	,	PUNCT	,	_	7	punct	_	start_char=301|end_char=302
+9	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	start_char=303|end_char=304
+10	have	have	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	aux	_	start_char=305|end_char=309
+11	been	be	AUX	VBN	Tense=Past|VerbForm=Part	12	aux	_	start_char=310|end_char=314
+12	going	go	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=315|end_char=320
+13	to	to	ADP	IN	_	15	case	_	start_char=321|end_char=323
+14	this	this	DET	DT	Number=Sing|PronType=Dem	15	det	_	start_char=324|end_char=328
+15	school	school	NOUN	NN	Number=Sing	12	obl	_	start_char=329|end_char=335
+16	every	every	DET	DT	PronType=Tot	17	det	_	start_char=336|end_char=341
+17	summer	summer	NOUN	NN	Number=Sing	12	obl:tmod	_	start_char=342|end_char=348
+18	to	to	PART	TO	_	19	mark	_	start_char=349|end_char=351
+19	do	do	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=352|end_char=354
+20	voluteer	voluteer	NOUN	NN	Number=Sing	21	compound	_	start_char=355|end_char=363
+21	work	work	NOUN	NN	Number=Sing	19	obj	_	start_char=364|end_char=368|SpaceAfter=No
+22	.	.	PUNCT	.	_	12	punct	_	start_char=368|end_char=369
+
+# text = I have interacted with the children, played games like soccer and cricket with them, taught them extra-curricular activities like dance and painting and even taught the children younger to me academic subjects like math sometimes.
+# sent_id = 5
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=370|end_char=371
+2	have	have	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=372|end_char=376
+3	interacted	interact	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=377|end_char=387
+4	with	with	ADP	IN	_	6	case	_	start_char=388|end_char=392
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=393|end_char=396
+6	children	child	NOUN	NNS	Number=Plur	3	obl	_	start_char=397|end_char=405|SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	start_char=405|end_char=406
+8	played	play	VERB	VBN	Tense=Past|VerbForm=Part	3	conj	_	start_char=407|end_char=413
+9	games	game	NOUN	NNS	Number=Plur	8	obj	_	start_char=414|end_char=419
+10	like	like	ADP	IN	_	11	case	_	start_char=420|end_char=424
+11	soccer	soccer	NOUN	NN	Number=Sing	9	nmod	_	start_char=425|end_char=431
+12	and	and	CCONJ	CC	_	13	cc	_	start_char=432|end_char=435
+13	cricket	cricket	NOUN	NN	Number=Sing	11	conj	_	start_char=436|end_char=443
+14	with	with	ADP	IN	_	15	case	_	start_char=444|end_char=448
+15	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	8	obl	_	start_char=449|end_char=453|SpaceAfter=No
+16	,	,	PUNCT	,	_	17	punct	_	start_char=453|end_char=454
+17	taught	teach	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	conj	_	start_char=455|end_char=461
+18	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	17	iobj	_	start_char=462|end_char=466
+19	extra-curricular	extra-curricular	ADJ	JJ	Degree=Pos	20	amod	_	start_char=467|end_char=483
+20	activities	activity	NOUN	NNS	Number=Plur	17	obj	_	start_char=484|end_char=494
+21	like	like	ADP	IN	_	22	case	_	start_char=495|end_char=499
+22	dance	dance	NOUN	NN	Number=Sing	20	nmod	_	start_char=500|end_char=505
+23	and	and	CCONJ	CC	_	24	cc	_	start_char=506|end_char=509
+24	painting	painting	NOUN	NN	Number=Sing	22	conj	_	start_char=510|end_char=518
+25	and	and	CCONJ	CC	_	27	cc	_	start_char=519|end_char=522
+26	even	even	ADV	RB	_	27	advmod	_	start_char=523|end_char=527
+27	taught	teach	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	3	conj	_	start_char=528|end_char=534
+28	the	the	DET	DT	Definite=Def|PronType=Art	29	det	_	start_char=535|end_char=538
+29	children	child	NOUN	NNS	Number=Plur	27	iobj	_	start_char=539|end_char=547
+30	younger	young	ADJ	JJR	Degree=Cmp	27	xcomp	_	start_char=548|end_char=555
+31	to	to	ADP	IN	_	32	case	_	start_char=556|end_char=558
+32	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	27	obl	_	start_char=559|end_char=561
+33	academic	academic	ADJ	JJ	Degree=Pos	34	amod	_	start_char=562|end_char=570
+34	subjects	subject	NOUN	NNS	Number=Plur	27	obj	_	start_char=571|end_char=579
+35	like	like	ADP	IN	_	36	case	_	start_char=580|end_char=584
+36	math	math	NOUN	NN	Number=Sing	34	nmod	_	start_char=585|end_char=589
+37	sometimes	sometimes	ADV	RB	_	27	advmod	_	start_char=590|end_char=599|SpaceAfter=No
+38	.	.	PUNCT	.	_	3	punct	_	start_char=599|end_char=600
+
+# text = It is a great feeling to be able to give to somone something so important - education.
+# sent_id = 6
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	expl	_	start_char=601|end_char=603
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=604|end_char=606
+3	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=607|end_char=608
+4	great	great	ADJ	JJ	Degree=Pos	5	amod	_	start_char=609|end_char=614
+5	feeling	feeling	NOUN	NN	Number=Sing	0	root	_	start_char=615|end_char=622
+6	to	to	PART	TO	_	8	mark	_	start_char=623|end_char=625
+7	be	be	AUX	VB	VerbForm=Inf	8	cop	_	start_char=626|end_char=628
+8	able	able	ADJ	JJ	Degree=Pos	5	csubj	_	start_char=629|end_char=633
+9	to	to	PART	TO	_	10	mark	_	start_char=634|end_char=636
+10	give	give	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=637|end_char=641
+11	to	to	PART	TO	_	12	case	_	start_char=642|end_char=644
+12	somone	somone	PRON	NN	Number=Sing|PronType=Ind	10	obl	_	start_char=645|end_char=651
+13	something	something	PRON	NN	Number=Sing|PronType=Ind	10	obj	_	start_char=652|end_char=661
+14	so	so	ADV	RB	_	17	advmod	_	start_char=662|end_char=664
+15	important	important	ADJ	JJ	Degree=Pos	17	amod	_	start_char=665|end_char=674
+16	-	-	PUNCT	HYPH	_	15	punct	_	start_char=675|end_char=676
+17	education	education	NOUN	NN	Number=Sing	13	appos	_	start_char=677|end_char=686|SpaceAfter=No
+18	.	.	PUNCT	.	_	5	punct	_	start_char=686|end_char=687
+
+# text = Some of the children there became my friends and I still do talk to them.
+# sent_id = 7
+1	Some	some	DET	DT	_	6	nsubj	_	start_char=688|end_char=692
+2	of	of	ADP	IN	_	4	case	_	start_char=693|end_char=695
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=696|end_char=699
+4	children	child	NOUN	NNS	Number=Plur	1	nmod	_	start_char=700|end_char=708
+5	there	there	ADV	RB	PronType=Dem	4	advmod	_	start_char=709|end_char=714
+6	became	become	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=715|end_char=721
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=722|end_char=724
+8	friends	friend	NOUN	NNS	Number=Plur	6	xcomp	_	start_char=725|end_char=732
+9	and	and	CCONJ	CC	_	13	cc	_	start_char=733|end_char=736
+10	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	start_char=737|end_char=738
+11	still	still	ADV	RB	_	13	advmod	_	start_char=739|end_char=744
+12	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=745|end_char=747
+13	talk	talk	VERB	VB	VerbForm=Inf	6	conj	_	start_char=748|end_char=752
+14	to	to	ADP	IN	_	15	case	_	start_char=753|end_char=755
+15	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	13	obl	_	start_char=756|end_char=760|SpaceAfter=No
+16	.	.	PUNCT	.	_	6	punct	_	start_char=760|end_char=761
+
+# text = Some of them are in high school now.
+# sent_id = 8
+1	Some	some	DET	DT	_	7	nsubj	_	start_char=762|end_char=766
+2	of	of	ADP	IN	_	3	case	_	start_char=767|end_char=769
+3	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	1	nmod	_	start_char=770|end_char=774
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=775|end_char=778
+5	in	in	ADP	IN	_	7	case	_	start_char=779|end_char=781
+6	high	high	ADJ	JJ	Degree=Pos	7	amod	_	start_char=782|end_char=786
+7	school	school	NOUN	NN	Number=Sing	0	root	_	start_char=787|end_char=793
+8	now	now	ADV	RB	_	7	advmod	_	start_char=794|end_char=797|SpaceAfter=No
+9	.	.	PUNCT	.	_	7	punct	_	start_char=797|end_char=798|SpacesAfter=\n\n
+
+# text = My brother too has been doing his bit for the society.
+# sent_id = 9
+1	My	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	nmod:poss	_	start_char=800|end_char=802
+2	brother	brother	NOUN	NN	Number=Sing	6	nsubj	_	start_char=803|end_char=810
+3	too	too	ADV	RB	_	6	advmod	_	start_char=811|end_char=814
+4	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=815|end_char=818
+5	been	be	AUX	VBN	Tense=Past|VerbForm=Part	6	aux	_	start_char=819|end_char=823
+6	doing	do	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=824|end_char=829
+7	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=830|end_char=833
+8	bit	bit	NOUN	NN	Number=Sing	6	obj	_	start_char=834|end_char=837
+9	for	for	ADP	IN	_	11	case	_	start_char=838|end_char=841
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=842|end_char=845
+11	society	society	NOUN	NN	Number=Sing	6	obl	_	start_char=846|end_char=853|SpaceAfter=No
+12	.	.	PUNCT	.	_	6	punct	_	start_char=853|end_char=854
+
+# text = He goes to old age homes.
+# sent_id = 10
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=855|end_char=857
+2	goes	go	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=858|end_char=862
+3	to	to	ADP	IN	_	6	case	_	start_char=863|end_char=865
+4	old	old	ADJ	JJ	Degree=Pos	6	amod	_	start_char=866|end_char=869
+5	age	age	NOUN	NN	Number=Sing	6	compound	_	start_char=870|end_char=873
+6	homes	home	NOUN	NNS	Number=Plur	2	obl	_	start_char=874|end_char=879|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=879|end_char=880
+
+# text = He interacts with the old people there and reads stories to them.
+# sent_id = 11
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=881|end_char=883
+2	interacts	interact	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=884|end_char=893
+3	with	with	ADP	IN	_	6	case	_	start_char=894|end_char=898
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=899|end_char=902
+5	old	old	ADJ	JJ	Degree=Pos	6	amod	_	start_char=903|end_char=906
+6	people	person	NOUN	NNS	Number=Plur	2	obl	_	start_char=907|end_char=913
+7	there	there	ADV	RB	PronType=Dem	6	advmod	_	start_char=914|end_char=919
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=920|end_char=923
+9	reads	read	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=924|end_char=929
+10	stories	story	NOUN	NNS	Number=Plur	9	obj	_	start_char=930|end_char=937
+11	to	to	ADP	IN	_	12	case	_	start_char=938|end_char=940
+12	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	9	obl	_	start_char=941|end_char=945|SpaceAfter=No
+13	.	.	PUNCT	.	_	2	punct	_	start_char=945|end_char=946
+
+# text = They are lonely and need someone to talk to.
+# sent_id = 12
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	start_char=947|end_char=951
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=952|end_char=955
+3	lonely	lonely	ADJ	JJ	Degree=Pos	0	root	_	start_char=956|end_char=962
+4	and	and	CCONJ	CC	_	5	cc	_	start_char=963|end_char=966
+5	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=967|end_char=971
+6	someone	someone	PRON	NN	Number=Sing|PronType=Ind	5	obj	_	start_char=972|end_char=979
+7	to	to	PART	TO	_	8	mark	_	start_char=980|end_char=982
+8	talk	talk	VERB	VB	VerbForm=Inf	6	acl	_	start_char=983|end_char=987
+9	to	to	ADP	IN	_	8	obl	_	start_char=988|end_char=990|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=990|end_char=991
+
+# text = They feel extremely touched when young children like my brother take out time to come and meet them.
+# sent_id = 13
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=992|end_char=996
+2	feel	feel	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=997|end_char=1001
+3	extremely	extremely	ADV	RB	_	4	advmod	_	start_char=1002|end_char=1011
+4	touched	touch	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	2	xcomp	_	start_char=1012|end_char=1019
+5	when	when	ADV	WRB	PronType=Int	8	advmod	_	start_char=1020|end_char=1024
+6	young	young	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1025|end_char=1030
+7	children	child	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=1031|end_char=1039
+8	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	advcl	_	start_char=1040|end_char=1044
+9	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=1045|end_char=1047
+10	brother	brother	NOUN	NN	Number=Sing	11	nsubj	_	start_char=1048|end_char=1055
+11	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	ccomp	_	start_char=1056|end_char=1060
+12	out	out	ADP	RP	_	11	compound:prt	_	start_char=1061|end_char=1064
+13	time	time	NOUN	NN	Number=Sing	11	obj	_	start_char=1065|end_char=1069
+14	to	to	PART	TO	_	15	mark	_	start_char=1070|end_char=1072
+15	come	come	VERB	VB	VerbForm=Inf	13	acl	_	start_char=1073|end_char=1077
+16	and	and	CCONJ	CC	_	17	cc	_	start_char=1078|end_char=1081
+17	meet	meet	VERB	VB	VerbForm=Inf	15	conj	_	start_char=1082|end_char=1086
+18	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	17	obj	_	start_char=1087|end_char=1091|SpaceAfter=No
+19	.	.	PUNCT	.	_	2	punct	_	start_char=1091|end_char=1092
+
+# text = My brother too loves to go and spend time with them.
+# sent_id = 14
+1	My	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	nmod:poss	_	start_char=1093|end_char=1095
+2	brother	brother	NOUN	NN	Number=Sing	4	nsubj	_	start_char=1096|end_char=1103
+3	too	too	ADV	RB	_	4	advmod	_	start_char=1104|end_char=1107
+4	loves	love	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1108|end_char=1113
+5	to	to	PART	TO	_	6	mark	_	start_char=1114|end_char=1116
+6	go	go	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=1117|end_char=1119
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=1120|end_char=1123
+8	spend	spend	VERB	VB	VerbForm=Inf	6	conj	_	start_char=1124|end_char=1129
+9	time	time	NOUN	NN	Number=Sing	8	obj	_	start_char=1130|end_char=1134
+10	with	with	ADP	IN	_	11	case	_	start_char=1135|end_char=1139
+11	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	8	obl	_	start_char=1140|end_char=1144|SpaceAfter=No
+12	.	.	PUNCT	.	_	4	punct	_	start_char=1144|end_char=1145|SpacesAfter=\s\n\n
+
+# text = Many of my friends are into community service as well.
+# sent_id = 15
+1	Many	many	ADJ	JJ	Degree=Pos	8	nsubj	_	start_char=1148|end_char=1152
+2	of	of	ADP	IN	_	4	case	_	start_char=1153|end_char=1155
+3	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=1156|end_char=1158
+4	friends	friend	NOUN	NNS	Number=Plur	1	nmod	_	start_char=1159|end_char=1166
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=1167|end_char=1170
+6	into	into	ADP	IN	_	8	case	_	start_char=1171|end_char=1175
+7	community	community	NOUN	NN	Number=Sing	8	compound	_	start_char=1176|end_char=1185
+8	service	service	NOUN	NN	Number=Sing	0	root	_	start_char=1186|end_char=1193
+9	as	as	ADV	RB	_	8	advmod	_	start_char=1194|end_char=1196
+10	well	well	ADV	RB	Degree=Pos	9	fixed	_	start_char=1197|end_char=1201|SpaceAfter=No
+11	.	.	PUNCT	.	_	8	punct	_	start_char=1201|end_char=1202
+
+# text = A very good friend of mine, Julia, works closely with mentally challenged patients.
+# sent_id = 16
+1	A	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=1203|end_char=1204
+2	very	very	ADV	RB	_	3	advmod	_	start_char=1205|end_char=1209
+3	good	good	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1210|end_char=1214
+4	friend	friend	NOUN	NN	Number=Sing	10	nsubj	_	start_char=1215|end_char=1221
+5	of	of	ADP	IN	_	6	case	_	start_char=1222|end_char=1224
+6	mine	mine	PRON	PRP	Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	nmod	_	start_char=1225|end_char=1229|SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	start_char=1229|end_char=1230
+8	Julia	Julia	PROPN	NNP	Number=Sing	6	appos	_	start_char=1231|end_char=1236|SpaceAfter=No
+9	,	,	PUNCT	,	_	4	punct	_	start_char=1236|end_char=1237
+10	works	work	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1238|end_char=1243
+11	closely	closely	ADV	RB	_	10	advmod	_	start_char=1244|end_char=1251
+12	with	with	ADP	IN	_	15	case	_	start_char=1252|end_char=1256
+13	mentally	mentally	ADV	RB	_	14	advmod	_	start_char=1257|end_char=1265
+14	challenged	challenge	VERB	VBN	Tense=Past|VerbForm=Part	15	amod	_	start_char=1266|end_char=1276
+15	patients	patient	NOUN	NNS	Number=Plur	10	obl	_	start_char=1277|end_char=1285|SpaceAfter=No
+16	.	.	PUNCT	.	_	10	punct	_	start_char=1285|end_char=1286
+
+# text = She is also an active volunteer for a school with mentally challenged students.
+# sent_id = 17
+1	She	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=1287|end_char=1290
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=1291|end_char=1293
+3	also	also	ADV	RB	_	6	advmod	_	start_char=1294|end_char=1298
+4	an	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1299|end_char=1301
+5	active	active	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1302|end_char=1308
+6	volunteer	volunteer	NOUN	NN	Number=Sing	0	root	_	start_char=1309|end_char=1318
+7	for	for	ADP	IN	_	9	case	_	start_char=1319|end_char=1322
+8	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=1323|end_char=1324
+9	school	school	NOUN	NN	Number=Sing	6	nmod	_	start_char=1325|end_char=1331
+10	with	with	ADP	IN	_	13	case	_	start_char=1332|end_char=1336
+11	mentally	mentally	ADV	RB	_	12	advmod	_	start_char=1337|end_char=1345
+12	challenged	challenge	VERB	VBN	Tense=Past|VerbForm=Part	13	amod	_	start_char=1346|end_char=1356
+13	students	student	NOUN	NNS	Number=Plur	9	nmod	_	start_char=1357|end_char=1365|SpaceAfter=No
+14	.	.	PUNCT	.	_	6	punct	_	start_char=1365|end_char=1366|SpacesAfter=\s\n\n
+
+# text = So, in my opinion, it will not be entirely correct to say that young people do not take out enough time to help their communities.
+# sent_id = 18
+1	So	so	ADV	RB	_	12	advmod	_	start_char=1369|end_char=1371|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1371|end_char=1372
+3	in	in	ADP	IN	_	5	case	_	start_char=1373|end_char=1375
+4	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=1376|end_char=1378
+5	opinion	opinion	NOUN	NN	Number=Sing	12	obl	_	start_char=1379|end_char=1386|SpaceAfter=No
+6	,	,	PUNCT	,	_	12	punct	_	start_char=1386|end_char=1387
+7	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	12	expl	_	start_char=1388|end_char=1390
+8	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=1391|end_char=1395
+9	not	not	PART	RB	_	12	advmod	_	start_char=1396|end_char=1399
+10	be	be	AUX	VB	VerbForm=Inf	12	cop	_	start_char=1400|end_char=1402
+11	entirely	entirely	ADV	RB	_	12	advmod	_	start_char=1403|end_char=1411
+12	correct	correct	ADJ	JJ	Degree=Pos	0	root	_	start_char=1412|end_char=1419
+13	to	to	PART	TO	_	14	mark	_	start_char=1420|end_char=1422
+14	say	say	VERB	VB	VerbForm=Inf	12	csubj	_	start_char=1423|end_char=1426
+15	that	that	SCONJ	IN	_	20	mark	_	start_char=1427|end_char=1431
+16	young	young	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1432|end_char=1437
+17	people	person	NOUN	NNS	Number=Plur	20	nsubj	_	start_char=1438|end_char=1444
+18	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	aux	_	start_char=1445|end_char=1447
+19	not	not	PART	RB	_	20	advmod	_	start_char=1448|end_char=1451
+20	take	take	VERB	VB	VerbForm=Inf	14	ccomp	_	start_char=1452|end_char=1456
+21	out	out	ADP	RP	_	20	compound:prt	_	start_char=1457|end_char=1460
+22	enough	enough	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1461|end_char=1467
+23	time	time	NOUN	NN	Number=Sing	20	obj	_	start_char=1468|end_char=1472
+24	to	to	PART	TO	_	25	mark	_	start_char=1473|end_char=1475
+25	help	help	VERB	VB	VerbForm=Inf	23	acl	_	start_char=1476|end_char=1480
+26	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	27	nmod:poss	_	start_char=1481|end_char=1486
+27	communities	community	NOUN	NNS	Number=Plur	25	obj	_	start_char=1487|end_char=1498|SpaceAfter=No
+28	.	.	PUNCT	.	_	12	punct	_	start_char=1498|end_char=1499
+
+# text = I do agree that there are exceptions this, that there are people who do not wish to indulge in community service.
+# sent_id = 19
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=1500|end_char=1501
+2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=1502|end_char=1504
+3	agree	agree	VERB	VB	VerbForm=Inf	0	root	_	start_char=1505|end_char=1510
+4	that	that	SCONJ	IN	_	6	mark	_	start_char=1511|end_char=1515
+5	there	there	PRON	EX	_	6	expl	_	start_char=1516|end_char=1521
+6	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	start_char=1522|end_char=1525
+7	exceptions	exception	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=1526|end_char=1536
+8	this	this	PRON	DT	Number=Sing|PronType=Dem	7	nmod:npmod	_	start_char=1537|end_char=1541|SpaceAfter=No
+9	,	,	PUNCT	,	_	12	punct	_	start_char=1541|end_char=1542
+10	that	that	SCONJ	IN	_	12	mark	_	start_char=1543|end_char=1547
+11	there	there	PRON	EX	_	12	expl	_	start_char=1548|end_char=1553
+12	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	_	start_char=1554|end_char=1557
+13	people	person	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=1558|end_char=1564
+14	who	who	PRON	WP	PronType=Rel	17	nsubj	_	start_char=1565|end_char=1568
+15	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux	_	start_char=1569|end_char=1571
+16	not	not	PART	RB	_	17	advmod	_	start_char=1572|end_char=1575
+17	wish	wish	VERB	VB	VerbForm=Inf	13	acl:relcl	_	start_char=1576|end_char=1580
+18	to	to	PART	TO	_	19	mark	_	start_char=1581|end_char=1583
+19	indulge	indulge	VERB	VB	VerbForm=Inf	17	xcomp	_	start_char=1584|end_char=1591
+20	in	in	ADP	IN	_	22	case	_	start_char=1592|end_char=1594
+21	community	community	NOUN	NN	Number=Sing	22	compound	_	start_char=1595|end_char=1604
+22	service	service	NOUN	NN	Number=Sing	19	obl	_	start_char=1605|end_char=1612|SpaceAfter=No
+23	.	.	PUNCT	.	_	3	punct	_	start_char=1612|end_char=1613
+
+# text = However, they are mere exceptions.
+# sent_id = 20
+1	However	however	ADV	RB	_	6	advmod	_	start_char=1614|end_char=1621|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=1621|end_char=1622
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	start_char=1623|end_char=1627
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=1628|end_char=1631
+5	mere	mere	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1632|end_char=1636
+6	exceptions	exception	NOUN	NNS	Number=Plur	0	root	_	start_char=1637|end_char=1647|SpaceAfter=No
+7	.	.	PUNCT	.	_	6	punct	_	start_char=1647|end_char=1648|SpaceAfter=No
+

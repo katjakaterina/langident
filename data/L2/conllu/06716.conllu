@@ -1,0 +1,337 @@
+# text = I disagree with the sentence, because the economy of more countries dipends on cars.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=10
+3	with	with	ADP	IN	_	5	case	_	start_char=11|end_char=15
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=16|end_char=19
+5	sentence	sentence	NOUN	NN	Number=Sing	2	obl	_	start_char=20|end_char=28|SpaceAfter=No
+6	,	,	PUNCT	,	_	13	punct	_	start_char=28|end_char=29
+7	because	because	SCONJ	IN	_	13	mark	_	start_char=30|end_char=37
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=38|end_char=41
+9	economy	economy	NOUN	NN	Number=Sing	13	nsubj	_	start_char=42|end_char=49
+10	of	of	ADP	IN	_	12	case	_	start_char=50|end_char=52
+11	more	more	ADJ	JJR	Degree=Cmp	12	amod	_	start_char=53|end_char=57
+12	countries	country	NOUN	NNS	Number=Plur	9	nmod	_	start_char=58|end_char=67
+13	dipends	dipend	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	advcl	_	start_char=68|end_char=75
+14	on	on	ADP	IN	_	15	case	_	start_char=76|end_char=78
+15	cars	car	NOUN	NNS	Number=Plur	13	obl	_	start_char=79|end_char=83|SpaceAfter=No
+16	.	.	PUNCT	.	_	2	punct	_	start_char=83|end_char=84
+
+# text = There are, infact, more companies that sold cars in the world, and tecnology, often, is trained by the cars' economy.
+# sent_id = 1
+1	There	there	PRON	EX	_	2	expl	_	start_char=85|end_char=90
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=91|end_char=94|SpaceAfter=No
+3	,	,	PUNCT	,	_	4	punct	_	start_char=94|end_char=95
+4	infact	infact	ADV	RB	_	2	advmod	_	start_char=96|end_char=102|SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	start_char=102|end_char=103
+6	more	more	ADJ	JJR	Degree=Cmp	7	amod	_	start_char=104|end_char=108
+7	companies	company	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=109|end_char=118
+8	that	that	PRON	WDT	PronType=Rel	9	nsubj	_	start_char=119|end_char=123
+9	sold	sell	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	7	acl:relcl	_	start_char=124|end_char=128
+10	cars	car	NOUN	NNS	Number=Plur	9	obj	_	start_char=129|end_char=133
+11	in	in	ADP	IN	_	13	case	_	start_char=134|end_char=136
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=137|end_char=140
+13	world	world	NOUN	NN	Number=Sing	9	obl	_	start_char=141|end_char=146|SpaceAfter=No
+14	,	,	PUNCT	,	_	15	punct	_	start_char=146|end_char=147
+15	and	and	CCONJ	CC	_	21	cc	_	start_char=148|end_char=151
+16	tecnology	tecnology	NOUN	NN	Number=Sing	21	nsubj:pass	_	start_char=152|end_char=161|SpaceAfter=No
+17	,	,	PUNCT	,	_	16	punct	_	start_char=161|end_char=162
+18	often	often	ADV	RB	_	21	advmod	_	start_char=163|end_char=168|SpaceAfter=No
+19	,	,	PUNCT	,	_	16	punct	_	start_char=168|end_char=169
+20	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	aux:pass	_	start_char=170|end_char=172
+21	trained	train	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	2	conj	_	start_char=173|end_char=180
+22	by	by	ADP	IN	_	26	case	_	start_char=181|end_char=183
+23	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=184|end_char=187
+24-25	cars'	_	_	_	_	_	_	_	start_char=188|end_char=193
+24	cars	car	NOUN	NNS	Number=Plur	26	nmod:poss	_	start_char=188|end_char=192
+25	'	's	PART	POS	_	24	case	_	start_char=192|end_char=193
+26	economy	economy	NOUN	NN	Number=Sing	21	obl	_	start_char=194|end_char=201|SpaceAfter=No
+27	.	.	PUNCT	.	_	2	punct	_	start_char=201|end_char=202
+
+# text = Than there are the oil companies that want always sold their black gold.
+# sent_id = 2
+1	Than	then	SCONJ	IN	_	3	advmod	_	start_char=203|end_char=207
+2	there	there	PRON	EX	_	3	expl	_	start_char=208|end_char=213
+3	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=214|end_char=217
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=218|end_char=221
+5	oil	oil	NOUN	NN	Number=Sing	6	compound	_	start_char=222|end_char=225
+6	companies	company	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=226|end_char=235
+7	that	that	PRON	WDT	PronType=Rel	8	nsubj	_	start_char=236|end_char=240
+8	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	start_char=241|end_char=245
+9	always	always	ADV	RB	_	10	advmod	_	start_char=246|end_char=252
+10	sold	sell	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	8	ccomp	_	start_char=253|end_char=257
+11	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=258|end_char=263
+12	black	black	ADJ	JJ	Degree=Pos	13	amod	_	start_char=264|end_char=269
+13	gold	gold	NOUN	NN	Number=Sing	10	obj	_	start_char=270|end_char=274|SpaceAfter=No
+14	.	.	PUNCT	.	_	3	punct	_	start_char=274|end_char=275
+
+# text = The industries of cars give many jobs to person and for a state this is a good reason to help that.
+# sent_id = 3
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=276|end_char=279
+2	industries	industry	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=280|end_char=290
+3	of	of	ADP	IN	_	4	case	_	start_char=291|end_char=293
+4	cars	car	NOUN	NNS	Number=Plur	2	nmod	_	start_char=294|end_char=298
+5	give	give	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=299|end_char=303
+6	many	many	ADJ	JJ	Degree=Pos	7	amod	_	start_char=304|end_char=308
+7	jobs	job	NOUN	NNS	Number=Plur	5	obj	_	start_char=309|end_char=313
+8	to	to	ADP	IN	_	9	case	_	start_char=314|end_char=316
+9	person	person	NOUN	NN	Number=Sing	5	obl	_	start_char=317|end_char=323
+10	and	and	CCONJ	CC	_	18	cc	_	start_char=324|end_char=327
+11	for	for	ADP	IN	_	13	case	_	start_char=328|end_char=331
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=332|end_char=333
+13	state	state	NOUN	NN	Number=Sing	18	obl	_	start_char=334|end_char=339
+14	this	this	PRON	DT	Number=Sing|PronType=Dem	18	nsubj	_	start_char=340|end_char=344
+15	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	start_char=345|end_char=347
+16	a	a	DET	DT	Definite=Ind|PronType=Art	18	det	_	start_char=348|end_char=349
+17	good	good	ADJ	JJ	Degree=Pos	18	amod	_	start_char=350|end_char=354
+18	reason	reason	NOUN	NN	Number=Sing	5	conj	_	start_char=355|end_char=361
+19	to	to	PART	TO	_	20	mark	_	start_char=362|end_char=364
+20	help	help	VERB	VB	VerbForm=Inf	18	acl	_	start_char=365|end_char=369
+21	that	that	PRON	DT	Number=Sing|PronType=Dem	20	obj	_	start_char=370|end_char=374|SpaceAfter=No
+22	.	.	PUNCT	.	_	5	punct	_	start_char=374|end_char=375
+
+# text = For example, in Italy, there is a company who name is FIAT.
+# sent_id = 4
+1	For	for	ADP	IN	_	2	case	_	start_char=376|end_char=379
+2	example	example	NOUN	NN	Number=Sing	8	obl	_	start_char=380|end_char=387|SpaceAfter=No
+3	,	,	PUNCT	,	_	8	punct	_	start_char=387|end_char=388
+4	in	in	ADP	IN	_	5	case	_	start_char=389|end_char=391
+5	Italy	Italy	PROPN	NNP	Number=Sing	8	obl	_	start_char=392|end_char=397|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=397|end_char=398
+7	there	there	PRON	EX	_	8	expl	_	start_char=399|end_char=404
+8	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=405|end_char=407
+9	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=408|end_char=409
+10	company	company	NOUN	NN	Number=Sing	8	nsubj	_	start_char=410|end_char=417
+11	who	who	PRON	WP	PronType=Rel	12	det	_	start_char=418|end_char=421
+12	name	name	NOUN	NN	Number=Sing	14	nsubj	_	start_char=422|end_char=426
+13	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=427|end_char=429
+14	FIAT	FIAT	PROPN	NNP	Number=Sing	10	acl:relcl	_	start_char=430|end_char=434|SpaceAfter=No
+15	.	.	PUNCT	.	_	8	punct	_	start_char=434|end_char=435
+
+# text = Often the italian state give help to theme to have a job for many people and to govern with serenity.
+# sent_id = 5
+1	Often	often	ADV	RB	Degree=Pos	5	advmod	_	start_char=436|end_char=441
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=442|end_char=445
+3	italian	italian	ADJ	JJ	Degree=Pos	4	amod	_	start_char=446|end_char=453
+4	state	state	NOUN	NN	Number=Sing	5	nsubj	_	start_char=454|end_char=459
+5	give	give	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=460|end_char=464
+6	help	help	NOUN	NN	Number=Sing	5	obj	_	start_char=465|end_char=469
+7	to	to	ADP	IN	_	8	case	_	start_char=470|end_char=472
+8	theme	theme	NOUN	NN	Number=Sing	5	obl	_	start_char=473|end_char=478
+9	to	to	PART	TO	_	10	mark	_	start_char=479|end_char=481
+10	have	have	VERB	VB	VerbForm=Inf	8	acl	_	start_char=482|end_char=486
+11	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=487|end_char=488
+12	job	job	NOUN	NN	Number=Sing	10	obj	_	start_char=489|end_char=492
+13	for	for	ADP	IN	_	15	case	_	start_char=493|end_char=496
+14	many	many	ADJ	JJ	Degree=Pos	15	amod	_	start_char=497|end_char=501
+15	people	person	NOUN	NNS	Number=Plur	12	nmod	_	start_char=502|end_char=508
+16	and	and	CCONJ	CC	_	18	cc	_	start_char=509|end_char=512
+17	to	to	PART	TO	_	18	mark	_	start_char=513|end_char=515
+18	govern	govern	VERB	VB	VerbForm=Inf	10	conj	_	start_char=516|end_char=522
+19	with	with	ADP	IN	_	20	case	_	start_char=523|end_char=527
+20	serenity	serenity	NOUN	NN	Number=Sing	18	obl	_	start_char=528|end_char=536|SpaceAfter=No
+21	.	.	PUNCT	.	_	5	punct	_	start_char=536|end_char=537|SpacesAfter=\s\n
+
+# text = The tecnology in a lot of cases is trained but the industries of cars that ask to scientist many things that are used to be more beautiful and comfortable cars.
+# sent_id = 6
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=539|end_char=542
+2	tecnology	tecnology	NOUN	NN	Number=Sing	9	nsubj:pass	_	start_char=543|end_char=552
+3	in	in	ADP	IN	_	5	case	_	start_char=553|end_char=555
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=556|end_char=557
+5	lot	lot	NOUN	NN	Number=Sing	2	nmod	_	start_char=558|end_char=561
+6	of	of	ADP	IN	_	7	case	_	start_char=562|end_char=564
+7	cases	case	NOUN	NNS	Number=Plur	5	nmod	_	start_char=565|end_char=570
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:pass	_	start_char=571|end_char=573
+9	trained	train	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=574|end_char=581
+10	but	but	CCONJ	CC	_	12	cc	_	start_char=582|end_char=585
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=586|end_char=589
+12	industries	industry	NOUN	NNS	Number=Plur	9	conj	_	start_char=590|end_char=600
+13	of	of	ADP	IN	_	14	case	_	start_char=601|end_char=603
+14	cars	car	NOUN	NNS	Number=Plur	12	nmod	_	start_char=604|end_char=608
+15	that	that	PRON	WDT	PronType=Rel	16	nsubj	_	start_char=609|end_char=613
+16	ask	ask	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	start_char=614|end_char=617
+17	to	to	PART	TO	_	18	mark	_	start_char=618|end_char=620
+18	scientist	scientist	VERB	VB	VerbForm=Inf	16	advcl	_	start_char=621|end_char=630
+19	many	many	ADJ	JJ	Degree=Pos	20	amod	_	start_char=631|end_char=635
+20	things	thing	NOUN	NNS	Number=Plur	18	obj	_	start_char=636|end_char=642
+21	that	that	PRON	WDT	PronType=Rel	23	nsubj:pass	_	start_char=643|end_char=647
+22	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	aux:pass	_	start_char=648|end_char=651
+23	used	use	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	20	acl:relcl	_	start_char=652|end_char=656
+24	to	to	PART	TO	_	27	mark	_	start_char=657|end_char=659
+25	be	be	AUX	VB	VerbForm=Inf	27	cop	_	start_char=660|end_char=662
+26	more	more	ADV	RBR	Degree=Cmp	27	advmod	_	start_char=663|end_char=667
+27	beautiful	beautiful	ADJ	JJ	Degree=Pos	23	xcomp	_	start_char=668|end_char=677
+28	and	and	CCONJ	CC	_	29	cc	_	start_char=678|end_char=681
+29	comfortable	comfortable	ADJ	JJ	Degree=Pos	30	amod	_	start_char=682|end_char=693
+30	cars	car	NOUN	NNS	Number=Plur	27	conj	_	start_char=694|end_char=698|SpaceAfter=No
+31	.	.	PUNCT	.	_	9	punct	_	start_char=698|end_char=699
+
+# text = The lights and the interiors became necessary to have a nice car.
+# sent_id = 7
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=700|end_char=703
+2	lights	light	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=704|end_char=710
+3	and	and	CCONJ	CC	_	5	cc	_	start_char=711|end_char=714
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=715|end_char=718
+5	interiors	interior	NOUN	NNS	Number=Plur	2	conj	_	start_char=719|end_char=728
+6	became	become	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=729|end_char=735
+7	necessary	necessary	ADJ	JJ	Degree=Pos	6	xcomp	_	start_char=736|end_char=745
+8	to	to	PART	TO	_	9	mark	_	start_char=746|end_char=748
+9	have	have	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=749|end_char=753
+10	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=754|end_char=755
+11	nice	nice	ADJ	JJ	Degree=Pos	12	amod	_	start_char=756|end_char=760
+12	car	car	NOUN	NN	Number=Sing	9	obj	_	start_char=761|end_char=764|SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	start_char=764|end_char=765
+
+# text = Conseguece of this is that many other companies found their job on the car's industries.
+# sent_id = 8
+1	Conseguece	conseguece	NOUN	NN	Number=Sing	9	nsubj:outer	_	start_char=766|end_char=776
+2	of	of	ADP	IN	_	3	case	_	start_char=777|end_char=779
+3	this	this	PRON	DT	Number=Sing|PronType=Dem	1	nmod	_	start_char=780|end_char=784
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=785|end_char=787
+5	that	that	SCONJ	IN	_	9	mark	_	start_char=788|end_char=792
+6	many	many	ADJ	JJ	Degree=Pos	8	amod	_	start_char=793|end_char=797
+7	other	other	ADJ	JJ	Degree=Pos	8	amod	_	start_char=798|end_char=803
+8	companies	company	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=804|end_char=813
+9	found	find	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=814|end_char=819
+10	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	11	nmod:poss	_	start_char=820|end_char=825
+11	job	job	NOUN	NN	Number=Sing	9	obj	_	start_char=826|end_char=829
+12	on	on	ADP	IN	_	16	case	_	start_char=830|end_char=832
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=833|end_char=836
+14-15	car's	_	_	_	_	_	_	_	start_char=837|end_char=842
+14	car	car	NOUN	NN	Number=Sing	16	nmod:poss	_	start_char=837|end_char=840
+15	's	's	PART	POS	_	14	case	_	start_char=840|end_char=842
+16	industries	industry	NOUN	NNS	Number=Plur	9	obl	_	start_char=843|end_char=853|SpaceAfter=No
+17	.	.	PUNCT	.	_	9	punct	_	start_char=853|end_char=854
+
+# text = It's very complicate to transform in only twenty years all the trainers in the world.
+# sent_id = 9
+1-2	It's	_	_	_	_	_	_	_	start_char=855|end_char=859
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	expl	_	start_char=855|end_char=857
+2	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=857|end_char=859
+3	very	very	ADV	RB	_	4	advmod	_	start_char=860|end_char=864
+4	complicate	complicate	ADJ	JJ	Degree=Pos	0	root	_	start_char=865|end_char=875
+5	to	to	PART	TO	_	6	mark	_	start_char=876|end_char=878
+6	transform	transform	VERB	VB	VerbForm=Inf	4	csubj	_	start_char=879|end_char=888
+7	in	in	ADP	IN	_	10	case	_	start_char=889|end_char=891
+8	only	only	ADV	RB	_	9	advmod	_	start_char=892|end_char=896
+9	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	10	nummod	_	start_char=897|end_char=903
+10	years	year	NOUN	NNS	Number=Plur	6	obl	_	start_char=904|end_char=909
+11	all	all	DET	PDT	_	13	det:predet	_	start_char=910|end_char=913
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=914|end_char=917
+13	trainers	trainer	NOUN	NNS	Number=Plur	6	obj	_	start_char=918|end_char=926
+14	in	in	ADP	IN	_	16	case	_	start_char=927|end_char=929
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=930|end_char=933
+16	world	world	NOUN	NN	Number=Sing	13	nmod	_	start_char=934|end_char=939|SpaceAfter=No
+17	.	.	PUNCT	.	_	4	punct	_	start_char=939|end_char=940|SpacesAfter=\s\n
+
+# text = Than for the tecnology that we have today, cars are the better machine to move that we can have and the most economic.
+# sent_id = 10
+1	Than	then	ADV	RB	_	14	advmod	_	start_char=942|end_char=946
+2	for	for	ADP	IN	_	4	case	_	start_char=947|end_char=950
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=951|end_char=954
+4	tecnology	tecnology	NOUN	NN	Number=Sing	14	obl	_	start_char=955|end_char=964
+5	that	that	PRON	WDT	PronType=Rel	7	obj	_	start_char=965|end_char=969
+6	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	start_char=970|end_char=972
+7	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=973|end_char=977
+8	today	today	NOUN	NN	Number=Sing	7	obl:tmod	_	start_char=978|end_char=983|SpaceAfter=No
+9	,	,	PUNCT	,	_	14	punct	_	start_char=983|end_char=984
+10	cars	car	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=985|end_char=989
+11	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=990|end_char=993
+12	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=994|end_char=997
+13	better	good	ADJ	JJR	Degree=Cmp	14	amod	_	start_char=998|end_char=1004
+14	machine	machine	NOUN	NN	Number=Sing	0	root	_	start_char=1005|end_char=1012
+15	to	to	PART	TO	_	16	mark	_	start_char=1013|end_char=1015
+16	move	move	VERB	VB	VerbForm=Inf	14	acl	_	start_char=1016|end_char=1020
+17	that	that	PRON	WDT	PronType=Rel	20	obj	_	start_char=1021|end_char=1025
+18	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	20	nsubj	_	start_char=1026|end_char=1028
+19	can	can	AUX	MD	VerbForm=Fin	20	aux	_	start_char=1029|end_char=1032
+20	have	have	VERB	VB	VerbForm=Inf	16	ccomp	_	start_char=1033|end_char=1037
+21	and	and	CCONJ	CC	_	24	cc	_	start_char=1038|end_char=1041
+22	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=1042|end_char=1045
+23	most	most	ADV	RBS	Degree=Sup	24	advmod	_	start_char=1046|end_char=1050
+24	economic	economic	ADJ	JJ	Degree=Pos	20	conj	_	start_char=1051|end_char=1059|SpaceAfter=No
+25	.	.	PUNCT	.	_	14	punct	_	start_char=1059|end_char=1060
+
+# text = In twenty years is impossible to discover and research a new type of machine.
+# sent_id = 11
+1	In	in	ADP	IN	_	3	case	_	start_char=1061|end_char=1063
+2	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=1064|end_char=1070
+3	years	year	NOUN	NNS	Number=Plur	5	obl	_	start_char=1071|end_char=1076
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1077|end_char=1079
+5	impossible	impossible	ADJ	JJ	Degree=Pos	0	root	_	start_char=1080|end_char=1090
+6	to	to	PART	TO	_	7	mark	_	start_char=1091|end_char=1093
+7	discover	discover	VERB	VB	VerbForm=Inf	5	csubj	_	start_char=1094|end_char=1102
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=1103|end_char=1106
+9	research	research	VERB	VB	VerbForm=Inf	7	conj	_	start_char=1107|end_char=1115
+10	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=1116|end_char=1117
+11	new	new	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1118|end_char=1121
+12	type	type	NOUN	NN	Number=Sing	7	obj	_	start_char=1122|end_char=1126
+13	of	of	ADP	IN	_	14	case	_	start_char=1127|end_char=1129
+14	machine	machine	NOUN	NN	Number=Sing	12	nmod	_	start_char=1130|end_char=1137|SpaceAfter=No
+15	.	.	PUNCT	.	_	5	punct	_	start_char=1137|end_char=1138
+
+# text = Infact to design a new machine the industries have to study more than ten years.
+# sent_id = 12
+1	Infact	infact	ADV	RB	_	3	advmod	_	start_char=1139|end_char=1145
+2	to	to	PART	TO	_	3	mark	_	start_char=1146|end_char=1148
+3	design	design	VERB	VB	VerbForm=Inf	9	advcl	_	start_char=1149|end_char=1155
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1156|end_char=1157
+5	new	new	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1158|end_char=1161
+6	machine	machine	NOUN	NN	Number=Sing	3	obj	_	start_char=1162|end_char=1169
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1170|end_char=1173
+8	industries	industry	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=1174|end_char=1184
+9	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1185|end_char=1189
+10	to	to	PART	TO	_	11	mark	_	start_char=1190|end_char=1192
+11	study	study	VERB	VB	VerbForm=Inf	9	xcomp	_	start_char=1193|end_char=1198
+12	more	more	ADJ	JJR	Degree=Cmp	14	advmod	_	start_char=1199|end_char=1203
+13	than	than	ADP	IN	_	12	fixed	_	start_char=1204|end_char=1208
+14	ten	ten	NUM	CD	NumForm=Word|NumType=Card	15	nummod	_	start_char=1209|end_char=1212
+15	years	year	NOUN	NNS	Number=Plur	11	obl:tmod	_	start_char=1213|end_char=1218|SpaceAfter=No
+16	.	.	PUNCT	.	_	9	punct	_	start_char=1218|end_char=1219
+
+# text = Than starts the testing on the machine.
+# sent_id = 13
+1	Than	then	ADV	RB	_	2	advmod	_	start_char=1220|end_char=1224
+2	starts	start	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1225|end_char=1231
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1232|end_char=1235
+4	testing	testing	NOUN	NN	Number=Sing	2	obj	_	start_char=1236|end_char=1243
+5	on	on	ADP	IN	_	7	case	_	start_char=1244|end_char=1246
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1247|end_char=1250
+7	machine	machine	NOUN	NN	Number=Sing	2	obl	_	start_char=1251|end_char=1258|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=1258|end_char=1259|SpacesAfter=\n
+
+# text = it's necessary a lot of time to build a new kind of car, but in also necessary to study very quickly fot the pollution that cause many ills.
+# sent_id = 14
+1-2	it's	_	_	_	_	_	_	_	start_char=1260|end_char=1264
+1	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	expl	_	start_char=1260|end_char=1262
+2	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=1262|end_char=1264
+3	necessary	necessary	ADJ	JJ	Degree=Pos	0	root	_	start_char=1265|end_char=1274
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1275|end_char=1276
+5	lot	lot	NOUN	NN	Number=Sing	3	obj	_	start_char=1277|end_char=1280
+6	of	of	ADP	IN	_	7	case	_	start_char=1281|end_char=1283
+7	time	time	NOUN	NN	Number=Sing	5	nmod	_	start_char=1284|end_char=1288
+8	to	to	PART	TO	_	9	mark	_	start_char=1289|end_char=1291
+9	build	build	VERB	VB	VerbForm=Inf	7	acl	_	start_char=1292|end_char=1297
+10	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=1298|end_char=1299
+11	new	new	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1300|end_char=1303
+12	kind	kind	NOUN	NN	Number=Sing	9	obj	_	start_char=1304|end_char=1308
+13	of	of	ADP	IN	_	14	case	_	start_char=1309|end_char=1311
+14	car	car	NOUN	NN	Number=Sing	12	nmod	_	start_char=1312|end_char=1315|SpaceAfter=No
+15	,	,	PUNCT	,	_	19	punct	_	start_char=1315|end_char=1316
+16	but	but	CCONJ	CC	_	19	cc	_	start_char=1317|end_char=1320
+17	in	in	ADP	IN	_	19	case	_	start_char=1321|end_char=1323
+18	also	also	ADV	RB	_	19	advmod	_	start_char=1324|end_char=1328
+19	necessary	necessary	ADJ	JJ	Degree=Pos	3	conj	_	start_char=1329|end_char=1338
+20	to	to	PART	TO	_	21	mark	_	start_char=1339|end_char=1341
+21	study	study	VERB	VB	VerbForm=Inf	19	xcomp	_	start_char=1342|end_char=1347
+22	very	very	ADV	RB	_	23	advmod	_	start_char=1348|end_char=1352
+23	quickly	quickly	ADV	RB	_	21	advmod	_	start_char=1353|end_char=1360
+24	fot	for	ADP	IN	_	26	case	_	start_char=1361|end_char=1364
+25	the	the	DET	DT	Definite=Def|PronType=Art	26	det	_	start_char=1365|end_char=1368
+26	pollution	pollution	NOUN	NN	Number=Sing	21	obl	_	start_char=1369|end_char=1378
+27	that	that	PRON	WDT	PronType=Rel	28	nsubj	_	start_char=1379|end_char=1383
+28	cause	cause	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	26	acl:relcl	_	start_char=1384|end_char=1389
+29	many	many	ADJ	JJ	Degree=Pos	30	amod	_	start_char=1390|end_char=1394
+30	ills	ill	NOUN	NNS	Number=Plur	28	obj	_	start_char=1395|end_char=1399|SpaceAfter=No
+31	.	.	PUNCT	.	_	3	punct	_	start_char=1399|end_char=1400|SpaceAfter=No
+

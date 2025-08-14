@@ -1,0 +1,69 @@
+# text = I agree that in twenty years there will be fewer cars in use than there are today.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=2|end_char=3|SpacesBefore=\s\s
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=4|end_char=9
+3	that	that	SCONJ	IN	_	9	mark	_	start_char=10|end_char=14
+4	in	in	ADP	IN	_	6	case	_	start_char=15|end_char=17
+5	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	6	nummod	_	start_char=18|end_char=24
+6	years	year	NOUN	NNS	Number=Plur	9	obl	_	start_char=25|end_char=30
+7	there	there	PRON	EX	_	9	expl	_	start_char=31|end_char=36
+8	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=37|end_char=41
+9	be	be	VERB	VB	VerbForm=Inf	2	ccomp	_	start_char=42|end_char=44
+10	fewer	few	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=45|end_char=50
+11	cars	car	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=51|end_char=55
+12	in	in	ADP	IN	_	13	case	_	start_char=56|end_char=58
+13	use	use	NOUN	NN	Number=Sing	11	nmod	_	start_char=59|end_char=62
+14	than	than	SCONJ	IN	_	16	mark	_	start_char=63|end_char=67
+15	there	there	PRON	EX	_	16	expl	_	start_char=68|end_char=73
+16	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=74|end_char=77
+17	today	today	NOUN	NN	Number=Sing	16	obl:tmod	_	start_char=78|end_char=83|SpaceAfter=No
+18	.	.	PUNCT	.	_	2	punct	_	start_char=83|end_char=84|SpacesAfter=\n\s\s
+
+# text = today car is cheaper than before ,so more people can buy it .but enjoy is a little on the earth.
+# sent_id = 1
+1	today	today	NOUN	NN	Number=Sing	2	compound	_	start_char=87|end_char=92
+2	car	car	NOUN	NN	Number=Sing	4	nsubj	_	start_char=93|end_char=96
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=97|end_char=99
+4	cheaper	cheap	ADJ	JJR	Degree=Cmp	0	root	_	start_char=100|end_char=107
+5	than	than	ADP	IN	_	6	case	_	start_char=108|end_char=112
+6	before	before	ADV	RB	_	4	obl	_	start_char=113|end_char=119
+7	,	,	PUNCT	,	_	12	punct	_	start_char=120|end_char=121|SpaceAfter=No
+8	so	so	ADV	RB	_	12	advmod	_	start_char=121|end_char=123
+9	more	more	ADJ	JJR	Degree=Cmp	10	amod	_	start_char=124|end_char=128
+10	people	person	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=129|end_char=135
+11	can	can	AUX	MD	VerbForm=Fin	12	aux	_	start_char=136|end_char=139
+12	buy	buy	VERB	VB	VerbForm=Inf	4	parataxis	_	start_char=140|end_char=143
+13	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	12	obj	_	start_char=144|end_char=146
+14	.	.	PUNCT	.	_	16	punct	_	start_char=147|end_char=148|SpaceAfter=No
+15	but	but	CCONJ	CC	_	16	cc	_	start_char=148|end_char=151
+16	enjoy	enjoy	VERB	VB	VerbForm=Inf	12	conj	_	start_char=152|end_char=157
+17	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	start_char=158|end_char=160
+18	a	a	DET	DT	Definite=Ind|PronType=Art	19	det	_	start_char=161|end_char=162
+19	little	little	ADJ	JJ	Degree=Pos	22	nmod:npmod	_	start_char=163|end_char=169
+20	on	on	ADP	IN	_	22	case	_	start_char=170|end_char=172
+21	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=173|end_char=176
+22	earth	earth	NOUN	NN	Number=Sing	16	ccomp	_	start_char=177|end_char=182|SpaceAfter=No
+23	.	.	PUNCT	.	_	4	punct	_	start_char=182|end_char=183|SpaceAfter=No
+
+# text = ti is really fewer than before.
+# sent_id = 2
+1	ti	it	NOUN	NN	Number=Sing	4	nsubj	_	start_char=183|end_char=185
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=186|end_char=188
+3	really	really	ADV	RB	_	4	advmod	_	start_char=189|end_char=195
+4	fewer	few	ADJ	JJR	Degree=Cmp	0	root	_	start_char=196|end_char=201
+5	than	than	ADP	IN	_	6	case	_	start_char=202|end_char=206
+6	before	before	ADV	RB	_	4	obl	_	start_char=207|end_char=213|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=213|end_char=214|SpaceAfter=No
+
+# text = and it is very dierty for the earth.
+# sent_id = 3
+1	and	and	CCONJ	CC	_	5	cc	_	start_char=214|end_char=217
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=218|end_char=220
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=221|end_char=223
+4	very	very	ADV	RB	_	5	advmod	_	start_char=224|end_char=228
+5	dierty	dierty	ADJ	JJ	Degree=Pos	0	root	_	start_char=229|end_char=235
+6	for	for	ADP	IN	_	8	case	_	start_char=236|end_char=239
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=240|end_char=243
+8	earth	earth	NOUN	NN	Number=Sing	5	obl	_	start_char=244|end_char=249|SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	start_char=249|end_char=250|SpaceAfter=No
+

@@ -1,0 +1,67 @@
+# text = which kind of cars we will use ?
+# sent_id = 0
+1	which	which	DET	WDT	PronType=Int	2	det	_	start_char=0|end_char=5
+2	kind	kind	NOUN	NN	Number=Sing	7	obj	_	start_char=6|end_char=10
+3	of	of	ADP	IN	_	4	case	_	start_char=11|end_char=13
+4	cars	car	NOUN	NNS	Number=Plur	2	nmod	_	start_char=14|end_char=18
+5	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	start_char=19|end_char=21
+6	will	will	AUX	MD	VerbForm=Fin	7	aux	_	start_char=22|end_char=26
+7	use	use	VERB	VB	VerbForm=Inf	0	root	_	start_char=27|end_char=30
+8	?	?	PUNCT	.	_	7	punct	_	start_char=31|end_char=32|SpacesAfter=\n
+
+# text = todaty cars are considerate like a status symbol of the last century, so I agree that in twenty years we will be full of car than today.
+# sent_id = 1
+1	todaty	todaty	NOUN	NN	Number=Sing	2	compound	_	start_char=33|end_char=39
+2	cars	car	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=40|end_char=44
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=45|end_char=48
+4	considerate	considerate	ADJ	JJ	Degree=Pos	0	root	_	start_char=49|end_char=60
+5	like	like	ADP	IN	_	8	case	_	start_char=61|end_char=65
+6	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=66|end_char=67
+7	status	status	NOUN	NN	Number=Sing	8	compound	_	start_char=68|end_char=74
+8	symbol	symbol	NOUN	NN	Number=Sing	4	obl	_	start_char=75|end_char=81
+9	of	of	ADP	IN	_	12	case	_	start_char=82|end_char=84
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=85|end_char=88
+11	last	last	ADJ	JJ	Degree=Pos	12	amod	_	start_char=89|end_char=93
+12	century	century	NOUN	NN	Number=Sing	8	nmod	_	start_char=94|end_char=101|SpaceAfter=No
+13	,	,	PUNCT	,	_	16	punct	_	start_char=101|end_char=102
+14	so	so	ADV	RB	_	16	advmod	_	start_char=103|end_char=105
+15	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	16	nsubj	_	start_char=106|end_char=107
+16	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	parataxis	_	start_char=108|end_char=113
+17	that	that	SCONJ	IN	_	24	mark	_	start_char=114|end_char=118
+18	in	in	ADP	IN	_	20	case	_	start_char=119|end_char=121
+19	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	20	nummod	_	start_char=122|end_char=128
+20	years	year	NOUN	NNS	Number=Plur	24	obl	_	start_char=129|end_char=134
+21	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	24	nsubj	_	start_char=135|end_char=137
+22	will	will	AUX	MD	VerbForm=Fin	24	aux	_	start_char=138|end_char=142
+23	be	be	AUX	VB	VerbForm=Inf	24	cop	_	start_char=143|end_char=145
+24	full	full	ADJ	JJ	Degree=Pos	16	ccomp	_	start_char=146|end_char=150
+25	of	of	ADP	IN	_	26	case	_	start_char=151|end_char=153
+26	car	car	NOUN	NN	Number=Sing	24	obl	_	start_char=154|end_char=157
+27	than	than	ADP	IN	_	28	case	_	start_char=158|end_char=162
+28	today	today	NOUN	NN	Number=Sing	24	obl	_	start_char=163|end_char=168|SpaceAfter=No
+29	.	.	PUNCT	.	_	4	punct	_	start_char=168|end_char=169|SpacesAfter=\s\n
+
+# text = In my opinion the car will cost less than today, so every family will have a car each person.
+# sent_id = 2
+1	In	in	ADP	IN	_	3	case	_	start_char=171|end_char=173
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=174|end_char=176
+3	opinion	opinion	NOUN	NN	Number=Sing	7	obl	_	start_char=177|end_char=184
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=185|end_char=188
+5	car	car	NOUN	NN	Number=Sing	7	nsubj	_	start_char=189|end_char=192
+6	will	will	AUX	MD	VerbForm=Fin	7	aux	_	start_char=193|end_char=197
+7	cost	cost	VERB	VB	VerbForm=Inf	0	root	_	start_char=198|end_char=202
+8	less	less	ADJ	JJR	Degree=Cmp	7	obj	_	start_char=203|end_char=207
+9	than	than	ADP	IN	_	10	case	_	start_char=208|end_char=212
+10	today	today	NOUN	NN	Number=Sing	7	obl	_	start_char=213|end_char=218|SpaceAfter=No
+11	,	,	PUNCT	,	_	16	punct	_	start_char=218|end_char=219
+12	so	so	ADV	RB	_	16	advmod	_	start_char=220|end_char=222
+13	every	every	DET	DT	_	14	det	_	start_char=223|end_char=228
+14	family	family	NOUN	NN	Number=Sing	16	nsubj	_	start_char=229|end_char=235
+15	will	will	AUX	MD	VerbForm=Fin	16	aux	_	start_char=236|end_char=240
+16	have	have	VERB	VB	VerbForm=Inf	7	parataxis	_	start_char=241|end_char=245
+17	a	a	DET	DT	Definite=Ind|PronType=Art	18	det	_	start_char=246|end_char=247
+18	car	car	NOUN	NN	Number=Sing	16	obj	_	start_char=248|end_char=251
+19	each	each	DET	DT	_	20	det	_	start_char=252|end_char=256
+20	person	person	NOUN	NN	Number=Sing	16	obl:npmod	_	start_char=257|end_char=263|SpaceAfter=No
+21	.	.	PUNCT	.	_	7	punct	_	start_char=263|end_char=264|SpaceAfter=No
+

@@ -1,0 +1,430 @@
+# text = I do not think that the number of cars will decline within the next twenty years for several reasons.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=0|end_char=1
+2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=2|end_char=4
+3	not	not	PART	RB	_	4	advmod	_	start_char=5|end_char=8
+4	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=9|end_char=14
+5	that	that	SCONJ	IN	_	11	mark	_	start_char=15|end_char=19
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=20|end_char=23
+7	number	number	NOUN	NN	Number=Sing	11	nsubj	_	start_char=24|end_char=30
+8	of	of	ADP	IN	_	9	case	_	start_char=31|end_char=33
+9	cars	car	NOUN	NNS	Number=Plur	7	nmod	_	start_char=34|end_char=38
+10	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=39|end_char=43
+11	decline	decline	VERB	VB	VerbForm=Inf	4	ccomp	_	start_char=44|end_char=51
+12	within	within	ADP	IN	_	16	case	_	start_char=52|end_char=58
+13	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=59|end_char=62
+14	next	next	ADJ	JJ	Degree=Pos	16	amod	_	start_char=63|end_char=67
+15	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	16	nummod	_	start_char=68|end_char=74
+16	years	year	NOUN	NNS	Number=Plur	11	obl	_	start_char=75|end_char=80
+17	for	for	ADP	IN	_	19	case	_	start_char=81|end_char=84
+18	several	several	ADJ	JJ	Degree=Pos	19	amod	_	start_char=85|end_char=92
+19	reasons	reason	NOUN	NNS	Number=Plur	11	obl	_	start_char=93|end_char=100|SpaceAfter=No
+20	.	.	PUNCT	.	_	4	punct	_	start_char=100|end_char=101
+
+# text = There are big countries with growing populations which will have a huge demand for cars.
+# sent_id = 1
+1	There	there	PRON	EX	_	2	expl	_	start_char=102|end_char=107
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=108|end_char=111
+3	big	big	ADJ	JJ	Degree=Pos	4	amod	_	start_char=112|end_char=115
+4	countries	country	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=116|end_char=125
+5	with	with	ADP	IN	_	7	case	_	start_char=126|end_char=130
+6	growing	grow	VERB	VBG	VerbForm=Ger	7	amod	_	start_char=131|end_char=138
+7	populations	population	NOUN	NNS	Number=Plur	4	nmod	_	start_char=139|end_char=150
+8	which	which	PRON	WDT	PronType=Rel	10	nsubj	_	start_char=151|end_char=156
+9	will	will	AUX	MD	VerbForm=Fin	10	aux	_	start_char=157|end_char=161
+10	have	have	VERB	VB	VerbForm=Inf	4	acl:relcl	_	start_char=162|end_char=166
+11	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=167|end_char=168
+12	huge	huge	ADJ	JJ	Degree=Pos	13	amod	_	start_char=169|end_char=173
+13	demand	demand	NOUN	NN	Number=Sing	10	obj	_	start_char=174|end_char=180
+14	for	for	ADP	IN	_	15	case	_	start_char=181|end_char=184
+15	cars	car	NOUN	NNS	Number=Plur	13	nmod	_	start_char=185|end_char=189|SpaceAfter=No
+16	.	.	PUNCT	.	_	2	punct	_	start_char=189|end_char=190
+
+# text = Moreover, cars become even more affordable.
+# sent_id = 2
+1	Moreover	moreover	ADV	RB	_	4	advmod	_	start_char=191|end_char=199|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=199|end_char=200
+3	cars	car	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=201|end_char=205
+4	become	become	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=206|end_char=212
+5	even	even	ADV	RB	_	6	advmod	_	start_char=213|end_char=217
+6	more	more	ADV	RBR	Degree=Cmp	7	advmod	_	start_char=218|end_char=222
+7	affordable	affordable	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=223|end_char=233|SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	start_char=233|end_char=234
+
+# text = The environmental problems which come along with the use of cars will be reduced, and alternative sources of energy will be found in order to satisfy the increasing demand.
+# sent_id = 3
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=235|end_char=238
+2	environmental	environmental	ADJ	JJ	Degree=Pos	3	amod	_	start_char=239|end_char=252
+3	problems	problem	NOUN	NNS	Number=Plur	14	nsubj:pass	_	start_char=253|end_char=261
+4	which	which	PRON	WDT	PronType=Rel	5	nsubj	_	start_char=262|end_char=267
+5	come	come	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	start_char=268|end_char=272
+6	along	along	ADV	RB	_	5	advmod	_	start_char=273|end_char=278
+7	with	with	ADP	IN	_	9	case	_	start_char=279|end_char=283
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=284|end_char=287
+9	use	use	NOUN	NN	Number=Sing	5	obl	_	start_char=288|end_char=291
+10	of	of	ADP	IN	_	11	case	_	start_char=292|end_char=294
+11	cars	car	NOUN	NNS	Number=Plur	9	nmod	_	start_char=295|end_char=299
+12	will	will	AUX	MD	VerbForm=Fin	14	aux	_	start_char=300|end_char=304
+13	be	be	AUX	VB	VerbForm=Inf	14	aux:pass	_	start_char=305|end_char=307
+14	reduced	reduce	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=308|end_char=315|SpaceAfter=No
+15	,	,	PUNCT	,	_	23	punct	_	start_char=315|end_char=316
+16	and	and	CCONJ	CC	_	23	cc	_	start_char=317|end_char=320
+17	alternative	alternative	ADJ	JJ	Degree=Pos	18	amod	_	start_char=321|end_char=332
+18	sources	source	NOUN	NNS	Number=Plur	23	nsubj:pass	_	start_char=333|end_char=340
+19	of	of	ADP	IN	_	20	case	_	start_char=341|end_char=343
+20	energy	energy	NOUN	NN	Number=Sing	18	nmod	_	start_char=344|end_char=350
+21	will	will	AUX	MD	VerbForm=Fin	23	aux	_	start_char=351|end_char=355
+22	be	be	AUX	VB	VerbForm=Inf	23	aux:pass	_	start_char=356|end_char=358
+23	found	find	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	14	conj	_	start_char=359|end_char=364
+24	in	in	SCONJ	IN	_	27	mark	_	start_char=365|end_char=367
+25	order	order	NOUN	NN	Number=Sing	24	fixed	_	start_char=368|end_char=373
+26	to	to	PART	TO	_	27	mark	_	start_char=374|end_char=376
+27	satisfy	satisfy	VERB	VB	VerbForm=Inf	23	advcl	_	start_char=377|end_char=384
+28	the	the	DET	DT	Definite=Def|PronType=Art	30	det	_	start_char=385|end_char=388
+29	increasing	increase	VERB	VBG	VerbForm=Ger	30	amod	_	start_char=389|end_char=399
+30	demand	demand	NOUN	NN	Number=Sing	27	obj	_	start_char=400|end_char=406|SpaceAfter=No
+31	.	.	PUNCT	.	_	14	punct	_	start_char=406|end_char=407
+
+# text = Thus, I do not agree with the thesis that fewer cars will be used in twenty years than there are today.
+# sent_id = 4
+1	Thus	thus	ADV	RB	_	6	advmod	_	start_char=408|end_char=412|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=412|end_char=413
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=414|end_char=415
+4	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=416|end_char=418
+5	not	not	PART	RB	_	6	advmod	_	start_char=419|end_char=422
+6	agree	agree	VERB	VB	VerbForm=Inf	0	root	_	start_char=423|end_char=428
+7	with	with	ADP	IN	_	9	case	_	start_char=429|end_char=433
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=434|end_char=437
+9	thesis	thesis	NOUN	NN	Number=Sing	6	obl	_	start_char=438|end_char=444
+10	that	that	SCONJ	IN	_	15	mark	_	start_char=445|end_char=449
+11	fewer	few	ADJ	JJR	Degree=Cmp	12	amod	_	start_char=450|end_char=455
+12	cars	car	NOUN	NNS	Number=Plur	15	nsubj:pass	_	start_char=456|end_char=460
+13	will	will	AUX	MD	VerbForm=Fin	15	aux	_	start_char=461|end_char=465
+14	be	be	AUX	VB	VerbForm=Inf	15	aux:pass	_	start_char=466|end_char=468
+15	used	use	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	9	acl	_	start_char=469|end_char=473
+16	in	in	ADP	IN	_	18	case	_	start_char=474|end_char=476
+17	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	18	nummod	_	start_char=477|end_char=483
+18	years	year	NOUN	NNS	Number=Plur	15	obl	_	start_char=484|end_char=489
+19	than	than	SCONJ	IN	_	21	mark	_	start_char=490|end_char=494
+20	there	there	PRON	EX	_	21	expl	_	start_char=495|end_char=500
+21	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	start_char=501|end_char=504
+22	today	today	NOUN	NN	Number=Sing	21	obl:tmod	_	start_char=505|end_char=510|SpaceAfter=No
+23	.	.	PUNCT	.	_	6	punct	_	start_char=510|end_char=511|SpacesAfter=\n\n
+
+# text = Big countries such as China or India have a huge demand for cars as their respective economies are growing and their inhabitants are becoming wealthier.
+# sent_id = 5
+1	Big	Big	ADJ	JJ	Degree=Pos	2	amod	_	start_char=513|end_char=516
+2	countries	country	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=517|end_char=526
+3	such	such	ADJ	JJ	Degree=Pos	5	case	_	start_char=527|end_char=531
+4	as	as	ADP	IN	_	3	fixed	_	start_char=532|end_char=534
+5	China	China	PROPN	NNP	Number=Sing	2	nmod	_	start_char=535|end_char=540
+6	or	or	CCONJ	CC	_	7	cc	_	start_char=541|end_char=543
+7	India	India	PROPN	NNP	Number=Sing	5	conj	_	start_char=544|end_char=549
+8	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=550|end_char=554
+9	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=555|end_char=556
+10	huge	huge	ADJ	JJ	Degree=Pos	11	amod	_	start_char=557|end_char=561
+11	demand	demand	NOUN	NN	Number=Sing	8	obj	_	start_char=562|end_char=568
+12	for	for	ADP	IN	_	13	case	_	start_char=569|end_char=572
+13	cars	car	NOUN	NNS	Number=Plur	11	nmod	_	start_char=573|end_char=577
+14	as	as	SCONJ	IN	_	19	mark	_	start_char=578|end_char=580
+15	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	17	nmod:poss	_	start_char=581|end_char=586
+16	respective	respective	ADJ	JJ	Degree=Pos	17	amod	_	start_char=587|end_char=597
+17	economies	economy	NOUN	NNS	Number=Plur	19	nsubj	_	start_char=598|end_char=607
+18	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	aux	_	start_char=608|end_char=611
+19	growing	grow	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	_	start_char=612|end_char=619
+20	and	and	CCONJ	CC	_	24	cc	_	start_char=620|end_char=623
+21	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	22	nmod:poss	_	start_char=624|end_char=629
+22	inhabitants	inhabitant	NOUN	NNS	Number=Plur	24	nsubj	_	start_char=630|end_char=641
+23	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	aux	_	start_char=642|end_char=645
+24	becoming	become	VERB	VBG	Tense=Pres|VerbForm=Part	19	conj	_	start_char=646|end_char=654
+25	wealthier	wealthy	ADJ	JJR	Degree=Cmp	24	xcomp	_	start_char=655|end_char=664|SpaceAfter=No
+26	.	.	PUNCT	.	_	8	punct	_	start_char=664|end_char=665
+
+# text = Thus they will be able to afford buying cars.
+# sent_id = 6
+1	Thus	thus	ADV	RB	_	5	advmod	_	start_char=666|end_char=670
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	start_char=671|end_char=675
+3	will	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=676|end_char=680
+4	be	be	AUX	VB	VerbForm=Inf	5	cop	_	start_char=681|end_char=683
+5	able	able	ADJ	JJ	Degree=Pos	0	root	_	start_char=684|end_char=688
+6	to	to	PART	TO	_	7	mark	_	start_char=689|end_char=691
+7	afford	afford	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=692|end_char=698
+8	buying	buy	VERB	VBG	VerbForm=Ger	7	xcomp	_	start_char=699|end_char=705
+9	cars	car	NOUN	NNS	Number=Plur	8	obj	_	start_char=706|end_char=710|SpaceAfter=No
+10	.	.	PUNCT	.	_	5	punct	_	start_char=710|end_char=711
+
+# text = As cars are still perceived as symbols of power which represent a certain way of life, many individuals will acquire cars in order to demonstrate their new status.
+# sent_id = 7
+1	As	as	SCONJ	IN	_	5	mark	_	start_char=712|end_char=714
+2	cars	car	NOUN	NNS	Number=Plur	5	nsubj:pass	_	start_char=715|end_char=719
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	start_char=720|end_char=723
+4	still	still	ADV	RB	_	5	advmod	_	start_char=724|end_char=729
+5	perceived	perceive	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	21	advcl	_	start_char=730|end_char=739
+6	as	as	ADP	IN	_	7	case	_	start_char=740|end_char=742
+7	symbols	symbol	NOUN	NNS	Number=Plur	5	obl	_	start_char=743|end_char=750
+8	of	of	ADP	IN	_	9	case	_	start_char=751|end_char=753
+9	power	power	NOUN	NN	Number=Sing	7	nmod	_	start_char=754|end_char=759
+10	which	which	PRON	WDT	PronType=Rel	11	nsubj	_	start_char=760|end_char=765
+11	represent	represent	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	start_char=766|end_char=775
+12	a	a	DET	DT	Definite=Ind|PronType=Art	14	det	_	start_char=776|end_char=777
+13	certain	certain	ADJ	JJ	Degree=Pos	14	amod	_	start_char=778|end_char=785
+14	way	way	NOUN	NN	Number=Sing	11	obj	_	start_char=786|end_char=789
+15	of	of	ADP	IN	_	16	case	_	start_char=790|end_char=792
+16	life	life	NOUN	NN	Number=Sing	14	nmod	_	start_char=793|end_char=797|SpaceAfter=No
+17	,	,	PUNCT	,	_	5	punct	_	start_char=797|end_char=798
+18	many	many	ADJ	JJ	Degree=Pos	19	amod	_	start_char=799|end_char=803
+19	individuals	individual	NOUN	NNS	Number=Plur	21	nsubj	_	start_char=804|end_char=815
+20	will	will	AUX	MD	VerbForm=Fin	21	aux	_	start_char=816|end_char=820
+21	acquire	acquire	VERB	VB	VerbForm=Inf	0	root	_	start_char=821|end_char=828
+22	cars	car	NOUN	NNS	Number=Plur	21	obj	_	start_char=829|end_char=833
+23	in	in	ADP	IN	_	26	mark	_	start_char=834|end_char=836
+24	order	order	NOUN	NN	Number=Sing	23	fixed	_	start_char=837|end_char=842
+25	to	to	PART	TO	_	26	mark	_	start_char=843|end_char=845
+26	demonstrate	demonstrate	VERB	VB	VerbForm=Inf	21	advcl	_	start_char=846|end_char=857
+27	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	29	nmod:poss	_	start_char=858|end_char=863
+28	new	new	ADJ	JJ	Degree=Pos	29	amod	_	start_char=864|end_char=867
+29	status	status	NOUN	NN	Number=Sing	26	obj	_	start_char=868|end_char=874|SpaceAfter=No
+30	.	.	PUNCT	.	_	21	punct	_	start_char=874|end_char=875
+
+# text = In addition, cars might contribute to the development of the large rural territories of those countries.
+# sent_id = 8
+1	In	in	ADP	IN	_	2	case	_	start_char=876|end_char=878
+2	addition	addition	NOUN	NN	Number=Sing	6	obl	_	start_char=879|end_char=887|SpaceAfter=No
+3	,	,	PUNCT	,	_	6	punct	_	start_char=887|end_char=888
+4	cars	car	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=889|end_char=893
+5	might	might	AUX	MD	VerbForm=Fin	6	aux	_	start_char=894|end_char=899
+6	contribute	contribute	VERB	VB	VerbForm=Inf	0	root	_	start_char=900|end_char=910
+7	to	to	ADP	IN	_	9	case	_	start_char=911|end_char=913
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=914|end_char=917
+9	development	development	NOUN	NN	Number=Sing	6	obl	_	start_char=918|end_char=929
+10	of	of	ADP	IN	_	14	case	_	start_char=930|end_char=932
+11	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=933|end_char=936
+12	large	large	ADJ	JJ	Degree=Pos	14	amod	_	start_char=937|end_char=942
+13	rural	rural	ADJ	JJ	Degree=Pos	14	amod	_	start_char=943|end_char=948
+14	territories	territory	NOUN	NNS	Number=Plur	9	nmod	_	start_char=949|end_char=960
+15	of	of	ADP	IN	_	17	case	_	start_char=961|end_char=963
+16	those	that	DET	DT	Number=Plur|PronType=Dem	17	det	_	start_char=964|end_char=969
+17	countries	country	NOUN	NNS	Number=Plur	14	nmod	_	start_char=970|end_char=979|SpaceAfter=No
+18	.	.	PUNCT	.	_	6	punct	_	start_char=979|end_char=980|SpacesAfter=\n\n
+
+# text = Moreover, cars will become even cheaper due to industrial and technological progress.
+# sent_id = 9
+1	Moreover	moreover	ADV	RB	Degree=Pos	5	advmod	_	start_char=982|end_char=990|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=990|end_char=991
+3	cars	car	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=992|end_char=996
+4	will	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=997|end_char=1001
+5	become	become	VERB	VB	VerbForm=Inf	0	root	_	start_char=1002|end_char=1008
+6	even	even	ADV	RB	_	7	advmod	_	start_char=1009|end_char=1013
+7	cheaper	cheap	ADJ	JJR	Degree=Cmp	5	xcomp	_	start_char=1014|end_char=1021
+8	due	due	ADP	IN	_	13	case	_	start_char=1022|end_char=1025
+9	to	to	ADP	IN	_	8	fixed	_	start_char=1026|end_char=1028
+10	industrial	industrial	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1029|end_char=1039
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=1040|end_char=1043
+12	technological	technological	ADJ	JJ	Degree=Pos	10	conj	_	start_char=1044|end_char=1057
+13	progress	progress	NOUN	NN	Number=Sing	7	obl	_	start_char=1058|end_char=1066|SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	start_char=1066|end_char=1067
+
+# text = Modern production plants provide much more efficacy than older ones did and require less ressources in order to produce cars.
+# sent_id = 10
+1	Modern	modern	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1068|end_char=1074
+2	production	production	NOUN	NN	Number=Sing	3	compound	_	start_char=1075|end_char=1085
+3	plants	plant	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1086|end_char=1092
+4	provide	provide	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1093|end_char=1100
+5	much	much	ADV	RB	_	6	advmod	_	start_char=1101|end_char=1105
+6	more	more	ADJ	JJR	Degree=Cmp	7	amod	_	start_char=1106|end_char=1110
+7	efficacy	efficacy	NOUN	NN	Number=Sing	4	obj	_	start_char=1111|end_char=1119
+8	than	than	ADP	IN	_	11	mark	_	start_char=1120|end_char=1124
+9	older	old	ADJ	JJR	Degree=Cmp	10	amod	_	start_char=1125|end_char=1130
+10	ones	one	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=1131|end_char=1135
+11	did	do	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	6	advcl	_	start_char=1136|end_char=1139
+12	and	and	CCONJ	CC	_	13	cc	_	start_char=1140|end_char=1143
+13	require	require	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	start_char=1144|end_char=1151
+14	less	less	ADJ	JJR	Degree=Cmp	15	amod	_	start_char=1152|end_char=1156
+15	ressources	ressource	NOUN	NNS	Number=Plur	13	obj	_	start_char=1157|end_char=1167
+16	in	in	ADP	IN	_	19	mark	_	start_char=1168|end_char=1170
+17	order	order	NOUN	NN	Number=Sing	16	fixed	_	start_char=1171|end_char=1176
+18	to	to	PART	TO	_	19	mark	_	start_char=1177|end_char=1179
+19	produce	produce	VERB	VB	VerbForm=Inf	13	advcl	_	start_char=1180|end_char=1187
+20	cars	car	NOUN	NNS	Number=Plur	19	obj	_	start_char=1188|end_char=1192|SpaceAfter=No
+21	.	.	PUNCT	.	_	4	punct	_	start_char=1192|end_char=1193
+
+# text = Thus, the average cost of cars will decline.
+# sent_id = 11
+1	Thus	thus	ADV	RB	_	9	advmod	_	start_char=1194|end_char=1198|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1198|end_char=1199
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1200|end_char=1203
+4	average	average	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1204|end_char=1211
+5	cost	cost	NOUN	NN	Number=Sing	9	nsubj	_	start_char=1212|end_char=1216
+6	of	of	ADP	IN	_	7	case	_	start_char=1217|end_char=1219
+7	cars	car	NOUN	NNS	Number=Plur	5	nmod	_	start_char=1220|end_char=1224
+8	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=1225|end_char=1229
+9	decline	decline	VERB	VB	VerbForm=Inf	0	root	_	start_char=1230|end_char=1237|SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	start_char=1237|end_char=1238
+
+# text = Hence, it will be easier to sell cars even in underdeveloped regions.
+# sent_id = 12
+1	Hence	hence	ADV	RB	_	6	advmod	_	start_char=1239|end_char=1244|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=1244|end_char=1245
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	expl	_	start_char=1246|end_char=1248
+4	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1249|end_char=1253
+5	be	be	AUX	VB	VerbForm=Inf	6	cop	_	start_char=1254|end_char=1256
+6	easier	easy	ADJ	JJR	Degree=Cmp	0	root	_	start_char=1257|end_char=1263
+7	to	to	PART	TO	_	8	mark	_	start_char=1264|end_char=1266
+8	sell	sell	VERB	VB	VerbForm=Inf	6	csubj	_	start_char=1267|end_char=1271
+9	cars	car	NOUN	NNS	Number=Plur	8	obj	_	start_char=1272|end_char=1276
+10	even	even	ADV	RB	_	13	advmod	_	start_char=1277|end_char=1281
+11	in	in	ADP	IN	_	13	case	_	start_char=1282|end_char=1284
+12	underdeveloped	underdeveloped	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1285|end_char=1299
+13	regions	region	NOUN	NNS	Number=Plur	8	obl	_	start_char=1300|end_char=1307|SpaceAfter=No
+14	.	.	PUNCT	.	_	6	punct	_	start_char=1307|end_char=1308|SpacesAfter=\n\n
+
+# text = Finally, many of the environmental problems that come along with the use of cars will be solved.
+# sent_id = 13
+1	Finally	finally	ADV	RB	_	18	advmod	_	start_char=1310|end_char=1317|SpaceAfter=No
+2	,	,	PUNCT	,	_	18	punct	_	start_char=1317|end_char=1318
+3	many	many	ADJ	JJ	Degree=Pos	18	nsubj:pass	_	start_char=1319|end_char=1323
+4	of	of	ADP	IN	_	7	case	_	start_char=1324|end_char=1326
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1327|end_char=1330
+6	environmental	environmental	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1331|end_char=1344
+7	problems	problem	NOUN	NNS	Number=Plur	3	nmod	_	start_char=1345|end_char=1353
+8	that	that	PRON	WDT	PronType=Rel	9	nsubj	_	start_char=1354|end_char=1358
+9	come	come	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	start_char=1359|end_char=1363
+10	along	along	ADV	RB	_	9	advmod	_	start_char=1364|end_char=1369
+11	with	with	ADP	IN	_	13	case	_	start_char=1370|end_char=1374
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1375|end_char=1378
+13	use	use	NOUN	NN	Number=Sing	9	obl	_	start_char=1379|end_char=1382
+14	of	of	ADP	IN	_	15	case	_	start_char=1383|end_char=1385
+15	cars	car	NOUN	NNS	Number=Plur	13	nmod	_	start_char=1386|end_char=1390
+16	will	will	AUX	MD	VerbForm=Fin	18	aux	_	start_char=1391|end_char=1395
+17	be	be	AUX	VB	VerbForm=Inf	18	aux:pass	_	start_char=1396|end_char=1398
+18	solved	solve	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1399|end_char=1405|SpaceAfter=No
+19	.	.	PUNCT	.	_	18	punct	_	start_char=1405|end_char=1406
+
+# text = There are already devices which effectively reduce the emissions of cars.
+# sent_id = 14
+1	There	there	PRON	EX	_	2	expl	_	start_char=1407|end_char=1412
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1413|end_char=1416
+3	already	already	ADV	RB	_	2	advmod	_	start_char=1417|end_char=1424
+4	devices	device	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=1425|end_char=1432
+5	which	which	PRON	WDT	PronType=Rel	7	nsubj	_	start_char=1433|end_char=1438
+6	effectively	effectively	ADV	RB	_	7	advmod	_	start_char=1439|end_char=1450
+7	reduce	reduce	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=1451|end_char=1457
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1458|end_char=1461
+9	emissions	emission	NOUN	NNS	Number=Plur	7	obj	_	start_char=1462|end_char=1471
+10	of	of	ADP	IN	_	11	case	_	start_char=1472|end_char=1474
+11	cars	car	NOUN	NNS	Number=Plur	9	nmod	_	start_char=1475|end_char=1479|SpaceAfter=No
+12	.	.	PUNCT	.	_	2	punct	_	start_char=1479|end_char=1480
+
+# text = Alternative sources of energy such as electricity or sustainable fuels will be found.
+# sent_id = 15
+1	Alternative	alternative	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1481|end_char=1492
+2	sources	source	NOUN	NNS	Number=Plur	13	nsubj:pass	_	start_char=1493|end_char=1500
+3	of	of	ADP	IN	_	4	case	_	start_char=1501|end_char=1503
+4	energy	energy	NOUN	NN	Number=Sing	2	nmod	_	start_char=1504|end_char=1510
+5	such	such	ADJ	JJ	Degree=Pos	7	case	_	start_char=1511|end_char=1515
+6	as	as	ADP	IN	_	5	fixed	_	start_char=1516|end_char=1518
+7	electricity	electricity	NOUN	NN	Number=Sing	10	compound	_	start_char=1519|end_char=1530
+8	or	or	CCONJ	CC	_	9	cc	_	start_char=1531|end_char=1533
+9	sustainable	sustainable	ADJ	JJ	Degree=Pos	7	conj	_	start_char=1534|end_char=1545
+10	fuels	fuel	NOUN	NNS	Number=Plur	4	nmod	_	start_char=1546|end_char=1551
+11	will	will	AUX	MD	VerbForm=Fin	13	aux	_	start_char=1552|end_char=1556
+12	be	be	AUX	VB	VerbForm=Inf	13	aux:pass	_	start_char=1557|end_char=1559
+13	found	find	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1560|end_char=1565|SpaceAfter=No
+14	.	.	PUNCT	.	_	13	punct	_	start_char=1565|end_char=1566
+
+# text = That is, future cars will not have to rely on gas and oil.
+# sent_id = 16
+1	That	that	PRON	DT	Number=Sing|PronType=Dem	8	obl:npmod	_	start_char=1567|end_char=1571
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	fixed	_	start_char=1572|end_char=1574|SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	start_char=1574|end_char=1575
+4	future	future	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1576|end_char=1582
+5	cars	car	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=1583|end_char=1587
+6	will	will	AUX	MD	VerbForm=Fin	8	aux	_	start_char=1588|end_char=1592
+7	not	not	PART	RB	_	8	advmod	_	start_char=1593|end_char=1596
+8	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=1597|end_char=1601
+9	to	to	PART	TO	_	10	mark	_	start_char=1602|end_char=1604
+10	rely	rely	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=1605|end_char=1609
+11	on	on	ADP	IN	_	12	case	_	start_char=1610|end_char=1612
+12	gas	gas	NOUN	NN	Number=Sing	10	obl	_	start_char=1613|end_char=1616
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=1617|end_char=1620
+14	oil	oil	NOUN	NN	Number=Sing	12	conj	_	start_char=1621|end_char=1624|SpaceAfter=No
+15	.	.	PUNCT	.	_	8	punct	_	start_char=1624|end_char=1625
+
+# text = A lot of research is being done in this regard and has already yielded some encouraging results.
+# sent_id = 17
+1	A	a	DET	DT	Definite=Ind|PronType=Art	2	det	_	start_char=1626|end_char=1627
+2	lot	lot	NOUN	NN	Number=Sing	7	nsubj:pass	_	start_char=1628|end_char=1631
+3	of	of	ADP	IN	_	4	case	_	start_char=1632|end_char=1634
+4	research	research	NOUN	NN	Number=Sing	2	nmod	_	start_char=1635|end_char=1643
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=1644|end_char=1646
+6	being	be	AUX	VBG	VerbForm=Ger	7	aux:pass	_	start_char=1647|end_char=1652
+7	done	do	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1653|end_char=1657
+8	in	in	ADP	IN	_	10	case	_	start_char=1658|end_char=1660
+9	this	this	DET	DT	Number=Sing|PronType=Dem	10	det	_	start_char=1661|end_char=1665
+10	regard	regard	NOUN	NN	Number=Sing	7	obl	_	start_char=1666|end_char=1672
+11	and	and	CCONJ	CC	_	14	cc	_	start_char=1673|end_char=1676
+12	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=1677|end_char=1680
+13	already	already	ADV	RB	_	14	advmod	_	start_char=1681|end_char=1688
+14	yielded	yield	VERB	VBN	Tense=Past|VerbForm=Part	7	conj	_	start_char=1689|end_char=1696
+15	some	some	DET	DT	_	17	det	_	start_char=1697|end_char=1701
+16	encouraging	encourage	VERB	VBG	VerbForm=Ger	17	amod	_	start_char=1702|end_char=1713
+17	results	result	NOUN	NNS	Number=Plur	14	obj	_	start_char=1714|end_char=1721|SpaceAfter=No
+18	.	.	PUNCT	.	_	7	punct	_	start_char=1721|end_char=1722|SpacesAfter=\n\n
+
+# text = To sum it up, there is a growing demand for cars.
+# sent_id = 18
+1	To	to	PART	TO	_	2	mark	_	start_char=1724|end_char=1726
+2	sum	sum	VERB	VB	VerbForm=Inf	7	advcl	_	start_char=1727|end_char=1730
+3	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	obj	_	start_char=1731|end_char=1733
+4	up	up	ADP	RP	_	2	compound:prt	_	start_char=1734|end_char=1736|SpaceAfter=No
+5	,	,	PUNCT	,	_	2	punct	_	start_char=1736|end_char=1737|SpacesAfter=\s\s
+6	there	there	PRON	EX	_	7	expl	_	start_char=1739|end_char=1744
+7	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1745|end_char=1747
+8	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=1748|end_char=1749
+9	growing	grow	VERB	VBG	VerbForm=Ger	10	amod	_	start_char=1750|end_char=1757
+10	demand	demand	NOUN	NN	Number=Sing	7	nsubj	_	start_char=1758|end_char=1764
+11	for	for	ADP	IN	_	12	case	_	start_char=1765|end_char=1768
+12	cars	car	NOUN	NNS	Number=Plur	10	nmod	_	start_char=1769|end_char=1773|SpaceAfter=No
+13	.	.	PUNCT	.	_	7	punct	_	start_char=1773|end_char=1774
+
+# text = On the other hand, cars are becoming cheaper, and the environmental problems caused by cars will be reduced.
+# sent_id = 19
+1	On	on	ADP	IN	_	4	case	_	start_char=1775|end_char=1777
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1778|end_char=1781
+3	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1782|end_char=1787
+4	hand	hand	NOUN	NN	Number=Sing	8	obl	_	start_char=1788|end_char=1792|SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	start_char=1792|end_char=1793
+6	cars	car	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=1794|end_char=1798
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	aux	_	start_char=1799|end_char=1802
+8	becoming	become	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1803|end_char=1811
+9	cheaper	cheap	ADJ	JJR	Degree=Cmp	8	xcomp	_	start_char=1812|end_char=1819|SpaceAfter=No
+10	,	,	PUNCT	,	_	20	punct	_	start_char=1819|end_char=1820
+11	and	and	CCONJ	CC	_	20	cc	_	start_char=1821|end_char=1824
+12	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=1825|end_char=1828
+13	environmental	environmental	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1829|end_char=1842
+14	problems	problem	NOUN	NNS	Number=Plur	20	nsubj:pass	_	start_char=1843|end_char=1851
+15	caused	cause	VERB	VBN	Tense=Past|VerbForm=Part	14	acl	_	start_char=1852|end_char=1858
+16	by	by	ADP	IN	_	17	case	_	start_char=1859|end_char=1861
+17	cars	car	NOUN	NNS	Number=Plur	15	obl:agent	_	start_char=1862|end_char=1866
+18	will	will	AUX	MD	VerbForm=Fin	20	aux	_	start_char=1867|end_char=1871
+19	be	be	AUX	VB	VerbForm=Inf	20	aux:pass	_	start_char=1872|end_char=1874
+20	reduced	reduce	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	8	conj	_	start_char=1875|end_char=1882|SpaceAfter=No
+21	.	.	PUNCT	.	_	8	punct	_	start_char=1882|end_char=1883
+
+# text = Hence, I think the number of cars will increase and not decline.
+# sent_id = 20
+1	Hence	hence	ADV	RB	_	4	advmod	_	start_char=1884|end_char=1889|SpaceAfter=No
+2	,	,	PUNCT	,	_	4	punct	_	start_char=1889|end_char=1890
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1891|end_char=1892
+4	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1893|end_char=1898
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1899|end_char=1902
+6	number	number	NOUN	NN	Number=Sing	10	nsubj	_	start_char=1903|end_char=1909
+7	of	of	ADP	IN	_	8	case	_	start_char=1910|end_char=1912
+8	cars	car	NOUN	NNS	Number=Plur	6	nmod	_	start_char=1913|end_char=1917
+9	will	will	AUX	MD	VerbForm=Fin	10	aux	_	start_char=1918|end_char=1922
+10	increase	increase	VERB	VB	VerbForm=Inf	4	ccomp	_	start_char=1923|end_char=1931
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=1932|end_char=1935
+12	not	not	PART	RB	_	13	advmod	_	start_char=1936|end_char=1939
+13	decline	decline	VERB	VB	VerbForm=Inf	10	conj	_	start_char=1940|end_char=1947|SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	start_char=1947|end_char=1948|SpaceAfter=No
+

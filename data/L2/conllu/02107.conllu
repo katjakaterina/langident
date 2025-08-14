@@ -1,0 +1,344 @@
+# text = Advertisements make products seem better than they really are.
+# sent_id = 0
+1	Advertisements	advertisement	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=0|end_char=14
+2	make	make	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=15|end_char=19
+3	products	product	NOUN	NNS	Number=Plur	2	obj	_	start_char=20|end_char=28
+4	seem	seem	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	xcomp	_	start_char=29|end_char=33
+5	better	good	ADJ	JJR	Degree=Cmp	4	xcomp	_	start_char=34|end_char=40|SpacesAfter=\s\s
+6	than	than	SCONJ	IN	_	9	mark	_	start_char=42|end_char=46
+7	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	9	nsubj	_	start_char=47|end_char=51
+8	really	really	ADV	RB	_	9	advmod	_	start_char=52|end_char=58
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	advcl	_	start_char=59|end_char=62|SpaceAfter=No
+10	.	.	PUNCT	.	_	2	punct	_	start_char=62|end_char=63
+
+# text = Yes that is true.
+# sent_id = 1
+1	Yes	yes	INTJ	UH	_	4	discourse	_	start_char=64|end_char=67
+2	that	that	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=68|end_char=72
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=73|end_char=75
+4	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=76|end_char=80|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=80|end_char=81
+
+# text = Advertisements are meant for selling the product faster and for commercialization of the product.
+# sent_id = 2
+1	Advertisements	advertisement	NOUN	NNS	Number=Plur	3	nsubj:pass	_	start_char=82|end_char=96
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux:pass	_	start_char=97|end_char=100
+3	meant	mean	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=101|end_char=106
+4	for	for	SCONJ	IN	_	5	mark	_	start_char=107|end_char=110
+5	selling	sell	VERB	VBG	VerbForm=Ger	3	advcl	_	start_char=111|end_char=118
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=119|end_char=122
+7	product	product	NOUN	NN	Number=Sing	5	obj	_	start_char=123|end_char=130
+8	faster	fast	ADJ	JJR	Degree=Cmp	5	advmod	_	start_char=131|end_char=137|SpacesAfter=\s\s
+9	and	and	CCONJ	CC	_	11	cc	_	start_char=139|end_char=142
+10	for	for	ADP	IN	_	11	case	_	start_char=143|end_char=146
+11	commercialization	commercialization	NOUN	NN	Number=Sing	8	conj	_	start_char=147|end_char=164
+12	of	of	ADP	IN	_	14	case	_	start_char=165|end_char=167
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=168|end_char=171
+14	product	product	NOUN	NN	Number=Sing	11	nmod	_	start_char=172|end_char=179|SpaceAfter=No
+15	.	.	PUNCT	.	_	3	punct	_	start_char=179|end_char=180
+
+# text = To achieve this goal advertisers create a hype regarding the product.
+# sent_id = 3
+1	To	to	PART	TO	_	2	mark	_	start_char=181|end_char=183
+2	achieve	achieve	VERB	VB	VerbForm=Inf	6	csubj	_	start_char=184|end_char=191
+3	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=192|end_char=196
+4	goal	goal	NOUN	NN	Number=Sing	5	compound	_	start_char=197|end_char=201|SpacesAfter=\s\s
+5	advertisers	advertiser	NOUN	NNS	Number=Plur	2	obj	_	start_char=203|end_char=214
+6	create	create	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=215|end_char=221
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=222|end_char=223
+8	hype	hype	NOUN	NN	Number=Sing	6	obj	_	start_char=224|end_char=228
+9	regarding	regard	VERB	VBG	VerbForm=Ger	11	case	_	start_char=229|end_char=238
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=239|end_char=242
+11	product	product	NOUN	NN	Number=Sing	8	nmod	_	start_char=243|end_char=250|SpaceAfter=No
+12	.	.	PUNCT	.	_	6	punct	_	start_char=250|end_char=251|SpaceAfter=No
+
+# text = There are many varieties of the same product, for example many cereals have the same basic ingredients but some are sold like hot cakes while others do not.
+# sent_id = 4
+1	There	there	PRON	EX	_	2	expl	_	start_char=251|end_char=256
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=257|end_char=260
+3	many	many	ADJ	JJ	Degree=Pos	4	amod	_	start_char=261|end_char=265
+4	varieties	variety	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=266|end_char=275
+5	of	of	ADP	IN	_	8	case	_	start_char=276|end_char=278
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=279|end_char=282
+7	same	same	ADJ	JJ	Degree=Pos	8	amod	_	start_char=283|end_char=287
+8	product	product	NOUN	NN	Number=Sing	4	nmod	_	start_char=288|end_char=295|SpaceAfter=No
+9	,	,	PUNCT	,	_	14	punct	_	start_char=295|end_char=296
+10	for	for	ADP	IN	_	11	case	_	start_char=297|end_char=300
+11	example	example	NOUN	NN	Number=Sing	14	obl	_	start_char=301|end_char=308
+12	many	many	ADJ	JJ	Degree=Pos	13	amod	_	start_char=309|end_char=313
+13	cereals	cereal	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=314|end_char=321
+14	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	parataxis	_	start_char=322|end_char=326
+15	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=327|end_char=330
+16	same	same	ADJ	JJ	Degree=Pos	18	amod	_	start_char=331|end_char=335
+17	basic	basic	ADJ	JJ	Degree=Pos	18	amod	_	start_char=336|end_char=341
+18	ingredients	ingredient	NOUN	NNS	Number=Plur	14	obj	_	start_char=342|end_char=353
+19	but	but	CCONJ	CC	_	22	cc	_	start_char=354|end_char=357
+20	some	some	DET	DT	_	22	nsubj:pass	_	start_char=358|end_char=362
+21	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	aux:pass	_	start_char=363|end_char=366
+22	sold	sell	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	14	conj	_	start_char=367|end_char=371
+23	like	like	ADP	IN	_	25	case	_	start_char=372|end_char=376
+24	hot	hot	ADJ	JJ	Degree=Pos	25	amod	_	start_char=377|end_char=380
+25	cakes	cake	NOUN	NNS	Number=Plur	22	obl	_	start_char=381|end_char=386
+26	while	while	SCONJ	IN	_	28	mark	_	start_char=387|end_char=392
+27	others	other	NOUN	NNS	Number=Plur	28	nsubj	_	start_char=393|end_char=399
+28	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	advcl	_	start_char=400|end_char=402
+29	not	not	PART	RB	_	28	advmod	_	start_char=403|end_char=406|SpaceAfter=No
+30	.	.	PUNCT	.	_	2	punct	_	start_char=406|end_char=407
+
+# text = The products which are advertised more happen to to be sold faster than those that are not advertised.
+# sent_id = 5
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=408|end_char=411
+2	products	product	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=412|end_char=420
+3	which	which	PRON	WDT	PronType=Rel	5	nsubj:pass	_	start_char=421|end_char=426
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	start_char=427|end_char=430
+5	advertised	advertise	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	2	acl:relcl	_	start_char=431|end_char=441
+6	more	more	ADV	RBR	Degree=Cmp	5	advmod	_	start_char=442|end_char=446
+7	happen	happen	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=447|end_char=453
+8	to	to	ADP	IN	_	7	obl	_	start_char=454|end_char=456
+9	to	to	PART	TO	_	11	mark	_	start_char=457|end_char=459
+10	be	be	AUX	VB	VerbForm=Inf	11	aux:pass	_	start_char=460|end_char=462
+11	sold	sell	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	7	advcl	_	start_char=463|end_char=467
+12	faster	fast	ADJ	JJR	Degree=Cmp	11	advmod	_	start_char=468|end_char=474
+13	than	than	ADP	IN	_	14	case	_	start_char=475|end_char=479
+14	those	that	PRON	DT	Number=Plur|PronType=Dem	12	obl	_	start_char=480|end_char=485
+15	that	that	PRON	WDT	PronType=Rel	18	nsubj:pass	_	start_char=486|end_char=490
+16	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	aux:pass	_	start_char=491|end_char=494
+17	not	not	PART	RB	_	18	advmod	_	start_char=495|end_char=498
+18	advertised	advertise	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	14	acl:relcl	_	start_char=499|end_char=509|SpaceAfter=No
+19	.	.	PUNCT	.	_	7	punct	_	start_char=509|end_char=510|SpaceAfter=No
+
+# text = Mmany cereals advertise that cholesterol would reduce to half by eating the cereal or the calcium in the cereal would improve their bones.
+# sent_id = 6
+1	Mmany	Mmany	PROPN	NNP	Number=Sing	2	compound	_	start_char=510|end_char=515
+2	cereals	cereal	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=516|end_char=523
+3	advertise	advertise	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=524|end_char=533
+4	that	that	SCONJ	IN	_	7	mark	_	start_char=534|end_char=538
+5	cholesterol	cholesterol	NOUN	NN	Number=Sing	7	nsubj	_	start_char=539|end_char=550
+6	would	would	AUX	MD	VerbForm=Fin	7	aux	_	start_char=551|end_char=556
+7	reduce	reduce	VERB	VB	VerbForm=Inf	3	ccomp	_	start_char=557|end_char=563
+8	to	to	ADP	IN	_	9	case	_	start_char=564|end_char=566
+9	half	half	NOUN	NN	NumForm=Word|NumType=Frac|Number=Sing	7	obl	_	start_char=567|end_char=571
+10	by	by	SCONJ	IN	_	11	mark	_	start_char=572|end_char=574
+11	eating	eat	VERB	VBG	VerbForm=Ger	7	advcl	_	start_char=575|end_char=581
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=582|end_char=585
+13	cereal	cereal	NOUN	NN	Number=Sing	11	obj	_	start_char=586|end_char=592
+14	or	or	CCONJ	CC	_	21	cc	_	start_char=593|end_char=595
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=596|end_char=599
+16	calcium	calcium	NOUN	NN	Number=Sing	21	nsubj	_	start_char=600|end_char=607
+17	in	in	ADP	IN	_	19	case	_	start_char=608|end_char=610
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=611|end_char=614
+19	cereal	cereal	NOUN	NN	Number=Sing	16	nmod	_	start_char=615|end_char=621
+20	would	would	AUX	MD	VerbForm=Fin	21	aux	_	start_char=622|end_char=627
+21	improve	improve	VERB	VB	VerbForm=Inf	7	conj	_	start_char=628|end_char=635
+22	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	23	nmod:poss	_	start_char=636|end_char=641
+23	bones	bone	NOUN	NNS	Number=Plur	21	obj	_	start_char=642|end_char=647|SpaceAfter=No
+24	.	.	PUNCT	.	_	3	punct	_	start_char=647|end_char=648
+
+# text = These are not always true.
+# sent_id = 7
+1	These	this	PRON	DT	Number=Plur|PronType=Dem	5	nsubj	_	start_char=649|end_char=654
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=655|end_char=658
+3	not	not	PART	RB	_	5	advmod	_	start_char=659|end_char=662
+4	always	always	ADV	RB	_	5	advmod	_	start_char=663|end_char=669
+5	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=670|end_char=674|SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	start_char=674|end_char=675|SpacesAfter=\n\n
+
+# text = In my experience I found that eating cereals which advertise that cholesterol is reduced to half or the calcium in the cereal makes bones grow stronger is just to attract the society to buy the cereal.
+# sent_id = 8
+1	In	in	ADP	IN	_	3	case	_	start_char=677|end_char=679
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=680|end_char=682
+3	experience	experience	NOUN	NN	Number=Sing	5	obl	_	start_char=683|end_char=693
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=694|end_char=695
+5	found	find	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=696|end_char=701
+6	that	that	SCONJ	IN	_	23	mark	_	start_char=702|end_char=706
+7	eating	eating	NOUN	NN	Number=Sing	8	compound	_	start_char=707|end_char=713
+8	cereals	cereal	NOUN	NNS	Number=Plur	23	nsubj	_	start_char=714|end_char=721
+9	which	which	PRON	WDT	PronType=Rel	10	nsubj	_	start_char=722|end_char=727
+10	advertise	advertise	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	start_char=728|end_char=737
+11	that	that	SCONJ	IN	_	14	mark	_	start_char=738|end_char=742
+12	cholesterol	cholesterol	NOUN	NN	Number=Sing	14	nsubj:pass	_	start_char=743|end_char=754
+13	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux:pass	_	start_char=755|end_char=757
+14	reduced	reduce	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	10	ccomp	_	start_char=758|end_char=765
+15	to	to	ADP	IN	_	16	case	_	start_char=766|end_char=768
+16	half	half	NOUN	NN	NumForm=Word|NumType=Frac|Number=Sing	14	obl	_	start_char=769|end_char=773
+17	or	or	CCONJ	CC	_	19	cc	_	start_char=774|end_char=776
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=777|end_char=780
+19	calcium	calcium	NOUN	NN	Number=Sing	8	conj	_	start_char=781|end_char=788
+20	in	in	ADP	IN	_	22	case	_	start_char=789|end_char=791
+21	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=792|end_char=795
+22	cereal	cereal	NOUN	NN	Number=Sing	19	nmod	_	start_char=796|end_char=802
+23	makes	make	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	ccomp	_	start_char=803|end_char=808
+24	bones	bone	NOUN	NNS	Number=Plur	23	obj	_	start_char=809|end_char=814
+25	grow	grow	VERB	VB	VerbForm=Inf	23	xcomp	_	start_char=815|end_char=819
+26	stronger	strong	ADJ	JJR	Degree=Cmp	25	xcomp	_	start_char=820|end_char=828
+27	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	30	cop	_	start_char=829|end_char=831
+28	just	just	ADV	RB	_	30	advmod	_	start_char=832|end_char=836
+29	to	to	PART	TO	_	30	mark	_	start_char=837|end_char=839
+30	attract	attract	VERB	VB	VerbForm=Inf	23	xcomp	_	start_char=840|end_char=847
+31	the	the	DET	DT	Definite=Def|PronType=Art	32	det	_	start_char=848|end_char=851
+32	society	society	NOUN	NN	Number=Sing	30	obj	_	start_char=852|end_char=859
+33	to	to	PART	TO	_	34	mark	_	start_char=860|end_char=862
+34	buy	buy	VERB	VB	VerbForm=Inf	30	advcl	_	start_char=863|end_char=866
+35	the	the	DET	DT	Definite=Def|PronType=Art	36	det	_	start_char=867|end_char=870
+36	cereal	cereal	NOUN	NN	Number=Sing	34	obj	_	start_char=871|end_char=877|SpaceAfter=No
+37	.	.	PUNCT	.	_	5	punct	_	start_char=877|end_char=878
+
+# text = The advertising personnel try to attract the customer by health logos and slim waist line advertisements to sell the product.
+# sent_id = 9
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=879|end_char=882
+2	advertising	advertising	NOUN	NN	Number=Sing	3	compound	_	start_char=883|end_char=894
+3	personnel	personnel	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=895|end_char=904
+4	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=905|end_char=908
+5	to	to	PART	TO	_	6	mark	_	start_char=909|end_char=911
+6	attract	attract	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=912|end_char=919
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=920|end_char=923
+8	customer	customer	NOUN	NN	Number=Sing	6	obj	_	start_char=924|end_char=932|SpacesAfter=\s\s
+9	by	by	ADP	IN	_	11	case	_	start_char=934|end_char=936
+10	health	health	NOUN	NN	Number=Sing	11	compound	_	start_char=937|end_char=943
+11	logos	logo	NOUN	NNS	Number=Plur	6	obl	_	start_char=944|end_char=949
+12	and	and	CCONJ	CC	_	16	cc	_	start_char=950|end_char=953
+13	slim	slim	ADJ	JJ	Degree=Pos	16	amod	_	start_char=954|end_char=958
+14	waist	waist	NOUN	NN	Number=Sing	15	compound	_	start_char=959|end_char=964
+15	line	line	NOUN	NN	Number=Sing	16	compound	_	start_char=965|end_char=969
+16	advertisements	advertisement	NOUN	NNS	Number=Plur	11	conj	_	start_char=970|end_char=984|SpacesAfter=\s\s
+17	to	to	PART	TO	_	18	mark	_	start_char=986|end_char=988
+18	sell	sell	VERB	VB	VerbForm=Inf	6	advcl	_	start_char=989|end_char=993
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=994|end_char=997
+20	product	product	NOUN	NN	Number=Sing	18	obj	_	start_char=998|end_char=1005|SpaceAfter=No
+21	.	.	PUNCT	.	_	4	punct	_	start_char=1005|end_char=1006
+
+# text = When my doctor told me that I should reduce my cholesterol in take I started eating a cereal to bring down my cholesterol for six months .
+# sent_id = 10
+1	When	when	ADV	WRB	PronType=Int	4	advmod	_	start_char=1007|end_char=1011
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=1012|end_char=1014
+3	doctor	doctor	NOUN	NN	Number=Sing	4	nsubj	_	start_char=1015|end_char=1021
+4	told	tell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	15	advcl	_	start_char=1022|end_char=1026
+5	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	4	iobj	_	start_char=1027|end_char=1029
+6	that	that	SCONJ	IN	_	9	mark	_	start_char=1030|end_char=1034
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=1035|end_char=1036
+8	should	should	AUX	MD	VerbForm=Fin	9	aux	_	start_char=1037|end_char=1043
+9	reduce	reduce	VERB	VB	VerbForm=Inf	4	ccomp	_	start_char=1044|end_char=1050
+10	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	11	nmod:poss	_	start_char=1051|end_char=1053
+11	cholesterol	cholesterol	NOUN	NN	Number=Sing	9	obj	_	start_char=1054|end_char=1065
+12	in	in	ADP	IN	_	13	case	_	start_char=1066|end_char=1068
+13	take	take	NOUN	NN	Number=Sing	9	obl	_	start_char=1069|end_char=1073
+14	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	start_char=1074|end_char=1075
+15	started	start	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1076|end_char=1083
+16	eating	eat	VERB	VBG	VerbForm=Ger	15	xcomp	_	start_char=1084|end_char=1090
+17	a	a	DET	DT	Definite=Ind|PronType=Art	18	det	_	start_char=1091|end_char=1092
+18	cereal	cereal	NOUN	NN	Number=Sing	16	obj	_	start_char=1093|end_char=1099
+19	to	to	PART	TO	_	20	mark	_	start_char=1100|end_char=1102
+20	bring	bring	VERB	VB	VerbForm=Inf	16	advcl	_	start_char=1103|end_char=1108
+21	down	down	ADP	RP	_	20	compound:prt	_	start_char=1109|end_char=1113
+22	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	23	nmod:poss	_	start_char=1114|end_char=1116
+23	cholesterol	cholesterol	NOUN	NN	Number=Sing	20	obj	_	start_char=1117|end_char=1128
+24	for	for	ADP	IN	_	26	case	_	start_char=1129|end_char=1132
+25	six	six	NUM	CD	NumForm=Word|NumType=Card	26	nummod	_	start_char=1133|end_char=1136
+26	months	month	NOUN	NNS	Number=Plur	20	obl	_	start_char=1137|end_char=1143
+27	.	.	PUNCT	.	_	15	punct	_	start_char=1144|end_char=1145
+
+# text = After six months my cholesterol level was still the same.
+# sent_id = 11
+1	After	after	ADP	IN	_	3	case	_	start_char=1146|end_char=1151
+2	six	six	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=1152|end_char=1155
+3	months	month	NOUN	NNS	Number=Plur	10	obl	_	start_char=1156|end_char=1162
+4	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=1163|end_char=1165
+5	cholesterol	cholesterol	NOUN	NN	Number=Sing	6	compound	_	start_char=1166|end_char=1177
+6	level	level	NOUN	NN	Number=Sing	10	nsubj	_	start_char=1178|end_char=1183
+7	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	cop	_	start_char=1184|end_char=1187
+8	still	still	ADV	RB	_	10	advmod	_	start_char=1188|end_char=1193
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=1194|end_char=1197
+10	same	same	ADJ	JJ	Degree=Pos	0	root	_	start_char=1198|end_char=1202|SpaceAfter=No
+11	.	.	PUNCT	.	_	10	punct	_	start_char=1202|end_char=1203|SpacesAfter=\n\n
+
+# text = My friend once bought a weight reducing drink being carried away by the advertisement which said reduce weight in three months.
+# sent_id = 12
+1	My	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	nmod:poss	_	start_char=1205|end_char=1207
+2	friend	friend	NOUN	NN	Number=Sing	4	nsubj	_	start_char=1208|end_char=1214
+3	once	once	ADV	RB	NumType=Mult	4	advmod	_	start_char=1215|end_char=1219
+4	bought	buy	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1220|end_char=1226
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1227|end_char=1228
+6	weight	weight	NOUN	NN	Number=Sing	4	obj	_	start_char=1229|end_char=1235
+7	reducing	reduce	VERB	VBG	VerbForm=Ger	6	acl	_	start_char=1236|end_char=1244
+8	drink	drink	NOUN	NN	Number=Sing	7	obj	_	start_char=1245|end_char=1250|SpacesAfter=\s\s
+9	being	be	AUX	VBG	VerbForm=Ger	10	aux:pass	_	start_char=1252|end_char=1257
+10	carried	carry	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	7	xcomp	_	start_char=1258|end_char=1265
+11	away	away	ADV	RB	_	10	advmod	_	start_char=1266|end_char=1270
+12	by	by	ADP	IN	_	14	case	_	start_char=1271|end_char=1273
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=1274|end_char=1277
+14	advertisement	advertisement	NOUN	NN	Number=Sing	10	obl:agent	_	start_char=1278|end_char=1291
+15	which	which	PRON	WDT	PronType=Rel	16	nsubj	_	start_char=1292|end_char=1297
+16	said	say	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	14	acl:relcl	_	start_char=1298|end_char=1302
+17	reduce	reduce	VERB	VB	VerbForm=Inf	16	ccomp	_	start_char=1303|end_char=1309
+18	weight	weight	NOUN	NN	Number=Sing	17	obj	_	start_char=1310|end_char=1316
+19	in	in	ADP	IN	_	21	case	_	start_char=1317|end_char=1319
+20	three	three	NUM	CD	NumForm=Word|NumType=Card	21	nummod	_	start_char=1320|end_char=1325
+21	months	month	NOUN	NNS	Number=Plur	17	obl	_	start_char=1326|end_char=1332|SpaceAfter=No
+22	.	.	PUNCT	.	_	4	punct	_	start_char=1332|end_char=1333
+
+# text = She took the drink as specified but she did not reduce weight .
+# sent_id = 13
+1	She	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1334|end_char=1337
+2	took	take	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1338|end_char=1342
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1343|end_char=1346
+4	drink	drink	NOUN	NN	Number=Sing	2	obj	_	start_char=1347|end_char=1352
+5	as	as	SCONJ	IN	_	6	mark	_	start_char=1353|end_char=1355
+6	specified	specify	VERB	VBN	Tense=Past|VerbForm=Part	2	advcl	_	start_char=1356|end_char=1365
+7	but	but	CCONJ	CC	_	11	cc	_	start_char=1366|end_char=1369
+8	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	start_char=1370|end_char=1373
+9	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	11	aux	_	start_char=1374|end_char=1377
+10	not	not	PART	RB	_	11	advmod	_	start_char=1378|end_char=1381
+11	reduce	reduce	VERB	VB	VerbForm=Inf	2	conj	_	start_char=1382|end_char=1388
+12	weight	weight	NOUN	NN	Number=Sing	11	obj	_	start_char=1389|end_char=1395
+13	.	.	PUNCT	.	_	2	punct	_	start_char=1396|end_char=1397
+
+# text = Not only that the side effects with the drink outweighed the little benefit the drink provided.
+# sent_id = 14
+1	Not	not	PART	RB	_	10	advmod	_	start_char=1398|end_char=1401
+2	only	only	ADV	RB	_	10	advmod	_	start_char=1402|end_char=1406
+3	that	that	SCONJ	IN	_	10	mark	_	start_char=1407|end_char=1411
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1412|end_char=1415
+5	side	side	NOUN	NN	Number=Sing	6	compound	_	start_char=1416|end_char=1420
+6	effects	effect	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=1421|end_char=1428
+7	with	with	ADP	IN	_	9	case	_	start_char=1429|end_char=1433
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1434|end_char=1437
+9	drink	drink	NOUN	NN	Number=Sing	6	nmod	_	start_char=1438|end_char=1443
+10	outweighed	outweigh	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1444|end_char=1454
+11	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1455|end_char=1458
+12	little	little	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1459|end_char=1465
+13	benefit	benefit	NOUN	NN	Number=Sing	10	obj	_	start_char=1466|end_char=1473
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=1474|end_char=1477
+15	drink	drink	NOUN	NN	Number=Sing	16	nsubj	_	start_char=1478|end_char=1483
+16	provided	provide	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	13	acl:relcl	_	start_char=1484|end_char=1492|SpaceAfter=No
+17	.	.	PUNCT	.	_	10	punct	_	start_char=1492|end_char=1493|SpacesAfter=\n\n
+
+# text = These specific examples made to believe that most advertisements are just for marketig sake and just make seem the prodct is reaaly better than it really is
+# sent_id = 15
+1	These	this	DET	DT	Number=Plur|PronType=Dem	3	det	_	start_char=1495|end_char=1500
+2	specific	specific	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1501|end_char=1509
+3	examples	example	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1510|end_char=1518
+4	made	make	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1519|end_char=1523
+5	to	to	PART	TO	_	6	mark	_	start_char=1524|end_char=1526
+6	believe	believe	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=1527|end_char=1534
+7	that	that	SCONJ	IN	_	14	mark	_	start_char=1535|end_char=1539
+8	most	most	ADJ	JJS	Degree=Sup	9	amod	_	start_char=1540|end_char=1544
+9	advertisements	advertisement	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=1545|end_char=1559
+10	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=1560|end_char=1563
+11	just	just	ADV	RB	_	14	advmod	_	start_char=1564|end_char=1568
+12	for	for	ADP	IN	_	14	case	_	start_char=1569|end_char=1572
+13	marketig	marketig	NOUN	NN	Number=Sing	14	compound	_	start_char=1573|end_char=1581
+14	sake	sake	NOUN	NN	Number=Sing	6	ccomp	_	start_char=1582|end_char=1586
+15	and	and	CCONJ	CC	_	17	cc	_	start_char=1587|end_char=1590
+16	just	just	ADV	RB	_	17	advmod	_	start_char=1591|end_char=1595
+17	make	make	VERB	VB	VerbForm=Fin	14	conj	_	start_char=1596|end_char=1600
+18	seem	seem	VERB	VB	VerbForm=Inf	17	xcomp	_	start_char=1601|end_char=1605
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=1606|end_char=1609
+20	prodct	prodct	NOUN	NN	Number=Sing	23	nsubj	_	start_char=1610|end_char=1616
+21	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	start_char=1617|end_char=1619
+22	reaaly	reaaly	ADV	RB	_	23	advmod	_	start_char=1620|end_char=1626
+23	better	good	ADJ	JJR	Degree=Cmp	18	ccomp	_	start_char=1627|end_char=1633
+24	than	than	SCONJ	IN	_	27	mark	_	start_char=1634|end_char=1638
+25	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	27	nsubj	_	start_char=1639|end_char=1641
+26	really	really	ADV	RB	_	27	advmod	_	start_char=1642|end_char=1648
+27	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	advcl	_	start_char=1649|end_char=1651|SpaceAfter=No
+

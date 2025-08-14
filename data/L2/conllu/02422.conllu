@@ -1,0 +1,459 @@
+# text = Any other expression would not be more important than this topic.
+# sent_id = 0
+1	Any	any	DET	DT	_	3	det	_	start_char=0|end_char=3
+2	other	other	ADJ	JJ	Degree=Pos	3	amod	_	start_char=4|end_char=9
+3	expression	expression	NOUN	NN	Number=Sing	8	nsubj	_	start_char=10|end_char=20
+4	would	would	AUX	MD	VerbForm=Fin	8	aux	_	start_char=21|end_char=26
+5	not	not	PART	RB	_	8	advmod	_	start_char=27|end_char=30
+6	be	be	AUX	VB	VerbForm=Inf	8	cop	_	start_char=31|end_char=33
+7	more	more	ADV	RBR	Degree=Cmp	8	advmod	_	start_char=34|end_char=38
+8	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=39|end_char=48
+9	than	than	ADP	IN	_	11	case	_	start_char=49|end_char=53
+10	this	this	DET	DT	Number=Sing|PronType=Dem	11	det	_	start_char=54|end_char=58
+11	topic	topic	NOUN	NN	Number=Sing	8	obl	_	start_char=59|end_char=64|SpaceAfter=No
+12	.	.	PUNCT	.	_	8	punct	_	start_char=64|end_char=65
+
+# text = Petroleum, what for many of the countries fight with each other, is decreasing in quantity.
+# sent_id = 1
+1	Petroleum	Petroleum	NOUN	NN	Number=Sing	15	nsubj	_	start_char=66|end_char=75|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=75|end_char=76
+3	what	what	PRON	WP	PronType=Rel	9	nsubj	_	start_char=77|end_char=81
+4	for	for	ADP	IN	_	5	case	_	start_char=82|end_char=85
+5	many	many	ADJ	JJ	Degree=Pos	9	obl	_	start_char=86|end_char=90
+6	of	of	ADP	IN	_	8	case	_	start_char=91|end_char=93
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=94|end_char=97
+8	countries	country	NOUN	NNS	Number=Plur	5	nmod	_	start_char=98|end_char=107
+9	fight	fight	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	start_char=108|end_char=113
+10	with	with	ADP	IN	_	11	case	_	start_char=114|end_char=118
+11	each	each	DET	DT	ExtPos=PRON|PronType=Rcp	9	obl	_	start_char=119|end_char=123
+12	other	other	ADJ	JJ	Degree=Pos	11	fixed	_	start_char=124|end_char=129|SpaceAfter=No
+13	,	,	PUNCT	,	_	1	punct	_	start_char=129|end_char=130
+14	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux	_	start_char=131|end_char=133
+15	decreasing	decrease	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=134|end_char=144
+16	in	in	ADP	IN	_	17	case	_	start_char=145|end_char=147
+17	quantity	quantity	NOUN	NN	Number=Sing	15	obl	_	start_char=148|end_char=156|SpaceAfter=No
+18	.	.	PUNCT	.	_	15	punct	_	start_char=156|end_char=157
+
+# text = In my opinion, in twenty years there will be fewer cars than today, and I am sure that there will be an another way of transportation different from the cars.
+# sent_id = 2
+1	In	in	ADP	IN	_	3	case	_	start_char=158|end_char=160
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=161|end_char=163
+3	opinion	opinion	NOUN	NN	Number=Sing	10	obl	_	start_char=164|end_char=171|SpaceAfter=No
+4	,	,	PUNCT	,	_	10	punct	_	start_char=171|end_char=172
+5	in	in	ADP	IN	_	7	case	_	start_char=173|end_char=175
+6	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	7	nummod	_	start_char=176|end_char=182
+7	years	year	NOUN	NNS	Number=Plur	10	obl	_	start_char=183|end_char=188
+8	there	there	PRON	EX	_	10	expl	_	start_char=189|end_char=194
+9	will	will	AUX	MD	VerbForm=Fin	10	aux	_	start_char=195|end_char=199
+10	be	be	VERB	VB	VerbForm=Inf	0	root	_	start_char=200|end_char=202
+11	fewer	few	ADJ	JJR	Degree=Cmp	12	amod	_	start_char=203|end_char=208
+12	cars	car	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=209|end_char=213
+13	than	than	ADP	IN	_	14	case	_	start_char=214|end_char=218
+14	today	today	NOUN	NN	Number=Sing	10	obl	_	start_char=219|end_char=224|SpaceAfter=No
+15	,	,	PUNCT	,	_	19	punct	_	start_char=224|end_char=225
+16	and	and	CCONJ	CC	_	19	cc	_	start_char=226|end_char=229
+17	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	19	nsubj	_	start_char=230|end_char=231
+18	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	19	cop	_	start_char=232|end_char=234
+19	sure	sure	ADJ	JJ	Degree=Pos	10	conj	_	start_char=235|end_char=239
+20	that	that	SCONJ	IN	_	23	mark	_	start_char=240|end_char=244
+21	there	there	PRON	EX	_	23	expl	_	start_char=245|end_char=250
+22	will	will	AUX	MD	VerbForm=Fin	23	aux	_	start_char=251|end_char=255
+23	be	be	VERB	VB	VerbForm=Inf	19	ccomp	_	start_char=256|end_char=258
+24	an	a	DET	DT	Definite=Ind|PronType=Art	26	det	_	start_char=259|end_char=261
+25	another	another	DET	DT	_	26	det	_	start_char=262|end_char=269
+26	way	way	NOUN	NN	Number=Sing	23	nsubj	_	start_char=270|end_char=273
+27	of	of	ADP	IN	_	28	case	_	start_char=274|end_char=276
+28	transportation	transportation	NOUN	NN	Number=Sing	26	nmod	_	start_char=277|end_char=291
+29	different	different	ADJ	JJ	Degree=Pos	28	amod	_	start_char=292|end_char=301
+30	from	from	ADP	IN	_	32	case	_	start_char=302|end_char=306
+31	the	the	DET	DT	Definite=Def|PronType=Art	32	det	_	start_char=307|end_char=310
+32	cars	car	NOUN	NNS	Number=Plur	29	obl	_	start_char=311|end_char=315|SpaceAfter=No
+33	.	.	PUNCT	.	_	10	punct	_	start_char=315|end_char=316
+
+# text = There are several reasons why I believe that, fewer cars will be used in the future.
+# sent_id = 3
+1	There	there	PRON	EX	_	2	expl	_	start_char=317|end_char=322
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=323|end_char=326
+3	several	several	ADJ	JJ	Degree=Pos	4	amod	_	start_char=327|end_char=334
+4	reasons	reason	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=335|end_char=342
+5	why	why	ADV	WRB	PronType=Rel	7	advmod	_	start_char=343|end_char=346
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=347|end_char=348
+7	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=349|end_char=356
+8	that	that	SCONJ	IN	_	14	mark	_	start_char=357|end_char=361|SpaceAfter=No
+9	,	,	PUNCT	,	_	8	punct	_	start_char=361|end_char=362
+10	fewer	few	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=363|end_char=368
+11	cars	car	NOUN	NNS	Number=Plur	14	nsubj:pass	_	start_char=369|end_char=373
+12	will	will	AUX	MD	VerbForm=Fin	14	aux	_	start_char=374|end_char=378
+13	be	be	AUX	VB	VerbForm=Inf	14	aux:pass	_	start_char=379|end_char=381
+14	used	use	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	7	ccomp	_	start_char=382|end_char=386
+15	in	in	ADP	IN	_	17	case	_	start_char=387|end_char=389
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=390|end_char=393
+17	future	future	NOUN	NN	Number=Sing	14	obl	_	start_char=394|end_char=400|SpaceAfter=No
+18	.	.	PUNCT	.	_	2	punct	_	start_char=400|end_char=401|SpacesAfter=\n\n
+
+# text = In my opinion, the main problem is the enegy problem; world is growing every day, the requirements of the new energy sources are in need more than ever.
+# sent_id = 4
+1	In	in	ADP	IN	_	3	case	_	start_char=403|end_char=405
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=406|end_char=408
+3	opinion	opinion	NOUN	NN	Number=Sing	11	obl	_	start_char=409|end_char=416|SpaceAfter=No
+4	,	,	PUNCT	,	_	11	punct	_	start_char=416|end_char=417
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=418|end_char=421
+6	main	main	ADJ	JJ	Degree=Pos	7	amod	_	start_char=422|end_char=426
+7	problem	problem	NOUN	NN	Number=Sing	11	nsubj	_	start_char=427|end_char=434
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=435|end_char=437
+9	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=438|end_char=441
+10	enegy	enegy	NOUN	NN	Number=Sing	11	compound	_	start_char=442|end_char=447
+11	problem	problem	NOUN	NN	Number=Sing	0	root	_	start_char=448|end_char=455|SpaceAfter=No
+12	;	;	PUNCT	:	_	11	punct	_	start_char=455|end_char=456
+13	world	world	NOUN	NN	Number=Sing	15	nsubj	_	start_char=457|end_char=462
+14	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux	_	start_char=463|end_char=465
+15	growing	grow	VERB	VBG	Tense=Pres|VerbForm=Part	11	parataxis	_	start_char=466|end_char=473
+16	every	every	DET	DT	_	17	det	_	start_char=474|end_char=479
+17	day	day	NOUN	NN	Number=Sing	15	obl:tmod	_	start_char=480|end_char=483|SpaceAfter=No
+18	,	,	PUNCT	,	_	28	punct	_	start_char=483|end_char=484
+19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=485|end_char=488
+20	requirements	requirement	NOUN	NNS	Number=Plur	28	nsubj	_	start_char=489|end_char=501
+21	of	of	ADP	IN	_	25	case	_	start_char=502|end_char=504
+22	the	the	DET	DT	Definite=Def|PronType=Art	25	det	_	start_char=505|end_char=508
+23	new	new	ADJ	JJ	Degree=Pos	25	amod	_	start_char=509|end_char=512
+24	energy	energy	NOUN	NN	Number=Sing	25	compound	_	start_char=513|end_char=519
+25	sources	source	NOUN	NNS	Number=Plur	20	nmod	_	start_char=520|end_char=527
+26	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	28	cop	_	start_char=528|end_char=531
+27	in	in	ADP	IN	_	28	case	_	start_char=532|end_char=534
+28	need	need	NOUN	NN	Number=Sing	11	parataxis	_	start_char=535|end_char=539
+29	more	more	ADJ	JJR	Degree=Cmp	28	advmod	_	start_char=540|end_char=544
+30	than	than	ADP	IN	_	31	case	_	start_char=545|end_char=549
+31	ever	ever	ADV	RB	_	29	obl	_	start_char=550|end_char=554|SpaceAfter=No
+32	.	.	PUNCT	.	_	11	punct	_	start_char=554|end_char=555
+
+# text = Today main enegy source for transportation is petroleum; however it is clear that the deposits of it are decreasing in quantity.
+# sent_id = 5
+1	Today	today	NOUN	NN	Number=Sing	8	obl:tmod	_	start_char=556|end_char=561
+2	main	main	ADJ	JJ	Degree=Pos	4	amod	_	start_char=562|end_char=566
+3	enegy	enegy	NOUN	NN	Number=Sing	4	compound	_	start_char=567|end_char=572|SpacesAfter=\s\s
+4	source	source	NOUN	NN	Number=Sing	8	nsubj	_	start_char=574|end_char=580
+5	for	for	ADP	IN	_	6	case	_	start_char=581|end_char=584
+6	transportation	transportation	NOUN	NN	Number=Sing	4	nmod	_	start_char=585|end_char=599
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=600|end_char=602
+8	petroleum	petroleum	NOUN	NN	Number=Sing	0	root	_	start_char=603|end_char=612|SpaceAfter=No
+9	;	;	PUNCT	:	_	8	punct	_	start_char=612|end_char=613
+10	however	however	ADV	RB	_	13	advmod	_	start_char=614|end_char=621
+11	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	expl	_	start_char=622|end_char=624
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=625|end_char=627
+13	clear	clear	ADJ	JJ	Degree=Pos	8	parataxis	_	start_char=628|end_char=633
+14	that	that	SCONJ	IN	_	20	mark	_	start_char=634|end_char=638
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=639|end_char=642
+16	deposits	deposit	NOUN	NNS	Number=Plur	20	nsubj	_	start_char=643|end_char=651
+17	of	of	ADP	IN	_	18	case	_	start_char=652|end_char=654
+18	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	16	nmod	_	start_char=655|end_char=657
+19	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	aux	_	start_char=658|end_char=661
+20	decreasing	decrease	VERB	VBG	Tense=Pres|VerbForm=Part	13	csubj	_	start_char=662|end_char=672
+21	in	in	ADP	IN	_	22	case	_	start_char=673|end_char=675
+22	quantity	quantity	NOUN	NN	Number=Sing	20	obl	_	start_char=676|end_char=684|SpaceAfter=No
+23	.	.	PUNCT	.	_	8	punct	_	start_char=684|end_char=685
+
+# text = The other enegy sources, such as solar enegy, wind power, fuel cells-which are operated from hydrogen-,geothermal sources are not sufficent to overcome the energy problem of the transportation sector.
+# sent_id = 6
+1	The	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=686|end_char=689
+2	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=690|end_char=695
+3	enegy	enegy	NOUN	NN	Number=Sing	4	compound	_	start_char=696|end_char=701
+4	sources	source	NOUN	NNS	Number=Plur	27	nsubj	_	start_char=702|end_char=709|SpaceAfter=No
+5	,	,	PUNCT	,	_	9	punct	_	start_char=709|end_char=710
+6	such	such	ADJ	JJ	Degree=Pos	9	case	_	start_char=711|end_char=715
+7	as	as	ADP	IN	_	6	fixed	_	start_char=716|end_char=718
+8	solar	solar	ADJ	JJ	Degree=Pos	9	amod	_	start_char=719|end_char=724
+9	enegy	enegy	NOUN	NN	Number=Sing	4	nmod	_	start_char=725|end_char=730|SpaceAfter=No
+10	,	,	PUNCT	,	_	12	punct	_	start_char=730|end_char=731
+11	wind	wind	NOUN	NN	Number=Sing	12	compound	_	start_char=732|end_char=736
+12	power	power	NOUN	NN	Number=Sing	9	conj	_	start_char=737|end_char=742|SpaceAfter=No
+13	,	,	PUNCT	,	_	15	punct	_	start_char=742|end_char=743
+14	fuel	fuel	NOUN	NN	Number=Sing	15	compound	_	start_char=744|end_char=748
+15	cells	cell	NOUN	NNS	Number=Plur	9	conj	_	start_char=749|end_char=754|SpaceAfter=No
+16	-	-	PUNCT	,	_	9	punct	_	start_char=754|end_char=755|SpaceAfter=No
+17	which	which	PRON	WDT	PronType=Rel	19	nsubj:pass	_	start_char=755|end_char=760
+18	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	aux:pass	_	start_char=761|end_char=764
+19	operated	operate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	9	acl:relcl	_	start_char=765|end_char=773
+20	from	from	ADP	IN	_	21	case	_	start_char=774|end_char=778
+21	hydrogen-	hydrogen-	NOUN	NN	Number=Sing	19	obl	_	start_char=779|end_char=788|SpaceAfter=No
+22	,	,	PUNCT	,	_	19	punct	_	start_char=788|end_char=789|SpaceAfter=No
+23	geothermal	geothermal	ADJ	JJ	Degree=Pos	24	amod	_	start_char=789|end_char=799
+24	sources	source	NOUN	NNS	Number=Plur	19	obl	_	start_char=800|end_char=807
+25	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	27	cop	_	start_char=808|end_char=811
+26	not	not	PART	RB	_	27	advmod	_	start_char=812|end_char=815
+27	sufficent	sufficent	ADJ	JJ	Degree=Pos	0	root	_	start_char=816|end_char=825
+28	to	to	PART	TO	_	29	mark	_	start_char=826|end_char=828
+29	overcome	overcome	VERB	VB	VerbForm=Inf	27	xcomp	_	start_char=829|end_char=837
+30	the	the	DET	DT	Definite=Def|PronType=Art	32	det	_	start_char=838|end_char=841
+31	energy	energy	NOUN	NN	Number=Sing	32	compound	_	start_char=842|end_char=848
+32	problem	problem	NOUN	NN	Number=Sing	29	obj	_	start_char=849|end_char=856
+33	of	of	ADP	IN	_	36	case	_	start_char=857|end_char=859
+34	the	the	DET	DT	Definite=Def|PronType=Art	36	det	_	start_char=860|end_char=863
+35	transportation	transportation	NOUN	NN	Number=Sing	36	compound	_	start_char=864|end_char=878
+36	sector	sector	NOUN	NN	Number=Sing	32	nmod	_	start_char=879|end_char=885|SpaceAfter=No
+37	.	.	PUNCT	.	_	27	punct	_	start_char=885|end_char=886
+
+# text = For instance, the most ultimately designed solar car, which can reach up to a speed of 90km/h, can only carry 2 people, and is 3 meters long, due to the need of large solar panels.
+# sent_id = 7
+1	For	for	ADP	IN	_	2	case	_	start_char=887|end_char=890
+2	instance	instance	NOUN	NN	Number=Sing	26	obl	_	start_char=891|end_char=899|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=899|end_char=900
+4	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=901|end_char=904
+5	most	most	ADV	RBS	Degree=Sup	6	advmod	_	start_char=905|end_char=909
+6	ultimately	ultimately	ADV	RB	_	7	advmod	_	start_char=910|end_char=920
+7	designed	design	VERB	VBN	Tense=Past|VerbForm=Part	9	amod	_	start_char=921|end_char=929
+8	solar	solar	ADJ	JJ	Degree=Pos	9	amod	_	start_char=930|end_char=935
+9	car	car	NOUN	NN	Number=Sing	26	nsubj	_	start_char=936|end_char=939|SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	start_char=939|end_char=940
+11	which	which	PRON	WDT	PronType=Rel	13	nsubj	_	start_char=941|end_char=946
+12	can	can	AUX	MD	VerbForm=Fin	13	aux	_	start_char=947|end_char=950
+13	reach	reach	VERB	VB	VerbForm=Inf	9	acl:relcl	_	start_char=951|end_char=956
+14	up	up	ADV	RB	_	17	advmod	_	start_char=957|end_char=959
+15	to	to	ADP	IN	_	14	fixed	_	start_char=960|end_char=962
+16	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	_	start_char=963|end_char=964
+17	speed	speed	NOUN	NN	Number=Sing	13	obl	_	start_char=965|end_char=970
+18	of	of	ADP	IN	_	20	case	_	start_char=971|end_char=973
+19	90	90	NUM	CD	NumForm=Digit|NumType=Card	20	nummod	_	start_char=974|end_char=976|SpaceAfter=No
+20	km	kilometer	NOUN	NNS	Number=Plur	17	nmod	_	start_char=976|end_char=978|SpaceAfter=No
+21	/	/	SYM	,	_	22	cc	_	start_char=978|end_char=979|SpaceAfter=No
+22	h	h	NOUN	NN	Number=Sing	20	nmod	_	start_char=979|end_char=980|SpaceAfter=No
+23	,	,	PUNCT	,	_	9	punct	_	start_char=980|end_char=981
+24	can	can	AUX	MD	VerbForm=Fin	26	aux	_	start_char=982|end_char=985
+25	only	only	ADV	RB	_	26	advmod	_	start_char=986|end_char=990
+26	carry	carry	VERB	VB	VerbForm=Inf	0	root	_	start_char=991|end_char=996
+27	2	2	NUM	CD	NumForm=Digit|NumType=Card	28	nummod	_	start_char=997|end_char=998
+28	people	person	NOUN	NNS	Number=Plur	26	obj	_	start_char=999|end_char=1005|SpaceAfter=No
+29	,	,	PUNCT	,	_	34	punct	_	start_char=1005|end_char=1006
+30	and	and	CCONJ	CC	_	34	cc	_	start_char=1007|end_char=1010
+31	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	34	cop	_	start_char=1011|end_char=1013
+32	3	3	NUM	CD	NumForm=Digit|NumType=Card	33	nummod	_	start_char=1014|end_char=1015
+33	meters	meter	NOUN	NNS	Number=Plur	34	obl:npmod	_	start_char=1016|end_char=1022
+34	long	long	ADJ	JJ	Degree=Pos	26	conj	_	start_char=1023|end_char=1027|SpaceAfter=No
+35	,	,	PUNCT	,	_	34	punct	_	start_char=1027|end_char=1028
+36	due	due	ADP	IN	_	39	case	_	start_char=1029|end_char=1032
+37	to	to	ADP	IN	_	36	fixed	_	start_char=1033|end_char=1035
+38	the	the	DET	DT	Definite=Def|PronType=Art	39	det	_	start_char=1036|end_char=1039
+39	need	need	NOUN	NN	Number=Sing	34	obl	_	start_char=1040|end_char=1044
+40	of	of	ADP	IN	_	43	case	_	start_char=1045|end_char=1047
+41	large	large	ADJ	JJ	Degree=Pos	43	amod	_	start_char=1048|end_char=1053
+42	solar	solar	ADJ	JJ	Degree=Pos	43	amod	_	start_char=1054|end_char=1059
+43	panels	panel	NOUN	NNS	Number=Plur	39	nmod	_	start_char=1060|end_char=1066|SpaceAfter=No
+44	.	.	PUNCT	.	_	26	punct	_	start_char=1066|end_char=1067
+
+# text = In addition, cars, which oparates with fuel cells are not suitable to use in the highways; maybe they can be used at low speeds in the city.
+# sent_id = 8
+1	In	in	ADP	IN	_	2	case	_	start_char=1068|end_char=1070
+2	addition	addition	NOUN	NN	Number=Sing	13	obl	_	start_char=1071|end_char=1079|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1079|end_char=1080
+4	cars	car	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=1081|end_char=1085|SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	start_char=1085|end_char=1086
+6	which	which	PRON	WDT	PronType=Rel	7	nsubj	_	start_char=1087|end_char=1092
+7	oparates	oparate	NOUN	NNS	Number=Plur	4	acl:relcl	_	start_char=1093|end_char=1101
+8	with	with	ADP	IN	_	10	case	_	start_char=1102|end_char=1106
+9	fuel	fuel	NOUN	NN	Number=Sing	10	compound	_	start_char=1107|end_char=1111
+10	cells	cell	NOUN	NNS	Number=Plur	7	obl	_	start_char=1112|end_char=1117
+11	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	start_char=1118|end_char=1121
+12	not	not	PART	RB	_	13	advmod	_	start_char=1122|end_char=1125
+13	suitable	suitable	ADJ	JJ	Degree=Pos	0	root	_	start_char=1126|end_char=1134
+14	to	to	PART	TO	_	15	mark	_	start_char=1135|end_char=1137
+15	use	use	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=1138|end_char=1141
+16	in	in	ADP	IN	_	18	case	_	start_char=1142|end_char=1144
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1145|end_char=1148
+18	highways	highway	NOUN	NNS	Number=Plur	15	obl	_	start_char=1149|end_char=1157|SpaceAfter=No
+19	;	;	PUNCT	:	_	13	punct	_	start_char=1157|end_char=1158
+20	maybe	maybe	ADV	RB	_	24	advmod	_	start_char=1159|end_char=1164
+21	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	24	nsubj:pass	_	start_char=1165|end_char=1169
+22	can	can	AUX	MD	VerbForm=Fin	24	aux	_	start_char=1170|end_char=1173
+23	be	be	AUX	VB	VerbForm=Inf	24	aux:pass	_	start_char=1174|end_char=1176
+24	used	use	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	13	parataxis	_	start_char=1177|end_char=1181
+25	at	at	ADP	IN	_	27	case	_	start_char=1182|end_char=1184
+26	low	low	ADJ	JJ	Degree=Pos	27	amod	_	start_char=1185|end_char=1188
+27	speeds	speed	NOUN	NNS	Number=Plur	24	obl	_	start_char=1189|end_char=1195
+28	in	in	ADP	IN	_	30	case	_	start_char=1196|end_char=1198
+29	the	the	DET	DT	Definite=Def|PronType=Art	30	det	_	start_char=1199|end_char=1202
+30	city	city	NOUN	NN	Number=Sing	27	nmod	_	start_char=1203|end_char=1207|SpaceAfter=No
+31	.	.	PUNCT	.	_	13	punct	_	start_char=1207|end_char=1208|SpacesAfter=\n\n
+
+# text = Another important aspect is traffic problem, I think.
+# sent_id = 9
+1	Another	another	DET	DT	_	3	det	_	start_char=1210|end_char=1217
+2	important	important	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1218|end_char=1227
+3	aspect	aspect	NOUN	NN	Number=Sing	6	nsubj	_	start_char=1228|end_char=1234
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=1235|end_char=1237
+5	traffic	traffic	NOUN	NN	Number=Sing	6	compound	_	start_char=1238|end_char=1245
+6	problem	problem	NOUN	NN	Number=Sing	0	root	_	start_char=1246|end_char=1253|SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	start_char=1253|end_char=1254
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=1255|end_char=1256
+9	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	parataxis	_	start_char=1257|end_char=1262|SpaceAfter=No
+10	.	.	PUNCT	.	_	6	punct	_	start_char=1262|end_char=1263
+
+# text = Big cities are growing everyday, and more and more cars are sold in these cities.
+# sent_id = 10
+1	Big	Big	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1264|end_char=1267
+2	cities	city	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1268|end_char=1274
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=1275|end_char=1278
+4	growing	grow	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1279|end_char=1286
+5	everyday	everyday	ADJ	JJ	Degree=Pos	4	advmod	_	start_char=1287|end_char=1295|SpaceAfter=No
+6	,	,	PUNCT	,	_	13	punct	_	start_char=1295|end_char=1296
+7	and	and	CCONJ	CC	_	13	cc	_	start_char=1297|end_char=1300
+8	more	more	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=1301|end_char=1305
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=1306|end_char=1309
+10	more	more	ADJ	JJR	Degree=Cmp	8	conj	_	start_char=1310|end_char=1314
+11	cars	car	NOUN	NNS	Number=Plur	13	nsubj:pass	_	start_char=1315|end_char=1319
+12	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux:pass	_	start_char=1320|end_char=1323
+13	sold	sell	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	4	conj	_	start_char=1324|end_char=1328
+14	in	in	ADP	IN	_	16	case	_	start_char=1329|end_char=1331
+15	these	this	DET	DT	Number=Plur|PronType=Dem	16	det	_	start_char=1332|end_char=1337
+16	cities	city	NOUN	NNS	Number=Plur	13	obl	_	start_char=1338|end_char=1344|SpaceAfter=No
+17	.	.	PUNCT	.	_	4	punct	_	start_char=1344|end_char=1345
+
+# text = However, the roads stays same.
+# sent_id = 11
+1	However	however	ADV	RB	_	5	advmod	_	start_char=1346|end_char=1353|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1353|end_char=1354
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1355|end_char=1358
+4	roads	road	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1359|end_char=1364
+5	stays	stay	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1365|end_char=1370
+6	same	same	ADJ	JJ	Degree=Pos	5	xcomp	_	start_char=1371|end_char=1375|SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	start_char=1375|end_char=1376
+
+# text = I believe, traffic is not just waste of time; in addition, it is waste of energy.
+# sent_id = 12
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1377|end_char=1378
+2	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1379|end_char=1386|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1386|end_char=1387
+4	traffic	traffic	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1388|end_char=1395
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=1396|end_char=1398
+6	not	not	PART	RB	_	8	advmod	_	start_char=1399|end_char=1402
+7	just	just	ADV	RB	_	8	advmod	_	start_char=1403|end_char=1407
+8	waste	waste	NOUN	NN	Number=Sing	2	ccomp	_	start_char=1408|end_char=1413
+9	of	of	ADP	IN	_	10	case	_	start_char=1414|end_char=1416
+10	time	time	NOUN	NN	Number=Sing	8	nmod	_	start_char=1417|end_char=1421|SpaceAfter=No
+11	;	;	PUNCT	:	_	17	punct	_	start_char=1421|end_char=1422
+12	in	in	ADP	IN	_	13	case	_	start_char=1423|end_char=1425
+13	addition	addition	NOUN	NN	Number=Sing	17	obl	_	start_char=1426|end_char=1434|SpaceAfter=No
+14	,	,	PUNCT	,	_	13	punct	_	start_char=1434|end_char=1435
+15	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	start_char=1436|end_char=1438
+16	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	start_char=1439|end_char=1441
+17	waste	waste	NOUN	NN	Number=Sing	2	parataxis	_	start_char=1442|end_char=1447
+18	of	of	ADP	IN	_	19	case	_	start_char=1448|end_char=1450
+19	energy	energy	NOUN	NN	Number=Sing	17	nmod	_	start_char=1451|end_char=1457|SpaceAfter=No
+20	.	.	PUNCT	.	_	2	punct	_	start_char=1457|end_char=1458
+
+# text = For instance, from school to home normally-with traffic-it takes 1 hour and 30 minutes; but, when the roads are empty it takes nearly 1 hour.
+# sent_id = 13
+1	For	for	ADP	IN	_	2	case	_	start_char=1459|end_char=1462
+2	instance	instance	NOUN	NN	Number=Sing	14	obl	_	start_char=1463|end_char=1471|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1471|end_char=1472
+4	from	from	ADP	IN	_	5	case	_	start_char=1473|end_char=1477
+5	school	school	NOUN	NN	Number=Sing	14	obl	_	start_char=1478|end_char=1484
+6	to	to	ADP	IN	_	7	case	_	start_char=1485|end_char=1487
+7	home	home	NOUN	NN	Number=Sing	5	nmod	_	start_char=1488|end_char=1492
+8	normally	normally	ADV	RB	_	5	advmod	_	start_char=1493|end_char=1501|SpaceAfter=No
+9	-	-	PUNCT	,	_	14	punct	_	start_char=1501|end_char=1502|SpaceAfter=No
+10	with	with	ADP	IN	_	11	case	_	start_char=1502|end_char=1506
+11	traffic	traffic	NOUN	NN	Number=Sing	14	obl	_	start_char=1507|end_char=1514|SpaceAfter=No
+12	-	-	PUNCT	,	_	14	punct	_	start_char=1514|end_char=1515|SpaceAfter=No
+13	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	14	nsubj	_	start_char=1515|end_char=1517
+14	takes	take	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1518|end_char=1523
+15	1	1	NUM	CD	NumForm=Digit|NumType=Card	16	nummod	_	start_char=1524|end_char=1525
+16	hour	hour	NOUN	NN	Number=Sing	14	obj	_	start_char=1526|end_char=1530
+17	and	and	CCONJ	CC	_	19	cc	_	start_char=1531|end_char=1534
+18	30	30	NUM	CD	NumForm=Digit|NumType=Card	19	nummod	_	start_char=1535|end_char=1537
+19	minutes	minute	NOUN	NNS	Number=Plur	16	conj	_	start_char=1538|end_char=1545|SpaceAfter=No
+20	;	;	PUNCT	:	_	21	punct	_	start_char=1545|end_char=1546
+21	but	but	CCONJ	CC	_	29	cc	_	start_char=1547|end_char=1550|SpaceAfter=No
+22	,	,	PUNCT	,	_	21	punct	_	start_char=1550|end_char=1551
+23	when	when	ADV	WRB	PronType=Int	27	advmod	_	start_char=1552|end_char=1556
+24	the	the	DET	DT	Definite=Def|PronType=Art	25	det	_	start_char=1557|end_char=1560
+25	roads	road	NOUN	NNS	Number=Plur	27	nsubj	_	start_char=1561|end_char=1566
+26	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	27	cop	_	start_char=1567|end_char=1570
+27	empty	empty	ADJ	JJ	Degree=Pos	29	advcl	_	start_char=1571|end_char=1576
+28	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	29	nsubj	_	start_char=1577|end_char=1579
+29	takes	take	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	conj	_	start_char=1580|end_char=1585
+30	nearly	nearly	ADV	RB	_	31	advmod	_	start_char=1586|end_char=1592
+31	1	1	NUM	CD	NumForm=Digit|NumType=Card	32	nummod	_	start_char=1593|end_char=1594
+32	hour	hour	NOUN	NN	Number=Sing	29	obj	_	start_char=1595|end_char=1599|SpaceAfter=No
+33	.	.	PUNCT	.	_	14	punct	_	start_char=1599|end_char=1600
+
+# text = It means that everyday I spend 1 hours on roads.
+# sent_id = 14
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1601|end_char=1603
+2	means	mean	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1604|end_char=1609
+3	that	that	SCONJ	IN	_	6	mark	_	start_char=1610|end_char=1614
+4	everyday	everyday	ADJ	JJ	Degree=Pos	6	advmod	_	start_char=1615|end_char=1623
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=1624|end_char=1625
+6	spend	spend	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=1626|end_char=1631
+7	1	1	NUM	CD	NumForm=Digit|NumType=Card	8	nummod	_	start_char=1632|end_char=1633
+8	hours	hour	NOUN	NNS	Number=Plur	6	obj	_	start_char=1634|end_char=1639
+9	on	on	ADP	IN	_	10	case	_	start_char=1640|end_char=1642
+10	roads	road	NOUN	NNS	Number=Plur	6	obl	_	start_char=1643|end_char=1648|SpaceAfter=No
+11	.	.	PUNCT	.	_	2	punct	_	start_char=1648|end_char=1649
+
+# text = I think, this can be solved by building more underground or by setting more bus routes: these all mean fewer cars.
+# sent_id = 15
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1650|end_char=1651
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1652|end_char=1657|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1657|end_char=1658
+4	this	this	PRON	DT	Number=Sing|PronType=Dem	7	nsubj:pass	_	start_char=1659|end_char=1663
+5	can	can	AUX	MD	VerbForm=Fin	7	aux	_	start_char=1664|end_char=1667
+6	be	be	AUX	VB	VerbForm=Inf	7	aux:pass	_	start_char=1668|end_char=1670
+7	solved	solve	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	2	ccomp	_	start_char=1671|end_char=1677
+8	by	by	SCONJ	IN	_	9	mark	_	start_char=1678|end_char=1680
+9	building	build	VERB	VBG	VerbForm=Ger	7	advcl	_	start_char=1681|end_char=1689
+10	more	more	ADV	RBR	Degree=Cmp	11	advmod	_	start_char=1690|end_char=1694
+11	underground	underground	ADJ	JJ	Degree=Pos	9	obj	_	start_char=1695|end_char=1706
+12	or	or	CCONJ	CC	_	14	cc	_	start_char=1707|end_char=1709
+13	by	by	SCONJ	IN	_	14	mark	_	start_char=1710|end_char=1712
+14	setting	set	VERB	VBG	VerbForm=Ger	9	conj	_	start_char=1713|end_char=1720
+15	more	more	ADJ	JJR	Degree=Cmp	17	amod	_	start_char=1721|end_char=1725
+16	bus	bus	NOUN	NN	Number=Sing	17	compound	_	start_char=1726|end_char=1729
+17	routes	route	NOUN	NNS	Number=Plur	14	obj	_	start_char=1730|end_char=1736|SpaceAfter=No
+18	:	:	PUNCT	:	_	2	punct	_	start_char=1736|end_char=1737
+19	these	this	PRON	DT	Number=Plur|PronType=Dem	21	nsubj	_	start_char=1738|end_char=1743
+20	all	all	DET	DT	_	19	det	_	start_char=1744|end_char=1747
+21	mean	mean	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	parataxis	_	start_char=1748|end_char=1752
+22	fewer	few	ADJ	JJR	Degree=Cmp	23	amod	_	start_char=1753|end_char=1758
+23	cars	car	NOUN	NNS	Number=Plur	21	obj	_	start_char=1759|end_char=1763|SpaceAfter=No
+24	.	.	PUNCT	.	_	2	punct	_	start_char=1763|end_char=1764|SpacesAfter=\n\n
+
+# text = As a conclusion, I strongly believe that there will be fewer cars in the future.
+# sent_id = 16
+1	As	as	ADP	IN	_	3	case	_	start_char=1766|end_char=1768
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=1769|end_char=1770
+3	conclusion	conclusion	NOUN	NN	Number=Sing	7	obl	_	start_char=1771|end_char=1781|SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	start_char=1781|end_char=1782
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=1783|end_char=1784
+6	strongly	strongly	ADV	RB	_	7	advmod	_	start_char=1785|end_char=1793
+7	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1794|end_char=1801
+8	that	that	SCONJ	IN	_	11	mark	_	start_char=1802|end_char=1806
+9	there	there	PRON	EX	_	11	expl	_	start_char=1807|end_char=1812
+10	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=1813|end_char=1817
+11	be	be	VERB	VB	VerbForm=Inf	7	ccomp	_	start_char=1818|end_char=1820
+12	fewer	few	ADJ	JJR	Degree=Cmp	13	amod	_	start_char=1821|end_char=1826
+13	cars	car	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=1827|end_char=1831
+14	in	in	ADP	IN	_	16	case	_	start_char=1832|end_char=1834
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1835|end_char=1838
+16	future	future	NOUN	NN	Number=Sing	11	obl	_	start_char=1839|end_char=1845|SpaceAfter=No
+17	.	.	PUNCT	.	_	7	punct	_	start_char=1845|end_char=1846
+
+# text = Not only the energy aspect, but also the traffic problem force peole to make cars fewer.
+# sent_id = 17
+1	Not	not	PART	RB	_	5	advmod	_	start_char=1847|end_char=1850
+2	only	only	ADV	RB	_	5	cc:preconj	_	start_char=1851|end_char=1855
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1856|end_char=1859
+4	energy	energy	NOUN	NN	Number=Sing	5	compound	_	start_char=1860|end_char=1866
+5	aspect	aspect	NOUN	NN	Number=Sing	0	root	_	start_char=1867|end_char=1873|SpaceAfter=No
+6	,	,	PUNCT	,	_	13	punct	_	start_char=1873|end_char=1874
+7	but	but	CCONJ	CC	_	13	cc	_	start_char=1875|end_char=1878
+8	also	also	ADV	RB	_	13	advmod	_	start_char=1879|end_char=1883
+9	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1884|end_char=1887
+10	traffic	traffic	NOUN	NN	Number=Sing	11	compound	_	start_char=1888|end_char=1895
+11	problem	problem	NOUN	NN	Number=Sing	12	compound	_	start_char=1896|end_char=1903
+12	force	force	NOUN	NN	Number=Sing	13	compound	_	start_char=1904|end_char=1909
+13	peole	peole	NOUN	NN	Number=Sing	5	conj	_	start_char=1910|end_char=1915
+14	to	to	PART	TO	_	15	mark	_	start_char=1916|end_char=1918
+15	make	make	VERB	VB	VerbForm=Inf	13	acl	_	start_char=1919|end_char=1923
+16	cars	car	NOUN	NNS	Number=Plur	15	obj	_	start_char=1924|end_char=1928
+17	fewer	few	ADJ	JJR	Degree=Cmp	15	xcomp	_	start_char=1929|end_char=1934|SpaceAfter=No
+18	.	.	PUNCT	.	_	5	punct	_	start_char=1934|end_char=1935|SpaceAfter=No
+

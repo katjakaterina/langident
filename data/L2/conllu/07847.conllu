@@ -1,0 +1,433 @@
+# text = " Give me ten young Indians and I'll change the world" - Swami Vivekananda
+# sent_id = 0
+1	"	"	PUNCT	``	_	2	punct	_	start_char=0|end_char=1
+2	Give	give	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=2|end_char=6
+3	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	2	iobj	_	start_char=7|end_char=9
+4	ten	ten	NUM	CD	NumForm=Word|NumType=Card	6	nummod	_	start_char=10|end_char=13
+5	young	young	ADJ	JJ	Degree=Pos	6	amod	_	start_char=14|end_char=19
+6	Indians	Indian	PROPN	NNPS	Number=Plur	2	obj	_	start_char=20|end_char=27
+7	and	and	CCONJ	CC	_	10	cc	_	start_char=28|end_char=31
+8-9	I'll	_	_	_	_	_	_	_	start_char=32|end_char=36
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	start_char=32|end_char=33
+9	'll	will	AUX	MD	VerbForm=Fin	10	aux	_	start_char=33|end_char=36
+10	change	change	VERB	VB	VerbForm=Inf	2	conj	_	start_char=37|end_char=43
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=44|end_char=47
+12	world	world	NOUN	NN	Number=Sing	10	obj	_	start_char=48|end_char=53|SpaceAfter=No
+13	"	"	PUNCT	''	_	2	punct	_	start_char=53|end_char=54|SpacesAfter=\n\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s\s
+14	-	-	PUNCT	,	_	2	punct	_	start_char=107|end_char=108
+15	Swami	Swami	PROPN	NNP	Number=Sing	2	parataxis	_	start_char=109|end_char=114
+16	Vivekananda	Vivekananda	PROPN	NNP	Number=Sing	15	flat	_	start_char=115|end_char=126|SpacesAfter=\n\n
+
+# text = I strongly believe that young people are the backbone of any community and I disagree that young people nowadays do not give enough time to helping their communities.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=128|end_char=129
+2	strongly	strongly	ADV	RB	_	3	advmod	_	start_char=130|end_char=138
+3	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=139|end_char=146
+4	that	that	SCONJ	IN	_	9	mark	_	start_char=147|end_char=151
+5	young	young	ADJ	JJ	Degree=Pos	6	amod	_	start_char=152|end_char=157
+6	people	person	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=158|end_char=164
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=165|end_char=168
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=169|end_char=172
+9	backbone	backbone	NOUN	NN	Number=Sing	3	ccomp	_	start_char=173|end_char=181
+10	of	of	ADP	IN	_	12	case	_	start_char=182|end_char=184
+11	any	any	DET	DT	_	12	det	_	start_char=185|end_char=188
+12	community	community	NOUN	NN	Number=Sing	9	nmod	_	start_char=189|end_char=198|SpacesAfter=\s\s
+13	and	and	CCONJ	CC	_	15	cc	_	start_char=200|end_char=203
+14	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	start_char=204|end_char=205
+15	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=206|end_char=214
+16	that	that	SCONJ	IN	_	22	mark	_	start_char=215|end_char=219
+17	young	young	ADJ	JJ	Degree=Pos	18	amod	_	start_char=220|end_char=225
+18	people	person	NOUN	NNS	Number=Plur	22	nsubj	_	start_char=226|end_char=232
+19	nowadays	nowadays	ADV	RB	_	22	advmod	_	start_char=233|end_char=241
+20	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	aux	_	start_char=242|end_char=244
+21	not	not	PART	RB	_	22	advmod	_	start_char=245|end_char=248
+22	give	give	VERB	VB	VerbForm=Inf	15	ccomp	_	start_char=249|end_char=253
+23	enough	enough	ADJ	JJ	Degree=Pos	24	amod	_	start_char=254|end_char=260
+24	time	time	NOUN	NN	Number=Sing	22	obj	_	start_char=261|end_char=265
+25	to	to	SCONJ	IN	_	26	mark	_	start_char=266|end_char=268
+26	helping	help	VERB	VBG	VerbForm=Ger	24	acl	_	start_char=269|end_char=276
+27	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	28	nmod:poss	_	start_char=277|end_char=282
+28	communities	community	NOUN	NNS	Number=Plur	26	obj	_	start_char=283|end_char=294|SpaceAfter=No
+29	.	.	PUNCT	.	_	3	punct	_	start_char=294|end_char=295
+
+# text = The first participation will always come from the youth be it any type of community work in all the extreme situations.
+# sent_id = 2
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=296|end_char=299
+2	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	3	amod	_	start_char=300|end_char=305
+3	participation	participation	NOUN	NN	Number=Sing	6	nsubj	_	start_char=306|end_char=319
+4	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=320|end_char=324
+5	always	always	ADV	RB	_	6	advmod	_	start_char=325|end_char=331
+6	come	come	VERB	VB	VerbForm=Inf	0	root	_	start_char=332|end_char=336
+7	from	from	ADP	IN	_	9	case	_	start_char=337|end_char=341
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=342|end_char=345
+9	youth	youth	NOUN	NN	Number=Sing	6	obl	_	start_char=346|end_char=351
+10	be	be	AUX	VB	VerbForm=Inf	13	cop	_	start_char=352|end_char=354
+11	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	start_char=355|end_char=357
+12	any	any	DET	DT	_	13	det	_	start_char=358|end_char=361
+13	type	type	NOUN	NN	Number=Sing	6	advcl	_	start_char=362|end_char=366
+14	of	of	ADP	IN	_	16	case	_	start_char=367|end_char=369
+15	community	community	NOUN	NN	Number=Sing	16	compound	_	start_char=370|end_char=379
+16	work	work	NOUN	NN	Number=Sing	13	nmod	_	start_char=380|end_char=384
+17	in	in	ADP	IN	_	21	case	_	start_char=385|end_char=387
+18	all	all	DET	PDT	_	21	det:predet	_	start_char=388|end_char=391
+19	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=392|end_char=395
+20	extreme	extreme	ADJ	JJ	Degree=Pos	21	amod	_	start_char=396|end_char=403
+21	situations	situation	NOUN	NNS	Number=Plur	13	nmod	_	start_char=404|end_char=414|SpaceAfter=No
+22	.	.	PUNCT	.	_	6	punct	_	start_char=414|end_char=415
+
+# text = I feel that youth play a major role in shaping of the community and its upliftment on the whole.
+# sent_id = 3
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=416|end_char=417
+2	feel	feel	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=418|end_char=422
+3	that	that	SCONJ	IN	_	5	mark	_	start_char=423|end_char=427
+4	youth	youth	NOUN	NN	Number=Sing	5	nsubj	_	start_char=428|end_char=433
+5	play	play	VERB	VBP	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=434|end_char=438
+6	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=439|end_char=440
+7	major	major	ADJ	JJ	Degree=Pos	8	amod	_	start_char=441|end_char=446
+8	role	role	NOUN	NN	Number=Sing	5	obj	_	start_char=447|end_char=451
+9	in	in	SCONJ	IN	_	10	case	_	start_char=452|end_char=454
+10	shaping	shaping	NOUN	NN	Number=Sing	8	nmod	_	start_char=455|end_char=462
+11	of	of	ADP	IN	_	13	case	_	start_char=463|end_char=465
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=466|end_char=469
+13	community	community	NOUN	NN	Number=Sing	10	nmod	_	start_char=470|end_char=479
+14	and	and	CCONJ	CC	_	16	cc	_	start_char=480|end_char=483|SpacesAfter=\s\s
+15	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	16	nmod:poss	_	start_char=485|end_char=488
+16	upliftment	upliftment	NOUN	NN	Number=Sing	13	conj	_	start_char=489|end_char=499|SpacesAfter=\s\s
+17	on	on	ADP	IN	_	19	case	_	start_char=501|end_char=503
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=504|end_char=507
+19	whole	whole	NOUN	NN	Number=Sing	16	nmod	_	start_char=508|end_char=513|SpaceAfter=No
+20	.	.	PUNCT	.	_	2	punct	_	start_char=513|end_char=514|SpacesAfter=\s\n\n
+
+# text = I would like to present a glaring example for the same.
+# sent_id = 4
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=517|end_char=518
+2	would	would	AUX	MD	VerbForm=Fin	3	aux	_	start_char=519|end_char=524
+3	like	like	VERB	VB	VerbForm=Inf	0	root	_	start_char=525|end_char=529
+4	to	to	PART	TO	_	5	mark	_	start_char=530|end_char=532
+5	present	present	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=533|end_char=540
+6	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=541|end_char=542
+7	glaring	glaring	ADJ	JJ	Degree=Pos	8	amod	_	start_char=543|end_char=550
+8	example	example	NOUN	NN	Number=Sing	5	obj	_	start_char=551|end_char=558
+9	for	for	ADP	IN	_	11	case	_	start_char=559|end_char=562
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=563|end_char=566
+11	same	same	ADJ	JJ	Degree=Pos	8	nmod	_	start_char=567|end_char=571|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=571|end_char=572
+
+# text = Recently our country witnessed the worst tragedy -Tsunami which engulfed innumerable lives .
+# sent_id = 5
+1	Recently	recently	ADV	RB	_	4	advmod	_	start_char=573|end_char=581
+2	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=582|end_char=585
+3	country	country	NOUN	NN	Number=Sing	4	nsubj	_	start_char=586|end_char=593
+4	witnessed	witness	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=594|end_char=603
+5	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=604|end_char=607
+6	worst	bad	ADJ	JJS	Degree=Sup	9	amod	_	start_char=608|end_char=613
+7	tragedy	tragedy	NOUN	NN	Number=Sing	9	compound	_	start_char=614|end_char=621
+8	-	-	PUNCT	HYPH	_	9	punct	_	start_char=622|end_char=623|SpaceAfter=No
+9	Tsunami	Tsunami	PROPN	NNP	Number=Sing	4	obj	_	start_char=623|end_char=630
+10	which	which	PRON	WDT	PronType=Rel	11	nsubj	_	start_char=631|end_char=636
+11	engulfed	engulf	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	acl:relcl	_	start_char=637|end_char=645
+12	innumerable	innumerable	ADJ	JJ	Degree=Pos	13	amod	_	start_char=646|end_char=657
+13	lives	life	NOUN	NNS	Number=Plur	11	obj	_	start_char=658|end_char=663
+14	.	.	PUNCT	.	_	4	punct	_	start_char=664|end_char=665
+
+# text = The sea ravaged the entire coastal strip and people lost their life, families, food and shelter for none of their mistakes.
+# sent_id = 6
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=666|end_char=669
+2	sea	sea	NOUN	NN	Number=Sing	3	nsubj	_	start_char=670|end_char=673
+3	ravaged	ravage	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=674|end_char=681
+4	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=682|end_char=685
+5	entire	entire	ADJ	JJ	Degree=Pos	7	amod	_	start_char=686|end_char=692
+6	coastal	coastal	ADJ	JJ	Degree=Pos	7	amod	_	start_char=693|end_char=700
+7	strip	strip	NOUN	NN	Number=Sing	3	obj	_	start_char=701|end_char=706|SpacesAfter=\s\s
+8	and	and	CCONJ	CC	_	10	cc	_	start_char=708|end_char=711
+9	people	person	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=712|end_char=718
+10	lost	lose	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	3	conj	_	start_char=719|end_char=723
+11	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=724|end_char=729
+12	life	life	NOUN	NN	Number=Sing	10	obj	_	start_char=730|end_char=734|SpaceAfter=No
+13	,	,	PUNCT	,	_	14	punct	_	start_char=734|end_char=735
+14	families	family	NOUN	NNS	Number=Plur	12	conj	_	start_char=736|end_char=744|SpaceAfter=No
+15	,	,	PUNCT	,	_	16	punct	_	start_char=744|end_char=745
+16	food	food	NOUN	NN	Number=Sing	12	conj	_	start_char=746|end_char=750|SpacesAfter=\s\s
+17	and	and	CCONJ	CC	_	18	cc	_	start_char=752|end_char=755|SpacesAfter=\s\s
+18	shelter	shelter	NOUN	NN	Number=Sing	12	conj	_	start_char=757|end_char=764
+19	for	for	ADP	IN	_	20	case	_	start_char=765|end_char=768
+20	none	none	NOUN	NN	Number=Sing	10	obl	_	start_char=769|end_char=773
+21	of	of	ADP	IN	_	23	case	_	start_char=774|end_char=776
+22	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	23	nmod:poss	_	start_char=777|end_char=782
+23	mistakes	mistake	NOUN	NNS	Number=Plur	20	nmod	_	start_char=783|end_char=791|SpaceAfter=No
+24	.	.	PUNCT	.	_	3	punct	_	start_char=791|end_char=792
+
+# text = I would like to highlight the participation of youth in rehabilitation works in the effected regions.
+# sent_id = 7
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=793|end_char=794
+2	would	would	AUX	MD	VerbForm=Fin	3	aux	_	start_char=795|end_char=800
+3	like	like	VERB	VB	VerbForm=Inf	0	root	_	start_char=801|end_char=805
+4	to	to	PART	TO	_	5	mark	_	start_char=806|end_char=808
+5	highlight	highlight	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=809|end_char=818
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=819|end_char=822
+7	participation	participation	NOUN	NN	Number=Sing	5	obj	_	start_char=823|end_char=836
+8	of	of	ADP	IN	_	9	case	_	start_char=837|end_char=839
+9	youth	youth	NOUN	NN	Number=Sing	7	nmod	_	start_char=840|end_char=845
+10	in	in	ADP	IN	_	12	case	_	start_char=846|end_char=848
+11	rehabilitation	rehabilitation	NOUN	NN	Number=Sing	12	compound	_	start_char=849|end_char=863
+12	works	work	NOUN	NNS	Number=Plur	7	nmod	_	start_char=864|end_char=869
+13	in	in	ADP	IN	_	16	case	_	start_char=870|end_char=872
+14	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=873|end_char=876
+15	effected	effect	VERB	VBN	Tense=Past|VerbForm=Part	16	amod	_	start_char=877|end_char=885
+16	regions	region	NOUN	NNS	Number=Plur	12	nmod	_	start_char=886|end_char=893|SpaceAfter=No
+17	.	.	PUNCT	.	_	3	punct	_	start_char=893|end_char=894
+
+# text = India overcame such a crisis with in no time due to the young people who spent sleepless nights for the rehabilitation work.
+# sent_id = 8
+1	India	India	PROPN	NNP	Number=Sing	2	nsubj	_	start_char=895|end_char=900
+2	overcame	overca	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=901|end_char=909
+3	such	such	DET	PDT	_	5	det:predet	_	start_char=910|end_char=914
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=915|end_char=916
+5	crisis	crisis	NOUN	NN	Number=Sing	2	obj	_	start_char=917|end_char=923|SpacesAfter=\s\s
+6	with	with	ADP	IN	_	9	case	_	start_char=925|end_char=929
+7	in	in	ADP	IN	_	9	case	_	start_char=930|end_char=932
+8	no	no	DET	DT	_	9	det	_	start_char=933|end_char=935
+9	time	time	NOUN	NN	Number=Sing	2	obl	_	start_char=936|end_char=940
+10	due	due	ADP	IN	_	14	case	_	start_char=941|end_char=944
+11	to	to	ADP	IN	_	10	fixed	_	start_char=945|end_char=947
+12	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=948|end_char=951
+13	young	young	ADJ	JJ	Degree=Pos	14	amod	_	start_char=952|end_char=957
+14	people	person	NOUN	NNS	Number=Plur	2	obl	_	start_char=958|end_char=964
+15	who	who	PRON	WP	PronType=Rel	16	nsubj	_	start_char=965|end_char=968
+16	spent	spend	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	14	acl:relcl	_	start_char=969|end_char=974
+17	sleepless	sleepless	ADJ	JJ	Degree=Pos	18	amod	_	start_char=975|end_char=984
+18	nights	night	NOUN	NNS	Number=Plur	16	obj	_	start_char=985|end_char=991
+19	for	for	ADP	IN	_	22	case	_	start_char=992|end_char=995
+20	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=996|end_char=999
+21	rehabilitation	rehabilitation	NOUN	NN	Number=Sing	22	compound	_	start_char=1000|end_char=1014
+22	work	work	NOUN	NN	Number=Sing	16	obl	_	start_char=1015|end_char=1019|SpaceAfter=No
+23	.	.	PUNCT	.	_	2	punct	_	start_char=1019|end_char=1020
+
+# text = Young people from all the software companies, NGOs and student organisations thronged the entire area for rescue operations.
+# sent_id = 9
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1021|end_char=1026
+2	people	person	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=1027|end_char=1033
+3	from	from	ADP	IN	_	7	case	_	start_char=1034|end_char=1038|SpacesAfter=\s\s
+4	all	all	DET	PDT	_	7	det:predet	_	start_char=1040|end_char=1043
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1044|end_char=1047
+6	software	software	NOUN	NN	Number=Sing	7	compound	_	start_char=1048|end_char=1056
+7	companies	company	NOUN	NNS	Number=Plur	2	nmod	_	start_char=1057|end_char=1066|SpaceAfter=No
+8	,	,	PUNCT	,	_	9	punct	_	start_char=1066|end_char=1067
+9	NGOs	ngo	NOUN	NNS	Number=Plur	7	conj	_	start_char=1068|end_char=1072
+10	and	and	CCONJ	CC	_	12	cc	_	start_char=1073|end_char=1076
+11	student	student	NOUN	NN	Number=Sing	12	compound	_	start_char=1077|end_char=1084
+12	organisations	organisation	NOUN	NNS	Number=Plur	7	conj	_	start_char=1085|end_char=1098
+13	thronged	throng	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1099|end_char=1107
+14	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1108|end_char=1111
+15	entire	entire	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1112|end_char=1118
+16	area	area	NOUN	NN	Number=Sing	13	obj	_	start_char=1119|end_char=1123
+17	for	for	ADP	IN	_	19	case	_	start_char=1124|end_char=1127
+18	rescue	rescue	NOUN	NN	Number=Sing	19	compound	_	start_char=1128|end_char=1134
+19	operations	operation	NOUN	NNS	Number=Plur	13	obl	_	start_char=1135|end_char=1145|SpaceAfter=No
+20	.	.	PUNCT	.	_	13	punct	_	start_char=1145|end_char=1146
+
+# text = I was also part of my college troop BITS- TSUMANI who participated in the relief measures.
+# sent_id = 10
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1147|end_char=1148
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	cop	_	start_char=1149|end_char=1152
+3	also	also	ADV	RB	_	4	advmod	_	start_char=1153|end_char=1157
+4	part	part	NOUN	NN	Number=Sing	0	root	_	start_char=1158|end_char=1162
+5	of	of	ADP	IN	_	9	case	_	start_char=1163|end_char=1165
+6	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=1166|end_char=1168
+7	college	college	NOUN	NN	Number=Sing	8	compound	_	start_char=1169|end_char=1176
+8	troop	troop	NOUN	NN	Number=Sing	9	compound	_	start_char=1177|end_char=1182
+9	BITS	bit	NOUN	NNS	Number=Plur	4	nmod	_	start_char=1183|end_char=1187|SpaceAfter=No
+10	-	-	PUNCT	HYPH	_	9	punct	_	start_char=1187|end_char=1188
+11	TSUMANI	TSUMANI	PROPN	NNP	Number=Sing	9	appos	_	start_char=1189|end_char=1196
+12	who	who	PRON	WP	PronType=Rel	13	nsubj	_	start_char=1197|end_char=1200
+13	participated	participate	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	acl:relcl	_	start_char=1201|end_char=1213
+14	in	in	ADP	IN	_	17	case	_	start_char=1214|end_char=1216
+15	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=1217|end_char=1220
+16	relief	relief	NOUN	NN	Number=Sing	17	compound	_	start_char=1221|end_char=1227
+17	measures	measure	NOUN	NNS	Number=Plur	13	obl	_	start_char=1228|end_char=1236|SpaceAfter=No
+18	.	.	PUNCT	.	_	4	punct	_	start_char=1236|end_char=1237
+
+# text = Not only this be it any crisis , first hand help is always given by the young people.
+# sent_id = 11
+1	Not	not	PART	RB	_	7	advmod	_	start_char=1238|end_char=1241
+2	only	only	ADV	RB	_	3	advmod	_	start_char=1242|end_char=1246
+3	this	this	PRON	DT	Number=Sing|PronType=Dem	7	nsubj	_	start_char=1247|end_char=1251
+4	be	be	AUX	VB	VerbForm=Inf	7	cop	_	start_char=1252|end_char=1254
+5	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	start_char=1255|end_char=1257
+6	any	any	DET	DT	_	7	det	_	start_char=1258|end_char=1261
+7	crisis	crisis	NOUN	NN	Number=Sing	0	root	_	start_char=1262|end_char=1268
+8	,	,	PUNCT	,	_	7	punct	_	start_char=1269|end_char=1270
+9	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	10	amod	_	start_char=1271|end_char=1276
+10	hand	hand	NOUN	NN	Number=Sing	11	compound	_	start_char=1277|end_char=1281
+11	help	help	NOUN	NN	Number=Sing	14	nsubj:pass	_	start_char=1282|end_char=1286
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux:pass	_	start_char=1287|end_char=1289
+13	always	always	ADV	RB	_	14	advmod	_	start_char=1290|end_char=1296
+14	given	give	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	7	parataxis	_	start_char=1297|end_char=1302
+15	by	by	ADP	IN	_	18	case	_	start_char=1303|end_char=1305
+16	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1306|end_char=1309
+17	young	young	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1310|end_char=1315
+18	people	person	NOUN	NNS	Number=Plur	14	obl:agent	_	start_char=1316|end_char=1322|SpaceAfter=No
+19	.	.	PUNCT	.	_	7	punct	_	start_char=1322|end_char=1323|SpacesAfter=\s\n\n
+
+# text = In addition to the crisis management , young people also play a role in moulding their community.
+# sent_id = 12
+1	In	in	ADP	IN	_	2	case	_	start_char=1326|end_char=1328
+2	addition	addition	NOUN	NN	Number=Sing	11	obl	_	start_char=1329|end_char=1337
+3	to	to	ADP	IN	_	6	case	_	start_char=1338|end_char=1340
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1341|end_char=1344
+5	crisis	crisis	NOUN	NN	Number=Sing	6	compound	_	start_char=1345|end_char=1351
+6	management	management	NOUN	NN	Number=Sing	2	nmod	_	start_char=1352|end_char=1362
+7	,	,	PUNCT	,	_	11	punct	_	start_char=1363|end_char=1364
+8	young	young	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1365|end_char=1370
+9	people	person	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=1371|end_char=1377
+10	also	also	ADV	RB	_	11	advmod	_	start_char=1378|end_char=1382
+11	play	play	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1383|end_char=1387
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=1388|end_char=1389
+13	role	role	NOUN	NN	Number=Sing	11	obj	_	start_char=1390|end_char=1394
+14	in	in	SCONJ	IN	_	15	mark	_	start_char=1395|end_char=1397
+15	moulding	mould	VERB	VBG	VerbForm=Ger	13	acl	_	start_char=1398|end_char=1406
+16	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	17	nmod:poss	_	start_char=1407|end_char=1412
+17	community	community	NOUN	NN	Number=Sing	15	obj	_	start_char=1413|end_char=1422|SpaceAfter=No
+18	.	.	PUNCT	.	_	11	punct	_	start_char=1422|end_char=1423
+
+# text = Just to state a few , they take part in maintaining the cleanliness of the society, security considerations, creating public awareness , health camps and the list is never ending.
+# sent_id = 13
+1	Just	just	ADV	RB	_	3	advmod	_	start_char=1424|end_char=1428
+2	to	to	PART	TO	_	3	mark	_	start_char=1429|end_char=1431
+3	state	state	VERB	VB	VerbForm=Inf	8	advcl	_	start_char=1432|end_char=1437
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1438|end_char=1439
+5	few	few	ADJ	JJ	Degree=Pos	3	obj	_	start_char=1440|end_char=1443
+6	,	,	PUNCT	,	_	3	punct	_	start_char=1444|end_char=1445
+7	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	8	nsubj	_	start_char=1446|end_char=1450|SpacesAfter=\s\s
+8	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1452|end_char=1456
+9	part	part	NOUN	NN	Number=Sing	8	obj	_	start_char=1457|end_char=1461
+10	in	in	SCONJ	IN	_	11	mark	_	start_char=1462|end_char=1464
+11	maintaining	maintain	VERB	VBG	VerbForm=Ger	8	advcl	_	start_char=1465|end_char=1476
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1477|end_char=1480
+13	cleanliness	cleanliness	NOUN	NN	Number=Sing	11	obj	_	start_char=1481|end_char=1492
+14	of	of	ADP	IN	_	16	case	_	start_char=1493|end_char=1495
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1496|end_char=1499
+16	society	society	NOUN	NN	Number=Sing	13	nmod	_	start_char=1500|end_char=1507|SpaceAfter=No
+17	,	,	PUNCT	,	_	19	punct	_	start_char=1507|end_char=1508
+18	security	security	NOUN	NN	Number=Sing	19	compound	_	start_char=1509|end_char=1517
+19	considerations	consideration	NOUN	NNS	Number=Plur	16	conj	_	start_char=1518|end_char=1532|SpaceAfter=No
+20	,	,	PUNCT	,	_	21	punct	_	start_char=1532|end_char=1533
+21	creating	create	VERB	VBG	VerbForm=Ger	11	conj	_	start_char=1534|end_char=1542
+22	public	public	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1543|end_char=1549
+23	awareness	awareness	NOUN	NN	Number=Sing	21	obj	_	start_char=1550|end_char=1559
+24	,	,	PUNCT	,	_	26	punct	_	start_char=1560|end_char=1561
+25	health	health	NOUN	NN	Number=Sing	26	compound	_	start_char=1562|end_char=1568
+26	camps	camp	NOUN	NNS	Number=Plur	16	conj	_	start_char=1569|end_char=1574
+27	and	and	CCONJ	CC	_	29	cc	_	start_char=1575|end_char=1578
+28	the	the	DET	DT	Definite=Def|PronType=Art	29	det	_	start_char=1579|end_char=1582
+29	list	list	NOUN	NN	Number=Sing	16	conj	_	start_char=1583|end_char=1587
+30	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	aux	_	start_char=1588|end_char=1590
+31	never	never	ADV	RB	_	32	advmod	_	start_char=1591|end_char=1596
+32	ending	end	VERB	VBG	Tense=Pres|VerbForm=Part	8	conj	_	start_char=1597|end_char=1603|SpaceAfter=No
+33	.	.	PUNCT	.	_	8	punct	_	start_char=1603|end_char=1604
+
+# text = Some active youth organisations like NSS , indulge in the rural development.
+# sent_id = 14
+1	Some	some	DET	DT	_	4	det	_	start_char=1605|end_char=1609
+2	active	active	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1610|end_char=1616
+3	youth	youth	NOUN	NN	Number=Sing	4	compound	_	start_char=1617|end_char=1622
+4	organisations	organisation	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=1623|end_char=1636
+5	like	like	ADP	IN	_	6	case	_	start_char=1637|end_char=1641
+6	NSS	NSS	PROPN	NNP	Number=Sing	4	nmod	_	start_char=1642|end_char=1645
+7	,	,	PUNCT	,	_	4	punct	_	start_char=1646|end_char=1647
+8	indulge	indulge	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1648|end_char=1655
+9	in	in	ADP	IN	_	12	case	_	start_char=1656|end_char=1658
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1659|end_char=1662
+11	rural	rural	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1663|end_char=1668
+12	development	development	NOUN	NN	Number=Sing	8	obl	_	start_char=1669|end_char=1680|SpaceAfter=No
+13	.	.	PUNCT	.	_	8	punct	_	start_char=1680|end_char=1681
+
+# text = They spread awareness in the rural areas and they serve a means for serving the poor and the needy.
+# sent_id = 15
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=1682|end_char=1686
+2	spread	spread	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1687|end_char=1693
+3	awareness	awareness	NOUN	NN	Number=Sing	2	obj	_	start_char=1694|end_char=1703
+4	in	in	ADP	IN	_	7	case	_	start_char=1704|end_char=1706
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1707|end_char=1710
+6	rural	rural	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1711|end_char=1716
+7	areas	area	NOUN	NNS	Number=Plur	2	obl	_	start_char=1717|end_char=1722
+8	and	and	CCONJ	CC	_	10	cc	_	start_char=1723|end_char=1726
+9	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	10	nsubj	_	start_char=1727|end_char=1731
+10	serve	serve	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=1732|end_char=1737
+11	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=1738|end_char=1739
+12	means	means	NOUN	NN	Number=Sing	10	obj	_	start_char=1740|end_char=1745
+13	for	for	SCONJ	IN	_	14	mark	_	start_char=1746|end_char=1749
+14	serving	serve	VERB	VBG	VerbForm=Ger	12	acl	_	start_char=1750|end_char=1757
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=1758|end_char=1761
+16	poor	poor	NOUN	NN	Number=Sing	14	obj	_	start_char=1762|end_char=1766
+17	and	and	CCONJ	CC	_	19	cc	_	start_char=1767|end_char=1770
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=1771|end_char=1774
+19	needy	needy	NOUN	NN	Number=Sing	16	conj	_	start_char=1775|end_char=1780|SpaceAfter=No
+20	.	.	PUNCT	.	_	2	punct	_	start_char=1780|end_char=1781|SpacesAfter=\s\n\n
+
+# text = At last but not the least I cannot forget the young men in the armed forces safeguardign our nation risking their own lives.
+# sent_id = 16
+1	At	at	ADP	IN	_	2	case	_	start_char=1784|end_char=1786
+2	last	last	ADJ	JJ	Degree=Pos	10	obl	_	start_char=1787|end_char=1791
+3	but	but	CCONJ	CC	_	10	cc	_	start_char=1792|end_char=1795
+4	not	not	PART	RB	_	6	advmod	_	start_char=1796|end_char=1799
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1800|end_char=1803
+6	least	least	ADJ	JJS	Degree=Sup	10	obl	_	start_char=1804|end_char=1809|SpacesAfter=\s\s
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	start_char=1811|end_char=1812
+8-9	cannot	_	_	_	_	_	_	_	start_char=1813|end_char=1819
+8	can	can	AUX	MD	VerbForm=Fin	10	aux	_	start_char=1813|end_char=1816
+9	not	not	PART	RB	_	10	advmod	_	start_char=1816|end_char=1819
+10	forget	forget	VERB	VB	VerbForm=Inf	0	root	_	start_char=1820|end_char=1826
+11	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1827|end_char=1830
+12	young	young	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1831|end_char=1836
+13	men	man	NOUN	NNS	Number=Plur	10	obj	_	start_char=1837|end_char=1840
+14	in	in	ADP	IN	_	17	case	_	start_char=1841|end_char=1843
+15	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=1844|end_char=1847
+16	armed	armed	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1848|end_char=1853
+17	forces	force	NOUN	NNS	Number=Plur	13	nmod	_	start_char=1854|end_char=1860
+18	safeguardign	safeguardign	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	acl	_	start_char=1861|end_char=1873
+19	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	20	nmod:poss	_	start_char=1874|end_char=1877
+20	nation	nation	NOUN	NN	Number=Sing	18	obj	_	start_char=1878|end_char=1884
+21	risking	risk	VERB	VBG	VerbForm=Ger	18	xcomp	_	start_char=1885|end_char=1892
+22	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	24	nmod:poss	_	start_char=1893|end_char=1898
+23	own	own	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1899|end_char=1902
+24	lives	life	NOUN	NNS	Number=Plur	21	obj	_	start_char=1903|end_char=1908|SpaceAfter=No
+25	.	.	PUNCT	.	_	10	punct	_	start_char=1908|end_char=1909
+
+# text = My salutations to them always.
+# sent_id = 17
+1	My	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	nmod:poss	_	start_char=1910|end_char=1912
+2	salutations	salutation	NOUN	NNS	Number=Plur	0	root	_	start_char=1913|end_char=1924
+3	to	to	ADP	IN	_	4	case	_	start_char=1925|end_char=1927
+4	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	2	nmod	_	start_char=1928|end_char=1932
+5	always	always	ADV	RB	_	2	advmod	_	start_char=1933|end_char=1939|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=1939|end_char=1940
+
+# text = In the broader sense their might be raising modernisation but the involvement of youth in helping the community cannot be under rated.
+# sent_id = 18
+1	In	in	ADP	IN	_	4	case	_	start_char=1941|end_char=1943
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1944|end_char=1947
+3	broader	broad	ADJ	JJR	Degree=Cmp	4	amod	_	start_char=1948|end_char=1955
+4	sense	sense	NOUN	NN	Number=Sing	8	obl	_	start_char=1956|end_char=1961
+5	their	their	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	8	nsubj	_	start_char=1962|end_char=1967
+6	might	might	AUX	MD	VerbForm=Fin	8	aux	_	start_char=1968|end_char=1973
+7	be	be	AUX	VB	VerbForm=Inf	8	aux	_	start_char=1974|end_char=1976
+8	raising	raise	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1977|end_char=1984
+9	modernisation	modernisation	NOUN	NN	Number=Sing	8	obj	_	start_char=1985|end_char=1998
+10	but	but	CCONJ	CC	_	12	cc	_	start_char=1999|end_char=2002
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=2003|end_char=2006
+12	involvement	involvement	NOUN	NN	Number=Sing	9	conj	_	start_char=2007|end_char=2018
+13	of	of	ADP	IN	_	14	case	_	start_char=2019|end_char=2021
+14	youth	youth	NOUN	NN	Number=Sing	12	nmod	_	start_char=2022|end_char=2027
+15	in	in	SCONJ	IN	_	16	mark	_	start_char=2028|end_char=2030
+16	helping	help	VERB	VBG	VerbForm=Ger	12	acl	_	start_char=2031|end_char=2038
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=2039|end_char=2042
+18	community	community	NOUN	NN	Number=Sing	16	obj	_	start_char=2043|end_char=2052
+19-20	cannot	_	_	_	_	_	_	_	start_char=2053|end_char=2059
+19	can	can	AUX	MD	VerbForm=Fin	23	aux	_	start_char=2053|end_char=2056
+20	not	not	PART	RB	_	23	advmod	_	start_char=2056|end_char=2059
+21	be	be	AUX	VB	VerbForm=Inf	23	cop	_	start_char=2060|end_char=2062
+22	under	under	ADP	IN	_	23	case	_	start_char=2063|end_char=2068
+23	rated	rate	VERB	VBN	Tense=Past|VerbForm=Part	16	ccomp	_	start_char=2069|end_char=2074|SpaceAfter=No
+24	.	.	PUNCT	.	_	8	punct	_	start_char=2074|end_char=2075|SpaceAfter=No
+

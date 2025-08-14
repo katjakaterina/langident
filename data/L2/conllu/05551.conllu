@@ -1,0 +1,562 @@
+# text = Recently, I am questioning myself in what age will I be able to enjoy my life.
+# sent_id = 0
+1	Recently	recently	ADV	RB	_	5	advmod	_	start_char=5|end_char=13|SpaceAfter=No|SpacesBefore=\s\s\s\s\s
+2	,	,	PUNCT	,	_	5	punct	_	start_char=13|end_char=14
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=15|end_char=16
+4	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=17|end_char=19
+5	questioning	question	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=20|end_char=31
+6	myself	myself	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	5	obj	_	start_char=32|end_char=38
+7	in	in	ADP	IN	_	9	case	_	start_char=39|end_char=41
+8	what	what	DET	WDT	PronType=Int	9	det	_	start_char=42|end_char=46
+9	age	age	NOUN	NN	Number=Sing	5	obl	_	start_char=47|end_char=50
+10	will	will	AUX	MD	VerbForm=Fin	13	aux	_	start_char=51|end_char=55
+11	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	start_char=56|end_char=57
+12	be	be	AUX	VB	VerbForm=Inf	13	cop	_	start_char=58|end_char=60
+13	able	able	ADJ	JJ	Degree=Pos	9	acl:relcl	_	start_char=61|end_char=65
+14	to	to	PART	TO	_	15	mark	_	start_char=66|end_char=68
+15	enjoy	enjoy	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=69|end_char=74
+16	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	17	nmod:poss	_	start_char=75|end_char=77
+17	life	life	NOUN	NN	Number=Sing	15	obj	_	start_char=78|end_char=82|SpaceAfter=No
+18	.	.	PUNCT	.	_	5	punct	_	start_char=82|end_char=83
+
+# text = As a 23 year old university student, I came to the conclusion that older people enjoy life more than younger people.
+# sent_id = 1
+1	As	as	ADP	IN	_	7	case	_	start_char=84|end_char=86
+2	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=87|end_char=88
+3	23	23	NUM	CD	NumForm=Digit|NumType=Card	4	nummod	_	start_char=89|end_char=91
+4	year	year	NOUN	NN	Number=Sing	5	obl:npmod	_	start_char=92|end_char=96
+5	old	old	ADJ	JJ	Degree=Pos	7	amod	_	start_char=97|end_char=100
+6	university	university	NOUN	NN	Number=Sing	7	compound	_	start_char=101|end_char=111
+7	student	student	NOUN	NN	Number=Sing	10	obl	_	start_char=112|end_char=119|SpaceAfter=No
+8	,	,	PUNCT	,	_	7	punct	_	start_char=119|end_char=120
+9	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	start_char=121|end_char=122
+10	came	come	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=123|end_char=127
+11	to	to	ADP	IN	_	13	case	_	start_char=128|end_char=130
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=131|end_char=134
+13	conclusion	conclusion	NOUN	NN	Number=Sing	10	obl	_	start_char=135|end_char=145
+14	that	that	SCONJ	IN	_	17	mark	_	start_char=146|end_char=150
+15	older	old	ADJ	JJR	Degree=Cmp	16	amod	_	start_char=151|end_char=156
+16	people	person	NOUN	NNS	Number=Plur	17	nsubj	_	start_char=157|end_char=163
+17	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	acl	_	start_char=164|end_char=169
+18	life	life	NOUN	NN	Number=Sing	17	obj	_	start_char=170|end_char=174
+19	more	more	ADJ	JJR	Degree=Cmp	17	advmod	_	start_char=175|end_char=179
+20	than	than	ADP	IN	_	22	case	_	start_char=180|end_char=184
+21	younger	young	ADJ	JJR	Degree=Cmp	22	amod	_	start_char=185|end_char=192
+22	people	person	NOUN	NNS	Number=Plur	19	obl	_	start_char=193|end_char=199|SpaceAfter=No
+23	.	.	PUNCT	.	_	10	punct	_	start_char=199|end_char=200
+
+# text = Some people would think that young people enjoy their life more than older people do because they are young.
+# sent_id = 2
+1	Some	some	DET	DT	_	2	det	_	start_char=201|end_char=205
+2	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=206|end_char=212
+3	would	would	AUX	MD	VerbForm=Fin	4	aux	_	start_char=213|end_char=218
+4	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=219|end_char=224
+5	that	that	SCONJ	IN	_	8	mark	_	start_char=225|end_char=229
+6	young	young	ADJ	JJ	Degree=Pos	7	amod	_	start_char=230|end_char=235
+7	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=236|end_char=242
+8	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	start_char=243|end_char=248
+9	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=249|end_char=254
+10	life	life	NOUN	NN	Number=Sing	8	obj	_	start_char=255|end_char=259
+11	more	more	ADJ	JJR	Degree=Cmp	8	advmod	_	start_char=260|end_char=264
+12	than	than	ADP	IN	_	15	mark	_	start_char=265|end_char=269
+13	older	old	ADJ	JJR	Degree=Cmp	14	amod	_	start_char=270|end_char=275
+14	people	person	NOUN	NNS	Number=Plur	15	nsubj	_	start_char=276|end_char=282
+15	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	advcl	_	start_char=283|end_char=285
+16	because	because	SCONJ	IN	_	19	mark	_	start_char=286|end_char=293
+17	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	19	nsubj	_	start_char=294|end_char=298
+18	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	start_char=299|end_char=302
+19	young	young	ADJ	JJ	Degree=Pos	8	advcl	_	start_char=303|end_char=308|SpaceAfter=No
+20	.	.	PUNCT	.	_	4	punct	_	start_char=308|end_char=309
+
+# text = However, the real enjoyment of life cannot come in a young age.
+# sent_id = 3
+1	However	however	ADV	RB	_	10	advmod	_	start_char=310|end_char=317|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=317|end_char=318
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=319|end_char=322
+4	real	real	ADJ	JJ	Degree=Pos	5	amod	_	start_char=323|end_char=327
+5	enjoyment	enjoyment	NOUN	NN	Number=Sing	10	nsubj	_	start_char=328|end_char=337
+6	of	of	ADP	IN	_	7	case	_	start_char=338|end_char=340
+7	life	life	NOUN	NN	Number=Sing	5	nmod	_	start_char=341|end_char=345
+8-9	cannot	_	_	_	_	_	_	_	start_char=346|end_char=352
+8	can	can	AUX	MD	VerbForm=Fin	10	aux	_	start_char=346|end_char=349
+9	not	not	PART	RB	_	10	advmod	_	start_char=349|end_char=352
+10	come	come	VERB	VB	VerbForm=Inf	0	root	_	start_char=353|end_char=357
+11	in	in	ADP	IN	_	14	case	_	start_char=358|end_char=360
+12	a	a	DET	DT	Definite=Ind|PronType=Art	14	det	_	start_char=361|end_char=362
+13	young	young	ADJ	JJ	Degree=Pos	14	amod	_	start_char=363|end_char=368
+14	age	age	NOUN	NN	Number=Sing	10	obl	_	start_char=369|end_char=372|SpaceAfter=No
+15	.	.	PUNCT	.	_	10	punct	_	start_char=372|end_char=373|SpacesAfter=\s\n\s\s\s\s
+
+# text = First of all, young people do not have enough achievements and experience to enjoy life.
+# sent_id = 4
+1	First	first	ADV	RB	NumType=Ord	9	advmod	_	start_char=379|end_char=384
+2	of	of	ADP	IN	_	3	case	_	start_char=385|end_char=387
+3	all	all	DET	DT	_	1	obl	_	start_char=388|end_char=391|SpaceAfter=No
+4	,	,	PUNCT	,	_	9	punct	_	start_char=391|end_char=392
+5	young	young	ADJ	JJ	Degree=Pos	6	amod	_	start_char=393|end_char=398
+6	people	person	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=399|end_char=405
+7	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=406|end_char=408
+8	not	not	PART	RB	_	9	advmod	_	start_char=409|end_char=412
+9	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=413|end_char=417
+10	enough	enough	ADJ	JJ	Degree=Pos	11	amod	_	start_char=418|end_char=424
+11	achievements	achievement	NOUN	NNS	Number=Plur	9	obj	_	start_char=425|end_char=437
+12	and	and	CCONJ	CC	_	13	cc	_	start_char=438|end_char=441
+13	experience	experience	NOUN	NN	Number=Sing	11	conj	_	start_char=442|end_char=452
+14	to	to	PART	TO	_	15	mark	_	start_char=453|end_char=455
+15	enjoy	enjoy	VERB	VB	VerbForm=Inf	9	advcl	_	start_char=456|end_char=461
+16	life	life	NOUN	NN	Number=Sing	15	obj	_	start_char=462|end_char=466|SpaceAfter=No
+17	.	.	PUNCT	.	_	9	punct	_	start_char=466|end_char=467
+
+# text = This may will sound strange to some people but in my opinion, to enjoy life, people have to have some kind of accomplishments.
+# sent_id = 5
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=468|end_char=472
+2	may	may	AUX	MD	VerbForm=Fin	4	aux	_	start_char=473|end_char=476
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=477|end_char=481
+4	sound	sound	VERB	VB	VerbForm=Inf	0	root	_	start_char=482|end_char=487
+5	strange	strange	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=488|end_char=495
+6	to	to	ADP	IN	_	8	case	_	start_char=496|end_char=498
+7	some	some	DET	DT	_	8	det	_	start_char=499|end_char=503
+8	people	person	NOUN	NNS	Number=Plur	5	obl	_	start_char=504|end_char=510
+9	but	but	CCONJ	CC	_	19	cc	_	start_char=511|end_char=514
+10	in	in	ADP	IN	_	12	case	_	start_char=515|end_char=517
+11	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=518|end_char=520
+12	opinion	opinion	NOUN	NN	Number=Sing	19	obl	_	start_char=521|end_char=528|SpaceAfter=No
+13	,	,	PUNCT	,	_	15	punct	_	start_char=528|end_char=529
+14	to	to	PART	TO	_	15	mark	_	start_char=530|end_char=532
+15	enjoy	enjoy	VERB	VB	VerbForm=Inf	19	advcl	_	start_char=533|end_char=538
+16	life	life	NOUN	NN	Number=Sing	15	obj	_	start_char=539|end_char=543|SpaceAfter=No
+17	,	,	PUNCT	,	_	15	punct	_	start_char=543|end_char=544
+18	people	person	NOUN	NNS	Number=Plur	19	nsubj	_	start_char=545|end_char=551
+19	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	start_char=552|end_char=556
+20	to	to	PART	TO	_	21	mark	_	start_char=557|end_char=559
+21	have	have	VERB	VB	VerbForm=Inf	19	xcomp	_	start_char=560|end_char=564
+22	some	some	DET	DT	_	23	det	_	start_char=565|end_char=569
+23	kind	kind	NOUN	NN	Number=Sing	21	obj	_	start_char=570|end_char=574
+24	of	of	ADP	IN	_	25	case	_	start_char=575|end_char=577|SpacesAfter=\s\s
+25	accomplishments	accomplishment	NOUN	NNS	Number=Plur	23	nmod	_	start_char=579|end_char=594|SpaceAfter=No
+26	.	.	PUNCT	.	_	4	punct	_	start_char=594|end_char=595
+
+# text = I consider enjoyment as an in-depth pleasure that comes out of achivements a person has made and from occurances that a person has experienced.
+# sent_id = 6
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=596|end_char=597
+2	consider	consider	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=598|end_char=606
+3	enjoyment	enjoyment	NOUN	NN	Number=Sing	2	obj	_	start_char=607|end_char=616
+4	as	as	ADP	IN	_	9	case	_	start_char=617|end_char=619
+5	an	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=620|end_char=622
+6	in	in	ADP	IN	_	8	case	_	start_char=623|end_char=625|SpaceAfter=No
+7	-	-	PUNCT	HYPH	_	8	punct	_	start_char=625|end_char=626|SpaceAfter=No
+8	depth	depth	NOUN	NN	Number=Sing	9	compound	_	start_char=626|end_char=631
+9	pleasure	pleasure	NOUN	NN	Number=Sing	2	obl	_	start_char=632|end_char=640
+10	that	that	PRON	WDT	PronType=Rel	11	nsubj	_	start_char=641|end_char=645
+11	comes	come	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	start_char=646|end_char=651
+12	out	out	ADP	IN	_	14	case	_	start_char=652|end_char=655
+13	of	of	ADP	IN	_	12	fixed	_	start_char=656|end_char=658
+14	achivements	achivement	NOUN	NNS	Number=Plur	11	obl	_	start_char=659|end_char=670
+15	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=671|end_char=672|SpacesAfter=\s\s
+16	person	person	NOUN	NN	Number=Sing	18	nsubj	_	start_char=674|end_char=680
+17	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	aux	_	start_char=681|end_char=684
+18	made	make	VERB	VBN	Tense=Past|VerbForm=Part	14	acl:relcl	_	start_char=685|end_char=689
+19	and	and	CCONJ	CC	_	21	cc	_	start_char=690|end_char=693
+20	from	from	ADP	IN	_	21	case	_	start_char=694|end_char=698
+21	occurances	occurance	NOUN	NNS	Number=Plur	14	conj	_	start_char=699|end_char=709
+22	that	that	PRON	WDT	PronType=Rel	26	obj	_	start_char=710|end_char=714
+23	a	a	DET	DT	Definite=Ind|PronType=Art	24	det	_	start_char=715|end_char=716
+24	person	person	NOUN	NN	Number=Sing	26	nsubj	_	start_char=717|end_char=723
+25	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	aux	_	start_char=724|end_char=727
+26	experienced	experience	VERB	VBN	Tense=Past|VerbForm=Part	21	acl:relcl	_	start_char=728|end_char=739|SpaceAfter=No
+27	.	.	PUNCT	.	_	2	punct	_	start_char=739|end_char=740
+
+# text = Partying all nights would not be considered as the real enjoyment of life.
+# sent_id = 7
+1	Partying	party	VERB	VBG	VerbForm=Ger	7	csubj:pass	_	start_char=741|end_char=749
+2	all	all	DET	DT	_	3	det	_	start_char=750|end_char=753
+3	nights	night	NOUN	NNS	Number=Plur	1	obj	_	start_char=754|end_char=760
+4	would	would	AUX	MD	VerbForm=Fin	7	aux	_	start_char=761|end_char=766
+5	not	not	PART	RB	_	7	advmod	_	start_char=767|end_char=770
+6	be	be	AUX	VB	VerbForm=Inf	7	aux:pass	_	start_char=771|end_char=773
+7	considered	consider	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=774|end_char=784
+8	as	as	ADP	IN	_	11	case	_	start_char=785|end_char=787
+9	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=788|end_char=791
+10	real	real	ADJ	JJ	Degree=Pos	11	amod	_	start_char=792|end_char=796
+11	enjoyment	enjoyment	NOUN	NN	Number=Sing	7	obl	_	start_char=797|end_char=806
+12	of	of	ADP	IN	_	13	case	_	start_char=807|end_char=809
+13	life	life	NOUN	NN	Number=Sing	11	nmod	_	start_char=810|end_char=814|SpaceAfter=No
+14	.	.	PUNCT	.	_	7	punct	_	start_char=814|end_char=815
+
+# text = It can be a short time enjoyment but not in a long run.
+# sent_id = 8
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	start_char=816|end_char=818
+2	can	can	AUX	MD	VerbForm=Fin	7	aux	_	start_char=819|end_char=822
+3	be	be	AUX	VB	VerbForm=Inf	7	cop	_	start_char=823|end_char=825
+4	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=826|end_char=827
+5	short	short	ADJ	JJ	Degree=Pos	6	amod	_	start_char=828|end_char=833
+6	time	time	NOUN	NN	Number=Sing	7	compound	_	start_char=834|end_char=838
+7	enjoyment	enjoyment	NOUN	NN	Number=Sing	0	root	_	start_char=839|end_char=848
+8	but	but	CCONJ	CC	_	13	cc	_	start_char=849|end_char=852
+9	not	not	PART	RB	_	13	advmod	_	start_char=853|end_char=856
+10	in	in	ADP	IN	_	13	case	_	start_char=857|end_char=859
+11	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=860|end_char=861
+12	long	long	ADJ	JJ	Degree=Pos	13	amod	_	start_char=862|end_char=866
+13	run	run	NOUN	NN	Number=Sing	7	conj	_	start_char=867|end_char=870|SpaceAfter=No
+14	.	.	PUNCT	.	_	7	punct	_	start_char=870|end_char=871
+
+# text = For example, this winter I met some old couples who have retired from their work when I was in Cancun, which is a city in Mexico.
+# sent_id = 9
+1	For	for	ADP	IN	_	2	case	_	start_char=872|end_char=875
+2	example	example	NOUN	NN	Number=Sing	7	obl	_	start_char=876|end_char=883|SpaceAfter=No
+3	,	,	PUNCT	,	_	7	punct	_	start_char=883|end_char=884
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=885|end_char=889
+5	winter	winter	NOUN	NN	Number=Sing	7	obl:tmod	_	start_char=890|end_char=896
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=897|end_char=898
+7	met	meet	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=899|end_char=902
+8	some	some	DET	DT	_	10	det	_	start_char=903|end_char=907
+9	old	old	ADJ	JJ	Degree=Pos	10	amod	_	start_char=908|end_char=911
+10	couples	couple	NOUN	NNS	Number=Plur	7	obj	_	start_char=912|end_char=919
+11	who	who	PRON	WP	PronType=Rel	13	nsubj	_	start_char=920|end_char=923
+12	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=924|end_char=928
+13	retired	retire	VERB	VBN	Tense=Past|VerbForm=Part	10	acl:relcl	_	start_char=929|end_char=936
+14	from	from	ADP	IN	_	16	case	_	start_char=937|end_char=941
+15	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	16	nmod:poss	_	start_char=942|end_char=947
+16	work	work	NOUN	NN	Number=Sing	13	obl	_	start_char=948|end_char=952
+17	when	when	ADV	WRB	PronType=Int	21	advmod	_	start_char=953|end_char=957
+18	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	21	nsubj	_	start_char=958|end_char=959
+19	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	21	cop	_	start_char=960|end_char=963
+20	in	in	ADP	IN	_	21	case	_	start_char=964|end_char=966
+21	Cancun	Cancun	PROPN	NNP	Number=Sing	13	advcl	_	start_char=967|end_char=973|SpaceAfter=No
+22	,	,	PUNCT	,	_	21	punct	_	start_char=973|end_char=974
+23	which	which	PRON	WDT	PronType=Rel	26	nsubj	_	start_char=975|end_char=980
+24	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	cop	_	start_char=981|end_char=983
+25	a	a	DET	DT	Definite=Ind|PronType=Art	26	det	_	start_char=984|end_char=985
+26	city	city	NOUN	NN	Number=Sing	21	acl:relcl	_	start_char=986|end_char=990
+27	in	in	ADP	IN	_	28	case	_	start_char=991|end_char=993
+28	Mexico	Mexico	PROPN	NNP	Number=Sing	26	nmod	_	start_char=994|end_char=1000|SpaceAfter=No
+29	.	.	PUNCT	.	_	7	punct	_	start_char=1000|end_char=1001
+
+# text = I could not forget the happy faces.
+# sent_id = 10
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1002|end_char=1003
+2	could	could	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1004|end_char=1009
+3	not	not	PART	RB	_	4	advmod	_	start_char=1010|end_char=1013
+4	forget	forget	VERB	VB	VerbForm=Inf	0	root	_	start_char=1014|end_char=1020
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1021|end_char=1024
+6	happy	happy	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1025|end_char=1030
+7	faces	face	NOUN	NNS	Number=Plur	4	obj	_	start_char=1031|end_char=1036|SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	start_char=1036|end_char=1037
+
+# text = I had some chances to talk to them and what I was told that they just started to enjoy their life which seemed hard to understand to me.
+# sent_id = 11
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1038|end_char=1039
+2	had	have	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1040|end_char=1043
+3	some	some	DET	DT	_	4	det	_	start_char=1044|end_char=1048
+4	chances	chance	NOUN	NNS	Number=Plur	2	obj	_	start_char=1049|end_char=1056
+5	to	to	PART	TO	_	6	mark	_	start_char=1057|end_char=1059
+6	talk	talk	VERB	VB	VerbForm=Inf	4	acl	_	start_char=1060|end_char=1064
+7	to	to	ADP	IN	_	8	case	_	start_char=1065|end_char=1067
+8	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	6	obl	_	start_char=1068|end_char=1072
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=1073|end_char=1076
+10	what	what	PRON	WP	PronType=Rel	6	conj	_	start_char=1077|end_char=1081
+11	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	start_char=1082|end_char=1083
+12	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	13	aux	_	start_char=1084|end_char=1087
+13	told	tell	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	10	acl:relcl	_	start_char=1088|end_char=1092
+14	that	that	SCONJ	IN	_	17	mark	_	start_char=1093|end_char=1097
+15	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	17	nsubj	_	start_char=1098|end_char=1102
+16	just	just	ADV	RB	_	17	advmod	_	start_char=1103|end_char=1107
+17	started	start	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	13	ccomp	_	start_char=1108|end_char=1115
+18	to	to	PART	TO	_	19	mark	_	start_char=1116|end_char=1118
+19	enjoy	enjoy	VERB	VB	VerbForm=Inf	17	xcomp	_	start_char=1119|end_char=1124
+20	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	21	nmod:poss	_	start_char=1125|end_char=1130
+21	life	life	NOUN	NN	Number=Sing	19	obj	_	start_char=1131|end_char=1135
+22	which	which	PRON	WDT	PronType=Rel	23	nsubj	_	start_char=1136|end_char=1141
+23	seemed	seem	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	21	acl:relcl	_	start_char=1142|end_char=1148
+24	hard	hard	ADJ	JJ	Degree=Pos	23	xcomp	_	start_char=1149|end_char=1153
+25	to	to	PART	TO	_	26	mark	_	start_char=1154|end_char=1156
+26	understand	understand	VERB	VB	VerbForm=Inf	24	ccomp	_	start_char=1157|end_char=1167
+27	to	to	ADP	IN	_	28	case	_	start_char=1168|end_char=1170
+28	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	26	obl	_	start_char=1171|end_char=1173|SpaceAfter=No
+29	.	.	PUNCT	.	_	2	punct	_	start_char=1173|end_char=1174
+
+# text = What they were saying was that when they were young, they had so many things to worry, about the promotion in their work, their sons and daughters and so on.
+# sent_id = 12
+1	What	what	PRON	WP	PronType=Rel	13	nsubj:outer	_	start_char=1175|end_char=1179
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=1180|end_char=1184
+3	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	4	aux	_	start_char=1185|end_char=1189
+4	saying	say	VERB	VBG	Tense=Pres|VerbForm=Part	1	acl:relcl	_	start_char=1190|end_char=1196
+5	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	13	cop	_	start_char=1197|end_char=1200
+6	that	that	SCONJ	IN	_	13	mark	_	start_char=1201|end_char=1205
+7	when	when	ADV	WRB	PronType=Int	10	advmod	_	start_char=1206|end_char=1210
+8	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	10	nsubj	_	start_char=1211|end_char=1215
+9	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	10	cop	_	start_char=1216|end_char=1220
+10	young	young	ADJ	JJ	Degree=Pos	13	advcl	_	start_char=1221|end_char=1226|SpaceAfter=No
+11	,	,	PUNCT	,	_	10	punct	_	start_char=1226|end_char=1227
+12	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=1228|end_char=1232
+13	had	have	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1233|end_char=1236
+14	so	so	ADV	RB	_	15	advmod	_	start_char=1237|end_char=1239
+15	many	many	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1240|end_char=1244
+16	things	thing	NOUN	NNS	Number=Plur	13	obj	_	start_char=1245|end_char=1251
+17	to	to	PART	TO	_	18	mark	_	start_char=1252|end_char=1254
+18	worry	worry	VERB	VB	VerbForm=Inf	16	acl	_	start_char=1255|end_char=1260|SpaceAfter=No
+19	,	,	PUNCT	,	_	22	punct	_	start_char=1260|end_char=1261
+20	about	about	ADP	IN	_	22	case	_	start_char=1262|end_char=1267
+21	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=1268|end_char=1271
+22	promotion	promotion	NOUN	NN	Number=Sing	16	nmod	_	start_char=1272|end_char=1281
+23	in	in	ADP	IN	_	25	case	_	start_char=1282|end_char=1284
+24	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	25	nmod:poss	_	start_char=1285|end_char=1290
+25	work	work	NOUN	NN	Number=Sing	22	nmod	_	start_char=1291|end_char=1295|SpaceAfter=No
+26	,	,	PUNCT	,	_	28	punct	_	start_char=1295|end_char=1296
+27	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	28	nmod:poss	_	start_char=1297|end_char=1302
+28	sons	son	NOUN	NNS	Number=Plur	22	conj	_	start_char=1303|end_char=1307
+29	and	and	CCONJ	CC	_	30	cc	_	start_char=1308|end_char=1311
+30	daughters	daughter	NOUN	NNS	Number=Plur	28	conj	_	start_char=1312|end_char=1321
+31	and	and	CCONJ	CC	_	33	cc	_	start_char=1322|end_char=1325
+32	so	so	ADV	RB	_	33	advmod	_	start_char=1326|end_char=1328
+33	on	on	ADV	RB	_	28	conj	_	start_char=1329|end_char=1331|SpaceAfter=No
+34	.	.	PUNCT	.	_	13	punct	_	start_char=1331|end_char=1332
+
+# text = But now they know how to enjoy their life without worrying about the thinks that was considered to be important in their past.
+# sent_id = 13
+1	But	but	CCONJ	CC	_	4	cc	_	start_char=1333|end_char=1336
+2	now	now	ADV	RB	_	4	advmod	_	start_char=1337|end_char=1340
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=1341|end_char=1345
+4	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1346|end_char=1350
+5	how	how	ADV	WRB	PronType=Int	7	advmod	_	start_char=1351|end_char=1354
+6	to	to	PART	TO	_	7	mark	_	start_char=1355|end_char=1357
+7	enjoy	enjoy	VERB	VB	VerbForm=Inf	4	ccomp	_	start_char=1358|end_char=1363
+8	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=1364|end_char=1369
+9	life	life	NOUN	NN	Number=Sing	7	obj	_	start_char=1370|end_char=1374
+10	without	without	SCONJ	IN	_	11	mark	_	start_char=1375|end_char=1382
+11	worrying	worry	VERB	VBG	VerbForm=Ger	7	advcl	_	start_char=1383|end_char=1391
+12	about	about	ADP	IN	_	14	case	_	start_char=1392|end_char=1397
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=1398|end_char=1401
+14	thinks	think	NOUN	NNS	Number=Plur	11	obl	_	start_char=1402|end_char=1408
+15	that	that	PRON	WDT	PronType=Rel	17	nsubj	_	start_char=1409|end_char=1413
+16	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	17	aux	_	start_char=1414|end_char=1417
+17	considered	consider	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	14	acl:relcl	_	start_char=1418|end_char=1428
+18	to	to	PART	TO	_	20	mark	_	start_char=1429|end_char=1431
+19	be	be	AUX	VB	VerbForm=Inf	20	cop	_	start_char=1432|end_char=1434
+20	important	important	ADJ	JJ	Degree=Pos	17	xcomp	_	start_char=1435|end_char=1444
+21	in	in	ADP	IN	_	23	case	_	start_char=1445|end_char=1447
+22	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	23	nmod:poss	_	start_char=1448|end_char=1453
+23	past	past	NOUN	NN	Number=Sing	20	obl	_	start_char=1454|end_char=1458|SpaceAfter=No
+24	.	.	PUNCT	.	_	4	punct	_	start_char=1458|end_char=1459|SpacesAfter=\s\n\s\s\s\s\s
+
+# text = Secondly, young people do not have much composure in mind to enjoy life.
+# sent_id = 14
+1	Secondly	secondly	ADV	RB	_	7	advmod	_	start_char=1466|end_char=1474|SpaceAfter=No
+2	,	,	PUNCT	,	_	7	punct	_	start_char=1474|end_char=1475
+3	young	young	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1476|end_char=1481
+4	people	person	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=1482|end_char=1488
+5	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=1489|end_char=1491
+6	not	not	PART	RB	_	7	advmod	_	start_char=1492|end_char=1495
+7	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=1496|end_char=1500
+8	much	much	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1501|end_char=1505
+9	composure	composure	NOUN	NN	Number=Sing	7	obj	_	start_char=1506|end_char=1515
+10	in	in	ADP	IN	_	11	case	_	start_char=1516|end_char=1518
+11	mind	mind	NOUN	NN	Number=Sing	9	nmod	_	start_char=1519|end_char=1523
+12	to	to	PART	TO	_	13	mark	_	start_char=1524|end_char=1526
+13	enjoy	enjoy	VERB	VB	VerbForm=Inf	7	advcl	_	start_char=1527|end_char=1532
+14	life	life	NOUN	NN	Number=Sing	13	obj	_	start_char=1533|end_char=1537|SpaceAfter=No
+15	.	.	PUNCT	.	_	7	punct	_	start_char=1537|end_char=1538
+
+# text = Young people who are mostly considered students have to work and study days and nights for their future.
+# sent_id = 15
+1	Young	Young	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1539|end_char=1544
+2	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=1545|end_char=1551
+3	who	who	PRON	WP	PronType=Rel	6	nsubj:pass	_	start_char=1552|end_char=1555
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux:pass	_	start_char=1556|end_char=1559
+5	mostly	mostly	ADV	RB	_	6	advmod	_	start_char=1560|end_char=1566
+6	considered	consider	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	2	acl:relcl	_	start_char=1567|end_char=1577
+7	students	student	NOUN	NNS	Number=Plur	6	obj	_	start_char=1578|end_char=1586
+8	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1587|end_char=1591
+9	to	to	PART	TO	_	10	mark	_	start_char=1592|end_char=1594
+10	work	work	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=1595|end_char=1599
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=1600|end_char=1603
+12	study	study	VERB	VB	VerbForm=Inf	10	conj	_	start_char=1604|end_char=1609
+13	days	day	NOUN	NNS	Number=Plur	12	obj	_	start_char=1610|end_char=1614
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=1615|end_char=1618
+15	nights	night	NOUN	NNS	Number=Plur	13	conj	_	start_char=1619|end_char=1625
+16	for	for	ADP	IN	_	18	case	_	start_char=1626|end_char=1629
+17	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	18	nmod:poss	_	start_char=1630|end_char=1635
+18	future	future	NOUN	NN	Number=Sing	12	obl	_	start_char=1636|end_char=1642|SpaceAfter=No
+19	.	.	PUNCT	.	_	8	punct	_	start_char=1642|end_char=1643
+
+# text = They do not have enought time to look back and spend much time on their hobbies.
+# sent_id = 16
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=1644|end_char=1648
+2	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=1649|end_char=1651
+3	not	not	PART	RB	_	4	advmod	_	start_char=1652|end_char=1655
+4	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=1656|end_char=1660
+5	enought	enought	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1661|end_char=1668
+6	time	time	NOUN	NN	Number=Sing	4	obj	_	start_char=1669|end_char=1673
+7	to	to	PART	TO	_	8	mark	_	start_char=1674|end_char=1676
+8	look	look	VERB	VB	VerbForm=Inf	6	acl	_	start_char=1677|end_char=1681
+9	back	back	ADV	RB	_	8	advmod	_	start_char=1682|end_char=1686
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=1687|end_char=1690
+11	spend	spend	VERB	VB	VerbForm=Inf	8	conj	_	start_char=1691|end_char=1696
+12	much	much	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1697|end_char=1701
+13	time	time	NOUN	NN	Number=Sing	11	obj	_	start_char=1702|end_char=1706
+14	on	on	ADP	IN	_	16	case	_	start_char=1707|end_char=1709
+15	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	16	nmod:poss	_	start_char=1710|end_char=1715
+16	hobbies	hobby	NOUN	NNS	Number=Plur	11	obl	_	start_char=1716|end_char=1723|SpaceAfter=No
+17	.	.	PUNCT	.	_	4	punct	_	start_char=1723|end_char=1724
+
+# text = But as people get older, people tend to spend more time for their own.
+# sent_id = 17
+1	But	but	CCONJ	CC	_	8	cc	_	start_char=1725|end_char=1728
+2	as	as	SCONJ	IN	_	4	mark	_	start_char=1729|end_char=1731
+3	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1732|end_char=1738
+4	get	get	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	advcl	_	start_char=1739|end_char=1742
+5	older	old	ADJ	JJR	Degree=Cmp	4	xcomp	_	start_char=1743|end_char=1748|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=1748|end_char=1749
+7	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=1750|end_char=1756
+8	tend	tend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1757|end_char=1761
+9	to	to	PART	TO	_	10	mark	_	start_char=1762|end_char=1764
+10	spend	spend	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=1765|end_char=1770
+11	more	more	ADJ	JJR	Degree=Cmp	12	amod	_	start_char=1771|end_char=1775
+12	time	time	NOUN	NN	Number=Sing	10	obj	_	start_char=1776|end_char=1780
+13	for	for	ADP	IN	_	15	case	_	start_char=1781|end_char=1784
+14	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	15	nmod:poss	_	start_char=1785|end_char=1790
+15	own	own	ADJ	JJ	Degree=Pos	10	obl	_	start_char=1791|end_char=1794|SpaceAfter=No
+16	.	.	PUNCT	.	_	8	punct	_	start_char=1794|end_char=1795
+
+# text = There is somehting that my mother always says to me when I am slacking off.
+# sent_id = 18
+1	There	there	PRON	EX	_	2	expl	_	start_char=1796|end_char=1801
+2	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1802|end_char=1804
+3	somehting	somehting	NOUN	NN	Number=Sing	2	nsubj	_	start_char=1805|end_char=1814
+4	that	that	SCONJ	IN	_	8	obj	_	start_char=1815|end_char=1819
+5	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=1820|end_char=1822
+6	mother	mother	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1823|end_char=1829
+7	always	always	ADV	RB	_	8	advmod	_	start_char=1830|end_char=1836
+8	says	say	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	start_char=1837|end_char=1841
+9	to	to	ADP	IN	_	10	case	_	start_char=1842|end_char=1844
+10	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	8	obl	_	start_char=1845|end_char=1847
+11	when	when	ADV	WRB	PronType=Int	14	advmod	_	start_char=1848|end_char=1852
+12	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	14	nsubj	_	start_char=1853|end_char=1854
+13	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=1855|end_char=1857
+14	slacking	slack	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	_	start_char=1858|end_char=1866
+15	off	off	ADP	RP	_	14	compound:prt	_	start_char=1867|end_char=1870|SpaceAfter=No
+16	.	.	PUNCT	.	_	2	punct	_	start_char=1870|end_char=1871
+
+# text = "To enjoy your life when you get older, you have to sacrifice your youth."
+# sent_id = 19
+1	"	"	PUNCT	``	_	12	punct	_	start_char=1872|end_char=1873|SpaceAfter=No
+2	To	to	PART	TO	_	3	mark	_	start_char=1873|end_char=1875
+3	enjoy	enjoy	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=1876|end_char=1881
+4	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=1882|end_char=1886
+5	life	life	NOUN	NN	Number=Sing	3	obj	_	start_char=1887|end_char=1891
+6	when	when	ADV	WRB	PronType=Int	8	advmod	_	start_char=1892|end_char=1896
+7	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	8	nsubj	_	start_char=1897|end_char=1900
+8	get	get	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	advcl	_	start_char=1901|end_char=1904
+9	older	old	ADJ	JJR	Degree=Cmp	8	xcomp	_	start_char=1905|end_char=1910|SpaceAfter=No
+10	,	,	PUNCT	,	_	12	punct	_	start_char=1910|end_char=1911
+11	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	12	nsubj	_	start_char=1912|end_char=1915
+12	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1916|end_char=1920
+13	to	to	PART	TO	_	14	mark	_	start_char=1921|end_char=1923
+14	sacrifice	sacrifice	VERB	VB	VerbForm=Inf	12	xcomp	_	start_char=1924|end_char=1933
+15	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	16	nmod:poss	_	start_char=1934|end_char=1938
+16	youth	youth	NOUN	NN	Number=Sing	14	obj	_	start_char=1939|end_char=1944|SpaceAfter=No
+17	.	.	PUNCT	.	_	12	punct	_	start_char=1944|end_char=1945|SpaceAfter=No
+18	"	"	PUNCT	''	_	12	punct	_	start_char=1945|end_char=1946|SpacesAfter=\s\s\n\s\s\s\s\s
+
+# text = To conclude, even though it is hard to say that older people do enjoy life more than the younger people because there is not an exact boundary between old and young, I strongly believe that older people know how to enjoy their life because they have more achievements and experiences than the youngers have.
+# sent_id = 20
+1	To	to	PART	TO	_	2	mark	_	start_char=1954|end_char=1956
+2	conclude	conclude	VERB	VB	VerbForm=Inf	36	advcl	_	start_char=1957|end_char=1965|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1965|end_char=1966
+4	even	even	ADV	RB	_	8	advmod	_	start_char=1967|end_char=1971
+5	though	though	SCONJ	IN	_	8	mark	_	start_char=1972|end_char=1978
+6	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	8	expl	_	start_char=1979|end_char=1981
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=1982|end_char=1984
+8	hard	hard	ADJ	JJ	Degree=Pos	36	advcl	_	start_char=1985|end_char=1989
+9	to	to	PART	TO	_	10	mark	_	start_char=1990|end_char=1992
+10	say	say	VERB	VB	VerbForm=Inf	8	csubj	_	start_char=1993|end_char=1996
+11	that	that	SCONJ	IN	_	15	mark	_	start_char=1997|end_char=2001
+12	older	old	ADJ	JJR	Degree=Cmp	13	amod	_	start_char=2002|end_char=2007
+13	people	person	NOUN	NNS	Number=Plur	15	nsubj	_	start_char=2008|end_char=2014
+14	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	aux	_	start_char=2015|end_char=2017
+15	enjoy	enjoy	VERB	VB	VerbForm=Inf	10	ccomp	_	start_char=2018|end_char=2023
+16	life	life	NOUN	NN	Number=Sing	15	obj	_	start_char=2024|end_char=2028
+17	more	more	ADJ	JJR	Degree=Cmp	15	advmod	_	start_char=2029|end_char=2033
+18	than	than	ADP	IN	_	21	case	_	start_char=2034|end_char=2038
+19	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=2039|end_char=2042
+20	younger	young	ADJ	JJR	Degree=Cmp	21	amod	_	start_char=2043|end_char=2050
+21	people	person	NOUN	NNS	Number=Plur	17	obl	_	start_char=2051|end_char=2057
+22	because	because	SCONJ	IN	_	24	mark	_	start_char=2058|end_char=2065
+23	there	there	PRON	EX	_	24	expl	_	start_char=2066|end_char=2071
+24	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	start_char=2072|end_char=2074
+25	not	not	PART	RB	_	24	advmod	_	start_char=2075|end_char=2078
+26	an	a	DET	DT	Definite=Ind|PronType=Art	28	det	_	start_char=2079|end_char=2081
+27	exact	exact	ADJ	JJ	Degree=Pos	28	amod	_	start_char=2082|end_char=2087
+28	boundary	boundary	NOUN	NN	Number=Sing	24	nsubj	_	start_char=2088|end_char=2096
+29	between	between	ADP	IN	_	30	case	_	start_char=2097|end_char=2104
+30	old	old	ADJ	JJ	Degree=Pos	28	nmod	_	start_char=2105|end_char=2108
+31	and	and	CCONJ	CC	_	32	cc	_	start_char=2109|end_char=2112
+32	young	young	ADJ	JJ	Degree=Pos	30	conj	_	start_char=2113|end_char=2118|SpaceAfter=No
+33	,	,	PUNCT	,	_	8	punct	_	start_char=2118|end_char=2119
+34	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	36	nsubj	_	start_char=2120|end_char=2121
+35	strongly	strongly	ADV	RB	_	36	advmod	_	start_char=2122|end_char=2130
+36	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2131|end_char=2138
+37	that	that	SCONJ	IN	_	40	mark	_	start_char=2139|end_char=2143
+38	older	old	ADJ	JJR	Degree=Cmp	39	amod	_	start_char=2144|end_char=2149
+39	people	person	NOUN	NNS	Number=Plur	40	nsubj	_	start_char=2150|end_char=2156
+40	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	36	ccomp	_	start_char=2157|end_char=2161
+41	how	how	ADV	WRB	PronType=Int	40	obj	_	start_char=2162|end_char=2165
+42	to	to	PART	TO	_	43	mark	_	start_char=2166|end_char=2168
+43	enjoy	enjoy	VERB	VB	VerbForm=Inf	41	acl	_	start_char=2169|end_char=2174
+44	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	45	nmod:poss	_	start_char=2175|end_char=2180
+45	life	life	NOUN	NN	Number=Sing	43	obj	_	start_char=2181|end_char=2185
+46	because	because	SCONJ	IN	_	48	mark	_	start_char=2186|end_char=2193
+47	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	48	nsubj	_	start_char=2194|end_char=2198
+48	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	43	advcl	_	start_char=2199|end_char=2203
+49	more	more	ADJ	JJR	Degree=Cmp	50	amod	_	start_char=2204|end_char=2208
+50	achievements	achievement	NOUN	NNS	Number=Plur	48	obj	_	start_char=2209|end_char=2221
+51	and	and	CCONJ	CC	_	52	cc	_	start_char=2222|end_char=2225
+52	experiences	experience	NOUN	NNS	Number=Plur	50	conj	_	start_char=2226|end_char=2237
+53	than	than	SCONJ	IN	_	56	mark	_	start_char=2238|end_char=2242
+54	the	the	DET	DT	Definite=Def|PronType=Art	55	det	_	start_char=2243|end_char=2246
+55	youngers	younger	NOUN	NNS	Number=Plur	56	nsubj	_	start_char=2247|end_char=2255
+56	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	49	advcl	_	start_char=2256|end_char=2260|SpaceAfter=No
+57	.	.	PUNCT	.	_	36	punct	_	start_char=2260|end_char=2261
+
+# text = To enjoy my life when I get older, I am working hard to build up a bright future.
+# sent_id = 21
+1	To	to	PART	TO	_	2	mark	_	start_char=2262|end_char=2264
+2	enjoy	enjoy	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=2265|end_char=2270
+3	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=2271|end_char=2273
+4	life	life	NOUN	NN	Number=Sing	2	obj	_	start_char=2274|end_char=2278
+5	when	when	ADV	WRB	PronType=Int	7	advmod	_	start_char=2279|end_char=2283
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=2284|end_char=2285
+7	get	get	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	advcl	_	start_char=2286|end_char=2289
+8	older	old	ADJ	JJR	Degree=Cmp	7	xcomp	_	start_char=2290|end_char=2295|SpaceAfter=No
+9	,	,	PUNCT	,	_	2	punct	_	start_char=2295|end_char=2296
+10	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	start_char=2297|end_char=2298
+11	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	aux	_	start_char=2299|end_char=2301
+12	working	work	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=2302|end_char=2309
+13	hard	hard	ADV	RB	Degree=Pos	12	advmod	_	start_char=2310|end_char=2314
+14	to	to	PART	TO	_	15	mark	_	start_char=2315|end_char=2317
+15	build	build	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=2318|end_char=2323
+16	up	up	ADP	RP	_	15	compound:prt	_	start_char=2324|end_char=2326
+17	a	a	DET	DT	Definite=Ind|PronType=Art	19	det	_	start_char=2327|end_char=2328
+18	bright	bright	ADJ	JJ	Degree=Pos	19	amod	_	start_char=2329|end_char=2335
+19	future	future	NOUN	NN	Number=Sing	15	obj	_	start_char=2336|end_char=2342|SpaceAfter=No
+20	.	.	PUNCT	.	_	12	punct	_	start_char=2342|end_char=2343
+
+# text = I hope that my belief that older people enjoy life more than younger comes true.
+# sent_id = 22
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=2344|end_char=2345
+2	hope	hope	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2346|end_char=2350
+3	that	that	SCONJ	IN	_	14	mark	_	start_char=2351|end_char=2355
+4	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=2356|end_char=2358
+5	belief	belief	NOUN	NN	Number=Sing	14	nsubj	_	start_char=2359|end_char=2365
+6	that	that	SCONJ	IN	_	9	mark	_	start_char=2366|end_char=2370
+7	older	old	ADJ	JJR	Degree=Cmp	8	amod	_	start_char=2371|end_char=2376
+8	people	person	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=2377|end_char=2383
+9	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	acl	_	start_char=2384|end_char=2389
+10	life	life	NOUN	NN	Number=Sing	9	obj	_	start_char=2390|end_char=2394
+11	more	more	ADJ	JJR	Degree=Cmp	9	advmod	_	start_char=2395|end_char=2399
+12	than	than	ADP	IN	_	13	case	_	start_char=2400|end_char=2404
+13	younger	young	ADJ	JJR	Degree=Cmp	11	obl	_	start_char=2405|end_char=2412
+14	comes	come	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=2413|end_char=2418
+15	true	true	ADJ	JJ	Degree=Pos	14	xcomp	_	start_char=2419|end_char=2423|SpaceAfter=No
+16	.	.	PUNCT	.	_	2	punct	_	start_char=2423|end_char=2424|SpaceAfter=No
+

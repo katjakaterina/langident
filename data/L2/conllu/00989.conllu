@@ -1,0 +1,468 @@
+# text = I agree with this statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=7
+3	with	with	ADP	IN	_	5	case	_	start_char=8|end_char=12
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=13|end_char=17
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=18|end_char=27|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=27|end_char=28
+
+# text = Some time companies do marketing of their products to get more profit.
+# sent_id = 1
+1	Some	some	DET	DT	_	2	det	_	start_char=29|end_char=33
+2	time	time	NOUN	NN	Number=Sing	4	obl:tmod	_	start_char=34|end_char=38
+3	companies	company	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=39|end_char=48
+4	do	do	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=49|end_char=51
+5	marketing	marketing	NOUN	NN	Number=Sing	4	obj	_	start_char=52|end_char=61
+6	of	of	ADP	IN	_	8	case	_	start_char=62|end_char=64
+7	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=65|end_char=70
+8	products	product	NOUN	NNS	Number=Plur	5	nmod	_	start_char=71|end_char=79
+9	to	to	PART	TO	_	10	mark	_	start_char=80|end_char=82
+10	get	get	VERB	VB	VerbForm=Inf	4	advcl	_	start_char=83|end_char=86
+11	more	more	ADJ	JJR	Degree=Cmp	12	amod	_	start_char=87|end_char=91
+12	profit	profit	NOUN	NN	Number=Sing	10	obj	_	start_char=92|end_char=98|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=98|end_char=99
+
+# text = I think not only some but most of thems do same.
+# sent_id = 2
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=100|end_char=101
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=102|end_char=107
+3	not	not	PART	RB	_	5	advmod	_	start_char=108|end_char=111
+4	only	only	ADV	RB	_	5	cc:preconj	_	start_char=112|end_char=116
+5	some	some	DET	DT	_	2	obj	_	start_char=117|end_char=121
+6	but	but	CCONJ	CC	_	10	cc	_	start_char=122|end_char=125
+7	most	most	ADJ	JJS	Degree=Sup	10	nsubj	_	start_char=126|end_char=130
+8	of	of	ADP	IN	_	9	case	_	start_char=131|end_char=133
+9	thems	thems	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	7	nmod	_	start_char=134|end_char=139
+10	do	do	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=140|end_char=142
+11	same	same	ADJ	JJ	Degree=Pos	10	obj	_	start_char=143|end_char=147|SpaceAfter=No
+12	.	.	PUNCT	.	_	2	punct	_	start_char=147|end_char=148
+
+# text = there are lots of reasons and examples available to support my claim.
+# sent_id = 3
+1	there	there	PRON	EX	_	2	expl	_	start_char=149|end_char=154
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=155|end_char=158
+3	lots	lot	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=159|end_char=163
+4	of	of	ADP	IN	_	5	case	_	start_char=164|end_char=166
+5	reasons	reason	NOUN	NNS	Number=Plur	3	nmod	_	start_char=167|end_char=174
+6	and	and	CCONJ	CC	_	7	cc	_	start_char=175|end_char=178
+7	examples	example	NOUN	NNS	Number=Plur	5	conj	_	start_char=179|end_char=187
+8	available	available	ADJ	JJ	Degree=Pos	5	amod	_	start_char=188|end_char=197
+9	to	to	PART	TO	_	10	mark	_	start_char=198|end_char=200
+10	support	support	VERB	VB	VerbForm=Inf	8	advcl	_	start_char=201|end_char=208
+11	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=209|end_char=211
+12	claim	claim	NOUN	NN	Number=Sing	10	obj	_	start_char=212|end_char=217|SpaceAfter=No
+13	.	.	PUNCT	.	_	2	punct	_	start_char=217|end_char=218
+
+# text = Lots of peoples are there who complains about products.
+# sent_id = 4
+1	Lots	lot	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=219|end_char=223
+2	of	of	ADP	IN	_	3	case	_	start_char=224|end_char=226
+3	peoples	people	NOUN	NNS	Number=Plur	1	nmod	_	start_char=227|end_char=234
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=235|end_char=238
+5	there	there	ADV	RB	PronType=Dem	0	root	_	start_char=239|end_char=244
+6	who	who	PRON	WP	PronType=Rel	7	nsubj	_	start_char=245|end_char=248
+7	complains	complain	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	start_char=249|end_char=258
+8	about	about	ADP	IN	_	9	case	_	start_char=259|end_char=264
+9	products	product	NOUN	NNS	Number=Plur	7	obl	_	start_char=265|end_char=273|SpaceAfter=No
+10	.	.	PUNCT	.	_	5	punct	_	start_char=273|end_char=274
+
+# text = they start using that product after viewing advertisements.
+# sent_id = 5
+1	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=275|end_char=279
+2	start	start	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=280|end_char=285
+3	using	use	VERB	VBG	VerbForm=Ger	2	xcomp	_	start_char=286|end_char=291
+4	that	that	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=292|end_char=296
+5	product	product	NOUN	NN	Number=Sing	3	obj	_	start_char=297|end_char=304
+6	after	after	SCONJ	IN	_	7	mark	_	start_char=305|end_char=310
+7	viewing	view	VERB	VBG	VerbForm=Ger	3	advcl	_	start_char=311|end_char=318
+8	advertisements	advertisement	NOUN	NNS	Number=Plur	7	obj	_	start_char=319|end_char=333|SpaceAfter=No
+9	.	.	PUNCT	.	_	2	punct	_	start_char=333|end_char=334|SpacesAfter=\n\t
+
+# text = I have a serious problem due to this.
+# sent_id = 6
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=336|end_char=337
+2	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=338|end_char=342
+3	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=343|end_char=344
+4	serious	serious	ADJ	JJ	Degree=Pos	5	amod	_	start_char=345|end_char=352
+5	problem	problem	NOUN	NN	Number=Sing	2	obj	_	start_char=353|end_char=360
+6	due	due	ADP	IN	_	8	case	_	start_char=361|end_char=364
+7	to	to	ADP	IN	_	6	fixed	_	start_char=365|end_char=367
+8	this	this	PRON	DT	Number=Sing|PronType=Dem	2	obl	_	start_char=368|end_char=372|SpaceAfter=No
+9	.	.	PUNCT	.	_	2	punct	_	start_char=372|end_char=373
+
+# text = When I used to stay in India at that time, on many TV channels they saw really very popular and attractive advertisment for shampoo.
+# sent_id = 7
+1	When	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=374|end_char=378
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=379|end_char=380
+3	used	use	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	17	advcl	_	start_char=381|end_char=385
+4	to	to	PART	TO	_	5	mark	_	start_char=386|end_char=388
+5	stay	stay	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=389|end_char=393
+6	in	in	ADP	IN	_	7	case	_	start_char=394|end_char=396
+7	India	India	PROPN	NNP	Number=Sing	5	obl	_	start_char=397|end_char=402
+8	at	at	ADP	IN	_	10	case	_	start_char=403|end_char=405
+9	that	that	DET	DT	Number=Sing|PronType=Dem	10	det	_	start_char=406|end_char=410
+10	time	time	NOUN	NN	Number=Sing	5	obl	_	start_char=411|end_char=415|SpaceAfter=No
+11	,	,	PUNCT	,	_	3	punct	_	start_char=415|end_char=416
+12	on	on	ADP	IN	_	15	case	_	start_char=417|end_char=419
+13	many	many	ADJ	JJ	Degree=Pos	15	amod	_	start_char=420|end_char=424
+14	TV	TV	NOUN	NN	Number=Sing	15	compound	_	start_char=425|end_char=427
+15	channels	channel	NOUN	NNS	Number=Plur	17	obl	_	start_char=428|end_char=436
+16	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	17	nsubj	_	start_char=437|end_char=441
+17	saw	see	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=442|end_char=445
+18	really	really	ADV	RB	_	20	advmod	_	start_char=446|end_char=452
+19	very	very	ADV	RB	_	20	advmod	_	start_char=453|end_char=457
+20	popular	popular	ADJ	JJ	Degree=Pos	23	amod	_	start_char=458|end_char=465
+21	and	and	CCONJ	CC	_	22	cc	_	start_char=466|end_char=469
+22	attractive	attractive	ADJ	JJ	Degree=Pos	20	conj	_	start_char=470|end_char=480
+23	advertisment	advertisment	NOUN	NN	Number=Sing	17	obj	_	start_char=481|end_char=493
+24	for	for	ADP	IN	_	25	case	_	start_char=494|end_char=497
+25	shampoo	shampoo	NOUN	NN	Number=Sing	23	nmod	_	start_char=498|end_char=505|SpaceAfter=No
+26	.	.	PUNCT	.	_	17	punct	_	start_char=505|end_char=506
+
+# text = It is like if you use this shampoo your hair will look like this man.
+# sent_id = 8
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=507|end_char=509
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=510|end_char=512
+3	like	like	SCONJ	IN	_	12	mark	_	start_char=513|end_char=517
+4	if	if	SCONJ	IN	_	6	mark	_	start_char=518|end_char=520
+5	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	6	nsubj	_	start_char=521|end_char=524
+6	use	use	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	12	advcl	_	start_char=525|end_char=528
+7	this	this	DET	DT	Number=Sing|PronType=Dem	8	det	_	start_char=529|end_char=533
+8	shampoo	shampoo	NOUN	NN	Number=Sing	6	obj	_	start_char=534|end_char=541
+9	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=542|end_char=546
+10	hair	hair	NOUN	NN	Number=Sing	12	nsubj	_	start_char=547|end_char=551
+11	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=552|end_char=556
+12	look	look	VERB	VB	VerbForm=Inf	0	root	_	start_char=557|end_char=561
+13	like	like	ADP	IN	_	15	case	_	start_char=562|end_char=566
+14	this	this	DET	DT	Number=Sing|PronType=Dem	15	det	_	start_char=567|end_char=571
+15	man	man	NOUN	NN	Number=Sing	12	obl	_	start_char=572|end_char=575|SpaceAfter=No
+16	.	.	PUNCT	.	_	3	punct	_	start_char=575|end_char=576
+
+# text = You can feel change in your hair with in few weeks.
+# sent_id = 9
+1	You	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=577|end_char=580
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=581|end_char=584
+3	feel	feel	VERB	VB	VerbForm=Inf	0	root	_	start_char=585|end_char=589
+4	change	change	NOUN	NN	Number=Sing	3	obj	_	start_char=590|end_char=596
+5	in	in	ADP	IN	_	7	case	_	start_char=597|end_char=599
+6	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=600|end_char=604
+7	hair	hair	NOUN	NN	Number=Sing	4	nmod	_	start_char=605|end_char=609
+8	with	with	ADP	IN	_	11	case	_	start_char=610|end_char=614
+9	in	in	ADP	IN	_	11	case	_	start_char=615|end_char=617
+10	few	few	ADJ	JJ	Degree=Pos	11	amod	_	start_char=618|end_char=621
+11	weeks	week	NOUN	NNS	Number=Plur	3	obl	_	start_char=622|end_char=627|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=627|end_char=628
+
+# text = So I attracted due to that and star using that product.
+# sent_id = 10
+1	So	so	ADV	RB	_	3	advmod	_	start_char=629|end_char=631
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=632|end_char=633
+3	attracted	attract	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=634|end_char=643
+4	due	due	ADP	IN	_	6	case	_	start_char=644|end_char=647
+5	to	to	ADP	IN	_	4	fixed	_	start_char=648|end_char=650
+6	that	that	PRON	DT	Number=Sing|PronType=Dem	3	obl	_	start_char=651|end_char=655
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=656|end_char=659
+8	star	star	NOUN	NN	Number=Sing	6	conj	_	start_char=660|end_char=664
+9	using	use	VERB	VBG	VerbForm=Ger	3	advcl	_	start_char=665|end_char=670
+10	that	that	DET	DT	Number=Sing|PronType=Dem	11	det	_	start_char=671|end_char=675
+11	product	product	NOUN	NN	Number=Sing	9	obj	_	start_char=676|end_char=683|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=683|end_char=684
+
+# text = And its true that I start feeling change in my hair.
+# sent_id = 11
+1	And	and	CCONJ	CC	_	4	cc	_	start_char=685|end_char=688
+2-3	its	_	_	_	_	_	_	_	start_char=689|end_char=692
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	expl	_	start_char=689|end_char=691
+3	s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=691|end_char=692
+4	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=693|end_char=697
+5	that	that	SCONJ	IN	_	7	mark	_	start_char=698|end_char=702
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=703|end_char=704
+7	start	start	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	csubj	_	start_char=705|end_char=710
+8	feeling	feel	VERB	VBG	VerbForm=Ger	7	xcomp	_	start_char=711|end_char=718
+9	change	change	NOUN	NN	Number=Sing	8	obj	_	start_char=719|end_char=725
+10	in	in	ADP	IN	_	12	case	_	start_char=726|end_char=728
+11	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=729|end_char=731
+12	hair	hair	NOUN	NN	Number=Sing	9	nmod	_	start_char=732|end_char=736|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=736|end_char=737
+
+# text = But instead of shining my hair, my hair start disapparing.
+# sent_id = 12
+1	But	but	CCONJ	CC	_	10	cc	_	start_char=738|end_char=741
+2	instead	instead	ADV	RB	_	4	mark	_	start_char=742|end_char=749
+3	of	of	SCONJ	IN	_	2	fixed	_	start_char=750|end_char=752
+4	shining	shine	VERB	VBG	VerbForm=Ger	10	advcl	_	start_char=753|end_char=760
+5	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=761|end_char=763
+6	hair	hair	NOUN	NN	Number=Sing	4	obj	_	start_char=764|end_char=768|SpaceAfter=No
+7	,	,	PUNCT	,	_	4	punct	_	start_char=768|end_char=769
+8	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=770|end_char=772
+9	hair	hair	NOUN	NN	Number=Sing	10	nsubj	_	start_char=773|end_char=777
+10	start	start	VERB	VBP	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=778|end_char=783
+11	disapparing	disappare	VERB	VBG	VerbForm=Ger	10	xcomp	_	start_char=784|end_char=795|SpaceAfter=No
+12	.	.	PUNCT	.	_	10	punct	_	start_char=795|end_char=796
+
+# text = Yes thats true that I have hair lose problem.
+# sent_id = 13
+1	Yes	yes	INTJ	UH	_	3	discourse	_	start_char=797|end_char=800
+2	thats	thats	ADV	RB	_	3	advmod	_	start_char=801|end_char=806
+3	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=807|end_char=811
+4	that	that	SCONJ	IN	_	6	mark	_	start_char=812|end_char=816
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=817|end_char=818
+6	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	ccomp	_	start_char=819|end_char=823
+7	hair	hair	NOUN	NN	Number=Sing	6	obj	_	start_char=824|end_char=828
+8	lose	lose	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=829|end_char=833
+9	problem	problem	NOUN	NN	Number=Sing	8	obj	_	start_char=834|end_char=841|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=841|end_char=842
+
+# text = Before I use that product I don't have that problem.
+# sent_id = 14
+1	Before	before	SCONJ	IN	_	3	mark	_	start_char=843|end_char=849
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=850|end_char=851
+3	use	use	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=852|end_char=855
+4	that	that	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=856|end_char=860
+5	product	product	NOUN	NN	Number=Sing	3	obj	_	start_char=861|end_char=868
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=869|end_char=870
+7-8	don't	_	_	_	_	_	_	_	start_char=871|end_char=876
+7	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=871|end_char=873
+8	n't	not	PART	RB	_	9	advmod	_	start_char=873|end_char=876
+9	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=877|end_char=881
+10	that	that	DET	DT	Number=Sing|PronType=Dem	11	det	_	start_char=882|end_char=886
+11	problem	problem	NOUN	NN	Number=Sing	9	obj	_	start_char=887|end_char=894|SpaceAfter=No
+12	.	.	PUNCT	.	_	9	punct	_	start_char=894|end_char=895
+
+# text = So I quit using that product any more, and start using what I used to use early.
+# sent_id = 15
+1	So	so	ADV	RB	_	3	advmod	_	start_char=896|end_char=898
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=899|end_char=900
+3	quit	quit	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=901|end_char=905
+4	using	use	VERB	VBG	VerbForm=Ger	3	xcomp	_	start_char=906|end_char=911
+5	that	that	DET	DT	Number=Sing|PronType=Dem	6	det	_	start_char=912|end_char=916
+6	product	product	NOUN	NN	Number=Sing	4	obj	_	start_char=917|end_char=924
+7	any	any	ADV	RB	_	8	advmod	_	start_char=925|end_char=928
+8	more	more	ADV	RBR	Degree=Cmp	4	advmod	_	start_char=929|end_char=933|SpaceAfter=No
+9	,	,	PUNCT	,	_	11	punct	_	start_char=933|end_char=934
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=935|end_char=938
+11	start	start	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=939|end_char=944
+12	using	use	VERB	VBG	VerbForm=Ger	11	xcomp	_	start_char=945|end_char=950
+13	what	what	PRON	WP	PronType=Rel	12	obj	_	start_char=951|end_char=955
+14	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	start_char=956|end_char=957
+15	used	use	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	13	acl:relcl	_	start_char=958|end_char=962
+16	to	to	PART	TO	_	17	mark	_	start_char=963|end_char=965
+17	use	use	VERB	VB	VerbForm=Inf	15	xcomp	_	start_char=966|end_char=969
+18	early	early	ADV	RB	Degree=Pos	17	advmod	_	start_char=970|end_char=975|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=975|end_char=976
+
+# text = But thats not end of my problem.
+# sent_id = 16
+1	But	but	CCONJ	CC	_	5	cc	_	start_char=977|end_char=980
+2-3	thats	_	_	_	_	_	_	_	start_char=981|end_char=986
+2	that	that	PRON	DT	Number=Sing|PronType=Dem	5	nsubj	_	start_char=981|end_char=985
+3	s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=985|end_char=986
+4	not	not	PART	RB	_	5	advmod	_	start_char=987|end_char=990
+5	end	end	NOUN	NN	Number=Sing	0	root	_	start_char=991|end_char=994
+6	of	of	ADP	IN	_	8	case	_	start_char=995|end_char=997
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=998|end_char=1000
+8	problem	problem	NOUN	NN	Number=Sing	5	nmod	_	start_char=1001|end_char=1008|SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	start_char=1008|end_char=1009
+
+# text = Even today aslo I am suffering with that problem.
+# sent_id = 17
+1	Even	even	ADV	RB	_	2	advmod	_	start_char=1010|end_char=1014
+2	today	today	NOUN	NN	Number=Sing	6	obl:tmod	_	start_char=1015|end_char=1020
+3	aslo	aslo	INTJ	UH	_	6	discourse	_	start_char=1021|end_char=1025
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=1026|end_char=1027
+5	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=1028|end_char=1030
+6	suffering	suffer	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1031|end_char=1040
+7	with	with	ADP	IN	_	9	case	_	start_char=1041|end_char=1045
+8	that	that	DET	DT	Number=Sing|PronType=Dem	9	det	_	start_char=1046|end_char=1050
+9	problem	problem	NOUN	NN	Number=Sing	6	obl	_	start_char=1051|end_char=1058|SpaceAfter=No
+10	.	.	PUNCT	.	_	6	punct	_	start_char=1058|end_char=1059
+
+# text = I had spent lots of money for maditation but I did not find any improvement in my hair.
+# sent_id = 18
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=1060|end_char=1061
+2	had	have	AUX	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	3	aux	_	start_char=1062|end_char=1065
+3	spent	spend	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=1066|end_char=1071
+4	lots	lot	NOUN	NNS	Number=Plur	3	obj	_	start_char=1072|end_char=1076
+5	of	of	ADP	IN	_	6	case	_	start_char=1077|end_char=1079
+6	money	money	NOUN	NN	Number=Sing	4	nmod	_	start_char=1080|end_char=1085
+7	for	for	ADP	IN	_	8	case	_	start_char=1086|end_char=1089
+8	maditation	maditation	NOUN	NN	Number=Sing	3	obl	_	start_char=1090|end_char=1100
+9	but	but	CCONJ	CC	_	13	cc	_	start_char=1101|end_char=1104
+10	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	start_char=1105|end_char=1106
+11	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	13	aux	_	start_char=1107|end_char=1110
+12	not	not	PART	RB	_	13	advmod	_	start_char=1111|end_char=1114
+13	find	find	VERB	VB	VerbForm=Inf	3	conj	_	start_char=1115|end_char=1119
+14	any	any	DET	DT	_	15	det	_	start_char=1120|end_char=1123
+15	improvement	improvement	NOUN	NN	Number=Sing	13	obj	_	start_char=1124|end_char=1135
+16	in	in	ADP	IN	_	18	case	_	start_char=1136|end_char=1138
+17	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	18	nmod:poss	_	start_char=1139|end_char=1141
+18	hair	hair	NOUN	NN	Number=Sing	15	nmod	_	start_char=1142|end_char=1146|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=1146|end_char=1147
+
+# text = But due to that madicines I have another side effect.
+# sent_id = 19
+1	But	but	CCONJ	CC	_	7	cc	_	start_char=1148|end_char=1151
+2	due	due	ADP	IN	_	5	case	_	start_char=1152|end_char=1155
+3	to	to	ADP	IN	_	2	fixed	_	start_char=1156|end_char=1158
+4	that	that	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=1159|end_char=1163
+5	madicines	madicine	NOUN	NNS	Number=Plur	7	obl	_	start_char=1164|end_char=1173
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=1174|end_char=1175
+7	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1176|end_char=1180
+8	another	another	DET	DT	_	10	det	_	start_char=1181|end_char=1188
+9	side	side	NOUN	NN	Number=Sing	10	compound	_	start_char=1189|end_char=1193
+10	effect	effect	NOUN	NN	Number=Sing	7	obj	_	start_char=1194|end_char=1200|SpaceAfter=No
+11	.	.	PUNCT	.	_	7	punct	_	start_char=1200|end_char=1201
+
+# text = Ohh God!
+# sent_id = 20
+1	Ohh	ohh	INTJ	UH	_	2	discourse	_	start_char=1202|end_char=1205
+2	God	God	PROPN	NNP	Number=Sing	0	root	_	start_char=1206|end_char=1209|SpaceAfter=No
+3	!	!	PUNCT	.	_	2	punct	_	start_char=1209|end_char=1210
+
+# text = I am really feel so bad.
+# sent_id = 21
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1211|end_char=1212
+2	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=1213|end_char=1215
+3	really	really	ADV	RB	_	4	advmod	_	start_char=1216|end_char=1222
+4	feel	feel	VERB	VB	VerbForm=Inf	0	root	_	start_char=1223|end_char=1227
+5	so	so	ADV	RB	_	6	advmod	_	start_char=1228|end_char=1230
+6	bad	bad	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=1231|end_char=1234|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=1234|end_char=1235
+
+# text = Not only that but now in the USA also I am affaried of trying new stuff.
+# sent_id = 22
+1	Not	not	PART	RB	_	3	advmod	_	start_char=1236|end_char=1239
+2	only	only	ADV	RB	_	3	advmod	_	start_char=1240|end_char=1244
+3	that	that	PRON	DT	Number=Sing|PronType=Dem	0	root	_	start_char=1245|end_char=1249
+4	but	but	CCONJ	CC	_	12	cc	_	start_char=1250|end_char=1253
+5	now	now	ADV	RB	_	12	advmod	_	start_char=1254|end_char=1257
+6	in	in	ADP	IN	_	8	case	_	start_char=1258|end_char=1260
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1261|end_char=1264
+8	USA	USA	PROPN	NNP	Number=Sing	12	obl	_	start_char=1265|end_char=1268
+9	also	also	ADV	RB	_	12	advmod	_	start_char=1269|end_char=1273
+10	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	start_char=1274|end_char=1275
+11	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=1276|end_char=1278
+12	affaried	affaried	ADJ	JJ	Degree=Pos	3	conj	_	start_char=1279|end_char=1287
+13	of	of	SCONJ	IN	_	14	mark	_	start_char=1288|end_char=1290
+14	trying	try	VERB	VBG	VerbForm=Ger	12	advcl	_	start_char=1291|end_char=1297
+15	new	new	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1298|end_char=1301
+16	stuff	stuff	NOUN	NN	Number=Sing	14	obj	_	start_char=1302|end_char=1307|SpaceAfter=No
+17	.	.	PUNCT	.	_	3	punct	_	start_char=1307|end_char=1308|SpacesAfter=\n
+
+# text = I think there must be some rules to make advertisements.
+# sent_id = 23
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1309|end_char=1310
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1311|end_char=1316
+3	there	there	PRON	EX	_	5	expl	_	start_char=1317|end_char=1322
+4	must	must	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1323|end_char=1327
+5	be	be	VERB	VB	VerbForm=Inf	2	ccomp	_	start_char=1328|end_char=1330
+6	some	some	DET	DT	_	7	det	_	start_char=1331|end_char=1335
+7	rules	rule	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1336|end_char=1341
+8	to	to	PART	TO	_	9	mark	_	start_char=1342|end_char=1344
+9	make	make	VERB	VB	VerbForm=Inf	7	acl	_	start_char=1345|end_char=1349
+10	advertisements	advertisement	NOUN	NNS	Number=Plur	9	obj	_	start_char=1350|end_char=1364|SpaceAfter=No
+11	.	.	PUNCT	.	_	2	punct	_	start_char=1364|end_char=1365
+
+# text = Like in advertisements companies must show what could be the side effects and how to take precations to use that product.
+# sent_id = 24
+1	Like	like	ADP	IN	_	3	case	_	start_char=1366|end_char=1370
+2	in	in	ADP	IN	_	3	case	_	start_char=1371|end_char=1373
+3	advertisements	advertisement	NOUN	NNS	Number=Plur	6	obl	_	start_char=1374|end_char=1388
+4	companies	company	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=1389|end_char=1398
+5	must	must	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1399|end_char=1403
+6	show	show	VERB	VB	VerbForm=Inf	0	root	_	start_char=1404|end_char=1408
+7	what	what	PRON	WP	PronType=Rel	6	obj	_	start_char=1409|end_char=1413
+8	could	could	AUX	MD	VerbForm=Fin	12	aux	_	start_char=1414|end_char=1419
+9	be	be	AUX	VB	VerbForm=Inf	12	cop	_	start_char=1420|end_char=1422
+10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=1423|end_char=1426
+11	side	side	NOUN	NN	Number=Sing	12	compound	_	start_char=1427|end_char=1431
+12	effects	effect	NOUN	NNS	Number=Plur	7	acl:relcl	_	start_char=1432|end_char=1439
+13	and	and	CCONJ	CC	_	16	cc	_	start_char=1440|end_char=1443
+14	how	how	ADV	WRB	PronType=Int	7	conj	_	start_char=1444|end_char=1447
+15	to	to	PART	TO	_	16	mark	_	start_char=1448|end_char=1450
+16	take	take	VERB	VB	VerbForm=Inf	14	acl	_	start_char=1451|end_char=1455
+17	precations	precation	NOUN	NNS	Number=Plur	16	obj	_	start_char=1456|end_char=1466
+18	to	to	PART	TO	_	19	mark	_	start_char=1467|end_char=1469
+19	use	use	VERB	VB	VerbForm=Inf	16	advcl	_	start_char=1470|end_char=1473
+20	that	that	DET	DT	Number=Sing|PronType=Dem	21	det	_	start_char=1474|end_char=1478
+21	product	product	NOUN	NN	Number=Sing	19	obj	_	start_char=1479|end_char=1486|SpaceAfter=No
+22	.	.	PUNCT	.	_	6	punct	_	start_char=1486|end_char=1487
+
+# text = In my case its okay, but I had seen lots of people who are suffering from serious problems just due to much more good advertisements then actually they are.
+# sent_id = 25
+1	In	in	ADP	IN	_	3	case	_	start_char=1488|end_char=1490
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=1491|end_char=1493
+3	case	case	NOUN	NN	Number=Sing	5	obl	_	start_char=1494|end_char=1498
+4	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=1499|end_char=1502
+5	okay	okay	ADJ	JJ	Degree=Pos	0	root	_	start_char=1503|end_char=1507|SpaceAfter=No
+6	,	,	PUNCT	,	_	10	punct	_	start_char=1507|end_char=1508
+7	but	but	CCONJ	CC	_	10	cc	_	start_char=1509|end_char=1512
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	start_char=1513|end_char=1514
+9	had	have	AUX	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	10	aux	_	start_char=1515|end_char=1518
+10	seen	see	VERB	VBN	Tense=Past|VerbForm=Part	5	conj	_	start_char=1519|end_char=1523
+11	lots	lot	NOUN	NNS	Number=Plur	10	obj	_	start_char=1524|end_char=1528
+12	of	of	ADP	IN	_	13	case	_	start_char=1529|end_char=1531
+13	people	person	NOUN	NNS	Number=Plur	11	nmod	_	start_char=1532|end_char=1538
+14	who	who	PRON	WP	PronType=Rel	16	nsubj	_	start_char=1539|end_char=1542
+15	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	aux	_	start_char=1543|end_char=1546
+16	suffering	suffer	VERB	VBG	Tense=Pres|VerbForm=Part	13	acl:relcl	_	start_char=1547|end_char=1556
+17	from	from	ADP	IN	_	19	case	_	start_char=1557|end_char=1561
+18	serious	serious	ADJ	JJ	Degree=Pos	19	amod	_	start_char=1562|end_char=1569
+19	problems	problem	NOUN	NNS	Number=Plur	16	obl	_	start_char=1570|end_char=1578
+20	just	just	ADV	RB	_	26	advmod	_	start_char=1579|end_char=1583
+21	due	due	ADP	IN	_	26	case	_	start_char=1584|end_char=1587
+22	to	to	ADP	IN	_	21	fixed	_	start_char=1588|end_char=1590
+23	much	much	ADV	RB	_	24	advmod	_	start_char=1591|end_char=1595
+24	more	more	ADV	RBR	Degree=Cmp	25	advmod	_	start_char=1596|end_char=1600
+25	good	good	ADJ	JJ	Degree=Pos	26	amod	_	start_char=1601|end_char=1605
+26	advertisements	advertisement	NOUN	NNS	Number=Plur	16	obl	_	start_char=1606|end_char=1620
+27	then	then	ADV	RB	PronType=Dem	30	advmod	_	start_char=1621|end_char=1625
+28	actually	actually	ADV	RB	_	30	advmod	_	start_char=1626|end_char=1634
+29	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	30	nsubj	_	start_char=1635|end_char=1639
+30	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	parataxis	_	start_char=1640|end_char=1643|SpaceAfter=No
+31	.	.	PUNCT	.	_	5	punct	_	start_char=1643|end_char=1644
+
+# text = According to my view point government must pass a law that companies must have to show truth in advertisements insted of imagnary things.
+# sent_id = 26
+1	According	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	5	case	_	start_char=1645|end_char=1654
+2	to	to	ADP	IN	_	1	fixed	_	start_char=1655|end_char=1657
+3	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	5	nmod:poss	_	start_char=1658|end_char=1660
+4	view	view	NOUN	NN	Number=Sing	5	compound	_	start_char=1661|end_char=1665
+5	point	point	NOUN	NN	Number=Sing	8	obl	_	start_char=1666|end_char=1671
+6	government	government	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1672|end_char=1682
+7	must	must	AUX	MD	VerbForm=Fin	8	aux	_	start_char=1683|end_char=1687
+8	pass	pass	VERB	VB	VerbForm=Inf	0	root	_	start_char=1688|end_char=1692
+9	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=1693|end_char=1694
+10	law	law	NOUN	NN	Number=Sing	8	obj	_	start_char=1695|end_char=1698
+11	that	that	PRON	WDT	PronType=Rel	14	mark	_	start_char=1699|end_char=1703
+12	companies	company	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=1704|end_char=1713
+13	must	must	AUX	MD	VerbForm=Fin	14	aux	_	start_char=1714|end_char=1718
+14	have	have	VERB	VB	VerbForm=Inf	10	acl	_	start_char=1719|end_char=1723
+15	to	to	PART	TO	_	16	mark	_	start_char=1724|end_char=1726
+16	show	show	VERB	VB	VerbForm=Inf	14	xcomp	_	start_char=1727|end_char=1731
+17	truth	truth	NOUN	NN	Number=Sing	16	obj	_	start_char=1732|end_char=1737
+18	in	in	ADP	IN	_	19	case	_	start_char=1738|end_char=1740
+19	advertisements	advertisement	NOUN	NNS	Number=Plur	16	obl	_	start_char=1741|end_char=1755
+20	insted	insted	ADJ	JJ	Degree=Pos	19	amod	_	start_char=1756|end_char=1762
+21	of	of	ADP	IN	_	23	case	_	start_char=1763|end_char=1765
+22	imagnary	imagnary	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1766|end_char=1774
+23	things	thing	NOUN	NNS	Number=Plur	20	obl	_	start_char=1775|end_char=1781|SpaceAfter=No
+24	.	.	PUNCT	.	_	8	punct	_	start_char=1781|end_char=1782
+
+# text = Let people live in real world and not in just imagnary world.
+# sent_id = 27
+1	Let	let	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=1783|end_char=1786
+2	people	person	NOUN	NNS	Number=Plur	1	obj	_	start_char=1787|end_char=1793
+3	live	live	VERB	VB	VerbForm=Inf	1	xcomp	_	start_char=1794|end_char=1798
+4	in	in	ADP	IN	_	6	case	_	start_char=1799|end_char=1801
+5	real	real	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1802|end_char=1806
+6	world	world	NOUN	NN	Number=Sing	3	obl	_	start_char=1807|end_char=1812
+7	and	and	CCONJ	CC	_	12	cc	_	start_char=1813|end_char=1816
+8	not	not	PART	RB	_	12	advmod	_	start_char=1817|end_char=1820
+9	in	in	ADP	IN	_	12	case	_	start_char=1821|end_char=1823
+10	just	just	ADV	RB	_	12	advmod	_	start_char=1824|end_char=1828
+11	imagnary	imagnary	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1829|end_char=1837
+12	world	world	NOUN	NN	Number=Sing	6	conj	_	start_char=1838|end_char=1843|SpaceAfter=No
+13	.	.	PUNCT	.	_	1	punct	_	start_char=1843|end_char=1844|SpaceAfter=No
+

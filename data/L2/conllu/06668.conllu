@@ -1,0 +1,82 @@
+# text = I disagree.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=10|SpaceAfter=No
+3	.	.	PUNCT	.	_	2	punct	_	start_char=10|end_char=11
+
+# text = But both of them need.
+# sent_id = 1
+1	But	but	CCONJ	CC	_	5	cc	_	start_char=12|end_char=15
+2	both	both	DET	DT	_	5	nsubj	_	start_char=16|end_char=20
+3	of	of	ADP	IN	_	4	case	_	start_char=21|end_char=23
+4	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	2	nmod	_	start_char=24|end_char=28
+5	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=29|end_char=33|SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	start_char=33|end_char=34
+
+# text = Because to have broad knowledge of many academic subjects is basic, and to specialize in one specific subject is is personality knowlege.
+# sent_id = 2
+1	Because	because	SCONJ	IN	_	11	mark	_	start_char=35|end_char=42
+2	to	to	PART	TO	_	3	mark	_	start_char=43|end_char=45
+3	have	have	VERB	VB	VerbForm=Inf	11	csubj	_	start_char=46|end_char=50
+4	broad	broad	ADJ	JJ	Degree=Pos	5	amod	_	start_char=51|end_char=56
+5	knowledge	knowledge	NOUN	NN	Number=Sing	3	obj	_	start_char=57|end_char=66
+6	of	of	ADP	IN	_	9	case	_	start_char=67|end_char=69
+7	many	many	ADJ	JJ	Degree=Pos	9	amod	_	start_char=70|end_char=74
+8	academic	academic	ADJ	JJ	Degree=Pos	9	amod	_	start_char=75|end_char=83
+9	subjects	subject	NOUN	NNS	Number=Plur	5	nmod	_	start_char=84|end_char=92
+10	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=93|end_char=95
+11	basic	basic	ADJ	JJ	Degree=Pos	0	root	_	start_char=96|end_char=101|SpaceAfter=No
+12	,	,	PUNCT	,	_	23	punct	_	start_char=101|end_char=102
+13	and	and	CCONJ	CC	_	23	cc	_	start_char=103|end_char=106
+14	to	to	PART	TO	_	15	mark	_	start_char=107|end_char=109
+15	specialize	specialize	VERB	VB	VerbForm=Inf	23	csubj	_	start_char=110|end_char=120
+16	in	in	ADP	IN	_	19	case	_	start_char=121|end_char=123
+17	one	one	NUM	CD	NumForm=Word|NumType=Card	19	nummod	_	start_char=124|end_char=127
+18	specific	specific	ADJ	JJ	Degree=Pos	19	amod	_	start_char=128|end_char=136
+19	subject	subject	NOUN	NN	Number=Sing	15	obl	_	start_char=137|end_char=144
+20	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	start_char=145|end_char=147
+21	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	start_char=148|end_char=150
+22	personality	personality	NOUN	NN	Number=Sing	23	compound	_	start_char=151|end_char=162
+23	knowlege	knowlege	NOUN	NN	Number=Sing	11	conj	_	start_char=163|end_char=171|SpaceAfter=No
+24	.	.	PUNCT	.	_	11	punct	_	start_char=171|end_char=172
+
+# text = These are different.
+# sent_id = 3
+1	These	this	PRON	DT	Number=Plur|PronType=Dem	3	nsubj	_	start_char=173|end_char=178
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=179|end_char=182
+3	different	different	ADJ	JJ	Degree=Pos	0	root	_	start_char=183|end_char=192|SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	start_char=192|end_char=193
+
+# text = So if you want to become a person, you should grow to specialize in one specific subject.
+# sent_id = 4
+1	So	so	ADV	RB	_	12	advmod	_	start_char=194|end_char=196
+2	if	if	SCONJ	IN	_	4	mark	_	start_char=197|end_char=199
+3	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	4	nsubj	_	start_char=200|end_char=203
+4	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	12	advcl	_	start_char=204|end_char=208
+5	to	to	PART	TO	_	6	mark	_	start_char=209|end_char=211
+6	become	become	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=212|end_char=218
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=219|end_char=220
+8	person	person	NOUN	NN	Number=Sing	6	xcomp	_	start_char=221|end_char=227|SpaceAfter=No
+9	,	,	PUNCT	,	_	4	punct	_	start_char=227|end_char=228
+10	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	12	nsubj	_	start_char=229|end_char=232
+11	should	should	AUX	MD	VerbForm=Fin	12	aux	_	start_char=233|end_char=239
+12	grow	grow	VERB	VB	VerbForm=Inf	0	root	_	start_char=240|end_char=244
+13	to	to	PART	TO	_	14	mark	_	start_char=245|end_char=247
+14	specialize	specialize	VERB	VB	VerbForm=Inf	12	xcomp	_	start_char=248|end_char=258
+15	in	in	ADP	IN	_	18	case	_	start_char=259|end_char=261
+16	one	one	NUM	CD	NumForm=Word|NumType=Card	18	nummod	_	start_char=262|end_char=265
+17	specific	specific	ADJ	JJ	Degree=Pos	18	amod	_	start_char=266|end_char=274
+18	subject	subject	NOUN	NN	Number=Sing	14	obl	_	start_char=275|end_char=282|SpaceAfter=No
+19	.	.	PUNCT	.	_	12	punct	_	start_char=282|end_char=283
+
+# text = It means you have a special life.
+# sent_id = 5
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=284|end_char=286
+2	means	mean	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=287|end_char=292
+3	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	4	nsubj	_	start_char=293|end_char=296
+4	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=297|end_char=301
+5	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=302|end_char=303
+6	special	special	ADJ	JJ	Degree=Pos	7	amod	_	start_char=304|end_char=311
+7	life	life	NOUN	NN	Number=Sing	4	obj	_	start_char=312|end_char=316|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=316|end_char=317|SpaceAfter=No
+

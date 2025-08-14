@@ -1,0 +1,369 @@
+# text = There are many cars used today.
+# sent_id = 0
+1	There	there	PRON	EX	_	2	expl	_	start_char=1|end_char=6|SpacesBefore=\t
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=7|end_char=10
+3	many	many	ADJ	JJ	Degree=Pos	4	amod	_	start_char=11|end_char=15
+4	cars	car	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=16|end_char=20
+5	used	use	VERB	VBN	Tense=Past|VerbForm=Part	4	acl	_	start_char=21|end_char=25
+6	today	today	NOUN	NN	Number=Sing	5	obl:tmod	_	start_char=26|end_char=31|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=31|end_char=32
+
+# text = I believe that there will be fewer cars in twenty years.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=33|end_char=34
+2	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=35|end_char=42
+3	that	that	SCONJ	IN	_	6	mark	_	start_char=43|end_char=47
+4	there	there	PRON	EX	_	6	expl	_	start_char=48|end_char=53
+5	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=54|end_char=58
+6	be	be	VERB	VB	VerbForm=Inf	2	ccomp	_	start_char=59|end_char=61
+7	fewer	few	ADJ	JJR	Degree=Cmp	8	amod	_	start_char=62|end_char=67
+8	cars	car	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=68|end_char=72
+9	in	in	ADP	IN	_	11	case	_	start_char=73|end_char=75
+10	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	11	nummod	_	start_char=76|end_char=82
+11	years	year	NOUN	NNS	Number=Plur	6	obl	_	start_char=83|end_char=88|SpaceAfter=No
+12	.	.	PUNCT	.	_	2	punct	_	start_char=88|end_char=89|SpacesAfter=\s\n\t
+
+# text = The first reason that there will be fewer cars in twenty years is that the pollution issue is highly concerned by people.
+# sent_id = 2
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=92|end_char=95
+2	first	first	ADJ	JJ	Degree=Pos|NumType=Ord	3	amod	_	start_char=96|end_char=101
+3	reason	reason	NOUN	NN	Number=Sing	20	nsubj:outer	_	start_char=102|end_char=108
+4	that	that	SCONJ	IN	_	7	mark	_	start_char=109|end_char=113
+5	there	there	PRON	EX	_	7	expl	_	start_char=114|end_char=119
+6	will	will	AUX	MD	VerbForm=Fin	7	aux	_	start_char=120|end_char=124
+7	be	be	VERB	VB	VerbForm=Inf	3	acl	_	start_char=125|end_char=127
+8	fewer	few	ADJ	JJR	Degree=Cmp	9	amod	_	start_char=128|end_char=133
+9	cars	car	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=134|end_char=138
+10	in	in	ADP	IN	_	12	case	_	start_char=139|end_char=141
+11	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	12	nummod	_	start_char=142|end_char=148
+12	years	year	NOUN	NNS	Number=Plur	7	obl	_	start_char=149|end_char=154
+13	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	start_char=155|end_char=157
+14	that	that	SCONJ	IN	_	20	mark	_	start_char=158|end_char=162
+15	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=163|end_char=166
+16	pollution	pollution	NOUN	NN	Number=Sing	17	compound	_	start_char=167|end_char=176
+17	issue	issue	NOUN	NN	Number=Sing	20	nsubj	_	start_char=177|end_char=182
+18	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	start_char=183|end_char=185
+19	highly	highly	ADV	RB	_	20	advmod	_	start_char=186|end_char=192
+20	concerned	concerned	ADJ	JJ	Degree=Pos	0	root	_	start_char=193|end_char=202
+21	by	by	ADP	IN	_	22	case	_	start_char=203|end_char=205
+22	people	person	NOUN	NNS	Number=Plur	20	obl	_	start_char=206|end_char=212|SpaceAfter=No
+23	.	.	PUNCT	.	_	20	punct	_	start_char=212|end_char=213
+
+# text = Organizations are now devote to raise people's caoncern of the pollusion problem.
+# sent_id = 3
+1	Organizations	organization	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=214|end_char=227
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=228|end_char=231
+3	now	now	ADV	RB	_	4	advmod	_	start_char=232|end_char=235
+4	devote	devote	VERB	VB	VerbForm=Inf	0	root	_	start_char=236|end_char=242
+5	to	to	PART	TO	_	6	mark	_	start_char=243|end_char=245
+6	raise	raise	VERB	VB	VerbForm=Inf	4	advcl	_	start_char=246|end_char=251
+7-8	people's	_	_	_	_	_	_	_	start_char=252|end_char=260
+7	people	person	NOUN	NNS	Number=Plur	9	nmod:poss	_	start_char=252|end_char=258
+8	's	's	PART	POS	_	7	case	_	start_char=258|end_char=260
+9	caoncern	caoncern	NOUN	NN	Number=Sing	6	obj	_	start_char=261|end_char=269
+10	of	of	ADP	IN	_	13	case	_	start_char=270|end_char=272
+11	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=273|end_char=276
+12	pollusion	pollusion	NOUN	NN	Number=Sing	13	compound	_	start_char=277|end_char=286
+13	problem	problem	NOUN	NN	Number=Sing	9	nmod	_	start_char=287|end_char=294|SpaceAfter=No
+14	.	.	PUNCT	.	_	4	punct	_	start_char=294|end_char=295
+
+# text = Particles produced by cars are one of the main source of aair pollution.
+# sent_id = 4
+1	Particles	particle	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=296|end_char=305
+2	produced	produce	VERB	VBN	Tense=Past|VerbForm=Part	1	acl	_	start_char=306|end_char=314
+3	by	by	ADP	IN	_	4	case	_	start_char=315|end_char=317
+4	cars	car	NOUN	NNS	Number=Plur	2	obl	_	start_char=318|end_char=322
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=323|end_char=326
+6	one	one	NUM	CD	NumForm=Word|NumType=Card	0	root	_	start_char=327|end_char=330
+7	of	of	ADP	IN	_	10	case	_	start_char=331|end_char=333
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=334|end_char=337
+9	main	main	ADJ	JJ	Degree=Pos	10	amod	_	start_char=338|end_char=342
+10	source	source	NOUN	NN	Number=Sing	6	nmod	_	start_char=343|end_char=349
+11	of	of	ADP	IN	_	13	case	_	start_char=350|end_char=352
+12	aair	aair	NOUN	NN	Number=Sing	13	compound	_	start_char=353|end_char=357
+13	pollution	pollution	NOUN	NN	Number=Sing	10	nmod	_	start_char=358|end_char=367|SpaceAfter=No
+14	.	.	PUNCT	.	_	6	punct	_	start_char=367|end_char=368
+
+# text = As the air pollutant will harm human beings and people are concern their health, they take the pollution problem serious.
+# sent_id = 5
+1	As	as	SCONJ	IN	_	6	mark	_	start_char=369|end_char=371
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=372|end_char=375
+3	air	air	NOUN	NN	Number=Sing	4	compound	_	start_char=376|end_char=379
+4	pollutant	pollutant	NOUN	NN	Number=Sing	6	nsubj	_	start_char=380|end_char=389
+5	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=390|end_char=394
+6	harm	harm	VERB	VB	VerbForm=Inf	17	advcl	_	start_char=395|end_char=399
+7	human	human	ADJ	JJ	Degree=Pos	8	amod	_	start_char=400|end_char=405
+8	beings	being	NOUN	NNS	Number=Plur	6	obj	_	start_char=406|end_char=412
+9	and	and	CCONJ	CC	_	12	cc	_	start_char=413|end_char=416
+10	people	person	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=417|end_char=423
+11	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=424|end_char=427
+12	concern	concern	ADJ	JJ	Degree=Pos	6	conj	_	start_char=428|end_char=435
+13	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=436|end_char=441
+14	health	health	NOUN	NN	Number=Sing	12	obj	_	start_char=442|end_char=448|SpaceAfter=No
+15	,	,	PUNCT	,	_	6	punct	_	start_char=448|end_char=449
+16	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	17	nsubj	_	start_char=450|end_char=454
+17	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=455|end_char=459
+18	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=460|end_char=463
+19	pollution	pollution	NOUN	NN	Number=Sing	20	compound	_	start_char=464|end_char=473
+20	problem	problem	NOUN	NN	Number=Sing	17	obj	_	start_char=474|end_char=481
+21	serious	serious	ADJ	JJ	Degree=Pos	17	xcomp	_	start_char=482|end_char=489|SpaceAfter=No
+22	.	.	PUNCT	.	_	17	punct	_	start_char=489|end_char=490
+
+# text = In order to tackle the problem, people will no longer use private cars to travel, but use public transport instead.
+# sent_id = 6
+1	In	in	SCONJ	IN	_	4	mark	_	start_char=491|end_char=493
+2	order	order	NOUN	NN	Number=Sing	1	fixed	_	start_char=494|end_char=499
+3	to	to	PART	TO	_	4	mark	_	start_char=500|end_char=502
+4	tackle	tackle	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=503|end_char=509
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=510|end_char=513
+6	problem	problem	NOUN	NN	Number=Sing	4	obj	_	start_char=514|end_char=521|SpaceAfter=No
+7	,	,	PUNCT	,	_	4	punct	_	start_char=521|end_char=522
+8	people	person	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=523|end_char=529
+9	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=530|end_char=534
+10	no	no	ADV	RB	_	11	advmod	_	start_char=535|end_char=537
+11	longer	long	ADV	RBR	Degree=Cmp	12	advmod	_	start_char=538|end_char=544
+12	use	use	VERB	VB	VerbForm=Inf	0	root	_	start_char=545|end_char=548|SpacesAfter=\s\s
+13	private	private	ADJ	JJ	Degree=Pos	14	amod	_	start_char=550|end_char=557
+14	cars	car	NOUN	NNS	Number=Plur	12	obj	_	start_char=558|end_char=562
+15	to	to	PART	TO	_	16	mark	_	start_char=563|end_char=565
+16	travel	travel	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=566|end_char=572|SpaceAfter=No
+17	,	,	PUNCT	,	_	19	punct	_	start_char=572|end_char=573
+18	but	but	CCONJ	CC	_	19	cc	_	start_char=574|end_char=577
+19	use	use	VERB	VB	VerbForm=Inf	12	conj	_	start_char=578|end_char=581
+20	public	public	ADJ	JJ	Degree=Pos	21	amod	_	start_char=582|end_char=588
+21	transport	transport	NOUN	NN	Number=Sing	19	obj	_	start_char=589|end_char=598
+22	instead	instead	ADV	RB	_	19	advmod	_	start_char=599|end_char=606|SpaceAfter=No
+23	.	.	PUNCT	.	_	12	punct	_	start_char=606|end_char=607
+
+# text = Travel by public transports are more environmental friendly, therefore, fewer private cars will be used.
+# sent_id = 7
+1	Travel	travel	NOUN	NN	Number=Sing	8	nsubj	_	start_char=608|end_char=614
+2	by	by	ADP	IN	_	4	case	_	start_char=615|end_char=617
+3	public	public	ADJ	JJ	Degree=Pos	4	amod	_	start_char=618|end_char=624
+4	transports	transport	NOUN	NNS	Number=Plur	1	nmod	_	start_char=625|end_char=635
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=636|end_char=639
+6	more	more	ADV	RBR	Degree=Cmp	8	advmod	_	start_char=640|end_char=644
+7	environmental	environmental	ADJ	JJ	Degree=Pos	8	amod	_	start_char=645|end_char=658
+8	friendly	friendly	ADJ	JJ	Degree=Pos	0	root	_	start_char=659|end_char=667|SpaceAfter=No
+9	,	,	PUNCT	,	_	8	punct	_	start_char=667|end_char=668
+10	therefore	therefore	ADV	RB	_	17	advmod	_	start_char=669|end_char=678|SpaceAfter=No
+11	,	,	PUNCT	,	_	10	punct	_	start_char=678|end_char=679
+12	fewer	few	ADJ	JJR	Degree=Cmp	14	amod	_	start_char=680|end_char=685
+13	private	private	ADJ	JJ	Degree=Pos	14	amod	_	start_char=686|end_char=693
+14	cars	car	NOUN	NNS	Number=Plur	17	nsubj:pass	_	start_char=694|end_char=698
+15	will	will	AUX	MD	VerbForm=Fin	17	aux	_	start_char=699|end_char=703
+16	be	be	AUX	VB	VerbForm=Inf	17	aux:pass	_	start_char=704|end_char=706
+17	used	use	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	8	parataxis	_	start_char=707|end_char=711|SpaceAfter=No
+18	.	.	PUNCT	.	_	8	punct	_	start_char=711|end_char=712
+
+# text = As people become more concern about the environment, the number of cars will decrease in the twenty years.
+# sent_id = 8
+1	As	as	SCONJ	IN	_	3	mark	_	start_char=713|end_char=715
+2	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=716|end_char=722
+3	become	become	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	start_char=723|end_char=729
+4	more	more	ADJ	JJR	Degree=Cmp	5	amod	_	start_char=730|end_char=734
+5	concern	concern	NOUN	NN	Number=Sing	3	xcomp	_	start_char=735|end_char=742
+6	about	about	ADP	IN	_	8	case	_	start_char=743|end_char=748
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=749|end_char=752
+8	environment	environment	NOUN	NN	Number=Sing	5	nmod	_	start_char=753|end_char=764|SpaceAfter=No
+9	,	,	PUNCT	,	_	15	punct	_	start_char=764|end_char=765
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=766|end_char=769
+11	number	number	NOUN	NN	Number=Sing	15	nsubj	_	start_char=770|end_char=776
+12	of	of	ADP	IN	_	13	case	_	start_char=777|end_char=779
+13	cars	car	NOUN	NNS	Number=Plur	11	nmod	_	start_char=780|end_char=784
+14	will	will	AUX	MD	VerbForm=Fin	15	aux	_	start_char=785|end_char=789
+15	decrease	decrease	VERB	VB	VerbForm=Inf	0	root	_	start_char=790|end_char=798
+16	in	in	ADP	IN	_	19	case	_	start_char=799|end_char=801
+17	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=802|end_char=805
+18	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	19	nummod	_	start_char=806|end_char=812
+19	years	year	NOUN	NNS	Number=Plur	15	obl	_	start_char=813|end_char=818|SpaceAfter=No
+20	.	.	PUNCT	.	_	15	punct	_	start_char=818|end_char=819|SpacesAfter=\n\t
+
+# text = Additionally, the technology progess very fast nowadays.
+# sent_id = 9
+1	Additionally	additionally	ADV	RB	_	5	advmod	_	start_char=821|end_char=833|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=833|end_char=834
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=835|end_char=838
+4	technology	technology	NOUN	NN	Number=Sing	5	compound	_	start_char=839|end_char=849
+5	progess	progess	NOUN	NN	Number=Sing	0	root	_	start_char=850|end_char=857
+6	very	very	ADV	RB	_	7	advmod	_	start_char=858|end_char=862
+7	fast	fast	ADV	RB	Degree=Pos	5	advmod	_	start_char=863|end_char=867
+8	nowadays	nowadays	ADV	RB	_	5	advmod	_	start_char=868|end_char=876|SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	start_char=876|end_char=877
+
+# text = Public transports can have high speeds and can will not take too much time for people to travel from one place to another.
+# sent_id = 10
+1	Public	Public	ADJ	JJ	Degree=Pos	2	amod	_	start_char=878|end_char=884
+2	transports	transport	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=885|end_char=895
+3	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=896|end_char=899
+4	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=900|end_char=904
+5	high	high	ADJ	JJ	Degree=Pos	6	amod	_	start_char=905|end_char=909
+6	speeds	speed	NOUN	NNS	Number=Plur	4	obj	_	start_char=910|end_char=916
+7	and	and	CCONJ	CC	_	11	cc	_	start_char=917|end_char=920
+8	can	can	AUX	MD	VerbForm=Fin	11	aux	_	start_char=921|end_char=924
+9	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=925|end_char=929
+10	not	not	PART	RB	_	11	advmod	_	start_char=930|end_char=933
+11	take	take	VERB	VB	VerbForm=Inf	4	conj	_	start_char=934|end_char=938
+12	too	too	ADV	RB	_	13	advmod	_	start_char=939|end_char=942
+13	much	much	ADJ	JJ	Degree=Pos	14	amod	_	start_char=943|end_char=947
+14	time	time	NOUN	NN	Number=Sing	11	obj	_	start_char=948|end_char=952
+15	for	for	SCONJ	IN	_	18	mark	_	start_char=953|end_char=956
+16	people	person	NOUN	NNS	Number=Plur	18	nsubj	_	start_char=957|end_char=963
+17	to	to	PART	TO	_	18	mark	_	start_char=964|end_char=966
+18	travel	travel	VERB	VB	VerbForm=Inf	14	acl	_	start_char=967|end_char=973
+19	from	from	ADP	IN	_	21	case	_	start_char=974|end_char=978
+20	one	one	NUM	CD	NumForm=Word|NumType=Card	21	nummod	_	start_char=979|end_char=982
+21	place	place	NOUN	NN	Number=Sing	18	obl	_	start_char=983|end_char=988
+22	to	to	ADP	IN	_	23	case	_	start_char=989|end_char=991
+23	another	another	DET	DT	_	18	obl	_	start_char=992|end_char=999|SpaceAfter=No
+24	.	.	PUNCT	.	_	4	punct	_	start_char=999|end_char=1000
+
+# text = The time needed to travel by public transports will not differs to time needed to travel by private cars in twenty years.
+# sent_id = 11
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1001|end_char=1004
+2	time	time	NOUN	NN	Number=Sing	11	nsubj	_	start_char=1005|end_char=1009
+3	needed	need	VERB	VBN	Tense=Past|VerbForm=Part	2	acl	_	start_char=1010|end_char=1016
+4	to	to	PART	TO	_	5	mark	_	start_char=1017|end_char=1019
+5	travel	travel	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=1020|end_char=1026
+6	by	by	ADP	IN	_	8	case	_	start_char=1027|end_char=1029
+7	public	public	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1030|end_char=1036
+8	transports	transport	NOUN	NNS	Number=Plur	5	obl	_	start_char=1037|end_char=1047
+9	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=1048|end_char=1052
+10	not	not	PART	RB	_	11	advmod	_	start_char=1053|end_char=1056
+11	differs	differ	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1057|end_char=1064
+12	to	to	ADP	IN	_	13	case	_	start_char=1065|end_char=1067
+13	time	time	NOUN	NN	Number=Sing	11	obl	_	start_char=1068|end_char=1072
+14	needed	need	VERB	VBN	Tense=Past|VerbForm=Part	13	acl	_	start_char=1073|end_char=1079
+15	to	to	PART	TO	_	16	mark	_	start_char=1080|end_char=1082
+16	travel	travel	VERB	VB	VerbForm=Inf	14	xcomp	_	start_char=1083|end_char=1089
+17	by	by	ADP	IN	_	19	case	_	start_char=1090|end_char=1092
+18	private	private	ADJ	JJ	Degree=Pos	19	amod	_	start_char=1093|end_char=1100
+19	cars	car	NOUN	NNS	Number=Plur	16	obl	_	start_char=1101|end_char=1105
+20	in	in	ADP	IN	_	22	case	_	start_char=1106|end_char=1108
+21	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	22	nummod	_	start_char=1109|end_char=1115
+22	years	year	NOUN	NNS	Number=Plur	16	obl	_	start_char=1116|end_char=1121|SpaceAfter=No
+23	.	.	PUNCT	.	_	11	punct	_	start_char=1121|end_char=1122
+
+# text = And the transport network will be more well developed as time past.
+# sent_id = 12
+1	And	and	CCONJ	CC	_	9	cc	_	start_char=1123|end_char=1126
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1127|end_char=1130
+3	transport	transport	NOUN	NN	Number=Sing	4	compound	_	start_char=1131|end_char=1140
+4	network	network	NOUN	NN	Number=Sing	9	nsubj:pass	_	start_char=1141|end_char=1148
+5	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=1149|end_char=1153
+6	be	be	AUX	VB	VerbForm=Inf	9	aux:pass	_	start_char=1154|end_char=1156
+7	more	more	ADV	RBR	Degree=Cmp	8	advmod	_	start_char=1157|end_char=1161
+8	well	well	ADV	RB	Degree=Pos	9	advmod	_	start_char=1162|end_char=1166
+9	developed	develop	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1167|end_char=1176
+10	as	as	ADP	IN	_	12	case	_	start_char=1177|end_char=1179
+11	time	time	NOUN	NN	Number=Sing	12	compound	_	start_char=1180|end_char=1184
+12	past	past	NOUN	NN	Number=Sing	9	obl	_	start_char=1185|end_char=1189|SpaceAfter=No
+13	.	.	PUNCT	.	_	9	punct	_	start_char=1189|end_char=1190
+
+# text = As public transports are speedy and convenient, private cars will not have many advantages, but disadvantages as the cost of petrol, reting car park and repairment are very high.
+# sent_id = 13
+1	As	as	SCONJ	IN	_	5	mark	_	start_char=1191|end_char=1193
+2	public	public	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1194|end_char=1200
+3	transports	transport	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1201|end_char=1211
+4	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1212|end_char=1215
+5	speedy	speedy	ADJ	JJ	Degree=Pos	13	advcl	_	start_char=1216|end_char=1222
+6	and	and	CCONJ	CC	_	7	cc	_	start_char=1223|end_char=1226
+7	convenient	convenient	ADJ	JJ	Degree=Pos	5	conj	_	start_char=1227|end_char=1237|SpaceAfter=No
+8	,	,	PUNCT	,	_	13	punct	_	start_char=1237|end_char=1238
+9	private	private	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1239|end_char=1246
+10	cars	car	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=1247|end_char=1251
+11	will	will	AUX	MD	VerbForm=Fin	13	aux	_	start_char=1252|end_char=1256
+12	not	not	PART	RB	_	13	advmod	_	start_char=1257|end_char=1260
+13	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=1261|end_char=1265
+14	many	many	ADJ	JJ	Degree=Pos	15	amod	_	start_char=1266|end_char=1270
+15	advantages	advantage	NOUN	NNS	Number=Plur	13	obj	_	start_char=1271|end_char=1281|SpaceAfter=No
+16	,	,	PUNCT	,	_	18	punct	_	start_char=1281|end_char=1282
+17	but	but	CCONJ	CC	_	18	cc	_	start_char=1283|end_char=1286
+18	disadvantages	disadvantage	NOUN	NNS	Number=Plur	15	conj	_	start_char=1287|end_char=1300
+19	as	as	SCONJ	IN	_	32	mark	_	start_char=1301|end_char=1303
+20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=1304|end_char=1307
+21	cost	cost	NOUN	NN	Number=Sing	32	nsubj	_	start_char=1308|end_char=1312
+22	of	of	ADP	IN	_	23	case	_	start_char=1313|end_char=1315
+23	petrol	petrol	NOUN	NN	Number=Sing	21	nmod	_	start_char=1316|end_char=1322|SpaceAfter=No
+24	,	,	PUNCT	,	_	27	punct	_	start_char=1322|end_char=1323
+25	reting	reting	NOUN	NN	Number=Sing	26	compound	_	start_char=1324|end_char=1330
+26	car	car	NOUN	NN	Number=Sing	27	compound	_	start_char=1331|end_char=1334
+27	park	park	NOUN	NN	Number=Sing	23	conj	_	start_char=1335|end_char=1339
+28	and	and	CCONJ	CC	_	29	cc	_	start_char=1340|end_char=1343
+29	repairment	repairment	NOUN	NN	Number=Sing	23	conj	_	start_char=1344|end_char=1354
+30	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	32	cop	_	start_char=1355|end_char=1358
+31	very	very	ADV	RB	_	32	advmod	_	start_char=1359|end_char=1363
+32	high	high	ADJ	JJ	Degree=Pos	13	advcl	_	start_char=1364|end_char=1368|SpaceAfter=No
+33	.	.	PUNCT	.	_	13	punct	_	start_char=1368|end_char=1369
+
+# text = With the disadvantages of using a private car, people will tend to travel by public transports instead of private cars.
+# sent_id = 14
+1	With	with	ADP	IN	_	3	case	_	start_char=1370|end_char=1374
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1375|end_char=1378
+3	disadvantages	disadvantage	NOUN	NNS	Number=Plur	12	obl	_	start_char=1379|end_char=1392
+4	of	of	SCONJ	IN	_	5	mark	_	start_char=1393|end_char=1395
+5	using	use	VERB	VBG	VerbForm=Ger	3	acl	_	start_char=1396|end_char=1401
+6	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=1402|end_char=1403
+7	private	private	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1404|end_char=1411
+8	car	car	NOUN	NN	Number=Sing	5	obj	_	start_char=1412|end_char=1415|SpaceAfter=No
+9	,	,	PUNCT	,	_	3	punct	_	start_char=1415|end_char=1416
+10	people	person	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=1417|end_char=1423
+11	will	will	AUX	MD	VerbForm=Fin	12	aux	_	start_char=1424|end_char=1428
+12	tend	tend	VERB	VB	VerbForm=Inf	0	root	_	start_char=1429|end_char=1433
+13	to	to	PART	TO	_	14	mark	_	start_char=1434|end_char=1436
+14	travel	travel	VERB	VB	VerbForm=Inf	12	xcomp	_	start_char=1437|end_char=1443
+15	by	by	ADP	IN	_	17	case	_	start_char=1444|end_char=1446
+16	public	public	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1447|end_char=1453
+17	transports	transport	NOUN	NNS	Number=Plur	14	obl	_	start_char=1454|end_char=1464
+18	instead	instead	ADV	RB	_	21	case	_	start_char=1465|end_char=1472
+19	of	of	ADP	IN	_	18	fixed	_	start_char=1473|end_char=1475
+20	private	private	ADJ	JJ	Degree=Pos	21	amod	_	start_char=1476|end_char=1483
+21	cars	car	NOUN	NNS	Number=Plur	14	obl	_	start_char=1484|end_char=1488|SpaceAfter=No
+22	.	.	PUNCT	.	_	12	punct	_	start_char=1488|end_char=1489
+
+# text = Thus the number of cars will decrease dramatically in twnty years.
+# sent_id = 15
+1	Thus	thus	ADV	RB	_	7	advmod	_	start_char=1490|end_char=1494
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1495|end_char=1498
+3	number	number	NOUN	NN	Number=Sing	7	nsubj	_	start_char=1499|end_char=1505
+4	of	of	ADP	IN	_	5	case	_	start_char=1506|end_char=1508
+5	cars	car	NOUN	NNS	Number=Plur	3	nmod	_	start_char=1509|end_char=1513
+6	will	will	AUX	MD	VerbForm=Fin	7	aux	_	start_char=1514|end_char=1518
+7	decrease	decrease	VERB	VB	VerbForm=Inf	0	root	_	start_char=1519|end_char=1527
+8	dramatically	dramatically	ADV	RB	_	7	advmod	_	start_char=1528|end_char=1540
+9	in	in	ADP	IN	_	11	case	_	start_char=1541|end_char=1543
+10	twnty	twnty	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1544|end_char=1549
+11	years	year	NOUN	NNS	Number=Plur	7	obl	_	start_char=1550|end_char=1555|SpaceAfter=No
+12	.	.	PUNCT	.	_	7	punct	_	start_char=1555|end_char=1556|SpacesAfter=\n\t
+
+# text = In conclusion, people's concern of the pollution problem and the convenience of travelling by public transports will decrease number opf cars in twenty years.
+# sent_id = 16
+1	In	in	ADP	IN	_	2	case	_	start_char=1558|end_char=1560
+2	conclusion	conclusion	NOUN	NN	Number=Sing	20	obl	_	start_char=1561|end_char=1571|SpaceAfter=No
+3	,	,	PUNCT	,	_	20	punct	_	start_char=1571|end_char=1572
+4-5	people's	_	_	_	_	_	_	_	start_char=1573|end_char=1581
+4	people	person	NOUN	NNS	Number=Plur	6	nmod:poss	_	start_char=1573|end_char=1579
+5	's	's	PART	POS	_	4	case	_	start_char=1579|end_char=1581
+6	concern	concern	NOUN	NN	Number=Sing	20	nsubj	_	start_char=1582|end_char=1589
+7	of	of	ADP	IN	_	10	case	_	start_char=1590|end_char=1592
+8	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=1593|end_char=1596
+9	pollution	pollution	NOUN	NN	Number=Sing	10	compound	_	start_char=1597|end_char=1606
+10	problem	problem	NOUN	NN	Number=Sing	6	nmod	_	start_char=1607|end_char=1614
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=1615|end_char=1618
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1619|end_char=1622
+13	convenience	convenience	NOUN	NN	Number=Sing	6	conj	_	start_char=1623|end_char=1634
+14	of	of	SCONJ	IN	_	15	mark	_	start_char=1635|end_char=1637
+15	travelling	travel	VERB	VBG	VerbForm=Ger	13	acl	_	start_char=1638|end_char=1648
+16	by	by	ADP	IN	_	18	case	_	start_char=1649|end_char=1651
+17	public	public	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1652|end_char=1658
+18	transports	transport	NOUN	NNS	Number=Plur	15	obl	_	start_char=1659|end_char=1669
+19	will	will	AUX	MD	VerbForm=Fin	20	aux	_	start_char=1670|end_char=1674
+20	decrease	decrease	VERB	VB	VerbForm=Inf	0	root	_	start_char=1675|end_char=1683
+21	number	number	NOUN	NN	Number=Sing	23	compound	_	start_char=1684|end_char=1690
+22	opf	opf	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1691|end_char=1694
+23	cars	car	NOUN	NNS	Number=Plur	20	obj	_	start_char=1695|end_char=1699
+24	in	in	ADP	IN	_	26	case	_	start_char=1700|end_char=1702
+25	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	26	nummod	_	start_char=1703|end_char=1709
+26	years	year	NOUN	NNS	Number=Plur	20	obl	_	start_char=1710|end_char=1715|SpaceAfter=No
+27	.	.	PUNCT	.	_	20	punct	_	start_char=1715|end_char=1716|SpaceAfter=No
+

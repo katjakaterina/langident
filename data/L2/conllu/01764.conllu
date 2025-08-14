@@ -1,0 +1,123 @@
+# text = I am agree.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=1|end_char=2|SpacesBefore=\s
+2	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=3|end_char=5
+3	agree	agree	VERB	VBG	VerbForm=Inf	0	root	_	start_char=6|end_char=11|SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	start_char=11|end_char=12|SpacesAfter=\n\s
+
+# text = First,to travel in a group led by a tour guide has grand security.
+# sent_id = 1
+1	First	first	ADV	RB	NumType=Ord	13	advmod	_	start_char=14|end_char=19|SpaceAfter=No
+2	,	,	PUNCT	,	_	13	punct	_	start_char=19|end_char=20|SpaceAfter=No
+3	to	to	PART	TO	_	4	mark	_	start_char=20|end_char=22
+4	travel	travel	VERB	VB	VerbForm=Inf	13	csubj	_	start_char=23|end_char=29
+5	in	in	ADP	IN	_	7	case	_	start_char=30|end_char=32
+6	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=33|end_char=34
+7	group	group	NOUN	NN	Number=Sing	4	obl	_	start_char=35|end_char=40
+8	led	lead	VERB	VBN	Tense=Past|VerbForm=Part	7	acl	_	start_char=41|end_char=44
+9	by	by	ADP	IN	_	12	case	_	start_char=45|end_char=47
+10	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=48|end_char=49
+11	tour	tour	NOUN	NN	Number=Sing	12	compound	_	start_char=50|end_char=54
+12	guide	guide	NOUN	NN	Number=Sing	8	obl	_	start_char=55|end_char=60
+13	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=61|end_char=64
+14	grand	grand	ADJ	JJ	Degree=Pos	15	amod	_	start_char=65|end_char=70
+15	security	security	NOUN	NN	Number=Sing	13	obj	_	start_char=71|end_char=79|SpaceAfter=No
+16	.	.	PUNCT	.	_	13	punct	_	start_char=79|end_char=80|SpaceAfter=No
+
+# text = Even if tha travelor know anything about his tour, he can travel.
+# sent_id = 2
+1	Even	even	ADV	RB	_	5	advmod	_	start_char=80|end_char=84
+2	if	if	SCONJ	IN	_	5	mark	_	start_char=85|end_char=87
+3	tha	tha	DET	DT	PronType=Art	4	det	_	start_char=88|end_char=91
+4	travelor	travelor	NOUN	NN	Number=Sing	5	nsubj	_	start_char=92|end_char=100|SpacesAfter=\s\s
+5	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	_	start_char=102|end_char=106
+6	anything	anything	PRON	NN	Number=Sing|PronType=Ind	5	obj	_	start_char=107|end_char=115
+7	about	about	ADP	IN	_	9	case	_	start_char=116|end_char=121
+8	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=122|end_char=125
+9	tour	tour	NOUN	NN	Number=Sing	6	nmod	_	start_char=126|end_char=130|SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	start_char=130|end_char=131
+11	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	start_char=132|end_char=134
+12	can	can	AUX	MD	VerbForm=Fin	13	aux	_	start_char=135|end_char=138
+13	travel	travel	VERB	VB	VerbForm=Inf	0	root	_	start_char=139|end_char=145|SpaceAfter=No
+14	.	.	PUNCT	.	_	13	punct	_	start_char=145|end_char=146
+
+# text = There is no trouble.
+# sent_id = 3
+1	There	there	PRON	EX	_	2	expl	_	start_char=147|end_char=152
+2	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=153|end_char=155
+3	no	no	DET	DT	_	4	det	_	start_char=156|end_char=158
+4	trouble	trouble	NOUN	NN	Number=Sing	2	nsubj	_	start_char=159|end_char=166|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	start_char=166|end_char=167|SpacesAfter=\n\s
+
+# text = Second, it`s law price compared with lonely.
+# sent_id = 4
+1	Second	second	ADV	RB	NumType=Ord	6	advmod	_	start_char=169|end_char=175|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=175|end_char=176
+3-4	it`s	_	_	_	_	_	_	_	start_char=177|end_char=181
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=177|end_char=179
+4	`s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=179|end_char=181
+5	law	law	NOUN	NN	Number=Sing	6	compound	_	start_char=182|end_char=185
+6	price	price	NOUN	NN	Number=Sing	0	root	_	start_char=186|end_char=191
+7	compared	compare	VERB	VBN	Tense=Past|VerbForm=Part	6	acl	_	start_char=192|end_char=200
+8	with	with	ADP	IN	_	9	case	_	start_char=201|end_char=205
+9	lonely	lonely	ADJ	JJ	Degree=Pos	7	obl	_	start_char=206|end_char=212|SpaceAfter=No
+10	.	.	PUNCT	.	_	6	punct	_	start_char=212|end_char=213|SpaceAfter=No
+
+# text = Many people attennd tha guide tour,so it`s law for each people.
+# sent_id = 5
+1	Many	many	ADJ	JJ	Degree=Pos	2	amod	_	start_char=213|end_char=217
+2	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=218|end_char=224
+3	attennd	atten	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=225|end_char=232
+4	tha	tha	PRON	PRP$	Case=Gen|Number=Sing|Person=2|Poss=Yes|PronType=Prs	6	det	_	start_char=233|end_char=236
+5	guide	guide	NOUN	NN	Number=Sing	6	compound	_	start_char=237|end_char=242
+6	tour	tour	NOUN	NN	Number=Sing	3	obj	_	start_char=243|end_char=247|SpaceAfter=No
+7	,	,	PUNCT	,	_	11	punct	_	start_char=247|end_char=248|SpaceAfter=No
+8	so	so	ADV	RB	_	11	advmod	_	start_char=248|end_char=250
+9-10	it`s	_	_	_	_	_	_	_	start_char=251|end_char=255
+9	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	start_char=251|end_char=253
+10	`s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=253|end_char=255
+11	law	law	NOUN	NN	Number=Sing	3	parataxis	_	start_char=256|end_char=259
+12	for	for	ADP	IN	_	14	case	_	start_char=260|end_char=263
+13	each	each	DET	DT	_	14	det	_	start_char=264|end_char=268
+14	people	person	NOUN	NNS	Number=Plur	11	nmod	_	start_char=269|end_char=275|SpaceAfter=No
+15	.	.	PUNCT	.	_	3	punct	_	start_char=275|end_char=276|SpacesAfter=\n\s
+
+# text = Third, it`s fun.
+# sent_id = 6
+1	Third	third	ADV	RB	NumType=Ord	5	advmod	_	start_char=278|end_char=283|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=283|end_char=284
+3-4	it`s	_	_	_	_	_	_	_	start_char=285|end_char=289
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=285|end_char=287
+4	`s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=287|end_char=289
+5	fun	fun	ADJ	JJ	Degree=Pos	0	root	_	start_char=290|end_char=293|SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	start_char=293|end_char=294|SpaceAfter=No
+
+# text = He can meat many people during the tour.
+# sent_id = 7
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=294|end_char=296
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=297|end_char=300
+3	meat	meat	VERB	VB	VerbForm=Inf	0	root	_	start_char=301|end_char=305
+4	many	many	ADJ	JJ	Degree=Pos	5	amod	_	start_char=306|end_char=310
+5	people	person	NOUN	NNS	Number=Plur	3	obj	_	start_char=311|end_char=317
+6	during	during	ADP	IN	_	8	case	_	start_char=318|end_char=324
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=325|end_char=328
+8	tour	tour	NOUN	NN	Number=Sing	3	obl	_	start_char=329|end_char=333|SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	start_char=333|end_char=334|SpaceAfter=No
+
+# text = He can make various friends.
+# sent_id = 8
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=334|end_char=336
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=337|end_char=340
+3	make	make	VERB	VB	VerbForm=Inf	0	root	_	start_char=341|end_char=345
+4	various	various	ADJ	JJ	Degree=Pos	5	amod	_	start_char=346|end_char=353
+5	friends	friend	NOUN	NNS	Number=Plur	3	obj	_	start_char=354|end_char=361|SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	start_char=361|end_char=362|SpacesAfter=\n\s\s
+
+# text = Therefore I am agree.
+# sent_id = 9
+1	Therefore	therefore	ADV	RB	_	4	advmod	_	start_char=365|end_char=374
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=375|end_char=376
+3	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=377|end_char=379
+4	agree	agree	VERB	VBG	VerbForm=Inf	0	root	_	start_char=380|end_char=385|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=385|end_char=386|SpaceAfter=No
+

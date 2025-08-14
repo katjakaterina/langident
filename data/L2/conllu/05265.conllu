@@ -1,0 +1,433 @@
+# text = I agree and disagree with the statement "Young people enjoy life more than older people do."
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1|end_char=2|SpacesBefore=\t
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=3|end_char=8
+3	and	and	CCONJ	CC	_	4	cc	_	start_char=9|end_char=12
+4	disagree	disagree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=13|end_char=21
+5	with	with	ADP	IN	_	7	case	_	start_char=22|end_char=26
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=27|end_char=30
+7	statement	statement	NOUN	NN	Number=Sing	4	obl	_	start_char=31|end_char=40
+8	"	"	PUNCT	``	_	7	punct	_	start_char=41|end_char=42|SpaceAfter=No
+9	Young	Young	ADJ	JJ	Degree=Pos	10	amod	_	start_char=42|end_char=47
+10	people	person	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=48|end_char=54
+11	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	appos	_	start_char=55|end_char=60
+12	life	life	NOUN	NN	Number=Sing	11	obj	_	start_char=61|end_char=65
+13	more	more	ADJ	JJR	Degree=Cmp	11	obj	_	start_char=66|end_char=70
+14	than	than	ADP	IN	_	17	mark	_	start_char=71|end_char=75
+15	older	old	ADJ	JJR	Degree=Cmp	16	amod	_	start_char=76|end_char=81
+16	people	person	NOUN	NNS	Number=Plur	17	nsubj	_	start_char=82|end_char=88
+17	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	_	start_char=89|end_char=91|SpaceAfter=No
+18	.	.	PUNCT	.	_	2	punct	_	start_char=91|end_char=92|SpaceAfter=No
+19	"	"	PUNCT	''	_	2	punct	_	start_char=92|end_char=93|SpacesAfter=\s\s
+
+# text = I think whether or not this statement is true depends on age groups and on cultures and societies.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=95|end_char=96
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=97|end_char=102
+3	whether	whether	SCONJ	IN	_	10	mark	_	start_char=103|end_char=110
+4	or	or	CCONJ	CC	_	3	fixed	_	start_char=111|end_char=113
+5	not	not	PART	RB	_	3	fixed	_	start_char=114|end_char=117
+6	this	this	DET	DT	Number=Sing|PronType=Dem	7	det	_	start_char=118|end_char=122
+7	statement	statement	NOUN	NN	Number=Sing	10	nsubj	_	start_char=123|end_char=132
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=133|end_char=135
+9	true	true	ADJ	JJ	Degree=Pos	10	advmod	_	start_char=136|end_char=140
+10	depends	depend	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=141|end_char=148
+11	on	on	ADP	IN	_	13	case	_	start_char=149|end_char=151
+12	age	age	NOUN	NN	Number=Sing	13	compound	_	start_char=152|end_char=155
+13	groups	group	NOUN	NNS	Number=Plur	10	obl	_	start_char=156|end_char=162
+14	and	and	CCONJ	CC	_	16	cc	_	start_char=163|end_char=166
+15	on	on	ADP	IN	_	16	case	_	start_char=167|end_char=169
+16	cultures	culture	NOUN	NNS	Number=Plur	13	conj	_	start_char=170|end_char=178
+17	and	and	CCONJ	CC	_	18	cc	_	start_char=179|end_char=182
+18	societies	society	NOUN	NNS	Number=Plur	16	conj	_	start_char=183|end_char=192|SpaceAfter=No
+19	.	.	PUNCT	.	_	2	punct	_	start_char=192|end_char=193|SpacesAfter=\s\n\t
+
+# text = In Japan where students compete with each other for entering good high schools and colleges, they need to spend so much time on studying for high school and college entrance exams and they do not have time to enjoy thier life.
+# sent_id = 2
+1	In	in	ADP	IN	_	2	case	_	start_char=196|end_char=198
+2	Japan	Japan	PROPN	NNP	Number=Sing	18	obl	_	start_char=199|end_char=204
+3	where	where	ADV	WRB	PronType=Rel	5	advmod	_	start_char=205|end_char=210
+4	students	student	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=211|end_char=219
+5	compete	compete	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	start_char=220|end_char=227
+6	with	with	ADP	IN	_	7	case	_	start_char=228|end_char=232
+7	each	each	DET	DT	ExtPos=PRON|PronType=Rcp	5	obl	_	start_char=233|end_char=237
+8	other	other	ADJ	JJ	Degree=Pos	7	fixed	_	start_char=238|end_char=243
+9	for	for	SCONJ	IN	_	10	mark	_	start_char=244|end_char=247
+10	entering	enter	VERB	VBG	VerbForm=Ger	5	advcl	_	start_char=248|end_char=256
+11	good	good	ADJ	JJ	Degree=Pos	13	amod	_	start_char=257|end_char=261
+12	high	high	ADJ	JJ	Degree=Pos	13	amod	_	start_char=262|end_char=266
+13	schools	school	NOUN	NNS	Number=Plur	10	obj	_	start_char=267|end_char=274
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=275|end_char=278
+15	colleges	college	NOUN	NNS	Number=Plur	13	conj	_	start_char=279|end_char=287|SpaceAfter=No
+16	,	,	PUNCT	,	_	18	punct	_	start_char=287|end_char=288
+17	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	18	nsubj	_	start_char=289|end_char=293
+18	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=294|end_char=298
+19	to	to	PART	TO	_	20	mark	_	start_char=299|end_char=301
+20	spend	spend	VERB	VB	VerbForm=Inf	18	xcomp	_	start_char=302|end_char=307
+21	so	so	ADV	RB	_	22	advmod	_	start_char=308|end_char=310
+22	much	much	ADJ	JJ	Degree=Pos	23	amod	_	start_char=311|end_char=315
+23	time	time	NOUN	NN	Number=Sing	20	obj	_	start_char=316|end_char=320
+24	on	on	SCONJ	IN	_	25	mark	_	start_char=321|end_char=323
+25	studying	study	VERB	VBG	VerbForm=Ger	20	advcl	_	start_char=324|end_char=332
+26	for	for	ADP	IN	_	32	case	_	start_char=333|end_char=336
+27	high	high	ADJ	JJ	Degree=Pos	28	amod	_	start_char=337|end_char=341
+28	school	school	NOUN	NN	Number=Sing	25	obl	_	start_char=342|end_char=348
+29	and	and	CCONJ	CC	_	31	cc	_	start_char=349|end_char=352
+30	college	college	NOUN	NN	Number=Sing	31	compound	_	start_char=353|end_char=360
+31	entrance	entrance	NOUN	NN	Number=Sing	28	conj	_	start_char=361|end_char=369
+32	exams	exam	NOUN	NNS	Number=Plur	25	obl	_	start_char=370|end_char=375
+33	and	and	CCONJ	CC	_	37	cc	_	start_char=376|end_char=379
+34	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	37	nsubj	_	start_char=380|end_char=384
+35	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	37	aux	_	start_char=385|end_char=387
+36	not	not	PART	RB	_	37	advmod	_	start_char=388|end_char=391
+37	have	have	VERB	VB	VerbForm=Inf	18	conj	_	start_char=392|end_char=396
+38	time	time	NOUN	NN	Number=Sing	37	obj	_	start_char=397|end_char=401
+39	to	to	PART	TO	_	40	mark	_	start_char=402|end_char=404
+40	enjoy	enjoy	VERB	VB	VerbForm=Inf	38	acl	_	start_char=405|end_char=410
+41	thier	thier	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	42	nmod:poss	_	start_char=411|end_char=416
+42	life	life	NOUN	NN	Number=Sing	40	obj	_	start_char=417|end_char=421|SpaceAfter=No
+43	.	.	PUNCT	.	_	18	punct	_	start_char=421|end_char=422
+
+# text = However once they anter colleges they can spend their time on whatever they like to do.
+# sent_id = 3
+1	However	however	ADV	RB	_	8	advmod	_	start_char=423|end_char=430
+2	once	once	SCONJ	IN	_	4	mark	_	start_char=431|end_char=435
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=436|end_char=440
+4	anter	anter	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	advcl	_	start_char=441|end_char=446
+5	colleges	college	NOUN	NNS	Number=Plur	4	obj	_	start_char=447|end_char=455
+6	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	8	nsubj	_	start_char=456|end_char=460
+7	can	can	AUX	MD	VerbForm=Fin	8	aux	_	start_char=461|end_char=464
+8	spend	spend	VERB	VB	VerbForm=Inf	0	root	_	start_char=465|end_char=470
+9	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=471|end_char=476
+10	time	time	NOUN	NN	Number=Sing	8	obj	_	start_char=477|end_char=481
+11	on	on	ADP	IN	_	12	case	_	start_char=482|end_char=484
+12	whatever	whatever	PRON	WP	PronType=Rel	8	obl	_	start_char=485|end_char=493
+13	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	14	nsubj	_	start_char=494|end_char=498
+14	like	like	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	start_char=499|end_char=503
+15	to	to	PART	TO	_	16	mark	_	start_char=504|end_char=506
+16	do	do	VERB	VB	VerbForm=Inf	14	xcomp	_	start_char=507|end_char=509|SpaceAfter=No
+17	.	.	PUNCT	.	_	8	punct	_	start_char=509|end_char=510
+
+# text = They earn money by working part time and spend the money to travel around the world or to do some sports or to have parties.
+# sent_id = 4
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=511|end_char=515
+2	earn	earn	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=516|end_char=520
+3	money	money	NOUN	NN	Number=Sing	2	obj	_	start_char=521|end_char=526
+4	by	by	SCONJ	IN	_	5	mark	_	start_char=527|end_char=529
+5	working	work	VERB	VBG	VerbForm=Ger	2	advcl	_	start_char=530|end_char=537
+6	part	part	NOUN	NN	Number=Sing	7	compound	_	start_char=538|end_char=542
+7	time	time	NOUN	NN	Number=Sing	5	obl:tmod	_	start_char=543|end_char=547
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=548|end_char=551
+9	spend	spend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	start_char=552|end_char=557
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=558|end_char=561
+11	money	money	NOUN	NN	Number=Sing	9	obj	_	start_char=562|end_char=567
+12	to	to	PART	TO	_	13	mark	_	start_char=568|end_char=570
+13	travel	travel	VERB	VB	VerbForm=Inf	9	advcl	_	start_char=571|end_char=577
+14	around	around	ADP	IN	_	16	case	_	start_char=578|end_char=584
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=585|end_char=588
+16	world	world	NOUN	NN	Number=Sing	13	obl	_	start_char=589|end_char=594
+17	or	or	CCONJ	CC	_	19	cc	_	start_char=595|end_char=597
+18	to	to	PART	TO	_	19	mark	_	start_char=598|end_char=600
+19	do	do	VERB	VB	VerbForm=Inf	13	conj	_	start_char=601|end_char=603
+20	some	some	DET	DT	_	21	det	_	start_char=604|end_char=608
+21	sports	sport	NOUN	NNS	Number=Plur	19	obj	_	start_char=609|end_char=615
+22	or	or	CCONJ	CC	_	24	cc	_	start_char=616|end_char=618
+23	to	to	PART	TO	_	24	mark	_	start_char=619|end_char=621
+24	have	have	VERB	VB	VerbForm=Inf	19	conj	_	start_char=622|end_char=626
+25	parties	party	NOUN	NNS	Number=Plur	24	obj	_	start_char=627|end_char=634|SpaceAfter=No
+26	.	.	PUNCT	.	_	2	punct	_	start_char=634|end_char=635|SpacesAfter=\n\t
+
+# text = After students graduate from their collesges and start working, they again lose time to enjoy their life.
+# sent_id = 5
+1	After	after	SCONJ	IN	_	3	mark	_	start_char=637|end_char=642
+2	students	student	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=643|end_char=651
+3	graduate	graduate	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	_	start_char=652|end_char=660
+4	from	from	ADP	IN	_	6	case	_	start_char=661|end_char=665
+5	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=666|end_char=671
+6	collesges	collesge	NOUN	NNS	Number=Plur	3	obl	_	start_char=672|end_char=681
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=682|end_char=685
+8	start	start	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=686|end_char=691
+9	working	work	VERB	VBG	VerbForm=Ger	8	xcomp	_	start_char=692|end_char=699|SpaceAfter=No
+10	,	,	PUNCT	,	_	13	punct	_	start_char=699|end_char=700
+11	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=701|end_char=705
+12	again	again	ADV	RB	_	13	advmod	_	start_char=706|end_char=711
+13	lose	lose	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=712|end_char=716
+14	time	time	NOUN	NN	Number=Sing	13	obj	_	start_char=717|end_char=721
+15	to	to	PART	TO	_	16	mark	_	start_char=722|end_char=724
+16	enjoy	enjoy	VERB	VB	VerbForm=Inf	14	acl	_	start_char=725|end_char=730
+17	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	18	nmod:poss	_	start_char=731|end_char=736
+18	life	life	NOUN	NN	Number=Sing	16	obj	_	start_char=737|end_char=741|SpaceAfter=No
+19	.	.	PUNCT	.	_	13	punct	_	start_char=741|end_char=742
+
+# text = Corporate workers in Japan are expected to work very hard and for many hours a day by their companies.
+# sent_id = 6
+1	Corporate	corporate	ADJ	JJ	Degree=Pos	2	amod	_	start_char=743|end_char=752
+2	workers	worker	NOUN	NNS	Number=Plur	6	nsubj:pass	_	start_char=753|end_char=760
+3	in	in	ADP	IN	_	4	case	_	start_char=761|end_char=763
+4	Japan	Japan	PROPN	NNP	Number=Sing	2	nmod	_	start_char=764|end_char=769
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux:pass	_	start_char=770|end_char=773
+6	expected	expect	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=774|end_char=782
+7	to	to	PART	TO	_	8	mark	_	start_char=783|end_char=785
+8	work	work	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=786|end_char=790
+9	very	very	ADV	RB	_	10	advmod	_	start_char=791|end_char=795
+10	hard	hard	ADV	RB	Degree=Pos	8	advmod	_	start_char=796|end_char=800
+11	and	and	CCONJ	CC	_	14	cc	_	start_char=801|end_char=804
+12	for	for	ADP	IN	_	14	case	_	start_char=805|end_char=808
+13	many	many	ADJ	JJ	Degree=Pos	14	amod	_	start_char=809|end_char=813
+14	hours	hour	NOUN	NNS	Number=Plur	8	obl	_	start_char=814|end_char=819
+15	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=820|end_char=821
+16	day	day	NOUN	NN	Number=Sing	14	nmod:tmod	_	start_char=822|end_char=825
+17	by	by	ADP	IN	_	19	case	_	start_char=826|end_char=828
+18	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	19	nmod:poss	_	start_char=829|end_char=834
+19	companies	company	NOUN	NNS	Number=Plur	14	nmod	_	start_char=835|end_char=844|SpaceAfter=No
+20	.	.	PUNCT	.	_	6	punct	_	start_char=844|end_char=845
+
+# text = Marrige and having children reduce their free time further and add financial burdens on them.
+# sent_id = 7
+1	Marrige	Marrige	PROPN	NNP	Number=Sing	5	nsubj	_	start_char=846|end_char=853
+2	and	and	CCONJ	CC	_	3	cc	_	start_char=854|end_char=857
+3	having	have	VERB	VBG	VerbForm=Ger	1	conj	_	start_char=858|end_char=864
+4	children	child	NOUN	NNS	Number=Plur	3	obj	_	start_char=865|end_char=873
+5	reduce	reduce	VERB	VB	VerbForm=Inf	0	root	_	start_char=874|end_char=880
+6	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=881|end_char=886
+7	free	free	ADJ	JJ	Degree=Pos	8	amod	_	start_char=887|end_char=891
+8	time	time	NOUN	NN	Number=Sing	5	obj	_	start_char=892|end_char=896
+9	further	further	ADV	RBR	Degree=Cmp	5	advmod	_	start_char=897|end_char=904
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=905|end_char=908
+11	add	add	VERB	VB	VerbForm=Inf	5	conj	_	start_char=909|end_char=912
+12	financial	financial	ADJ	JJ	Degree=Pos	13	amod	_	start_char=913|end_char=922
+13	burdens	burden	NOUN	NNS	Number=Plur	11	obj	_	start_char=923|end_char=930
+14	on	on	ADP	IN	_	15	case	_	start_char=931|end_char=933
+15	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	11	obl	_	start_char=934|end_char=938|SpaceAfter=No
+16	.	.	PUNCT	.	_	5	punct	_	start_char=938|end_char=939
+
+# text = Many corporate workers long for their retirement time to come and they try to save little money they have in order to enjoy life after the retirment.
+# sent_id = 8
+1	Many	many	ADJ	JJ	Degree=Pos	3	amod	_	start_char=940|end_char=944
+2	corporate	corporate	ADJ	JJ	Degree=Pos	3	amod	_	start_char=945|end_char=954
+3	workers	worker	NOUN	NNS	Number=Plur	0	root	_	start_char=955|end_char=962
+4	long	long	ADV	RB	Degree=Pos	3	advmod	_	start_char=963|end_char=967
+5	for	for	ADP	IN	_	8	case	_	start_char=968|end_char=971
+6	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=972|end_char=977
+7	retirement	retirement	NOUN	NN	Number=Sing	8	compound	_	start_char=978|end_char=988
+8	time	time	NOUN	NN	Number=Sing	4	obl	_	start_char=989|end_char=993
+9	to	to	PART	TO	_	10	mark	_	start_char=994|end_char=996
+10	come	come	VERB	VB	VerbForm=Inf	8	acl	_	start_char=997|end_char=1001
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=1002|end_char=1005
+12	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=1006|end_char=1010
+13	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	start_char=1011|end_char=1014
+14	to	to	PART	TO	_	15	mark	_	start_char=1015|end_char=1017
+15	save	save	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=1018|end_char=1022
+16	little	little	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1023|end_char=1029
+17	money	money	NOUN	NN	Number=Sing	15	obj	_	start_char=1030|end_char=1035
+18	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	19	nsubj	_	start_char=1036|end_char=1040
+19	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	acl:relcl	_	start_char=1041|end_char=1045
+20	in	in	ADP	IN	_	23	mark	_	start_char=1046|end_char=1048
+21	order	order	NOUN	NN	Number=Sing	20	fixed	_	start_char=1049|end_char=1054
+22	to	to	PART	TO	_	23	mark	_	start_char=1055|end_char=1057
+23	enjoy	enjoy	VERB	VB	VerbForm=Inf	15	advcl	_	start_char=1058|end_char=1063
+24	life	life	NOUN	NN	Number=Sing	23	obj	_	start_char=1064|end_char=1068
+25	after	after	ADP	IN	_	27	case	_	start_char=1069|end_char=1074
+26	the	the	DET	DT	Definite=Def|PronType=Art	27	det	_	start_char=1075|end_char=1078
+27	retirment	retirment	NOUN	NN	Number=Sing	23	obl	_	start_char=1079|end_char=1088|SpaceAfter=No
+28	.	.	PUNCT	.	_	3	punct	_	start_char=1088|end_char=1089|SpacesAfter=\n\t
+
+# text = In Japan, snior citizens who are over 60 and retired from their work are concidered to be richest group of people.
+# sent_id = 9
+1	In	in	ADP	IN	_	2	case	_	start_char=1091|end_char=1093
+2	Japan	Japan	PROPN	NNP	Number=Sing	16	obl	_	start_char=1094|end_char=1099|SpaceAfter=No
+3	,	,	PUNCT	,	_	16	punct	_	start_char=1099|end_char=1100
+4	snior	snior	NOUN	NN	Number=Sing	5	compound	_	start_char=1101|end_char=1106
+5	citizens	citizen	NOUN	NNS	Number=Plur	16	nsubj:pass	_	start_char=1107|end_char=1115
+6	who	who	PRON	WP	PronType=Rel	9	nsubj	_	start_char=1116|end_char=1119
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1120|end_char=1123
+8	over	over	ADV	RB	_	9	advmod	_	start_char=1124|end_char=1128
+9	60	60	NUM	CD	NumForm=Digit|NumType=Card	5	acl:relcl	_	start_char=1129|end_char=1131
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=1132|end_char=1135
+11	retired	retire	VERB	VBN	Tense=Past|VerbForm=Part	9	conj	_	start_char=1136|end_char=1143
+12	from	from	ADP	IN	_	14	case	_	start_char=1144|end_char=1148
+13	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=1149|end_char=1154
+14	work	work	NOUN	NN	Number=Sing	11	obl	_	start_char=1155|end_char=1159
+15	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	aux:pass	_	start_char=1160|end_char=1163
+16	concidered	concider	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1164|end_char=1174
+17	to	to	PART	TO	_	20	mark	_	start_char=1175|end_char=1177
+18	be	be	AUX	VB	VerbForm=Inf	20	cop	_	start_char=1178|end_char=1180
+19	richest	rich	ADJ	JJS	Degree=Sup	20	amod	_	start_char=1181|end_char=1188
+20	group	group	NOUN	NN	Number=Sing	16	xcomp	_	start_char=1189|end_char=1194
+21	of	of	ADP	IN	_	22	case	_	start_char=1195|end_char=1197
+22	people	person	NOUN	NNS	Number=Plur	20	nmod	_	start_char=1198|end_char=1204|SpaceAfter=No
+23	.	.	PUNCT	.	_	16	punct	_	start_char=1204|end_char=1205
+
+# text = They have money from saving they did during all those years of working for their companies and also from pension fund.
+# sent_id = 10
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=1206|end_char=1210
+2	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1211|end_char=1215
+3	money	money	NOUN	NN	Number=Sing	2	obj	_	start_char=1216|end_char=1221
+4	from	from	ADP	IN	_	5	case	_	start_char=1222|end_char=1226
+5	saving	save	NOUN	NN	Number=Sing	2	obl	_	start_char=1227|end_char=1233
+6	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	start_char=1234|end_char=1238
+7	did	do	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	5	acl:relcl	_	start_char=1239|end_char=1242
+8	during	during	ADP	IN	_	11	case	_	start_char=1243|end_char=1249
+9	all	all	DET	PDT	_	11	det:predet	_	start_char=1250|end_char=1253
+10	those	that	DET	DT	Number=Plur|PronType=Dem	11	det	_	start_char=1254|end_char=1259
+11	years	year	NOUN	NNS	Number=Plur	7	obl	_	start_char=1260|end_char=1265
+12	of	of	SCONJ	IN	_	13	mark	_	start_char=1266|end_char=1268
+13	working	work	VERB	VBG	VerbForm=Ger	11	acl	_	start_char=1269|end_char=1276
+14	for	for	ADP	IN	_	16	case	_	start_char=1277|end_char=1280
+15	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	16	nmod:poss	_	start_char=1281|end_char=1286
+16	companies	company	NOUN	NNS	Number=Plur	13	obl	_	start_char=1287|end_char=1296
+17	and	and	CCONJ	CC	_	21	cc	_	start_char=1297|end_char=1300
+18	also	also	ADV	RB	_	21	advmod	_	start_char=1301|end_char=1305
+19	from	from	ADP	IN	_	21	case	_	start_char=1306|end_char=1310
+20	pension	pension	NOUN	NN	Number=Sing	21	compound	_	start_char=1311|end_char=1318
+21	fund	fund	NOUN	NN	Number=Sing	16	conj	_	start_char=1319|end_char=1323|SpaceAfter=No
+22	.	.	PUNCT	.	_	2	punct	_	start_char=1323|end_char=1324
+
+# text = They have a lot of free time.
+# sent_id = 11
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=1325|end_char=1329
+2	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1330|end_char=1334
+3	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=1335|end_char=1336
+4	lot	lot	NOUN	NN	Number=Sing	2	obj	_	start_char=1337|end_char=1340
+5	of	of	ADP	IN	_	7	case	_	start_char=1341|end_char=1343
+6	free	free	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1344|end_char=1348
+7	time	time	NOUN	NN	Number=Sing	4	nmod	_	start_char=1349|end_char=1353|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=1353|end_char=1354
+
+# text = Hence, they have enough time and money to enjoy their life at last.
+# sent_id = 12
+1	Hence	hence	ADV	RB	_	4	advmod	_	start_char=1355|end_char=1360|SpaceAfter=No
+2	,	,	PUNCT	,	_	4	punct	_	start_char=1360|end_char=1361
+3	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=1362|end_char=1366
+4	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1367|end_char=1371
+5	enough	enough	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1372|end_char=1378
+6	time	time	NOUN	NN	Number=Sing	4	obj	_	start_char=1379|end_char=1383
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=1384|end_char=1387
+8	money	money	NOUN	NN	Number=Sing	6	conj	_	start_char=1388|end_char=1393
+9	to	to	PART	TO	_	10	mark	_	start_char=1394|end_char=1396
+10	enjoy	enjoy	VERB	VB	VerbForm=Inf	4	advcl	_	start_char=1397|end_char=1402
+11	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=1403|end_char=1408
+12	life	life	NOUN	NN	Number=Sing	10	obj	_	start_char=1409|end_char=1413
+13	at	at	ADP	IN	_	14	case	_	start_char=1414|end_char=1416
+14	last	last	ADJ	JJ	Degree=Pos	10	obl	_	start_char=1417|end_char=1421|SpaceAfter=No
+15	.	.	PUNCT	.	_	4	punct	_	start_char=1421|end_char=1422|SpacesAfter=\n\t
+
+# text = The situation in Japan I described may be different in other countries.
+# sent_id = 13
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1424|end_char=1427
+2	situation	situation	NOUN	NN	Number=Sing	9	nsubj	_	start_char=1428|end_char=1437
+3	in	in	ADP	IN	_	4	case	_	start_char=1438|end_char=1440
+4	Japan	Japan	PROPN	NNP	Number=Sing	2	nmod	_	start_char=1441|end_char=1446
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=1447|end_char=1448
+6	described	describe	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	2	acl:relcl	_	start_char=1449|end_char=1458
+7	may	may	AUX	MD	VerbForm=Fin	9	aux	_	start_char=1459|end_char=1462
+8	be	be	AUX	VB	VerbForm=Inf	9	cop	_	start_char=1463|end_char=1465
+9	different	different	ADJ	JJ	Degree=Pos	0	root	_	start_char=1466|end_char=1475
+10	in	in	ADP	IN	_	12	case	_	start_char=1476|end_char=1478
+11	other	other	ADJ	JJ	Degree=Pos	12	amod	_	start_char=1479|end_char=1484
+12	countries	country	NOUN	NNS	Number=Plur	9	obl	_	start_char=1485|end_char=1494|SpaceAfter=No
+13	.	.	PUNCT	.	_	9	punct	_	start_char=1494|end_char=1495
+
+# text = In poor countries, young people can not afford to go to colleges and ther are expected to work at their early age.
+# sent_id = 14
+1	In	in	ADP	IN	_	3	case	_	start_char=1496|end_char=1498
+2	poor	poor	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1499|end_char=1503
+3	countries	country	NOUN	NNS	Number=Plur	9	obl	_	start_char=1504|end_char=1513|SpaceAfter=No
+4	,	,	PUNCT	,	_	9	punct	_	start_char=1513|end_char=1514
+5	young	young	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1515|end_char=1520
+6	people	person	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=1521|end_char=1527
+7	can	can	AUX	MD	VerbForm=Fin	9	aux	_	start_char=1528|end_char=1531
+8	not	not	PART	RB	_	9	advmod	_	start_char=1532|end_char=1535
+9	afford	afford	VERB	VB	VerbForm=Inf	0	root	_	start_char=1536|end_char=1542
+10	to	to	PART	TO	_	11	mark	_	start_char=1543|end_char=1545
+11	go	go	VERB	VB	VerbForm=Inf	9	xcomp	_	start_char=1546|end_char=1548
+12	to	to	ADP	IN	_	13	case	_	start_char=1549|end_char=1551
+13	colleges	college	NOUN	NNS	Number=Plur	11	obl	_	start_char=1552|end_char=1560
+14	and	and	CCONJ	CC	_	17	cc	_	start_char=1561|end_char=1564
+15	ther	the	NOUN	NNS	Number=Plur	17	nsubj:pass	_	start_char=1565|end_char=1569
+16	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux:pass	_	start_char=1570|end_char=1573
+17	expected	expect	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	9	conj	_	start_char=1574|end_char=1582
+18	to	to	PART	TO	_	19	mark	_	start_char=1583|end_char=1585
+19	work	work	VERB	VB	VerbForm=Inf	17	xcomp	_	start_char=1586|end_char=1590
+20	at	at	ADP	IN	_	23	case	_	start_char=1591|end_char=1593
+21	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	23	nmod:poss	_	start_char=1594|end_char=1599
+22	early	early	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1600|end_char=1605
+23	age	age	NOUN	NN	Number=Sing	19	obl	_	start_char=1606|end_char=1609|SpaceAfter=No
+24	.	.	PUNCT	.	_	9	punct	_	start_char=1609|end_char=1610
+
+# text = The governments or poor countries can not provide pension to their senior citizens, so old people there can not enjoy their life as old people in rich countiries like Japan can afford to.
+# sent_id = 15
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1611|end_char=1614
+2	governments	government	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=1615|end_char=1626
+3	or	or	CCONJ	CC	_	5	cc	_	start_char=1627|end_char=1629
+4	poor	poor	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1630|end_char=1634
+5	countries	country	NOUN	NNS	Number=Plur	2	conj	_	start_char=1635|end_char=1644
+6	can	can	AUX	MD	VerbForm=Fin	8	aux	_	start_char=1645|end_char=1648
+7	not	not	PART	RB	_	8	advmod	_	start_char=1649|end_char=1652
+8	provide	provide	VERB	VB	VerbForm=Inf	0	root	_	start_char=1653|end_char=1660
+9	pension	pension	NOUN	NN	Number=Sing	8	obj	_	start_char=1661|end_char=1668
+10	to	to	ADP	IN	_	13	case	_	start_char=1669|end_char=1671
+11	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=1672|end_char=1677
+12	senior	senior	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1678|end_char=1684
+13	citizens	citizen	NOUN	NNS	Number=Plur	8	obl	_	start_char=1685|end_char=1693|SpaceAfter=No
+14	,	,	PUNCT	,	_	21	punct	_	start_char=1693|end_char=1694
+15	so	so	ADV	RB	_	21	advmod	_	start_char=1695|end_char=1697
+16	old	old	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1698|end_char=1701
+17	people	person	NOUN	NNS	Number=Plur	21	nsubj	_	start_char=1702|end_char=1708
+18	there	there	ADV	RB	PronType=Dem	17	advmod	_	start_char=1709|end_char=1714
+19	can	can	AUX	MD	VerbForm=Fin	21	aux	_	start_char=1715|end_char=1718
+20	not	not	PART	RB	_	21	advmod	_	start_char=1719|end_char=1722
+21	enjoy	enjoy	VERB	VB	VerbForm=Inf	8	parataxis	_	start_char=1723|end_char=1728
+22	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	23	nmod:poss	_	start_char=1729|end_char=1734
+23	life	life	NOUN	NN	Number=Sing	21	obj	_	start_char=1735|end_char=1739
+24	as	as	SCONJ	IN	_	33	mark	_	start_char=1740|end_char=1742
+25	old	old	ADJ	JJ	Degree=Pos	26	amod	_	start_char=1743|end_char=1746
+26	people	person	NOUN	NNS	Number=Plur	33	nsubj	_	start_char=1747|end_char=1753
+27	in	in	ADP	IN	_	29	case	_	start_char=1754|end_char=1756
+28	rich	rich	ADJ	JJ	Degree=Pos	29	amod	_	start_char=1757|end_char=1761
+29	countiries	countiry	NOUN	NNS	Number=Plur	26	nmod	_	start_char=1762|end_char=1772
+30	like	like	ADP	IN	_	31	case	_	start_char=1773|end_char=1777
+31	Japan	Japan	PROPN	NNP	Number=Sing	29	nmod	_	start_char=1778|end_char=1783
+32	can	can	AUX	MD	VerbForm=Fin	33	aux	_	start_char=1784|end_char=1787
+33	afford	afford	VERB	VB	VerbForm=Inf	21	advcl	_	start_char=1788|end_char=1794
+34	to	to	PART	TO	_	33	xcomp	_	start_char=1795|end_char=1797|SpaceAfter=No
+35	.	.	PUNCT	.	_	8	punct	_	start_char=1797|end_char=1798|SpacesAfter=\s\n\t
+
+# text = To enjoy our life, we need some free time and money.
+# sent_id = 16
+1	To	to	PART	TO	_	2	mark	_	start_char=1801|end_char=1803
+2	enjoy	enjoy	VERB	VB	VerbForm=Inf	7	advcl	_	start_char=1804|end_char=1809
+3	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=1810|end_char=1813
+4	life	life	NOUN	NN	Number=Sing	2	obj	_	start_char=1814|end_char=1818|SpaceAfter=No
+5	,	,	PUNCT	,	_	2	punct	_	start_char=1818|end_char=1819
+6	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	start_char=1820|end_char=1822
+7	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1823|end_char=1827
+8	some	some	DET	DT	_	10	det	_	start_char=1828|end_char=1832
+9	free	free	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1833|end_char=1837
+10	time	time	NOUN	NN	Number=Sing	7	obj	_	start_char=1838|end_char=1842
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=1843|end_char=1846
+12	money	money	NOUN	NN	Number=Sing	10	conj	_	start_char=1847|end_char=1852|SpaceAfter=No
+13	.	.	PUNCT	.	_	7	punct	_	start_char=1852|end_char=1853
+
+# text = But it is very difficult to have enough money and enough free time at the same time in toda
+# sent_id = 17
+1	But	but	CCONJ	CC	_	5	cc	_	start_char=1854|end_char=1857
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	expl	_	start_char=1858|end_char=1860
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1861|end_char=1863
+4	very	very	ADV	RB	_	5	advmod	_	start_char=1864|end_char=1868
+5	difficult	difficult	ADJ	JJ	Degree=Pos	0	root	_	start_char=1869|end_char=1878
+6	to	to	PART	TO	_	7	mark	_	start_char=1879|end_char=1881
+7	have	have	VERB	VB	VerbForm=Inf	5	csubj	_	start_char=1882|end_char=1886
+8	enough	enough	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1887|end_char=1893
+9	money	money	NOUN	NN	Number=Sing	7	obj	_	start_char=1894|end_char=1899
+10	and	and	CCONJ	CC	_	13	cc	_	start_char=1900|end_char=1903
+11	enough	enough	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1904|end_char=1910
+12	free	free	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1911|end_char=1915
+13	time	time	NOUN	NN	Number=Sing	9	conj	_	start_char=1916|end_char=1920
+14	at	at	ADP	IN	_	17	case	_	start_char=1921|end_char=1923
+15	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=1924|end_char=1927
+16	same	same	ADJ	JJ	Degree=Pos	17	amod	_	start_char=1928|end_char=1932
+17	time	time	NOUN	NN	Number=Sing	7	obl	_	start_char=1933|end_char=1937
+18	in	in	ADP	IN	_	19	case	_	start_char=1938|end_char=1940
+19	toda	today	NOUN	NN	Number=Sing	17	nmod	_	start_char=1941|end_char=1945|SpaceAfter=No
+

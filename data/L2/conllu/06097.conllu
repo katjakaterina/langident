@@ -1,0 +1,490 @@
+# text = I agree this statemen.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=7
+3	this	this	DET	DT	Number=Sing|PronType=Dem	4	det	_	start_char=8|end_char=12
+4	statemen	statemen	NOUN	NN	Number=Sing	2	obj	_	start_char=13|end_char=21|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	start_char=21|end_char=22
+
+# text = Successful people try new things because they want to get new degree.
+# sent_id = 1
+1	Successful	successful	ADJ	JJ	Degree=Pos	2	amod	_	start_char=23|end_char=33
+2	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=34|end_char=40
+3	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=41|end_char=44
+4	new	new	ADJ	JJ	Degree=Pos	5	amod	_	start_char=45|end_char=48
+5	things	thing	NOUN	NNS	Number=Plur	3	obj	_	start_char=49|end_char=55
+6	because	because	SCONJ	IN	_	8	mark	_	start_char=56|end_char=63
+7	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	8	nsubj	_	start_char=64|end_char=68
+8	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	advcl	_	start_char=69|end_char=73
+9	to	to	PART	TO	_	10	mark	_	start_char=74|end_char=76
+10	get	get	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=77|end_char=80
+11	new	new	ADJ	JJ	Degree=Pos	12	amod	_	start_char=81|end_char=84
+12	degree	degree	NOUN	NN	Number=Sing	10	obj	_	start_char=85|end_char=91|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=91|end_char=92
+
+# text = There are several reason for this.
+# sent_id = 2
+1	There	there	PRON	EX	_	2	expl	_	start_char=93|end_char=98
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=99|end_char=102
+3	several	several	ADJ	JJ	Degree=Pos	4	amod	_	start_char=103|end_char=110
+4	reason	reason	NOUN	NN	Number=Sing	2	nsubj	_	start_char=111|end_char=117
+5	for	for	ADP	IN	_	6	case	_	start_char=118|end_char=121
+6	this	this	PRON	DT	Number=Sing|PronType=Dem	4	nmod	_	start_char=122|end_char=126|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=126|end_char=127|SpacesAfter=\n\n
+
+# text = All people who have alot of achievement don't satisfied to try new thing.
+# sent_id = 3
+1	All	all	DET	DT	_	2	det	_	start_char=129|end_char=132
+2	people	person	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=133|end_char=139
+3	who	who	PRON	WP	PronType=Rel	4	nsubj	_	start_char=140|end_char=143
+4	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	start_char=144|end_char=148
+5	alot	alot	NOUN	NN	Number=Sing	4	obj	_	start_char=149|end_char=153
+6	of	of	ADP	IN	_	7	case	_	start_char=154|end_char=156
+7	achievement	achievement	NOUN	NN	Number=Sing	5	nmod	_	start_char=157|end_char=168
+8-9	don't	_	_	_	_	_	_	_	start_char=169|end_char=174
+8	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux	_	start_char=169|end_char=171
+9	n't	not	PART	RB	_	10	advmod	_	start_char=171|end_char=174
+10	satisfied	satisfied	ADJ	JJ	Degree=Pos	0	root	_	start_char=175|end_char=184
+11	to	to	PART	TO	_	12	mark	_	start_char=185|end_char=187
+12	try	try	VERB	VB	VerbForm=Inf	10	xcomp	_	start_char=188|end_char=191
+13	new	new	ADJ	JJ	Degree=Pos	14	amod	_	start_char=192|end_char=195
+14	thing	thing	NOUN	NN	Number=Sing	12	obj	_	start_char=196|end_char=201|SpaceAfter=No
+15	.	.	PUNCT	.	_	10	punct	_	start_char=201|end_char=202
+
+# text = As their ambitious force them a new achievement, they want to learn new things even if it is risky.
+# sent_id = 4
+1	As	as	SCONJ	IN	_	4	mark	_	start_char=203|end_char=205
+2	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=206|end_char=211
+3	ambitious	ambitious	ADJ	JJ	Degree=Pos	4	nsubj	_	start_char=212|end_char=221
+4	force	force	VERB	VBP	Mood=Ind|VerbForm=Fin	11	advcl	_	start_char=222|end_char=227
+5	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	obj	_	start_char=228|end_char=232
+6	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=233|end_char=234
+7	new	new	ADJ	JJ	Degree=Pos	8	amod	_	start_char=235|end_char=238
+8	achievement	achievement	NOUN	NN	Number=Sing	4	xcomp	_	start_char=239|end_char=250|SpaceAfter=No
+9	,	,	PUNCT	,	_	11	punct	_	start_char=250|end_char=251
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=252|end_char=256
+11	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=257|end_char=261
+12	to	to	PART	TO	_	13	mark	_	start_char=262|end_char=264
+13	learn	learn	VERB	VB	VerbForm=Inf	11	xcomp	_	start_char=265|end_char=270
+14	new	new	ADJ	JJ	Degree=Pos	15	amod	_	start_char=271|end_char=274
+15	things	thing	NOUN	NNS	Number=Plur	13	obj	_	start_char=275|end_char=281
+16	even	even	ADV	RB	_	20	advmod	_	start_char=282|end_char=286
+17	if	if	SCONJ	IN	_	20	mark	_	start_char=287|end_char=289
+18	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	20	nsubj	_	start_char=290|end_char=292
+19	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	start_char=293|end_char=295
+20	risky	risky	ADJ	JJ	Degree=Pos	13	advcl	_	start_char=296|end_char=301|SpaceAfter=No
+21	.	.	PUNCT	.	_	11	punct	_	start_char=301|end_char=302
+
+# text = They consider taking a risk about one different thing they didn't know before about it because this kind of people don't like monotone life.
+# sent_id = 5
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=303|end_char=307
+2	consider	consider	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=308|end_char=316
+3	taking	take	VERB	VBG	VerbForm=Ger	2	xcomp	_	start_char=317|end_char=323
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=324|end_char=325
+5	risk	risk	NOUN	NN	Number=Sing	3	obj	_	start_char=326|end_char=330
+6	about	about	ADP	IN	_	9	case	_	start_char=331|end_char=336
+7	one	one	NUM	CD	NumForm=Word|NumType=Card	9	nummod	_	start_char=337|end_char=340
+8	different	different	ADJ	JJ	Degree=Pos	9	amod	_	start_char=341|end_char=350
+9	thing	thing	NOUN	NN	Number=Sing	5	nmod	_	start_char=351|end_char=356
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	start_char=357|end_char=361
+11-12	didn't	_	_	_	_	_	_	_	start_char=362|end_char=368
+11	did	do	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	13	aux	_	start_char=362|end_char=365
+12	n't	not	PART	RB	_	13	advmod	_	start_char=365|end_char=368
+13	know	know	VERB	VB	VerbForm=Inf	9	acl:relcl	_	start_char=369|end_char=373
+14	before	before	ADV	RB	_	13	advmod	_	start_char=374|end_char=380
+15	about	about	ADP	IN	_	16	case	_	start_char=381|end_char=386
+16	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	obl	_	start_char=387|end_char=389
+17	because	because	SCONJ	IN	_	24	mark	_	start_char=390|end_char=397
+18	this	this	DET	DT	Number=Sing|PronType=Dem	19	det	_	start_char=398|end_char=402
+19	kind	kind	NOUN	NN	Number=Sing	24	nsubj	_	start_char=403|end_char=407
+20	of	of	ADP	IN	_	21	case	_	start_char=408|end_char=410
+21	people	person	NOUN	NNS	Number=Plur	19	nmod	_	start_char=411|end_char=417
+22-23	don't	_	_	_	_	_	_	_	start_char=418|end_char=423
+22	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	aux	_	start_char=418|end_char=420
+23	n't	not	PART	RB	_	24	advmod	_	start_char=420|end_char=423
+24	like	like	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=424|end_char=428
+25	monotone	monotone	ADJ	JJ	Degree=Pos	26	amod	_	start_char=429|end_char=437
+26	life	life	NOUN	NN	Number=Sing	24	obj	_	start_char=438|end_char=442|SpaceAfter=No
+27	.	.	PUNCT	.	_	2	punct	_	start_char=442|end_char=443
+
+# text = In my opinion, this kife is better than the other.
+# sent_id = 6
+1	In	in	ADP	IN	_	3	case	_	start_char=444|end_char=446
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=447|end_char=449
+3	opinion	opinion	NOUN	NN	Number=Sing	8	obl	_	start_char=450|end_char=457|SpaceAfter=No
+4	,	,	PUNCT	,	_	8	punct	_	start_char=457|end_char=458
+5	this	this	DET	DT	Number=Sing|PronType=Dem	6	det	_	start_char=459|end_char=463
+6	kife	kife	NOUN	NN	Number=Sing	8	nsubj	_	start_char=464|end_char=468
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=469|end_char=471
+8	better	good	ADJ	JJR	Degree=Cmp	0	root	_	start_char=472|end_char=478
+9	than	than	ADP	IN	_	11	case	_	start_char=479|end_char=483
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=484|end_char=487
+11	other	other	ADJ	JJ	Degree=Pos	8	obl	_	start_char=488|end_char=493|SpaceAfter=No
+12	.	.	PUNCT	.	_	8	punct	_	start_char=493|end_char=494
+
+# text = Trying to new thing adds to our lifes numerous new concepts.
+# sent_id = 7
+1	Trying	try	VERB	VBG	VerbForm=Ger	5	csubj	_	start_char=495|end_char=501
+2	to	to	PART	TO	_	4	case	_	start_char=502|end_char=504
+3	new	new	ADJ	JJ	Degree=Pos	4	amod	_	start_char=505|end_char=508
+4	thing	thing	NOUN	NN	Number=Sing	1	obj	_	start_char=509|end_char=514
+5	adds	add	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=515|end_char=519
+6	to	to	ADP	IN	_	8	case	_	start_char=520|end_char=522
+7	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=523|end_char=526
+8	lifes	life	NOUN	NNS	Number=Plur	5	obl	_	start_char=527|end_char=532
+9	numerous	numerous	ADJ	JJ	Degree=Pos	11	amod	_	start_char=533|end_char=541
+10	new	new	ADJ	JJ	Degree=Pos	11	amod	_	start_char=542|end_char=545
+11	concepts	concept	NOUN	NNS	Number=Plur	8	appos	_	start_char=546|end_char=554|SpaceAfter=No
+12	.	.	PUNCT	.	_	5	punct	_	start_char=554|end_char=555
+
+# text = For example, I like playing soccer.
+# sent_id = 8
+1	For	for	ADP	IN	_	2	case	_	start_char=556|end_char=559
+2	example	example	NOUN	NN	Number=Sing	5	obl	_	start_char=560|end_char=567|SpaceAfter=No
+3	,	,	PUNCT	,	_	5	punct	_	start_char=567|end_char=568
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=569|end_char=570
+5	like	like	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=571|end_char=575
+6	playing	play	VERB	VBG	VerbForm=Ger	5	xcomp	_	start_char=576|end_char=583
+7	soccer	soccer	NOUN	NN	Number=Sing	6	obj	_	start_char=584|end_char=590|SpaceAfter=No
+8	.	.	PUNCT	.	_	5	punct	_	start_char=590|end_char=591
+
+# text = When I was in my country, I played soccer every weekend.
+# sent_id = 9
+1	When	when	ADV	WRB	PronType=Int	6	advmod	_	start_char=592|end_char=596
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=597|end_char=598
+3	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	6	cop	_	start_char=599|end_char=602
+4	in	in	ADP	IN	_	6	case	_	start_char=603|end_char=605
+5	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=606|end_char=608
+6	country	country	NOUN	NN	Number=Sing	9	advcl	_	start_char=609|end_char=616|SpaceAfter=No
+7	,	,	PUNCT	,	_	9	punct	_	start_char=616|end_char=617
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=618|end_char=619
+9	played	play	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=620|end_char=626
+10	soccer	soccer	NOUN	NN	Number=Sing	9	obj	_	start_char=627|end_char=633
+11	every	every	DET	DT	_	12	det	_	start_char=634|end_char=639
+12	weekend	weekend	NOUN	NN	Number=Sing	9	obl:tmod	_	start_char=640|end_char=647|SpaceAfter=No
+13	.	.	PUNCT	.	_	9	punct	_	start_char=647|end_char=648
+
+# text = After for a while, I bored to play soccer.
+# sent_id = 10
+1	After	after	ADP	IN	_	4	case	_	start_char=649|end_char=654
+2	for	for	ADP	IN	_	4	case	_	start_char=655|end_char=658
+3	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=659|end_char=660
+4	while	while	NOUN	NN	Number=Sing	7	obl	_	start_char=661|end_char=666|SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	start_char=666|end_char=667
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=668|end_char=669
+7	bored	bored	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=670|end_char=675
+8	to	to	PART	TO	_	9	mark	_	start_char=676|end_char=678
+9	play	play	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=679|end_char=683
+10	soccer	soccer	NOUN	NN	Number=Sing	9	obj	_	start_char=684|end_char=690|SpaceAfter=No
+11	.	.	PUNCT	.	_	7	punct	_	start_char=690|end_char=691
+
+# text = I want to change someting in my life style.
+# sent_id = 11
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=692|end_char=693
+2	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=694|end_char=698
+3	to	to	PART	TO	_	4	mark	_	start_char=699|end_char=701
+4	change	change	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=702|end_char=708
+5	someting	someting	NOUN	NN	Number=Sing	4	obj	_	start_char=709|end_char=717
+6	in	in	ADP	IN	_	9	case	_	start_char=718|end_char=720
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=721|end_char=723
+8	life	life	NOUN	NN	Number=Sing	9	compound	_	start_char=724|end_char=728
+9	style	style	NOUN	NN	Number=Sing	4	obl	_	start_char=729|end_char=734|SpaceAfter=No
+10	.	.	PUNCT	.	_	2	punct	_	start_char=734|end_char=735
+
+# text = Before I came US, I didn't know about American football.
+# sent_id = 12
+1	Before	before	SCONJ	IN	_	3	mark	_	start_char=736|end_char=742
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=743|end_char=744
+3	came	come	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	9	advcl	_	start_char=745|end_char=749
+4	US	US	PROPN	NNP	Number=Sing	3	obj	_	start_char=750|end_char=752|SpaceAfter=No
+5	,	,	PUNCT	,	_	9	punct	_	start_char=752|end_char=753
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=754|end_char=755
+7-8	didn't	_	_	_	_	_	_	_	start_char=756|end_char=762
+7	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	9	aux	_	start_char=756|end_char=759
+8	n't	not	PART	RB	_	9	advmod	_	start_char=759|end_char=762
+9	know	know	VERB	VB	VerbForm=Inf	0	root	_	start_char=763|end_char=767
+10	about	about	ADP	IN	_	12	case	_	start_char=768|end_char=773
+11	American	American	ADJ	JJ	Degree=Pos	12	amod	_	start_char=774|end_char=782
+12	football	football	NOUN	NN	Number=Sing	9	obl	_	start_char=783|end_char=791|SpaceAfter=No
+13	.	.	PUNCT	.	_	9	punct	_	start_char=791|end_char=792
+
+# text = Now I am learning about it.
+# sent_id = 13
+1	Now	now	ADV	RB	_	4	advmod	_	start_char=793|end_char=796
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=797|end_char=798
+3	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=799|end_char=801
+4	learning	learn	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=802|end_char=810
+5	about	about	ADP	IN	_	6	case	_	start_char=811|end_char=816
+6	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	obl	_	start_char=817|end_char=819|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=819|end_char=820
+
+# text = I also like it, I learn several new rule about sport, so it encourage me to play it.
+# sent_id = 14
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=821|end_char=822
+2	also	also	ADV	RB	_	3	advmod	_	start_char=823|end_char=827
+3	like	like	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=828|end_char=832
+4	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	obj	_	start_char=833|end_char=835|SpaceAfter=No
+5	,	,	PUNCT	,	_	7	punct	_	start_char=835|end_char=836
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=837|end_char=838
+7	learn	learn	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	parataxis	_	start_char=839|end_char=844
+8	several	several	ADJ	JJ	Degree=Pos	10	amod	_	start_char=845|end_char=852
+9	new	new	ADJ	JJ	Degree=Pos	10	amod	_	start_char=853|end_char=856
+10	rule	rule	NOUN	NN	Number=Sing	7	obj	_	start_char=857|end_char=861
+11	about	about	ADP	IN	_	12	case	_	start_char=862|end_char=867
+12	sport	sport	NOUN	NN	Number=Sing	10	nmod	_	start_char=868|end_char=873|SpaceAfter=No
+13	,	,	PUNCT	,	_	16	punct	_	start_char=873|end_char=874
+14	so	so	ADV	RB	_	16	advmod	_	start_char=875|end_char=877
+15	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	start_char=878|end_char=880
+16	encourage	encourage	VERB	VBP	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	parataxis	_	start_char=881|end_char=890
+17	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	16	obj	_	start_char=891|end_char=893
+18	to	to	PART	TO	_	19	mark	_	start_char=894|end_char=896
+19	play	play	VERB	VB	VerbForm=Inf	16	xcomp	_	start_char=897|end_char=901
+20	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	19	obj	_	start_char=902|end_char=904|SpaceAfter=No
+21	.	.	PUNCT	.	_	3	punct	_	start_char=904|end_char=905
+
+# text = The other example about risky.
+# sent_id = 15
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=906|end_char=909
+2	other	other	ADJ	JJ	Degree=Pos	3	amod	_	start_char=910|end_char=915
+3	example	example	NOUN	NN	Number=Sing	0	root	_	start_char=916|end_char=923
+4	about	about	ADP	IN	_	5	case	_	start_char=924|end_char=929
+5	risky	risky	ADJ	JJ	Degree=Pos	3	nmod	_	start_char=930|end_char=935|SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	start_char=935|end_char=936
+
+# text = I had took phd education for two year in my country.
+# sent_id = 16
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=937|end_char=938
+2	had	have	AUX	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	3	aux	_	start_char=939|end_char=942
+3	took	take	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=943|end_char=947
+4	phd	phd	NOUN	NN	Number=Sing	5	compound	_	start_char=948|end_char=951
+5	education	education	NOUN	NN	Number=Sing	3	obj	_	start_char=952|end_char=961
+6	for	for	ADP	IN	_	8	case	_	start_char=962|end_char=965
+7	two	two	NUM	CD	NumForm=Word|NumType=Card	8	nummod	_	start_char=966|end_char=969
+8	year	year	NOUN	NN	Number=Sing	3	obl	_	start_char=970|end_char=974
+9	in	in	ADP	IN	_	11	case	_	start_char=975|end_char=977
+10	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	11	nmod:poss	_	start_char=978|end_char=980
+11	country	country	NOUN	NN	Number=Sing	3	obl	_	start_char=981|end_char=988|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=988|end_char=989
+
+# text = I want to change my education place even if it has many riskies.
+# sent_id = 17
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=990|end_char=991
+2	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=992|end_char=996
+3	to	to	PART	TO	_	4	mark	_	start_char=997|end_char=999
+4	change	change	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=1000|end_char=1006
+5	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=1007|end_char=1009
+6	education	education	NOUN	NN	Number=Sing	7	compound	_	start_char=1010|end_char=1019
+7	place	place	NOUN	NN	Number=Sing	4	obj	_	start_char=1020|end_char=1025
+8	even	even	ADV	RB	_	11	advmod	_	start_char=1026|end_char=1030
+9	if	if	SCONJ	IN	_	11	mark	_	start_char=1031|end_char=1033
+10	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	start_char=1034|end_char=1036
+11	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	start_char=1037|end_char=1040
+12	many	many	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1041|end_char=1045
+13	riskies	risky	NOUN	NNS	Number=Plur	11	obj	_	start_char=1046|end_char=1053|SpaceAfter=No
+14	.	.	PUNCT	.	_	2	punct	_	start_char=1053|end_char=1054
+
+# text = These are spending alot of money, passing the toefl exam, and complete a new phd education in US.
+# sent_id = 18
+1	These	this	PRON	DT	Number=Plur|PronType=Dem	3	nsubj	_	start_char=1055|end_char=1060
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=1061|end_char=1064
+3	spending	spend	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1065|end_char=1073
+4	alot	alot	NOUN	NN	Number=Sing	3	obj	_	start_char=1074|end_char=1078
+5	of	of	ADP	IN	_	6	case	_	start_char=1079|end_char=1081
+6	money	money	NOUN	NN	Number=Sing	4	nmod	_	start_char=1082|end_char=1087|SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	start_char=1087|end_char=1088
+8	passing	pass	VERB	VBG	VerbForm=Ger	3	conj	_	start_char=1089|end_char=1096
+9	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1097|end_char=1100
+10	toefl	toefl	NOUN	NN	Number=Sing	11	compound	_	start_char=1101|end_char=1106
+11	exam	exam	NOUN	NN	Number=Sing	8	obj	_	start_char=1107|end_char=1111|SpaceAfter=No
+12	,	,	PUNCT	,	_	14	punct	_	start_char=1111|end_char=1112
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=1113|end_char=1116
+14	complete	complete	VERB	VB	Mood=Ind|Number=Plur|Person=3|VerbForm=Fin	3	conj	_	start_char=1117|end_char=1125
+15	a	a	DET	DT	Definite=Ind|PronType=Art	18	det	_	start_char=1126|end_char=1127
+16	new	new	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1128|end_char=1131
+17	phd	phd	NOUN	NN	Number=Sing	18	compound	_	start_char=1132|end_char=1135
+18	education	education	NOUN	NN	Number=Sing	14	obj	_	start_char=1136|end_char=1145
+19	in	in	ADP	IN	_	20	case	_	start_char=1146|end_char=1148
+20	US	US	PROPN	NNP	Number=Sing	18	nmod	_	start_char=1149|end_char=1151|SpaceAfter=No
+21	.	.	PUNCT	.	_	3	punct	_	start_char=1151|end_char=1152
+
+# text = They did't know how much money I spend before.
+# sent_id = 19
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=1153|end_char=1157
+2-3	did't	_	_	_	_	_	_	_	start_char=1158|end_char=1163
+2	di	di	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=1158|end_char=1160
+3	d't	not	PART	RB	_	4	advmod	_	start_char=1160|end_char=1163
+4	know	know	VERB	VB	VerbForm=Inf	0	root	_	start_char=1164|end_char=1168
+5	how	how	ADV	WRB	PronType=Int	6	advmod	_	start_char=1169|end_char=1172
+6	much	much	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1173|end_char=1177
+7	money	money	NOUN	NN	Number=Sing	9	obj	_	start_char=1178|end_char=1183
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=1184|end_char=1185
+9	spend	spend	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	ccomp	_	start_char=1186|end_char=1191
+10	before	before	ADV	RB	_	9	advmod	_	start_char=1192|end_char=1198|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=1198|end_char=1199
+
+# text = I also did't know Whether or not I will pass the toelf an complete a new education.
+# sent_id = 20
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1200|end_char=1201
+2	also	also	ADV	RB	_	5	advmod	_	start_char=1202|end_char=1206
+3-4	did't	_	_	_	_	_	_	_	start_char=1207|end_char=1212
+3	di	di	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	start_char=1207|end_char=1209
+4	d't	not	PART	RB	_	5	advmod	_	start_char=1209|end_char=1212
+5	know	know	VERB	VB	VerbForm=Inf	0	root	_	start_char=1213|end_char=1217
+6	Whether	whether	SCONJ	IN	_	11	mark	_	start_char=1218|end_char=1225
+7	or	or	CCONJ	CC	_	6	fixed	_	start_char=1226|end_char=1228
+8	not	not	PART	RB	_	6	fixed	_	start_char=1229|end_char=1232
+9	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	start_char=1233|end_char=1234
+10	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=1235|end_char=1239
+11	pass	pass	VERB	VB	VerbForm=Inf	5	ccomp	_	start_char=1240|end_char=1244
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=1245|end_char=1248
+13	toelf	toelf	NOUN	NN	Number=Sing	11	obj	_	start_char=1249|end_char=1254
+14	an	a	DET	DT	Definite=Ind|PronType=Art	15	det	_	start_char=1255|end_char=1257
+15	complete	complete	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1258|end_char=1266
+16	a	a	DET	DT	Definite=Ind|PronType=Art	18	det	_	start_char=1267|end_char=1268
+17	new	new	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1269|end_char=1272
+18	education	education	NOUN	NN	Number=Sing	11	obj	_	start_char=1273|end_char=1282|SpaceAfter=No
+19	.	.	PUNCT	.	_	5	punct	_	start_char=1282|end_char=1283
+
+# text = I take i
+# sent_id = 21
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1284|end_char=1285
+2	take	take	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1286|end_char=1290
+3	i	i	NOUN	NN	Number=Sing	2	obj	_	start_char=1291|end_char=1292|SpacesAfter=\n\n
+
+# text = People who are successful develope theirselves by trying new thing.
+# sent_id = 22
+1	People	person	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=1294|end_char=1300
+2	who	who	PRON	WP	PronType=Rel	4	nsubj	_	start_char=1301|end_char=1304
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=1305|end_char=1308
+4	successful	successful	ADJ	JJ	Degree=Pos	1	acl:relcl	_	start_char=1309|end_char=1319
+5	develope	develope	VERB	VBP	Mood=Ind|Person=3|VerbForm=Fin	0	root	_	start_char=1320|end_char=1328
+6	theirselves	theirselve	NOUN	NNS	Number=Plur	5	obj	_	start_char=1329|end_char=1340
+7	by	by	SCONJ	IN	_	8	mark	_	start_char=1341|end_char=1343
+8	trying	try	VERB	VBG	VerbForm=Ger	5	advcl	_	start_char=1344|end_char=1350
+9	new	new	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1351|end_char=1354
+10	thing	thing	NOUN	NN	Number=Sing	8	obj	_	start_char=1355|end_char=1360|SpaceAfter=No
+11	.	.	PUNCT	.	_	5	punct	_	start_char=1360|end_char=1361
+
+# text = They create new methods to do something, so they help them to try new thing.
+# sent_id = 23
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=1362|end_char=1366
+2	create	create	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1367|end_char=1373
+3	new	new	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1374|end_char=1377
+4	methods	method	NOUN	NNS	Number=Plur	2	obj	_	start_char=1378|end_char=1385
+5	to	to	PART	TO	_	6	mark	_	start_char=1386|end_char=1388
+6	do	do	VERB	VB	VerbForm=Inf	4	acl	_	start_char=1389|end_char=1391
+7	something	something	PRON	NN	Number=Sing|PronType=Ind	6	obj	_	start_char=1392|end_char=1401|SpaceAfter=No
+8	,	,	PUNCT	,	_	11	punct	_	start_char=1401|end_char=1402
+9	so	so	ADV	RB	_	11	advmod	_	start_char=1403|end_char=1405|SpacesAfter=\s\s
+10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	start_char=1407|end_char=1411
+11	help	help	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	parataxis	_	start_char=1412|end_char=1416
+12	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	11	obj	_	start_char=1417|end_char=1421
+13	to	to	PART	TO	_	14	mark	_	start_char=1422|end_char=1424
+14	try	try	VERB	VB	VerbForm=Inf	11	xcomp	_	start_char=1425|end_char=1428
+15	new	new	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1429|end_char=1432
+16	thing	thing	NOUN	NN	Number=Sing	14	obj	_	start_char=1433|end_char=1438|SpaceAfter=No
+17	.	.	PUNCT	.	_	2	punct	_	start_char=1438|end_char=1439|SpaceAfter=No
+
+# text = Now, we assume that a student who prepare for toefl.
+# sent_id = 24
+1	Now	now	ADV	RB	_	4	advmod	_	start_char=1439|end_char=1442|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1442|end_char=1443
+3	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=1444|end_char=1446
+4	assume	assume	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1447|end_char=1453
+5	that	that	SCONJ	IN	_	7	mark	_	start_char=1454|end_char=1458
+6	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=1459|end_char=1460
+7	student	student	NOUN	NN	Number=Sing	4	obj	_	start_char=1461|end_char=1468
+8	who	who	PRON	WP	PronType=Rel	9	nsubj	_	start_char=1469|end_char=1472
+9	prepare	prepare	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	start_char=1473|end_char=1480
+10	for	for	ADP	IN	_	11	case	_	start_char=1481|end_char=1484
+11	toefl	toefl	NOUN	NN	Number=Sing	9	obl	_	start_char=1485|end_char=1490|SpaceAfter=No
+12	.	.	PUNCT	.	_	4	punct	_	start_char=1490|end_char=1491
+
+# text = He developes new studying methods, so he finds better solution for studying.
+# sent_id = 25
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1492|end_char=1494
+2	developes	develop	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1495|end_char=1504
+3	new	new	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1505|end_char=1508
+4	studying	study	VERB	VBG	VerbForm=Ger	5	amod	_	start_char=1509|end_char=1517
+5	methods	method	NOUN	NNS	Number=Plur	2	obj	_	start_char=1518|end_char=1525|SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	start_char=1525|end_char=1526
+7	so	so	ADV	RB	_	9	advmod	_	start_char=1527|end_char=1529
+8	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=1530|end_char=1532
+9	finds	find	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	parataxis	_	start_char=1533|end_char=1538
+10	better	good	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=1539|end_char=1545
+11	solution	solution	NOUN	NN	Number=Sing	9	obj	_	start_char=1546|end_char=1554
+12	for	for	SCONJ	IN	_	13	mark	_	start_char=1555|end_char=1558
+13	studying	study	VERB	VBG	VerbForm=Ger	11	acl	_	start_char=1559|end_char=1567|SpaceAfter=No
+14	.	.	PUNCT	.	_	2	punct	_	start_char=1567|end_char=1568
+
+# text = Then, he can use the methods for the other exams such as gre.
+# sent_id = 26
+1	Then	then	ADV	RB	PronType=Dem	5	advmod	_	start_char=1569|end_char=1573|SpaceAfter=No
+2	,	,	PUNCT	,	_	5	punct	_	start_char=1573|end_char=1574
+3	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=1575|end_char=1577
+4	can	can	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1578|end_char=1581
+5	use	use	VERB	VB	VerbForm=Inf	0	root	_	start_char=1582|end_char=1585
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1586|end_char=1589
+7	methods	method	NOUN	NNS	Number=Plur	5	obj	_	start_char=1590|end_char=1597
+8	for	for	ADP	IN	_	11	case	_	start_char=1598|end_char=1601
+9	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1602|end_char=1605
+10	other	other	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1606|end_char=1611
+11	exams	exam	NOUN	NNS	Number=Plur	7	nmod	_	start_char=1612|end_char=1617
+12	such	such	ADJ	JJ	Degree=Pos	14	case	_	start_char=1618|end_char=1622
+13	as	as	ADP	IN	_	12	fixed	_	start_char=1623|end_char=1625
+14	gre	gre	NOUN	NN	Number=Sing	11	nmod	_	start_char=1626|end_char=1629|SpaceAfter=No
+15	.	.	PUNCT	.	_	5	punct	_	start_char=1629|end_char=1630|SpacesAfter=\s\n\n
+
+# text = Every person who have alot of successes try to new thing because of yheir life style.
+# sent_id = 27
+1	Every	every	DET	DT	_	2	det	_	start_char=1633|end_char=1638
+2	person	person	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1639|end_char=1645
+3	who	who	PRON	WP	PronType=Rel	4	nsubj	_	start_char=1646|end_char=1649
+4	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	start_char=1650|end_char=1654
+5	alot	alot	NOUN	NN	Number=Sing	4	obj	_	start_char=1655|end_char=1659
+6	of	of	ADP	IN	_	7	case	_	start_char=1660|end_char=1662
+7	successes	success	NOUN	NNS	Number=Plur	5	nmod	_	start_char=1663|end_char=1672
+8	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1673|end_char=1676
+9	to	to	PART	TO	_	11	case	_	start_char=1677|end_char=1679
+10	new	new	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1680|end_char=1683
+11	thing	thing	NOUN	NN	Number=Sing	8	obj	_	start_char=1684|end_char=1689
+12	because	because	ADP	IN	_	16	case	_	start_char=1690|end_char=1697
+13	of	of	ADP	IN	_	12	fixed	_	start_char=1698|end_char=1700
+14	yheir	yheir	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1701|end_char=1706
+15	life	life	NOUN	NN	Number=Sing	16	compound	_	start_char=1707|end_char=1711
+16	style	style	NOUN	NN	Number=Sing	8	obl	_	start_char=1712|end_char=1717|SpaceAfter=No
+17	.	.	PUNCT	.	_	8	punct	_	start_char=1717|end_char=1718
+
+# text = They don't like doing someting they already know.
+# sent_id = 28
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=1719|end_char=1723
+2-3	don't	_	_	_	_	_	_	_	start_char=1724|end_char=1729
+2	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=1724|end_char=1726
+3	n't	not	PART	RB	_	4	advmod	_	start_char=1726|end_char=1729
+4	like	like	VERB	VB	VerbForm=Inf	0	root	_	start_char=1730|end_char=1734
+5	doing	do	VERB	VBG	VerbForm=Ger	4	xcomp	_	start_char=1735|end_char=1740
+6	someting	someting	NOUN	NN	Number=Sing	5	obj	_	start_char=1741|end_char=1749
+7	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	9	nsubj	_	start_char=1750|end_char=1754
+8	already	already	ADV	RB	_	9	advmod	_	start_char=1755|end_char=1762
+9	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	start_char=1763|end_char=1767|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=1767|end_char=1768
+
+# text = Their has a kind of sense, so it pushes them to learn new things.
+# sent_id = 29
+1	Their	their	PRON	EX	Number=Plur|Person=3|PronType=Prs	2	nsubj	_	start_char=1769|end_char=1774
+2	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1775|end_char=1778
+3	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=1779|end_char=1780
+4	kind	kind	NOUN	NN	Number=Sing	2	obj	_	start_char=1781|end_char=1785
+5	of	of	ADP	IN	_	6	case	_	start_char=1786|end_char=1788
+6	sense	sense	NOUN	NN	Number=Sing	4	nmod	_	start_char=1789|end_char=1794|SpaceAfter=No
+7	,	,	PUNCT	,	_	10	punct	_	start_char=1794|end_char=1795
+8	so	so	ADV	RB	_	10	advmod	_	start_char=1796|end_char=1798
+9	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	start_char=1799|end_char=1801
+10	pushes	push	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	parataxis	_	start_char=1802|end_char=1808
+11	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	10	obj	_	start_char=1809|end_char=1813
+12	to	to	PART	TO	_	13	mark	_	start_char=1814|end_char=1816
+13	learn	learn	VERB	VB	VerbForm=Inf	10	advcl	_	start_char=1817|end_char=1822
+14	new	new	ADJ	JJ	Degree=Pos	15	amod	_	start_char=1823|end_char=1826
+15	things	thing	NOUN	NNS	Number=Plur	13	obj	_	start_char=1827|end_char=1833|SpaceAfter=No
+16	.	.	PUNCT	.	_	2	punct	_	start_char=1833|end_char=1834|SpaceAfter=No
+

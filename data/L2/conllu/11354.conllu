@@ -1,0 +1,433 @@
+# text = "If one knows all, he knows none."
+# sent_id = 0
+1	"	"	PUNCT	``	_	8	punct	_	start_char=12|end_char=13|SpaceAfter=No|SpacesBefore=\t\s\s\s\s\s\s\s\s\s\s\s
+2	If	if	SCONJ	IN	_	4	mark	_	start_char=13|end_char=15
+3	one	one	PRON	PRP	Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=16|end_char=19
+4	knows	know	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	advcl	_	start_char=20|end_char=25
+5	all	all	DET	DT	_	4	obj	_	start_char=26|end_char=29|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=29|end_char=30
+7	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	start_char=31|end_char=33
+8	knows	know	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=34|end_char=39
+9	none	none	NOUN	NN	Number=Sing	8	obj	_	start_char=40|end_char=44|SpaceAfter=No
+10	.	.	PUNCT	.	_	8	punct	_	start_char=44|end_char=45|SpaceAfter=No
+11	"	"	PUNCT	''	_	8	punct	_	start_char=45|end_char=46|SpacesAfter=\n\t
+
+# text = All around the world there are people trying to do all the things they want to do, and causing other people of that expertise to be unemployed.
+# sent_id = 1
+1	All	all	DET	DT	_	6	advmod	_	start_char=48|end_char=51
+2	around	around	ADP	IN	_	4	case	_	start_char=52|end_char=58
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=59|end_char=62
+4	world	world	NOUN	NN	Number=Sing	1	nmod	_	start_char=63|end_char=68
+5	there	there	PRON	EX	_	6	expl	_	start_char=69|end_char=74
+6	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=75|end_char=78
+7	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=79|end_char=85
+8	trying	try	VERB	VBG	VerbForm=Ger	7	acl	_	start_char=86|end_char=92
+9	to	to	PART	TO	_	10	mark	_	start_char=93|end_char=95
+10	do	do	VERB	VB	VerbForm=Inf	8	xcomp	_	start_char=96|end_char=98
+11	all	all	DET	PDT	_	13	det:predet	_	start_char=99|end_char=102
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=103|end_char=106
+13	things	thing	NOUN	NNS	Number=Plur	10	obj	_	start_char=107|end_char=113
+14	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	15	nsubj	_	start_char=114|end_char=118
+15	want	want	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	start_char=119|end_char=123
+16	to	to	PART	TO	_	17	mark	_	start_char=124|end_char=126
+17	do	do	VERB	VB	VerbForm=Inf	15	xcomp	_	start_char=127|end_char=129|SpaceAfter=No
+18	,	,	PUNCT	,	_	20	punct	_	start_char=129|end_char=130
+19	and	and	CCONJ	CC	_	20	cc	_	start_char=131|end_char=134
+20	causing	cause	VERB	VBG	VerbForm=Ger	10	conj	_	start_char=135|end_char=142
+21	other	other	ADJ	JJ	Degree=Pos	22	amod	_	start_char=143|end_char=148
+22	people	person	NOUN	NNS	Number=Plur	20	iobj	_	start_char=149|end_char=155
+23	of	of	ADP	IN	_	25	case	_	start_char=156|end_char=158
+24	that	that	DET	DT	Number=Sing|PronType=Dem	25	det	_	start_char=159|end_char=163
+25	expertise	expertise	NOUN	NN	Number=Sing	22	nmod	_	start_char=164|end_char=173
+26	to	to	PART	TO	_	28	mark	_	start_char=174|end_char=176
+27	be	be	AUX	VB	VerbForm=Inf	28	cop	_	start_char=177|end_char=179
+28	unemployed	unemployed	ADJ	JJ	Degree=Pos	20	xcomp	_	start_char=180|end_char=190|SpaceAfter=No
+29	.	.	PUNCT	.	_	6	punct	_	start_char=190|end_char=191
+
+# text = If a person is a professional in his or her expertise then this person should try to be useful for global researches about that expertise.
+# sent_id = 2
+1	If	if	SCONJ	IN	_	6	mark	_	start_char=192|end_char=194
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=195|end_char=196
+3	person	person	NOUN	NN	Number=Sing	6	nsubj	_	start_char=197|end_char=203
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=204|end_char=206
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=207|end_char=208
+6	professional	professional	NOUN	NN	Number=Sing	16	advcl	_	start_char=209|end_char=221
+7	in	in	ADP	IN	_	11	case	_	start_char=222|end_char=224
+8	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	11	nmod:poss	_	start_char=225|end_char=228
+9	or	or	CCONJ	CC	_	10	cc	_	start_char=229|end_char=231
+10	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	8	conj	_	start_char=232|end_char=235
+11	expertise	expertise	NOUN	NN	Number=Sing	6	nmod	_	start_char=236|end_char=245
+12	then	then	ADV	RB	PronType=Dem	16	advmod	_	start_char=246|end_char=250
+13	this	this	DET	DT	Number=Sing|PronType=Dem	14	det	_	start_char=251|end_char=255
+14	person	person	NOUN	NN	Number=Sing	16	nsubj	_	start_char=256|end_char=262
+15	should	should	AUX	MD	VerbForm=Fin	16	aux	_	start_char=263|end_char=269
+16	try	try	VERB	VB	VerbForm=Inf	0	root	_	start_char=270|end_char=273
+17	to	to	PART	TO	_	19	mark	_	start_char=274|end_char=276
+18	be	be	AUX	VB	VerbForm=Inf	19	cop	_	start_char=277|end_char=279
+19	useful	useful	ADJ	JJ	Degree=Pos	16	xcomp	_	start_char=280|end_char=286
+20	for	for	ADP	IN	_	22	case	_	start_char=287|end_char=290
+21	global	global	ADJ	JJ	Degree=Pos	22	amod	_	start_char=291|end_char=297
+22	researches	research	NOUN	NNS	Number=Plur	19	obl	_	start_char=298|end_char=308
+23	about	about	ADP	IN	_	25	case	_	start_char=309|end_char=314
+24	that	that	DET	DT	Number=Sing|PronType=Dem	25	det	_	start_char=315|end_char=319
+25	expertise	expertise	NOUN	NN	Number=Sing	22	nmod	_	start_char=320|end_char=329|SpaceAfter=No
+26	.	.	PUNCT	.	_	16	punct	_	start_char=329|end_char=330
+
+# text = In other words, a person should not be trying other things than he is a professional on, but be the best in his own expertise.
+# sent_id = 3
+1	In	in	ADP	IN	_	3	case	_	start_char=331|end_char=333
+2	other	other	ADJ	JJ	Degree=Pos	3	amod	_	start_char=334|end_char=339
+3	words	word	NOUN	NNS	Number=Plur	10	obl	_	start_char=340|end_char=345|SpaceAfter=No
+4	,	,	PUNCT	,	_	10	punct	_	start_char=345|end_char=346
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=347|end_char=348
+6	person	person	NOUN	NN	Number=Sing	10	nsubj	_	start_char=349|end_char=355
+7	should	should	AUX	MD	VerbForm=Fin	10	aux	_	start_char=356|end_char=362
+8	not	not	PART	RB	_	10	advmod	_	start_char=363|end_char=366
+9	be	be	AUX	VB	VerbForm=Inf	10	aux	_	start_char=367|end_char=369
+10	trying	try	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=370|end_char=376
+11	other	other	ADJ	JJ	Degree=Pos	12	amod	_	start_char=377|end_char=382
+12	things	thing	NOUN	NNS	Number=Plur	10	obj	_	start_char=383|end_char=389
+13	than	than	SCONJ	IN	_	18	mark	_	start_char=390|end_char=394
+14	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	nsubj	_	start_char=395|end_char=397
+15	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	start_char=398|end_char=400
+16	a	a	DET	DT	Definite=Ind|PronType=Art	18	det	_	start_char=401|end_char=402
+17	professional	professional	ADJ	JJ	Degree=Pos	18	amod	_	start_char=403|end_char=415
+18	on	on	ADP	IN	_	10	advcl	_	start_char=416|end_char=418|SpaceAfter=No
+19	,	,	PUNCT	,	_	23	punct	_	start_char=418|end_char=419
+20	but	but	CCONJ	CC	_	23	cc	_	start_char=420|end_char=423
+21	be	be	AUX	VB	VerbForm=Inf	23	cop	_	start_char=424|end_char=426
+22	the	the	DET	DT	Definite=Def|PronType=Art	23	det	_	start_char=427|end_char=430
+23	best	good	ADJ	JJS	Degree=Sup	10	conj	_	start_char=431|end_char=435
+24	in	in	ADP	IN	_	27	case	_	start_char=436|end_char=438
+25	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	27	nmod:poss	_	start_char=439|end_char=442
+26	own	own	ADJ	JJ	Degree=Pos	27	amod	_	start_char=443|end_char=446
+27	expertise	expertise	NOUN	NN	Number=Sing	23	obl	_	start_char=447|end_char=456|SpaceAfter=No
+28	.	.	PUNCT	.	_	10	punct	_	start_char=456|end_char=457|SpacesAfter=\n\t
+
+# text = In my country, Turkey, there are many people who are trying to be the best in everything.
+# sent_id = 4
+1	In	in	ADP	IN	_	3	case	_	start_char=459|end_char=461
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=462|end_char=464
+3	country	country	NOUN	NN	Number=Sing	8	obl	_	start_char=465|end_char=472|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=472|end_char=473
+5	Turkey	Turkey	PROPN	NNP	Number=Sing	8	vocative	_	start_char=474|end_char=480|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=480|end_char=481
+7	there	there	PRON	EX	_	8	expl	_	start_char=482|end_char=487
+8	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=488|end_char=491
+9	many	many	ADJ	JJ	Degree=Pos	10	amod	_	start_char=492|end_char=496
+10	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=497|end_char=503
+11	who	who	PRON	WP	PronType=Rel	13	nsubj	_	start_char=504|end_char=507
+12	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=508|end_char=511
+13	trying	try	VERB	VBG	Tense=Pres|VerbForm=Part	10	acl:relcl	_	start_char=512|end_char=518
+14	to	to	PART	TO	_	17	mark	_	start_char=519|end_char=521
+15	be	be	AUX	VB	VerbForm=Inf	17	cop	_	start_char=522|end_char=524
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=525|end_char=528
+17	best	good	ADJ	JJS	Degree=Sup	13	xcomp	_	start_char=529|end_char=533
+18	in	in	ADP	IN	_	19	case	_	start_char=534|end_char=536
+19	everything	everything	PRON	NN	Number=Sing|PronType=Tot	17	obl	_	start_char=537|end_char=547|SpaceAfter=No
+20	.	.	PUNCT	.	_	8	punct	_	start_char=547|end_char=548
+
+# text = For example, there are a lot of models who are trying to be singers or actors.
+# sent_id = 5
+1	For	for	ADP	IN	_	2	case	_	start_char=549|end_char=552
+2	example	example	NOUN	NN	Number=Sing	5	obl	_	start_char=553|end_char=560|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=560|end_char=561
+4	there	there	PRON	EX	_	5	expl	_	start_char=562|end_char=567
+5	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=568|end_char=571
+6	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=572|end_char=573
+7	lot	lot	NOUN	NN	Number=Sing	5	nsubj	_	start_char=574|end_char=577
+8	of	of	ADP	IN	_	9	case	_	start_char=578|end_char=580
+9	models	model	NOUN	NNS	Number=Plur	7	nmod	_	start_char=581|end_char=587
+10	who	who	PRON	WP	PronType=Rel	12	nsubj	_	start_char=588|end_char=591
+11	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	aux	_	start_char=592|end_char=595
+12	trying	try	VERB	VBG	Tense=Pres|VerbForm=Part	7	acl:relcl	_	start_char=596|end_char=602
+13	to	to	PART	TO	_	15	mark	_	start_char=603|end_char=605
+14	be	be	AUX	VB	VerbForm=Inf	15	cop	_	start_char=606|end_char=608
+15	singers	singer	NOUN	NNS	Number=Plur	12	xcomp	_	start_char=609|end_char=616
+16	or	or	CCONJ	CC	_	17	cc	_	start_char=617|end_char=619
+17	actors	actor	NOUN	NNS	Number=Plur	15	conj	_	start_char=620|end_char=626|SpaceAfter=No
+18	.	.	PUNCT	.	_	5	punct	_	start_char=626|end_char=627
+
+# text = This causes the true singers to fade in the business in time.
+# sent_id = 6
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	2	nsubj	_	start_char=628|end_char=632
+2	causes	cause	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=633|end_char=639
+3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=640|end_char=643
+4	true	true	ADJ	JJ	Degree=Pos	5	amod	_	start_char=644|end_char=648
+5	singers	singer	NOUN	NNS	Number=Plur	2	iobj	_	start_char=649|end_char=656
+6	to	to	PART	TO	_	7	mark	_	start_char=657|end_char=659
+7	fade	fake	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=660|end_char=664
+8	in	in	ADP	IN	_	10	case	_	start_char=665|end_char=667
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=668|end_char=671
+10	business	business	NOUN	NN	Number=Sing	7	obl	_	start_char=672|end_char=680
+11	in	in	ADP	IN	_	12	case	_	start_char=681|end_char=683
+12	time	time	NOUN	NN	Number=Sing	7	obl	_	start_char=684|end_char=688|SpaceAfter=No
+13	.	.	PUNCT	.	_	2	punct	_	start_char=688|end_char=689
+
+# text = Not only models, but many celebrities are doing the same too.
+# sent_id = 7
+1	Not	not	PART	RB	_	2	advmod	_	start_char=690|end_char=693
+2	only	only	ADV	RB	_	3	advmod	_	start_char=694|end_char=698
+3	models	model	NOUN	NNS	Number=Plur	0	root	_	start_char=699|end_char=705|SpaceAfter=No
+4	,	,	PUNCT	,	_	9	punct	_	start_char=705|end_char=706
+5	but	but	CCONJ	CC	_	9	cc	_	start_char=707|end_char=710
+6	many	many	ADJ	JJ	Degree=Pos	7	amod	_	start_char=711|end_char=715
+7	celebrities	celebrity	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=716|end_char=727
+8	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=728|end_char=731
+9	doing	do	VERB	VBG	Tense=Pres|VerbForm=Part	3	conj	_	start_char=732|end_char=737
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=738|end_char=741
+11	same	same	ADJ	JJ	Degree=Pos	9	obj	_	start_char=742|end_char=746
+12	too	too	ADV	RB	_	9	advmod	_	start_char=747|end_char=750|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=750|end_char=751
+
+# text = We have an author who also, tried to be the governer of Istanbul.
+# sent_id = 8
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	start_char=752|end_char=754
+2	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=755|end_char=759
+3	an	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=760|end_char=762
+4	author	author	NOUN	NN	Number=Sing	2	obj	_	start_char=763|end_char=769
+5	who	who	PRON	WP	PronType=Rel	8	nsubj	_	start_char=770|end_char=773
+6	also	also	ADV	RB	_	8	advmod	_	start_char=774|end_char=778|SpaceAfter=No
+7	,	,	PUNCT	,	_	8	punct	_	start_char=778|end_char=779
+8	tried	try	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	acl:relcl	_	start_char=780|end_char=785
+9	to	to	PART	TO	_	12	mark	_	start_char=786|end_char=788
+10	be	be	AUX	VB	VerbForm=Inf	12	cop	_	start_char=789|end_char=791
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=792|end_char=795
+12	governer	governer	NOUN	NN	Number=Sing	8	xcomp	_	start_char=796|end_char=804
+13	of	of	ADP	IN	_	14	case	_	start_char=805|end_char=807
+14	Istanbul	Istanbul	PROPN	NNP	Number=Sing	12	nmod	_	start_char=808|end_char=816|SpaceAfter=No
+15	.	.	PUNCT	.	_	2	punct	_	start_char=816|end_char=817
+
+# text = Not that he would not be a great governer, but he is an artist, he should do his art.
+# sent_id = 9
+1	Not	not	PART	RB	_	9	advmod	_	start_char=818|end_char=821
+2	that	that	SCONJ	IN	_	9	mark	_	start_char=822|end_char=826
+3	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=827|end_char=829
+4	would	would	AUX	MD	VerbForm=Fin	9	aux	_	start_char=830|end_char=835
+5	not	not	PART	RB	_	9	advmod	_	start_char=836|end_char=839
+6	be	be	AUX	VB	VerbForm=Inf	9	cop	_	start_char=840|end_char=842
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=843|end_char=844
+8	great	great	ADJ	JJ	Degree=Pos	9	amod	_	start_char=845|end_char=850
+9	governer	governer	NOUN	NN	Number=Sing	0	root	_	start_char=851|end_char=859|SpaceAfter=No
+10	,	,	PUNCT	,	_	15	punct	_	start_char=859|end_char=860
+11	but	but	CCONJ	CC	_	15	cc	_	start_char=861|end_char=864
+12	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	nsubj	_	start_char=865|end_char=867
+13	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	start_char=868|end_char=870
+14	an	a	DET	DT	Definite=Ind|PronType=Art	15	det	_	start_char=871|end_char=873
+15	artist	artist	NOUN	NN	Number=Sing	9	conj	_	start_char=874|end_char=880|SpaceAfter=No
+16	,	,	PUNCT	,	_	19	punct	_	start_char=880|end_char=881
+17	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	start_char=882|end_char=884
+18	should	should	AUX	MD	VerbForm=Fin	19	aux	_	start_char=885|end_char=891
+19	do	do	VERB	VB	VerbForm=Inf	9	parataxis	_	start_char=892|end_char=894
+20	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	21	nmod:poss	_	start_char=895|end_char=898
+21	art	art	NOUN	NN	Number=Sing	19	obj	_	start_char=899|end_char=902|SpaceAfter=No
+22	.	.	PUNCT	.	_	9	punct	_	start_char=902|end_char=903
+
+# text = If a person is succesful in his or her business or area of expertise, he or she should try to help the worldwide researches about his or her topic.
+# sent_id = 10
+1	If	if	SCONJ	IN	_	5	mark	_	start_char=904|end_char=906
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=907|end_char=908
+3	person	person	NOUN	NN	Number=Sing	5	nsubj	_	start_char=909|end_char=915
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=916|end_char=918
+5	succesful	succesful	ADJ	JJ	Degree=Pos	20	advcl	_	start_char=919|end_char=928
+6	in	in	ADP	IN	_	10	case	_	start_char=929|end_char=931
+7	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=932|end_char=935
+8	or	or	CCONJ	CC	_	9	cc	_	start_char=936|end_char=938
+9	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	conj	_	start_char=939|end_char=942
+10	business	business	NOUN	NN	Number=Sing	5	obl	_	start_char=943|end_char=951
+11	or	or	CCONJ	CC	_	12	cc	_	start_char=952|end_char=954
+12	area	area	NOUN	NN	Number=Sing	10	conj	_	start_char=955|end_char=959
+13	of	of	ADP	IN	_	14	case	_	start_char=960|end_char=962
+14	expertise	expertise	NOUN	NN	Number=Sing	12	nmod	_	start_char=963|end_char=972|SpaceAfter=No
+15	,	,	PUNCT	,	_	20	punct	_	start_char=972|end_char=973
+16	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	nsubj	_	start_char=974|end_char=976
+17	or	or	CCONJ	CC	_	18	cc	_	start_char=977|end_char=979
+18	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	16	conj	_	start_char=980|end_char=983
+19	should	should	AUX	MD	VerbForm=Fin	20	aux	_	start_char=984|end_char=990
+20	try	try	VERB	VB	VerbForm=Inf	0	root	_	start_char=991|end_char=994
+21	to	to	PART	TO	_	22	mark	_	start_char=995|end_char=997
+22	help	help	VERB	VB	VerbForm=Inf	20	xcomp	_	start_char=998|end_char=1002
+23	the	the	DET	DT	Definite=Def|PronType=Art	25	det	_	start_char=1003|end_char=1006
+24	worldwide	worldwide	ADJ	JJ	Degree=Pos	25	amod	_	start_char=1007|end_char=1016
+25	researches	research	NOUN	NNS	Number=Plur	22	obj	_	start_char=1017|end_char=1027
+26	about	about	ADP	IN	_	30	case	_	start_char=1028|end_char=1033
+27	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	30	nmod:poss	_	start_char=1034|end_char=1037
+28	or	or	CCONJ	CC	_	29	cc	_	start_char=1038|end_char=1040
+29	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	27	conj	_	start_char=1041|end_char=1044
+30	topic	topic	NOUN	NN	Number=Sing	25	nmod	_	start_char=1045|end_char=1050|SpaceAfter=No
+31	.	.	PUNCT	.	_	20	punct	_	start_char=1050|end_char=1051
+
+# text = The sharing of ideas would bring better solutions to the problems of the world.
+# sent_id = 11
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1052|end_char=1055
+2	sharing	sharing	NOUN	NN	Number=Sing	6	nsubj	_	start_char=1056|end_char=1063
+3	of	of	ADP	IN	_	4	case	_	start_char=1064|end_char=1066
+4	ideas	idea	NOUN	NNS	Number=Plur	2	nmod	_	start_char=1067|end_char=1072
+5	would	would	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1073|end_char=1078
+6	bring	bring	VERB	VB	VerbForm=Inf	0	root	_	start_char=1079|end_char=1084
+7	better	good	ADJ	JJR	Degree=Cmp	8	amod	_	start_char=1085|end_char=1091
+8	solutions	solution	NOUN	NNS	Number=Plur	6	obj	_	start_char=1092|end_char=1101
+9	to	to	ADP	IN	_	11	case	_	start_char=1102|end_char=1104
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1105|end_char=1108
+11	problems	problem	NOUN	NNS	Number=Plur	6	obl	_	start_char=1109|end_char=1117
+12	of	of	ADP	IN	_	14	case	_	start_char=1118|end_char=1120
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=1121|end_char=1124
+14	world	world	NOUN	NN	Number=Sing	11	nmod	_	start_char=1125|end_char=1130|SpaceAfter=No
+15	.	.	PUNCT	.	_	6	punct	_	start_char=1130|end_char=1131|SpacesAfter=\n\t
+
+# text = I believe that China is in a great position to support my thesis.
+# sent_id = 12
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1133|end_char=1134
+2	believe	believe	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1135|end_char=1142
+3	that	that	SCONJ	IN	_	9	mark	_	start_char=1143|end_char=1147
+4	China	China	PROPN	NNP	Number=Sing	9	nsubj	_	start_char=1148|end_char=1153
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1154|end_char=1156
+6	in	in	ADP	IN	_	9	case	_	start_char=1157|end_char=1159
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=1160|end_char=1161
+8	great	great	ADJ	JJ	Degree=Pos	9	amod	_	start_char=1162|end_char=1167
+9	position	position	NOUN	NN	Number=Sing	2	ccomp	_	start_char=1168|end_char=1176
+10	to	to	PART	TO	_	11	mark	_	start_char=1177|end_char=1179
+11	support	support	VERB	VB	VerbForm=Inf	9	acl	_	start_char=1180|end_char=1187
+12	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	13	nmod:poss	_	start_char=1188|end_char=1190
+13	thesis	thesis	NOUN	NN	Number=Sing	11	obj	_	start_char=1191|end_char=1197|SpaceAfter=No
+14	.	.	PUNCT	.	_	2	punct	_	start_char=1197|end_char=1198
+
+# text = In China, people are doing the things they have to do and they all think that their job is a "great job" for them.
+# sent_id = 13
+1	In	in	ADP	IN	_	2	case	_	start_char=1199|end_char=1201
+2	China	China	PROPN	NNP	Number=Sing	6	obl	_	start_char=1202|end_char=1207|SpaceAfter=No
+3	,	,	PUNCT	,	_	6	punct	_	start_char=1207|end_char=1208
+4	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=1209|end_char=1215
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=1216|end_char=1219
+6	doing	do	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=1220|end_char=1225
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1226|end_char=1229
+8	things	thing	NOUN	NNS	Number=Plur	6	obj	_	start_char=1230|end_char=1236
+9	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	10	nsubj	_	start_char=1237|end_char=1241
+10	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	start_char=1242|end_char=1246
+11	to	to	PART	TO	_	12	mark	_	start_char=1247|end_char=1249
+12	do	do	VERB	VB	VerbForm=Inf	10	xcomp	_	start_char=1250|end_char=1252
+13	and	and	CCONJ	CC	_	16	cc	_	start_char=1253|end_char=1256
+14	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	16	nsubj	_	start_char=1257|end_char=1261
+15	all	all	DET	DT	_	14	det	_	start_char=1262|end_char=1265
+16	think	think	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	start_char=1266|end_char=1271
+17	that	that	SCONJ	IN	_	24	mark	_	start_char=1272|end_char=1276
+18	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	19	nmod:poss	_	start_char=1277|end_char=1282
+19	job	job	NOUN	NN	Number=Sing	24	nsubj	_	start_char=1283|end_char=1286
+20	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	cop	_	start_char=1287|end_char=1289
+21	a	a	DET	DT	Definite=Ind|PronType=Art	24	det	_	start_char=1290|end_char=1291
+22	"	"	PUNCT	``	_	24	punct	_	start_char=1292|end_char=1293|SpaceAfter=No
+23	great	great	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1293|end_char=1298
+24	job	job	NOUN	NN	Number=Sing	16	ccomp	_	start_char=1299|end_char=1302|SpaceAfter=No
+25	"	"	PUNCT	''	_	24	punct	_	start_char=1302|end_char=1303
+26	for	for	ADP	IN	_	27	case	_	start_char=1304|end_char=1307
+27	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	24	nmod	_	start_char=1308|end_char=1312|SpaceAfter=No
+28	.	.	PUNCT	.	_	6	punct	_	start_char=1312|end_char=1313
+
+# text = This may be a hasty generalization, but China`s improvement throughout 21st century proves this statement.
+# sent_id = 14
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	6	nsubj	_	start_char=1314|end_char=1318
+2	may	may	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1319|end_char=1322
+3	be	be	AUX	VB	VerbForm=Inf	6	cop	_	start_char=1323|end_char=1325
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1326|end_char=1327
+5	hasty	hasty	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1328|end_char=1333
+6	generalization	generalization	NOUN	NN	Number=Sing	0	root	_	start_char=1334|end_char=1348|SpaceAfter=No
+7	,	,	PUNCT	,	_	15	punct	_	start_char=1348|end_char=1349
+8	but	but	CCONJ	CC	_	15	cc	_	start_char=1350|end_char=1353
+9-10	China`s	_	_	_	_	_	_	_	start_char=1354|end_char=1361
+9	China	China	PROPN	NNP	Number=Sing	11	nmod:poss	_	start_char=1354|end_char=1359
+10	`s	's	PART	POS	_	9	case	_	start_char=1359|end_char=1361
+11	improvement	improvement	NOUN	NN	Number=Sing	15	nsubj	_	start_char=1362|end_char=1373
+12	throughout	throughout	ADP	IN	_	14	case	_	start_char=1374|end_char=1384
+13	21st	21st	ADJ	JJ	Degree=Pos|NumType=Ord	14	amod	_	start_char=1385|end_char=1389
+14	century	century	NOUN	NN	Number=Sing	11	nmod	_	start_char=1390|end_char=1397
+15	proves	prove	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	start_char=1398|end_char=1404
+16	this	this	DET	DT	Number=Sing|PronType=Dem	17	det	_	start_char=1405|end_char=1409
+17	statement	statement	NOUN	NN	Number=Sing	15	obj	_	start_char=1410|end_char=1419|SpaceAfter=No
+18	.	.	PUNCT	.	_	6	punct	_	start_char=1419|end_char=1420
+
+# text = If everyone does his or her own job, then every job gets to be the "great job".
+# sent_id = 15
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=1421|end_char=1423
+2	everyone	everyone	PRON	NN	Number=Sing|PronType=Tot	3	nsubj	_	start_char=1424|end_char=1432
+3	does	do	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	_	start_char=1433|end_char=1437
+4	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=1438|end_char=1441
+5	or	or	CCONJ	CC	_	6	cc	_	start_char=1442|end_char=1444
+6	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	conj	_	start_char=1445|end_char=1448
+7	own	own	ADJ	JJ	Degree=Pos	8	amod	_	start_char=1449|end_char=1452
+8	job	job	NOUN	NN	Number=Sing	3	obj	_	start_char=1453|end_char=1456|SpaceAfter=No
+9	,	,	PUNCT	,	_	13	punct	_	start_char=1456|end_char=1457
+10	then	then	ADV	RB	PronType=Dem	13	advmod	_	start_char=1458|end_char=1462
+11	every	every	DET	DT	_	12	det	_	start_char=1463|end_char=1468
+12	job	job	NOUN	NN	Number=Sing	13	nsubj	_	start_char=1469|end_char=1472
+13	gets	get	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1473|end_char=1477
+14	to	to	PART	TO	_	19	mark	_	start_char=1478|end_char=1480
+15	be	be	AUX	VB	VerbForm=Inf	19	cop	_	start_char=1481|end_char=1483
+16	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=1484|end_char=1487
+17	"	"	PUNCT	``	_	19	punct	_	start_char=1488|end_char=1489|SpaceAfter=No
+18	great	great	ADJ	JJ	Degree=Pos	19	amod	_	start_char=1489|end_char=1494
+19	job	job	NOUN	NN	Number=Sing	13	xcomp	_	start_char=1495|end_char=1498|SpaceAfter=No
+20	"	"	PUNCT	''	_	19	punct	_	start_char=1498|end_char=1499|SpaceAfter=No
+21	.	.	PUNCT	.	_	13	punct	_	start_char=1499|end_char=1500|SpacesAfter=\s\n\t
+
+# text = While concluding my words I would like to state my future plans about this statement.
+# sent_id = 16
+1	While	while	SCONJ	IN	_	2	mark	_	start_char=1503|end_char=1508
+2	concluding	conclude	VERB	VBG	VerbForm=Ger	7	advcl	_	start_char=1509|end_char=1519
+3	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	nmod:poss	_	start_char=1520|end_char=1522
+4	words	word	NOUN	NNS	Number=Plur	2	obj	_	start_char=1523|end_char=1528
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=1529|end_char=1530
+6	would	would	AUX	MD	VerbForm=Fin	7	aux	_	start_char=1531|end_char=1536
+7	like	like	VERB	VB	VerbForm=Inf	0	root	_	start_char=1537|end_char=1541
+8	to	to	PART	TO	_	9	mark	_	start_char=1542|end_char=1544
+9	state	state	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=1545|end_char=1550
+10	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	12	nmod:poss	_	start_char=1551|end_char=1553
+11	future	future	NOUN	NN	Number=Sing	12	compound	_	start_char=1554|end_char=1560
+12	plans	plan	NOUN	NNS	Number=Plur	9	obj	_	start_char=1561|end_char=1566
+13	about	about	ADP	IN	_	15	case	_	start_char=1567|end_char=1572
+14	this	this	DET	DT	Number=Sing|PronType=Dem	15	det	_	start_char=1573|end_char=1577
+15	statement	statement	NOUN	NN	Number=Sing	12	nmod	_	start_char=1578|end_char=1587|SpaceAfter=No
+16	.	.	PUNCT	.	_	7	punct	_	start_char=1587|end_char=1588
+
+# text = I will try to be a professional in my area of expertise and try to share my knowledge with the world by all means.
+# sent_id = 17
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=1589|end_char=1590
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1591|end_char=1595
+3	try	try	VERB	VB	VerbForm=Inf	0	root	_	start_char=1596|end_char=1599
+4	to	to	PART	TO	_	7	mark	_	start_char=1600|end_char=1602
+5	be	be	AUX	VB	VerbForm=Inf	7	cop	_	start_char=1603|end_char=1605
+6	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=1606|end_char=1607
+7	professional	professional	NOUN	NN	Number=Sing	3	xcomp	_	start_char=1608|end_char=1620
+8	in	in	ADP	IN	_	10	case	_	start_char=1621|end_char=1623
+9	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=1624|end_char=1626
+10	area	area	NOUN	NN	Number=Sing	7	nmod	_	start_char=1627|end_char=1631
+11	of	of	ADP	IN	_	12	case	_	start_char=1632|end_char=1634
+12	expertise	expertise	NOUN	NN	Number=Sing	10	nmod	_	start_char=1635|end_char=1644
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=1645|end_char=1648
+14	try	try	VERB	VB	VerbForm=Inf	3	conj	_	start_char=1649|end_char=1652
+15	to	to	PART	TO	_	16	mark	_	start_char=1653|end_char=1655
+16	share	share	VERB	VB	VerbForm=Inf	14	xcomp	_	start_char=1656|end_char=1661
+17	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	18	nmod:poss	_	start_char=1662|end_char=1664
+18	knowledge	knowledge	NOUN	NN	Number=Sing	16	obj	_	start_char=1665|end_char=1674
+19	with	with	ADP	IN	_	21	case	_	start_char=1675|end_char=1679
+20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=1680|end_char=1683
+21	world	world	NOUN	NN	Number=Sing	16	obl	_	start_char=1684|end_char=1689
+22	by	by	ADP	IN	_	24	case	_	start_char=1690|end_char=1692
+23	all	all	DET	DT	_	24	det	_	start_char=1693|end_char=1696
+24	means	means	NOUN	NNS	Number=Plur	16	obl	_	start_char=1697|end_char=1702|SpaceAfter=No
+25	.	.	PUNCT	.	_	3	punct	_	start_char=1702|end_char=1703|SpacesAfter=\s\s
+
+# text = This should be the plan for all to achieve great developments.
+# sent_id = 18
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	5	nsubj	_	start_char=1705|end_char=1709
+2	should	should	AUX	MD	VerbForm=Fin	5	aux	_	start_char=1710|end_char=1716
+3	be	be	AUX	VB	VerbForm=Inf	5	cop	_	start_char=1717|end_char=1719
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1720|end_char=1723
+5	plan	plan	NOUN	NN	Number=Sing	0	root	_	start_char=1724|end_char=1728
+6	for	for	ADP	IN	_	7	case	_	start_char=1729|end_char=1732
+7	all	all	DET	DT	_	5	nmod	_	start_char=1733|end_char=1736
+8	to	to	PART	TO	_	9	mark	_	start_char=1737|end_char=1739
+9	achieve	achieve	VERB	VB	VerbForm=Inf	5	acl	_	start_char=1740|end_char=1747
+10	great	great	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1748|end_char=1753
+11	developments	development	NOUN	NNS	Number=Plur	9	obj	_	start_char=1754|end_char=1766|SpaceAfter=No
+12	.	.	PUNCT	.	_	5	punct	_	start_char=1766|end_char=1767|SpaceAfter=No
+

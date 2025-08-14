@@ -1,0 +1,470 @@
+# text = I agreed with the statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=5|end_char=6|SpacesBefore=\s\s\s\s\s
+2	agreed	agree	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=7|end_char=13
+3	with	with	ADP	IN	_	5	case	_	start_char=14|end_char=18
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=19|end_char=22
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=23|end_char=32|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=32|end_char=33|SpaceAfter=No
+
+# text = People who succeed try new things rather than doing what they have already know how to do well.
+# sent_id = 1
+1	People	person	NOUN	NNS	Number=Plur	0	root	_	start_char=33|end_char=39
+2	who	who	PRON	WP	PronType=Rel	3	nsubj	_	start_char=40|end_char=43
+3	succeed	succeed	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	start_char=44|end_char=51
+4	try	try	VERB	VB	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	xcomp	_	start_char=52|end_char=55
+5	new	new	ADJ	JJ	Degree=Pos	6	amod	_	start_char=56|end_char=59
+6	things	thing	NOUN	NNS	Number=Plur	4	obj	_	start_char=60|end_char=66
+7	rather	rather	ADV	RB	_	9	cc	_	start_char=67|end_char=73
+8	than	than	SCONJ	IN	_	7	fixed	_	start_char=74|end_char=78
+9	doing	do	VERB	VBG	VerbForm=Ger	4	conj	_	start_char=79|end_char=84
+10	what	what	PRON	WP	PronType=Rel	9	obj	_	start_char=85|end_char=89
+11	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	14	nsubj	_	start_char=90|end_char=94
+12	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=95|end_char=99
+13	already	already	ADV	RB	_	14	advmod	_	start_char=100|end_char=107
+14	know	know	VERB	VB	VerbForm=Inf	10	acl:relcl	_	start_char=108|end_char=112
+15	how	how	ADV	WRB	PronType=Int	14	obj	_	start_char=113|end_char=116
+16	to	to	PART	TO	_	17	mark	_	start_char=117|end_char=119
+17	do	do	VERB	VB	VerbForm=Inf	15	acl	_	start_char=120|end_char=122
+18	well	well	ADV	RB	Degree=Pos	17	advmod	_	start_char=123|end_char=127|SpaceAfter=No
+19	.	.	PUNCT	.	_	1	punct	_	start_char=127|end_char=128|SpaceAfter=No
+
+# text = We will learn new things and gain some experience by trying new things.
+# sent_id = 2
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=128|end_char=130
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=131|end_char=135
+3	learn	learn	VERB	VB	VerbForm=Inf	0	root	_	start_char=136|end_char=141
+4	new	new	ADJ	JJ	Degree=Pos	5	amod	_	start_char=142|end_char=145
+5	things	thing	NOUN	NNS	Number=Plur	3	obj	_	start_char=146|end_char=152
+6	and	and	CCONJ	CC	_	7	cc	_	start_char=153|end_char=156
+7	gain	gain	VERB	VB	VerbForm=Inf	3	conj	_	start_char=157|end_char=161
+8	some	some	DET	DT	_	9	det	_	start_char=162|end_char=166
+9	experience	experience	NOUN	NN	Number=Sing	7	obj	_	start_char=167|end_char=177
+10	by	by	SCONJ	IN	_	11	mark	_	start_char=178|end_char=180
+11	trying	try	VERB	VBG	VerbForm=Ger	7	advcl	_	start_char=181|end_char=187
+12	new	new	ADJ	JJ	Degree=Pos	13	amod	_	start_char=188|end_char=191
+13	things	thing	NOUN	NNS	Number=Plur	11	obj	_	start_char=192|end_char=198|SpaceAfter=No
+14	.	.	PUNCT	.	_	3	punct	_	start_char=198|end_char=199|SpaceAfter=No
+
+# text = These experience are precious.
+# sent_id = 3
+1	These	this	DET	DT	Number=Plur|PronType=Dem	2	det	_	start_char=199|end_char=204
+2	experience	experience	NOUN	NN	Number=Sing	4	nsubj	_	start_char=205|end_char=215
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=216|end_char=219
+4	precious	precious	ADJ	JJ	Degree=Pos	0	root	_	start_char=220|end_char=228|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=228|end_char=229|SpaceAfter=No
+
+# text = We can only gain them when we tried!
+# sent_id = 4
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=229|end_char=231
+2	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=232|end_char=235
+3	only	only	ADV	RB	_	4	advmod	_	start_char=236|end_char=240
+4	gain	gain	VERB	VB	VerbForm=Inf	0	root	_	start_char=241|end_char=245
+5	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	obj	_	start_char=246|end_char=250
+6	when	when	ADV	WRB	PronType=Int	8	advmod	_	start_char=251|end_char=255
+7	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	8	nsubj	_	start_char=256|end_char=258
+8	tried	try	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	4	advcl	_	start_char=259|end_char=264|SpaceAfter=No
+9	!	!	PUNCT	.	_	4	punct	_	start_char=264|end_char=265|SpaceAfter=No
+
+# text = And if it dosen't work or we are not satisfied with the result, we can keep on trying and trying until we are satisfied.
+# sent_id = 5
+1	And	and	CCONJ	CC	_	18	cc	_	start_char=265|end_char=268
+2	if	if	SCONJ	IN	_	6	mark	_	start_char=269|end_char=271
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=272|end_char=274
+4-5	dosen't	_	_	_	_	_	_	_	start_char=275|end_char=282
+4	dose	do	AUX	MD	VerbForm=Fin	6	aux	_	start_char=275|end_char=279
+5	n't	not	PART	RB	_	6	advmod	_	start_char=279|end_char=282
+6	work	work	VERB	VB	VerbForm=Inf	18	advcl	_	start_char=283|end_char=287
+7	or	or	CCONJ	CC	_	11	cc	_	start_char=288|end_char=290
+8	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	11	nsubj	_	start_char=291|end_char=293
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=294|end_char=297
+10	not	not	PART	RB	_	11	advmod	_	start_char=298|end_char=301
+11	satisfied	satisfied	ADJ	JJ	Degree=Pos	6	conj	_	start_char=302|end_char=311
+12	with	with	ADP	IN	_	14	case	_	start_char=312|end_char=316
+13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=317|end_char=320
+14	result	result	NOUN	NN	Number=Sing	11	obl	_	start_char=321|end_char=327|SpaceAfter=No
+15	,	,	PUNCT	,	_	6	punct	_	start_char=327|end_char=328
+16	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	18	nsubj	_	start_char=329|end_char=331
+17	can	can	AUX	MD	VerbForm=Fin	18	aux	_	start_char=332|end_char=335
+18	keep	keep	VERB	VB	VerbForm=Inf	0	root	_	start_char=336|end_char=340
+19	on	on	SCONJ	IN	_	20	mark	_	start_char=341|end_char=343
+20	trying	try	VERB	VBG	VerbForm=Ger	18	xcomp	_	start_char=344|end_char=350
+21	and	and	CCONJ	CC	_	22	cc	_	start_char=351|end_char=354
+22	trying	try	VERB	VBG	VerbForm=Ger	20	conj	_	start_char=355|end_char=361
+23	until	until	SCONJ	IN	_	26	mark	_	start_char=362|end_char=367
+24	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	26	nsubj	_	start_char=368|end_char=370
+25	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	26	cop	_	start_char=371|end_char=374
+26	satisfied	satisfied	ADJ	JJ	Degree=Pos	22	advcl	_	start_char=375|end_char=384|SpaceAfter=No
+27	.	.	PUNCT	.	_	18	punct	_	start_char=384|end_char=385|SpacesAfter=\n\s\s\s\s
+
+# text = I have heard of a phrase"People who are successful find solutions to solve their problem and people who are in failure try to find reasons for their problems" and I think this phrase really makes sense.
+# sent_id = 6
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=390|end_char=391
+2	have	have	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=392|end_char=396
+3	heard	hear	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=397|end_char=402
+4	of	of	ADP	IN	_	6	case	_	start_char=403|end_char=405
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=406|end_char=407
+6	phrase	phrase	NOUN	NN	Number=Sing	3	obl	_	start_char=408|end_char=414|SpaceAfter=No
+7	"	"	PUNCT	``	_	6	punct	_	start_char=414|end_char=415|SpaceAfter=No
+8	People	person	NOUN	NNS	Number=Plur	6	appos	_	start_char=415|end_char=421
+9	who	who	PRON	WP	PronType=Rel	12	nsubj	_	start_char=422|end_char=425
+10	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	aux	_	start_char=426|end_char=429
+11	successful	successful	ADJ	JJ	Degree=Pos	8	acl:relcl	_	start_char=430|end_char=440
+12	find	find	VERB	VB	VerbForm=Fin	8	acl:relcl	_	start_char=441|end_char=445
+13	solutions	solution	NOUN	NNS	Number=Plur	12	obj	_	start_char=446|end_char=455
+14	to	to	PART	TO	_	15	mark	_	start_char=456|end_char=458
+15	solve	solve	VERB	VB	VerbForm=Inf	12	advcl	_	start_char=459|end_char=464
+16	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	17	nmod:poss	_	start_char=465|end_char=470
+17	problem	problem	NOUN	NN	Number=Sing	15	obj	_	start_char=471|end_char=478
+18	and	and	CCONJ	CC	_	24	cc	_	start_char=479|end_char=482
+19	people	person	NOUN	NNS	Number=Plur	24	nsubj	_	start_char=483|end_char=489
+20	who	who	PRON	WP	PronType=Rel	23	nsubj	_	start_char=490|end_char=493
+21	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	start_char=494|end_char=497
+22	in	in	ADP	IN	_	23	case	_	start_char=498|end_char=500
+23	failure	failure	NOUN	NN	Number=Sing	19	acl:relcl	_	start_char=501|end_char=508
+24	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	conj	_	start_char=509|end_char=512
+25	to	to	PART	TO	_	26	mark	_	start_char=513|end_char=515
+26	find	find	VERB	VB	VerbForm=Inf	24	xcomp	_	start_char=516|end_char=520
+27	reasons	reason	NOUN	NNS	Number=Plur	26	obj	_	start_char=521|end_char=528
+28	for	for	ADP	IN	_	30	case	_	start_char=529|end_char=532
+29	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	30	nmod:poss	_	start_char=533|end_char=538
+30	problems	problem	NOUN	NNS	Number=Plur	27	nmod	_	start_char=539|end_char=547|SpaceAfter=No
+31	"	"	PUNCT	''	_	8	punct	_	start_char=547|end_char=548
+32	and	and	CCONJ	CC	_	34	cc	_	start_char=549|end_char=552
+33	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	34	nsubj	_	start_char=553|end_char=554
+34	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=555|end_char=560
+35	this	this	DET	DT	Number=Sing|PronType=Dem	36	det	_	start_char=561|end_char=565
+36	phrase	phrase	NOUN	NN	Number=Sing	38	nsubj	_	start_char=566|end_char=572
+37	really	really	ADV	RB	_	38	advmod	_	start_char=573|end_char=579
+38	makes	make	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	34	ccomp	_	start_char=580|end_char=585
+39	sense	sense	NOUN	NN	Number=Sing	38	obj	_	start_char=586|end_char=591|SpaceAfter=No
+40	.	.	PUNCT	.	_	3	punct	_	start_char=591|end_char=592|SpaceAfter=No
+
+# text = We should always find the solution to solve our problems rather than finding reasons for the problems.
+# sent_id = 7
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=592|end_char=594
+2	should	should	AUX	MD	VerbForm=Fin	4	aux	_	start_char=595|end_char=601
+3	always	always	ADV	RB	_	4	advmod	_	start_char=602|end_char=608
+4	find	find	VERB	VB	VerbForm=Inf	0	root	_	start_char=609|end_char=613
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=614|end_char=617
+6	solution	solution	NOUN	NN	Number=Sing	4	obj	_	start_char=618|end_char=626
+7	to	to	PART	TO	_	8	mark	_	start_char=627|end_char=629
+8	solve	solve	VERB	VB	VerbForm=Inf	6	acl	_	start_char=630|end_char=635
+9	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=636|end_char=639
+10	problems	problem	NOUN	NNS	Number=Plur	8	obj	_	start_char=640|end_char=648
+11	rather	rather	ADV	RB	_	13	cc	_	start_char=649|end_char=655
+12	than	than	ADP	IN	_	11	fixed	_	start_char=656|end_char=660
+13	finding	find	VERB	VBG	VerbForm=Ger	8	conj	_	start_char=661|end_char=668
+14	reasons	reason	NOUN	NNS	Number=Plur	13	obj	_	start_char=669|end_char=676
+15	for	for	ADP	IN	_	17	case	_	start_char=677|end_char=680
+16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	_	start_char=681|end_char=684
+17	problems	problem	NOUN	NNS	Number=Plur	14	nmod	_	start_char=685|end_char=693|SpaceAfter=No
+18	.	.	PUNCT	.	_	4	punct	_	start_char=693|end_char=694|SpacesAfter=\s\n\s\s\s\s\s
+
+# text = For example, a man named Tony.
+# sent_id = 8
+1	For	for	ADP	IN	_	2	case	_	start_char=701|end_char=704
+2	example	example	NOUN	NN	Number=Sing	5	nmod	_	start_char=705|end_char=712|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=712|end_char=713
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=714|end_char=715
+5	man	man	NOUN	NN	Number=Sing	0	root	_	start_char=716|end_char=719
+6	named	name	VERB	VBN	Tense=Past|VerbForm=Part	5	acl	_	start_char=720|end_char=725
+7	Tony	Tony	PROPN	NNP	Number=Sing	6	xcomp	_	start_char=726|end_char=730|SpaceAfter=No
+8	.	.	PUNCT	.	_	5	punct	_	start_char=730|end_char=731|SpaceAfter=No
+
+# text = He opened a bakery selling only toast and water.
+# sent_id = 9
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=731|end_char=733
+2	opened	open	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=734|end_char=740
+3	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=741|end_char=742
+4	bakery	bakery	NOUN	NN	Number=Sing	2	obj	_	start_char=743|end_char=749
+5	selling	sell	VERB	VBG	VerbForm=Ger	4	acl	_	start_char=750|end_char=757
+6	only	only	ADV	RB	_	7	advmod	_	start_char=758|end_char=762
+7	toast	toast	NOUN	NN	Number=Sing	5	obj	_	start_char=763|end_char=768
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=769|end_char=772
+9	water	water	NOUN	NN	Number=Sing	7	conj	_	start_char=773|end_char=778|SpaceAfter=No
+10	.	.	PUNCT	.	_	2	punct	_	start_char=778|end_char=779|SpaceAfter=No
+
+# text = Plain toast and water.
+# sent_id = 10
+1	Plain	Plain	ADJ	JJ	Degree=Pos	2	amod	_	start_char=779|end_char=784
+2	toast	toast	NOUN	NN	Number=Sing	0	root	_	start_char=785|end_char=790
+3	and	and	CCONJ	CC	_	4	cc	_	start_char=791|end_char=794
+4	water	water	NOUN	NN	Number=Sing	2	conj	_	start_char=795|end_char=800|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	start_char=800|end_char=801|SpaceAfter=No
+
+# text = No one wants to come to his shop because there are only toast and water.
+# sent_id = 11
+1	No	no	DET	DT	_	2	det	_	start_char=801|end_char=803
+2	one	one	PRON	NN	Number=Sing|PronType=Neg	3	nsubj	_	start_char=804|end_char=807
+3	wants	want	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=808|end_char=813
+4	to	to	PART	TO	_	5	mark	_	start_char=814|end_char=816
+5	come	come	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=817|end_char=821
+6	to	to	ADP	IN	_	8	case	_	start_char=822|end_char=824
+7	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=825|end_char=828
+8	shop	shop	NOUN	NN	Number=Sing	5	obl	_	start_char=829|end_char=833
+9	because	because	SCONJ	IN	_	11	mark	_	start_char=834|end_char=841
+10	there	there	PRON	EX	_	11	expl	_	start_char=842|end_char=847
+11	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	advcl	_	start_char=848|end_char=851
+12	only	only	ADV	RB	_	13	advmod	_	start_char=852|end_char=856
+13	toast	toast	NOUN	NN	Number=Sing	11	nsubj	_	start_char=857|end_char=862
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=863|end_char=866
+15	water	water	NOUN	NN	Number=Sing	13	conj	_	start_char=867|end_char=872|SpaceAfter=No
+16	.	.	PUNCT	.	_	3	punct	_	start_char=872|end_char=873|SpaceAfter=No
+
+# text = Suddenly he decided to try new things.
+# sent_id = 12
+1	Suddenly	suddenly	ADV	RB	Degree=Pos	3	advmod	_	start_char=873|end_char=881
+2	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=882|end_char=884
+3	decided	decide	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=885|end_char=892
+4	to	to	PART	TO	_	5	mark	_	start_char=893|end_char=895
+5	try	try	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=896|end_char=899
+6	new	new	ADJ	JJ	Degree=Pos	7	amod	_	start_char=900|end_char=903
+7	things	thing	NOUN	NNS	Number=Plur	5	obj	_	start_char=904|end_char=910|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=910|end_char=911|SpaceAfter=No
+
+# text = He decided to learn how to make begels,milkshakes and a variety of cakes such as Tiramisu and chocolate cakes.
+# sent_id = 13
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=911|end_char=913
+2	decided	decide	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=914|end_char=921
+3	to	to	PART	TO	_	4	mark	_	start_char=922|end_char=924
+4	learn	learn	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=925|end_char=930
+5	how	how	ADV	WRB	PronType=Int	4	obj	_	start_char=931|end_char=934
+6	to	to	PART	TO	_	7	mark	_	start_char=935|end_char=937
+7	make	make	VERB	VB	VerbForm=Inf	5	acl	_	start_char=938|end_char=942
+8	begels	begel	NOUN	NNS	Number=Plur	7	obj	_	start_char=943|end_char=949|SpaceAfter=No
+9	,	,	PUNCT	,	_	10	punct	_	start_char=949|end_char=950|SpaceAfter=No
+10	milkshakes	milkshake	NOUN	NNS	Number=Plur	8	conj	_	start_char=950|end_char=960
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=961|end_char=964
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=965|end_char=966
+13	variety	variety	NOUN	NN	Number=Sing	8	conj	_	start_char=967|end_char=974
+14	of	of	ADP	IN	_	15	case	_	start_char=975|end_char=977
+15	cakes	cake	NOUN	NNS	Number=Plur	13	nmod	_	start_char=978|end_char=983
+16	such	such	ADJ	JJ	Degree=Pos	18	case	_	start_char=984|end_char=988
+17	as	as	ADP	IN	_	16	fixed	_	start_char=989|end_char=991
+18	Tiramisu	tiramisu	NOUN	NN	Number=Sing	15	nmod	_	start_char=992|end_char=1000
+19	and	and	CCONJ	CC	_	21	cc	_	start_char=1001|end_char=1004
+20	chocolate	chocolate	NOUN	NN	Number=Sing	21	compound	_	start_char=1005|end_char=1014
+21	cakes	cake	NOUN	NNS	Number=Plur	18	conj	_	start_char=1015|end_char=1020|SpaceAfter=No
+22	.	.	PUNCT	.	_	2	punct	_	start_char=1020|end_char=1021|SpaceAfter=No
+
+# text = He started to sell them after he have learned how to make them.
+# sent_id = 14
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1021|end_char=1023
+2	started	start	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1024|end_char=1031
+3	to	to	PART	TO	_	4	mark	_	start_char=1032|end_char=1034
+4	sell	sell	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=1035|end_char=1039
+5	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	obj	_	start_char=1040|end_char=1044
+6	after	after	SCONJ	IN	_	9	mark	_	start_char=1045|end_char=1050
+7	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=1051|end_char=1053
+8	have	have	AUX	VBP	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	_	start_char=1054|end_char=1058
+9	learned	learn	VERB	VBN	Tense=Past|VerbForm=Part	4	advcl	_	start_char=1059|end_char=1066
+10	how	how	ADV	WRB	PronType=Int	9	obj	_	start_char=1067|end_char=1070
+11	to	to	PART	TO	_	12	mark	_	start_char=1071|end_char=1073
+12	make	make	VERB	VB	VerbForm=Inf	10	acl	_	start_char=1074|end_char=1078
+13	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	12	obj	_	start_char=1079|end_char=1083|SpaceAfter=No
+14	.	.	PUNCT	.	_	2	punct	_	start_char=1083|end_char=1084
+
+# text = After a month he earned lots of money after selling all these snacks.
+# sent_id = 15
+1	After	after	ADP	IN	_	3	case	_	start_char=1085|end_char=1090
+2	a	a	DET	DT	Definite=Ind|PronType=Art	3	det	_	start_char=1091|end_char=1092
+3	month	month	NOUN	NN	Number=Sing	5	obl	_	start_char=1093|end_char=1098
+4	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=1099|end_char=1101
+5	earned	earn	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1102|end_char=1108
+6	lots	lot	NOUN	NNS	Number=Plur	5	obj	_	start_char=1109|end_char=1113
+7	of	of	ADP	IN	_	8	case	_	start_char=1114|end_char=1116
+8	money	money	NOUN	NN	Number=Sing	6	nmod	_	start_char=1117|end_char=1122
+9	after	after	SCONJ	IN	_	10	mark	_	start_char=1123|end_char=1128
+10	selling	sell	VERB	VBG	VerbForm=Ger	5	advcl	_	start_char=1129|end_char=1136
+11	all	all	DET	PDT	_	13	det:predet	_	start_char=1137|end_char=1140
+12	these	this	DET	DT	Number=Plur|PronType=Dem	13	det	_	start_char=1141|end_char=1146
+13	snacks	snack	NOUN	NNS	Number=Plur	10	obj	_	start_char=1147|end_char=1153|SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	start_char=1153|end_char=1154|SpaceAfter=No
+
+# text = He became a successful businessman.
+# sent_id = 16
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=1154|end_char=1156
+2	became	become	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1157|end_char=1163
+3	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1164|end_char=1165
+4	successful	successful	ADJ	JJ	Degree=Pos	5	amod	_	start_char=1166|end_char=1176
+5	businessman	businessman	NOUN	NN	Number=Sing	2	xcomp	_	start_char=1177|end_char=1188|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=1188|end_char=1189|SpacesAfter=\n\s\s\s\s\s
+
+# text = The reason why the man had became a successful businessman is that he tried new things.
+# sent_id = 17
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1195|end_char=1198
+2	reason	reason	NOUN	NN	Number=Sing	14	nsubj:outer	_	start_char=1199|end_char=1205
+3	why	why	ADV	WRB	PronType=Rel	7	advmod	_	start_char=1206|end_char=1209
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=1210|end_char=1213
+5	man	man	NOUN	NN	Number=Sing	7	nsubj	_	start_char=1214|end_char=1217
+6	had	have	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	aux	_	start_char=1218|end_char=1221
+7	became	become	VERB	VBN	Tense=Past|VerbForm=Part	2	acl:relcl	_	start_char=1222|end_char=1228
+8	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=1229|end_char=1230
+9	successful	successful	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1231|end_char=1241
+10	businessman	businessman	NOUN	NN	Number=Sing	7	xcomp	_	start_char=1242|end_char=1253
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=1254|end_char=1256
+12	that	that	SCONJ	IN	_	14	mark	_	start_char=1257|end_char=1261
+13	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	nsubj	_	start_char=1262|end_char=1264
+14	tried	try	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1265|end_char=1270
+15	new	new	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1271|end_char=1274
+16	things	thing	NOUN	NNS	Number=Plur	14	obj	_	start_char=1275|end_char=1281|SpaceAfter=No
+17	.	.	PUNCT	.	_	14	punct	_	start_char=1281|end_char=1282|SpaceAfter=No
+
+# text = And while he was trying, he also learned.
+# sent_id = 18
+1	And	and	CCONJ	CC	_	9	cc	_	start_char=1282|end_char=1285
+2	while	while	SCONJ	IN	_	5	mark	_	start_char=1286|end_char=1291
+3	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=1292|end_char=1294
+4	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	aux	_	start_char=1295|end_char=1298
+5	trying	try	VERB	VBG	Tense=Pres|VerbForm=Part	9	advcl	_	start_char=1299|end_char=1305|SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	start_char=1305|end_char=1306
+7	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=1307|end_char=1309
+8	also	also	ADV	RB	_	9	advmod	_	start_char=1310|end_char=1314
+9	learned	learn	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1315|end_char=1322|SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	start_char=1322|end_char=1323|SpaceAfter=No
+
+# text = I don't think the man will become a successful businessman if he did not try and do things that he have already know how to do such as buying jam to put onto the toast or frying eggs.
+# sent_id = 19
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1323|end_char=1324
+2-3	don't	_	_	_	_	_	_	_	start_char=1325|end_char=1330
+2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=1325|end_char=1327
+3	n't	not	PART	RB	_	4	advmod	_	start_char=1327|end_char=1330
+4	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=1331|end_char=1336
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=1337|end_char=1340
+6	man	man	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1341|end_char=1344
+7	will	will	AUX	MD	VerbForm=Fin	8	aux	_	start_char=1345|end_char=1349
+8	become	become	VERB	VB	VerbForm=Inf	4	ccomp	_	start_char=1350|end_char=1356
+9	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	_	start_char=1357|end_char=1358
+10	successful	successful	ADJ	JJ	Degree=Pos	11	amod	_	start_char=1359|end_char=1369
+11	businessman	businessman	NOUN	NN	Number=Sing	8	xcomp	_	start_char=1370|end_char=1381
+12	if	if	SCONJ	IN	_	16	mark	_	start_char=1382|end_char=1384
+13	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	start_char=1385|end_char=1387
+14	did	do	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	16	aux	_	start_char=1388|end_char=1391
+15	not	not	PART	RB	_	16	advmod	_	start_char=1392|end_char=1395
+16	try	try	VERB	VB	VerbForm=Inf	8	advcl	_	start_char=1396|end_char=1399
+17	and	and	CCONJ	CC	_	18	cc	_	start_char=1400|end_char=1403
+18	do	do	VERB	VB	VerbForm=Inf	16	conj	_	start_char=1404|end_char=1406
+19	things	thing	NOUN	NNS	Number=Plur	18	obj	_	start_char=1407|end_char=1413
+20	that	that	PRON	WDT	PronType=Rel	24	obj	_	start_char=1414|end_char=1418
+21	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	24	nsubj	_	start_char=1419|end_char=1421
+22	have	have	AUX	VBP	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux	_	start_char=1422|end_char=1426
+23	already	already	ADV	RB	_	24	advmod	_	start_char=1427|end_char=1434
+24	know	know	VERB	VB	VerbForm=Inf	19	acl:relcl	_	start_char=1435|end_char=1439
+25	how	how	ADV	WRB	PronType=Int	24	obj	_	start_char=1440|end_char=1443
+26	to	to	PART	TO	_	27	mark	_	start_char=1444|end_char=1446
+27	do	do	VERB	VB	VerbForm=Inf	25	acl	_	start_char=1447|end_char=1449
+28	such	such	ADJ	JJ	Degree=Pos	30	mark	_	start_char=1450|end_char=1454
+29	as	as	SCONJ	IN	_	28	fixed	_	start_char=1455|end_char=1457
+30	buying	buy	VERB	VBG	VerbForm=Ger	27	advcl	_	start_char=1458|end_char=1464
+31	jam	jam	NOUN	NN	Number=Sing	30	obj	_	start_char=1465|end_char=1468
+32	to	to	PART	TO	_	33	mark	_	start_char=1469|end_char=1471
+33	put	put	VERB	VB	VerbForm=Inf	30	advcl	_	start_char=1472|end_char=1475
+34	onto	onto	ADP	IN	_	36	case	_	start_char=1476|end_char=1480
+35	the	the	DET	DT	Definite=Def|PronType=Art	36	det	_	start_char=1481|end_char=1484
+36	toast	toast	NOUN	NN	Number=Sing	33	obl	_	start_char=1485|end_char=1490
+37	or	or	CCONJ	CC	_	39	cc	_	start_char=1491|end_char=1493
+38	frying	frying	NOUN	NN	Number=Sing	36	conj	_	start_char=1494|end_char=1500
+39	eggs	egg	NOUN	NNS	Number=Plur	36	conj	_	start_char=1501|end_char=1505|SpaceAfter=No
+40	.	.	PUNCT	.	_	4	punct	_	start_char=1505|end_char=1506|SpaceAfter=No
+
+# text = These are just a piece of cake even a children from kindergarden can do all these things!
+# sent_id = 20
+1	These	this	PRON	DT	Number=Plur|PronType=Dem	5	nsubj	_	start_char=1506|end_char=1511
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1512|end_char=1515
+3	just	just	ADV	RB	_	5	advmod	_	start_char=1516|end_char=1520
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1521|end_char=1522
+5	piece	piece	NOUN	NN	Number=Sing	0	root	_	start_char=1523|end_char=1528
+6	of	of	ADP	IN	_	7	case	_	start_char=1529|end_char=1531
+7	cake	cake	NOUN	NN	Number=Sing	5	nmod	_	start_char=1532|end_char=1536
+8	even	even	ADV	RB	_	10	advmod	_	start_char=1537|end_char=1541
+9	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=1542|end_char=1543
+10	children	child	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=1544|end_char=1552
+11	from	from	ADP	IN	_	12	case	_	start_char=1553|end_char=1557
+12	kindergarden	kindergarden	NOUN	NN	Number=Sing	10	nmod	_	start_char=1558|end_char=1570
+13	can	can	AUX	MD	VerbForm=Fin	14	aux	_	start_char=1571|end_char=1574
+14	do	do	VERB	VB	VerbForm=Inf	5	acl:relcl	_	start_char=1575|end_char=1577
+15	all	all	DET	PDT	_	17	det:predet	_	start_char=1578|end_char=1581
+16	these	this	DET	DT	Number=Plur|PronType=Dem	17	det	_	start_char=1582|end_char=1587
+17	things	thing	NOUN	NNS	Number=Plur	14	obj	_	start_char=1588|end_char=1594|SpaceAfter=No
+18	!	!	PUNCT	.	_	5	punct	_	start_char=1594|end_char=1595|SpacesAfter=\n\s\s\s\s\s
+
+# text = There is also another example.
+# sent_id = 21
+1	There	there	PRON	EX	_	2	expl	_	start_char=1601|end_char=1606
+2	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1607|end_char=1609
+3	also	also	ADV	RB	_	2	advmod	_	start_char=1610|end_char=1614
+4	another	another	DET	DT	_	5	det	_	start_char=1615|end_char=1622
+5	example	example	NOUN	NN	Number=Sing	2	nsubj	_	start_char=1623|end_char=1630|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=1630|end_char=1631|SpaceAfter=No
+
+# text = If we lose a job, why don't we try another or open a business?
+# sent_id = 22
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=1631|end_char=1633
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=1634|end_char=1636
+3	lose	lose	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	11	advcl	_	start_char=1637|end_char=1641
+4	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	_	start_char=1642|end_char=1643
+5	job	job	NOUN	NN	Number=Sing	3	obj	_	start_char=1644|end_char=1647|SpaceAfter=No
+6	,	,	PUNCT	,	_	11	punct	_	start_char=1647|end_char=1648
+7	why	why	ADV	WRB	PronType=Int	11	advmod	_	start_char=1649|end_char=1652
+8-9	don't	_	_	_	_	_	_	_	start_char=1653|end_char=1658
+8	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	11	aux	_	start_char=1653|end_char=1655
+9	n't	not	PART	RB	_	11	advmod	_	start_char=1655|end_char=1658
+10	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	11	nsubj	_	start_char=1659|end_char=1661
+11	try	try	VERB	VB	VerbForm=Inf	0	root	_	start_char=1662|end_char=1665
+12	another	another	DET	DT	_	11	obj	_	start_char=1666|end_char=1673
+13	or	or	CCONJ	CC	_	14	cc	_	start_char=1674|end_char=1676
+14	open	open	VERB	VB	VerbForm=Inf	11	conj	_	start_char=1677|end_char=1681
+15	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=1682|end_char=1683
+16	business	business	NOUN	NN	Number=Sing	11	obj	_	start_char=1684|end_char=1692|SpaceAfter=No
+17	?	?	PUNCT	.	_	11	punct	_	start_char=1692|end_char=1693|SpaceAfter=No
+
+# text = We can always try and there will be a day we succeed.
+# sent_id = 23
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=1693|end_char=1695
+2	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1696|end_char=1699
+3	always	always	ADV	RB	_	4	advmod	_	start_char=1700|end_char=1706
+4	try	try	VERB	VB	VerbForm=Inf	0	root	_	start_char=1707|end_char=1710
+5	and	and	CCONJ	CC	_	8	cc	_	start_char=1711|end_char=1714
+6	there	there	PRON	EX	_	8	expl	_	start_char=1715|end_char=1720
+7	will	will	AUX	MD	VerbForm=Fin	8	aux	_	start_char=1721|end_char=1725
+8	be	be	VERB	VB	VerbForm=Inf	4	conj	_	start_char=1726|end_char=1728
+9	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=1729|end_char=1730
+10	day	day	NOUN	NN	Number=Sing	8	nsubj	_	start_char=1731|end_char=1734
+11	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	12	nsubj	_	start_char=1735|end_char=1737
+12	succeed	succeed	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	start_char=1738|end_char=1745|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=1745|end_char=1746|SpacesAfter=\n\n\s\s\s\s\s
+
+# text = In conclusion, agreed with the statement " Successful people try new things and take risks rather than only doing what they already know how to do well".
+# sent_id = 24
+1	In	in	ADP	IN	_	2	case	_	start_char=1753|end_char=1755
+2	conclusion	conclusion	NOUN	NN	Number=Sing	4	obl	_	start_char=1756|end_char=1766|SpaceAfter=No
+3	,	,	PUNCT	,	_	4	punct	_	start_char=1766|end_char=1767
+4	agreed	agree	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1768|end_char=1774
+5	with	with	ADP	IN	_	7	case	_	start_char=1775|end_char=1779
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=1780|end_char=1783
+7	statement	statement	NOUN	NN	Number=Sing	4	obl	_	start_char=1784|end_char=1793
+8	"	"	PUNCT	``	_	11	punct	_	start_char=1794|end_char=1795
+9	Successful	successful	ADJ	JJ	Degree=Pos	10	amod	_	start_char=1796|end_char=1806
+10	people	person	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=1807|end_char=1813
+11	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	appos	_	start_char=1814|end_char=1817
+12	new	new	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1818|end_char=1821
+13	things	thing	NOUN	NNS	Number=Plur	11	obj	_	start_char=1822|end_char=1828
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=1829|end_char=1832
+15	take	take	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	conj	_	start_char=1833|end_char=1837
+16	risks	risk	NOUN	NNS	Number=Plur	15	obj	_	start_char=1838|end_char=1843
+17	rather	rather	ADV	RB	_	20	cc	_	start_char=1844|end_char=1850
+18	than	than	ADP	IN	_	17	fixed	_	start_char=1851|end_char=1855
+19	only	only	ADV	RB	_	20	advmod	_	start_char=1856|end_char=1860
+20	doing	do	VERB	VBG	VerbForm=Ger	11	conj	_	start_char=1861|end_char=1866
+21	what	what	PRON	WP	PronType=Rel	20	obj	_	start_char=1867|end_char=1871
+22	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	24	nsubj	_	start_char=1872|end_char=1876
+23	already	already	ADV	RB	_	24	advmod	_	start_char=1877|end_char=1884
+24	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	acl:relcl	_	start_char=1885|end_char=1889
+25	how	how	ADV	WRB	PronType=Int	27	advmod	_	start_char=1890|end_char=1893
+26	to	to	PART	TO	_	27	mark	_	start_char=1894|end_char=1896
+27	do	do	VERB	VB	VerbForm=Inf	24	xcomp	_	start_char=1897|end_char=1899
+28	well	well	ADV	RB	Degree=Pos	27	advmod	_	start_char=1900|end_char=1904|SpaceAfter=No
+29	"	"	PUNCT	''	_	11	punct	_	start_char=1904|end_char=1905|SpaceAfter=No
+30	.	.	PUNCT	.	_	4	punct	_	start_char=1905|end_char=1906|SpaceAfter=No
+

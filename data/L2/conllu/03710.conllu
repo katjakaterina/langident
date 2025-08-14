@@ -1,0 +1,369 @@
+# text = As my opinion, learning fact is more important than understanding concepts.
+# sent_id = 0
+1	As	as	ADP	IN	_	3	case	_	start_char=0|end_char=2
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=3|end_char=5
+3	opinion	opinion	NOUN	NN	Number=Sing	9	obl	_	start_char=6|end_char=13|SpaceAfter=No
+4	,	,	PUNCT	,	_	9	punct	_	start_char=13|end_char=14
+5	learning	learning	NOUN	NN	Number=Sing	6	compound	_	start_char=15|end_char=23
+6	fact	fact	NOUN	NN	Number=Sing	9	nsubj	_	start_char=24|end_char=28
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=29|end_char=31
+8	more	more	ADV	RBR	Degree=Cmp	9	advmod	_	start_char=32|end_char=36
+9	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=37|end_char=46
+10	than	than	ADP	IN	_	12	case	_	start_char=47|end_char=51
+11	understanding	understanding	NOUN	NN	Number=Sing	12	amod	_	start_char=52|end_char=65
+12	concepts	concept	NOUN	NNS	Number=Plur	9	obl	_	start_char=66|end_char=74|SpaceAfter=No
+13	.	.	PUNCT	.	_	9	punct	_	start_char=74|end_char=75|SpaceAfter=No
+
+# text = There are some reasons.
+# sent_id = 1
+1	There	there	PRON	EX	_	2	expl	_	start_char=75|end_char=80
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=81|end_char=84
+3	some	some	DET	DT	_	4	det	_	start_char=85|end_char=89
+4	reasons	reason	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=90|end_char=97|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	start_char=97|end_char=98|SpacesAfter=\s\n\n
+
+# text = First, the fact can make people have deep impression.
+# sent_id = 2
+1	First	first	ADV	RB	NumType=Ord	6	advmod	_	start_char=101|end_char=106|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=106|end_char=107
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=108|end_char=111
+4	fact	fact	NOUN	NN	Number=Sing	6	nsubj	_	start_char=112|end_char=116
+5	can	can	AUX	MD	VerbForm=Fin	6	aux	_	start_char=117|end_char=120
+6	make	make	VERB	VB	VerbForm=Inf	0	root	_	start_char=121|end_char=125
+7	people	person	NOUN	NNS	Number=Plur	6	obj	_	start_char=126|end_char=132
+8	have	have	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=133|end_char=137
+9	deep	deep	ADJ	JJ	Degree=Pos	10	amod	_	start_char=138|end_char=142
+10	impression	impression	NOUN	NN	Number=Sing	8	obj	_	start_char=143|end_char=153|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=153|end_char=154
+
+# text = Everyone will have a deep impression when he meets the difficulties.
+# sent_id = 3
+1	Everyone	everyone	PRON	NN	Number=Sing|PronType=Tot	3	nsubj	_	start_char=155|end_char=163
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=164|end_char=168
+3	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=169|end_char=173
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=174|end_char=175
+5	deep	deep	ADJ	JJ	Degree=Pos	6	amod	_	start_char=176|end_char=180
+6	impression	impression	NOUN	NN	Number=Sing	3	obj	_	start_char=181|end_char=191
+7	when	when	ADV	WRB	PronType=Int	9	advmod	_	start_char=192|end_char=196
+8	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=197|end_char=199
+9	meets	meet	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	advcl	_	start_char=200|end_char=205
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=206|end_char=209
+11	difficulties	difficulty	NOUN	NNS	Number=Plur	9	obj	_	start_char=210|end_char=222|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=222|end_char=223
+
+# text = As you solve the problems, you will undersdtand more about the ideas or concept you learned.
+# sent_id = 4
+1	As	as	SCONJ	IN	_	3	mark	_	start_char=224|end_char=226
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=227|end_char=230
+3	solve	solve	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=231|end_char=236
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=237|end_char=240
+5	problems	problem	NOUN	NNS	Number=Plur	3	obj	_	start_char=241|end_char=249|SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	start_char=249|end_char=250
+7	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	9	nsubj	_	start_char=251|end_char=254
+8	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=255|end_char=259
+9	undersdtand	undersdtand	VERB	VB	VerbForm=Inf	0	root	_	start_char=260|end_char=271
+10	more	more	ADJ	JJR	Degree=Cmp	9	obj	_	start_char=272|end_char=276
+11	about	about	ADP	IN	_	13	case	_	start_char=277|end_char=282
+12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=283|end_char=286
+13	ideas	idea	NOUN	NNS	Number=Plur	10	obl	_	start_char=287|end_char=292
+14	or	or	CCONJ	CC	_	15	cc	_	start_char=293|end_char=295
+15	concept	concept	NOUN	NN	Number=Sing	13	conj	_	start_char=296|end_char=303
+16	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	17	nsubj	_	start_char=304|end_char=307
+17	learned	learn	VERB	VBD	Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin	13	acl:relcl	_	start_char=308|end_char=315|SpaceAfter=No
+18	.	.	PUNCT	.	_	9	punct	_	start_char=315|end_char=316
+
+# text = Solving the difficulty is also the energy for learning.
+# sent_id = 5
+1	Solving	solve	VERB	VBG	VerbForm=Ger	4	csubj	_	start_char=317|end_char=324
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=325|end_char=328
+3	difficulty	difficulty	NOUN	NN	Number=Sing	1	obj	_	start_char=329|end_char=339
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=340|end_char=342
+5	also	also	ADV	RB	_	4	advmod	_	start_char=343|end_char=347
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=348|end_char=351
+7	energy	energy	NOUN	NN	Number=Sing	4	nsubj	_	start_char=352|end_char=358
+8	for	for	ADP	IN	_	9	case	_	start_char=359|end_char=362
+9	learning	learning	NOUN	NN	Number=Sing	7	nmod	_	start_char=363|end_char=371|SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	start_char=371|end_char=372
+
+# text = You will be confident after you solve it.
+# sent_id = 6
+1	You	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	4	nsubj	_	start_char=373|end_char=376
+2	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=377|end_char=381
+3	be	be	AUX	VB	VerbForm=Inf	4	cop	_	start_char=382|end_char=384
+4	confident	confident	ADJ	JJ	Degree=Pos	0	root	_	start_char=385|end_char=394
+5	after	after	SCONJ	IN	_	7	mark	_	start_char=395|end_char=400
+6	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	7	nsubj	_	start_char=401|end_char=404
+7	solve	solve	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	4	advcl	_	start_char=405|end_char=410
+8	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	obj	_	start_char=411|end_char=413|SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	start_char=413|end_char=414|SpacesAfter=\n\n
+
+# text = Second, the ideas we learned in school are conceptional.
+# sent_id = 7
+1	Second	second	ADV	RB	NumType=Ord	10	advmod	_	start_char=416|end_char=422|SpaceAfter=No
+2	,	,	PUNCT	,	_	10	punct	_	start_char=422|end_char=423
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=424|end_char=427
+4	ideas	idea	NOUN	NNS	Number=Plur	10	nsubj	_	start_char=428|end_char=433
+5	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	start_char=434|end_char=436
+6	learned	learn	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	4	acl:relcl	_	start_char=437|end_char=444
+7	in	in	ADP	IN	_	8	case	_	start_char=445|end_char=447
+8	school	school	NOUN	NN	Number=Sing	6	obl	_	start_char=448|end_char=454
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=455|end_char=458
+10	conceptional	conceptional	ADJ	JJ	Degree=Pos	0	root	_	start_char=459|end_char=471|SpaceAfter=No
+11	.	.	PUNCT	.	_	10	punct	_	start_char=471|end_char=472
+
+# text = They are the conclusion after experment or research.
+# sent_id = 8
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=473|end_char=477
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=478|end_char=481
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=482|end_char=485
+4	conclusion	conclusion	NOUN	NN	Number=Sing	0	root	_	start_char=486|end_char=496
+5	after	after	ADP	IN	_	6	case	_	start_char=497|end_char=502
+6	experment	experment	NOUN	NN	Number=Sing	4	nmod	_	start_char=503|end_char=512
+7	or	or	CCONJ	CC	_	8	cc	_	start_char=513|end_char=515
+8	research	research	NOUN	NN	Number=Sing	6	conj	_	start_char=516|end_char=524|SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	start_char=524|end_char=525
+
+# text = They are the base of knowledge.
+# sent_id = 9
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=526|end_char=530
+2	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=531|end_char=534
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=535|end_char=538
+4	base	base	NOUN	NN	Number=Sing	0	root	_	start_char=539|end_char=543
+5	of	of	ADP	IN	_	6	case	_	start_char=544|end_char=546
+6	knowledge	knowledge	NOUN	NN	Number=Sing	4	nmod	_	start_char=547|end_char=556|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=556|end_char=557
+
+# text = After school, you will have basic knowledge to face the fact you will happen in the future.
+# sent_id = 10
+1	After	after	ADP	IN	_	2	case	_	start_char=558|end_char=563
+2	school	school	NOUN	NN	Number=Sing	6	obl	_	start_char=564|end_char=570|SpaceAfter=No
+3	,	,	PUNCT	,	_	6	punct	_	start_char=570|end_char=571
+4	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	6	nsubj	_	start_char=572|end_char=575
+5	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=576|end_char=580
+6	have	have	VERB	VB	VerbForm=Inf	0	root	_	start_char=581|end_char=585
+7	basic	basic	ADJ	JJ	Degree=Pos	8	amod	_	start_char=586|end_char=591
+8	knowledge	knowledge	NOUN	NN	Number=Sing	6	obj	_	start_char=592|end_char=601
+9	to	to	PART	TO	_	10	mark	_	start_char=602|end_char=604
+10	face	face	VERB	VB	VerbForm=Inf	8	acl	_	start_char=605|end_char=609
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=610|end_char=613
+12	fact	fact	NOUN	NN	Number=Sing	10	obj	_	start_char=614|end_char=618
+13	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	15	nsubj	_	start_char=619|end_char=622
+14	will	will	AUX	MD	VerbForm=Fin	15	aux	_	start_char=623|end_char=627
+15	happen	happen	VERB	VB	VerbForm=Inf	12	acl:relcl	_	start_char=628|end_char=634
+16	in	in	ADP	IN	_	18	case	_	start_char=635|end_char=637
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=638|end_char=641
+18	future	future	NOUN	NN	Number=Sing	15	obl	_	start_char=642|end_char=648|SpaceAfter=No
+19	.	.	PUNCT	.	_	6	punct	_	start_char=648|end_char=649|SpaceAfter=No
+
+# text = Although ideas are the parment elements in your study, you have to face any difficulty in your career.
+# sent_id = 11
+1	Although	although	SCONJ	IN	_	6	mark	_	start_char=649|end_char=657
+2	ideas	idea	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=658|end_char=663
+3	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=664|end_char=667
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=668|end_char=671
+5	parment	parment	NOUN	NN	Number=Sing	6	compound	_	start_char=672|end_char=679
+6	elements	element	NOUN	NNS	Number=Plur	12	advcl	_	start_char=680|end_char=688
+7	in	in	ADP	IN	_	9	case	_	start_char=689|end_char=691
+8	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=692|end_char=696
+9	study	study	NOUN	NN	Number=Sing	6	nmod	_	start_char=697|end_char=702|SpaceAfter=No
+10	,	,	PUNCT	,	_	6	punct	_	start_char=702|end_char=703
+11	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	12	nsubj	_	start_char=704|end_char=707
+12	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=708|end_char=712
+13	to	to	PART	TO	_	14	mark	_	start_char=713|end_char=715
+14	face	face	VERB	VB	VerbForm=Inf	12	xcomp	_	start_char=716|end_char=720
+15	any	any	DET	DT	_	16	det	_	start_char=721|end_char=724
+16	difficulty	difficulty	NOUN	NN	Number=Sing	14	obj	_	start_char=725|end_char=735
+17	in	in	ADP	IN	_	19	case	_	start_char=736|end_char=738
+18	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	19	nmod:poss	_	start_char=739|end_char=743
+19	career	career	NOUN	NN	Number=Sing	16	nmod	_	start_char=744|end_char=750|SpaceAfter=No
+20	.	.	PUNCT	.	_	12	punct	_	start_char=750|end_char=751|SpacesAfter=\s\n\n
+
+# text = Third, faceing difficulties and solving them will make you more completely.
+# sent_id = 12
+1	Third	third	ADV	RB	NumType=Ord	9	advmod	_	start_char=754|end_char=759|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=759|end_char=760
+3	faceing	face	VERB	VBG	VerbForm=Ger	4	amod	_	start_char=761|end_char=768
+4	difficulties	difficulty	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=769|end_char=781
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=782|end_char=785
+6	solving	solve	VERB	VBG	VerbForm=Ger	3	conj	_	start_char=786|end_char=793
+7	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	6	obj	_	start_char=794|end_char=798
+8	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=799|end_char=803
+9	make	make	VERB	VB	VerbForm=Inf	0	root	_	start_char=804|end_char=808
+10	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	9	obj	_	start_char=809|end_char=812
+11	more	more	ADV	RBR	Degree=Cmp	12	advmod	_	start_char=813|end_char=817
+12	completely	completely	ADV	RB	_	9	xcomp	_	start_char=818|end_char=828|SpaceAfter=No
+13	.	.	PUNCT	.	_	9	punct	_	start_char=828|end_char=829
+
+# text = You have lots of experience that you will have a high position in the company.
+# sent_id = 13
+1	You	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	2	nsubj	_	start_char=830|end_char=833
+2	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=834|end_char=838
+3	lots	lot	NOUN	NNS	Number=Plur	2	obj	_	start_char=839|end_char=843
+4	of	of	ADP	IN	_	5	case	_	start_char=844|end_char=846
+5	experience	experience	NOUN	NN	Number=Sing	3	nmod	_	start_char=847|end_char=857
+6	that	that	PRON	WDT	PronType=Rel	9	mark	_	start_char=858|end_char=862
+7	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	9	nsubj	_	start_char=863|end_char=866
+8	will	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=867|end_char=871
+9	have	have	VERB	VB	VerbForm=Inf	3	acl:relcl	_	start_char=872|end_char=876
+10	a	a	DET	DT	Definite=Ind|PronType=Art	12	det	_	start_char=877|end_char=878
+11	high	high	ADJ	JJ	Degree=Pos	12	amod	_	start_char=879|end_char=883
+12	position	position	NOUN	NN	Number=Sing	9	obj	_	start_char=884|end_char=892
+13	in	in	ADP	IN	_	15	case	_	start_char=893|end_char=895
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=896|end_char=899
+15	company	company	NOUN	NN	Number=Sing	12	nmod	_	start_char=900|end_char=907|SpaceAfter=No
+16	.	.	PUNCT	.	_	2	punct	_	start_char=907|end_char=908
+
+# text = The experience will promote you to have a higher level.
+# sent_id = 14
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=909|end_char=912
+2	experience	experience	NOUN	NN	Number=Sing	4	nsubj	_	start_char=913|end_char=923
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=924|end_char=928
+4	promote	promote	VERB	VB	VerbForm=Inf	0	root	_	start_char=929|end_char=936
+5	you	you	PRON	PRP	Case=Acc|Person=2|PronType=Prs	4	obj	_	start_char=937|end_char=940
+6	to	to	PART	TO	_	7	mark	_	start_char=941|end_char=943
+7	have	have	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=944|end_char=948
+8	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=949|end_char=950
+9	higher	high	ADJ	JJR	Degree=Cmp	10	amod	_	start_char=951|end_char=957
+10	level	level	NOUN	NN	Number=Sing	7	obj	_	start_char=958|end_char=963|SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	start_char=963|end_char=964|SpacesAfter=\n\n
+
+# text = When I graduated from school, I found a job in bicycle industry.
+# sent_id = 15
+1	When	when	ADV	WRB	PronType=Int	3	advmod	_	start_char=966|end_char=970
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=971|end_char=972
+3	graduated	graduate	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	8	advcl	_	start_char=973|end_char=982
+4	from	from	ADP	IN	_	5	case	_	start_char=983|end_char=987
+5	school	school	NOUN	NN	Number=Sing	3	obl	_	start_char=988|end_char=994|SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	start_char=994|end_char=995
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=996|end_char=997
+8	found	find	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=998|end_char=1003
+9	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=1004|end_char=1005
+10	job	job	NOUN	NN	Number=Sing	8	obj	_	start_char=1006|end_char=1009
+11	in	in	ADP	IN	_	13	case	_	start_char=1010|end_char=1012
+12	bicycle	bicycle	NOUN	NN	Number=Sing	13	compound	_	start_char=1013|end_char=1020
+13	industry	industry	NOUN	NN	Number=Sing	10	nmod	_	start_char=1021|end_char=1029|SpaceAfter=No
+14	.	.	PUNCT	.	_	8	punct	_	start_char=1029|end_char=1030
+
+# text = At the begining, I faced a lot of problems that I don't know what to do.
+# sent_id = 16
+1	At	at	ADP	IN	_	3	case	_	start_char=1031|end_char=1033
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1034|end_char=1037
+3	begining	begining	NOUN	NN	Number=Sing	6	obl	_	start_char=1038|end_char=1046|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=1046|end_char=1047
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=1048|end_char=1049
+6	faced	face	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1050|end_char=1055
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=1056|end_char=1057
+8	lot	lot	NOUN	NN	Number=Sing	6	obj	_	start_char=1058|end_char=1061
+9	of	of	ADP	IN	_	10	case	_	start_char=1062|end_char=1064
+10	problems	problem	NOUN	NNS	Number=Plur	8	nmod	_	start_char=1065|end_char=1073
+11	that	that	PRON	WDT	PronType=Rel	18	obj	_	start_char=1074|end_char=1078
+12	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	start_char=1079|end_char=1080
+13-14	don't	_	_	_	_	_	_	_	start_char=1081|end_char=1086
+13	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	15	aux	_	start_char=1081|end_char=1083
+14	n't	not	PART	RB	_	15	advmod	_	start_char=1083|end_char=1086
+15	know	know	VERB	VB	VerbForm=Inf	10	acl:relcl	_	start_char=1087|end_char=1091
+16	what	what	PRON	WP	PronType=Int	18	obj	_	start_char=1092|end_char=1096
+17	to	to	PART	TO	_	18	mark	_	start_char=1097|end_char=1099
+18	do	do	VERB	VB	VerbForm=Inf	15	ccomp	_	start_char=1100|end_char=1102|SpaceAfter=No
+19	.	.	PUNCT	.	_	6	punct	_	start_char=1102|end_char=1103|SpacesAfter=\n
+
+# text = So, I tried to ask my coworker and found solution in the text book.
+# sent_id = 17
+1	So	so	ADV	RB	_	4	advmod	_	start_char=1104|end_char=1106|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1106|end_char=1107
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=1108|end_char=1109
+4	tried	try	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1110|end_char=1115
+5	to	to	PART	TO	_	6	mark	_	start_char=1116|end_char=1118
+6	ask	ask	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=1119|end_char=1122
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=1123|end_char=1125
+8	coworker	coworker	NOUN	NN	Number=Sing	6	iobj	_	start_char=1126|end_char=1134
+9	and	and	CCONJ	CC	_	10	cc	_	start_char=1135|end_char=1138
+10	found	find	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	6	conj	_	start_char=1139|end_char=1144
+11	solution	solution	NOUN	NN	Number=Sing	10	obj	_	start_char=1145|end_char=1153
+12	in	in	ADP	IN	_	15	case	_	start_char=1154|end_char=1156
+13	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=1157|end_char=1160
+14	text	text	NOUN	NN	Number=Sing	15	compound	_	start_char=1161|end_char=1165
+15	book	book	NOUN	NN	Number=Sing	10	obl	_	start_char=1166|end_char=1170|SpaceAfter=No
+16	.	.	PUNCT	.	_	4	punct	_	start_char=1170|end_char=1171|SpacesAfter=\n
+
+# text = After my co-workers' help, I finally solve the problems.
+# sent_id = 18
+1	After	after	ADP	IN	_	5	case	_	start_char=1172|end_char=1177
+2	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=1178|end_char=1180
+3-4	co-workers'	_	_	_	_	_	_	_	start_char=1181|end_char=1192
+3	co-workers	co-worker	NOUN	NNS	Number=Plur	5	nmod:poss	_	start_char=1181|end_char=1191
+4	'	's	PART	POS	_	3	case	_	start_char=1191|end_char=1192
+5	help	help	NOUN	NN	Number=Sing	9	obl	_	start_char=1193|end_char=1197|SpaceAfter=No
+6	,	,	PUNCT	,	_	9	punct	_	start_char=1197|end_char=1198
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	start_char=1199|end_char=1200
+8	finally	finally	ADV	RB	_	9	advmod	_	start_char=1201|end_char=1208
+9	solve	solve	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1209|end_char=1214
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1215|end_char=1218
+11	problems	problem	NOUN	NNS	Number=Plur	9	obj	_	start_char=1219|end_char=1227|SpaceAfter=No
+12	.	.	PUNCT	.	_	9	punct	_	start_char=1227|end_char=1228
+
+# text = After that, I enjoyed faceing problem no matter how tough that is.
+# sent_id = 19
+1	After	after	ADP	IN	_	2	case	_	start_char=1229|end_char=1234
+2	that	that	PRON	DT	Number=Sing|PronType=Dem	5	obl	_	start_char=1235|end_char=1239|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=1239|end_char=1240
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=1241|end_char=1242
+5	enjoyed	enjoy	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=1243|end_char=1250
+6	faceing	face	VERB	VBG	VerbForm=Ger	7	amod	_	start_char=1251|end_char=1258
+7	problem	problem	NOUN	NN	Number=Sing	5	obj	_	start_char=1259|end_char=1266
+8	no	no	DET	DT	_	9	det	_	start_char=1267|end_char=1269
+9	matter	matter	NOUN	NN	Number=Sing	6	obl:npmod	_	start_char=1270|end_char=1276
+10	how	how	ADV	WRB	PronType=Int	11	advmod	_	start_char=1277|end_char=1280
+11	tough	tough	ADJ	JJ	Degree=Pos	9	acl	_	start_char=1281|end_char=1286
+12	that	that	PRON	DT	Number=Sing|PronType=Dem	11	nsubj	_	start_char=1287|end_char=1291
+13	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=1292|end_char=1294|SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	start_char=1294|end_char=1295|SpaceAfter=No
+
+# text = By this kind of experience, I discover that I learn a lot and more mature.
+# sent_id = 20
+1	By	by	ADP	IN	_	3	case	_	start_char=1295|end_char=1297
+2	this	this	DET	DT	Number=Sing|PronType=Dem	3	det	_	start_char=1298|end_char=1302
+3	kind	kind	NOUN	NN	Number=Sing	8	obl	_	start_char=1303|end_char=1307
+4	of	of	ADP	IN	_	5	case	_	start_char=1308|end_char=1310
+5	experience	experience	NOUN	NN	Number=Sing	3	nmod	_	start_char=1311|end_char=1321|SpaceAfter=No
+6	,	,	PUNCT	,	_	3	punct	_	start_char=1321|end_char=1322
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	start_char=1323|end_char=1324
+8	discover	discover	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1325|end_char=1333
+9	that	that	SCONJ	IN	_	11	mark	_	start_char=1334|end_char=1338
+10	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	start_char=1339|end_char=1340
+11	learn	learn	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	ccomp	_	start_char=1341|end_char=1346
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=1347|end_char=1348
+13	lot	lot	NOUN	NN	Number=Sing	11	obj	_	start_char=1349|end_char=1352
+14	and	and	CCONJ	CC	_	16	cc	_	start_char=1353|end_char=1356
+15	more	more	ADV	RBR	Degree=Cmp	16	advmod	_	start_char=1357|end_char=1361
+16	mature	mature	ADJ	JJ	Degree=Pos	13	conj	_	start_char=1362|end_char=1368|SpaceAfter=No
+17	.	.	PUNCT	.	_	8	punct	_	start_char=1368|end_char=1369|SpaceAfter=No
+
+# text = That made me more satisfied about my work.
+# sent_id = 21
+1	That	that	PRON	DT	Number=Sing|PronType=Dem	2	nsubj	_	start_char=1369|end_char=1373
+2	made	make	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1374|end_char=1378
+3	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	2	obj	_	start_char=1379|end_char=1381
+4	more	more	ADV	RBR	Degree=Cmp	5	advmod	_	start_char=1382|end_char=1386
+5	satisfied	satisfied	ADJ	JJ	Degree=Pos	2	xcomp	_	start_char=1387|end_char=1396
+6	about	about	ADP	IN	_	8	case	_	start_char=1397|end_char=1402
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=1403|end_char=1405
+8	work	work	NOUN	NN	Number=Sing	5	obl	_	start_char=1406|end_char=1410|SpaceAfter=No
+9	.	.	PUNCT	.	_	2	punct	_	start_char=1410|end_char=1411|SpaceAfter=No
+
+# text = The company also gave a promotion and looked forward to another improvment.
+# sent_id = 22
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=1411|end_char=1414
+2	company	company	NOUN	NN	Number=Sing	4	nsubj	_	start_char=1415|end_char=1422
+3	also	also	ADV	RB	_	4	advmod	_	start_char=1423|end_char=1427
+4	gave	give	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=1428|end_char=1432
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=1433|end_char=1434
+6	promotion	promotion	NOUN	NN	Number=Sing	4	obj	_	start_char=1435|end_char=1444
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=1445|end_char=1448
+8	looked	look	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	conj	_	start_char=1449|end_char=1455
+9	forward	forward	ADV	RB	_	8	advmod	_	start_char=1456|end_char=1463
+10	to	to	ADP	IN	_	12	case	_	start_char=1464|end_char=1466
+11	another	another	DET	DT	_	12	det	_	start_char=1467|end_char=1474
+12	improvment	improvment	NOUN	NN	Number=Sing	8	obl	_	start_char=1475|end_char=1485|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=1485|end_char=1486|SpaceAfter=No
+

@@ -1,0 +1,154 @@
+# text = Well, i agree the statement.
+# sent_id = 0
+1	Well	well	INTJ	UH	_	4	discourse	_	start_char=1|end_char=5|SpaceAfter=No|SpacesBefore=\s
+2	,	,	PUNCT	,	_	1	punct	_	start_char=5|end_char=6
+3	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=7|end_char=8
+4	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=9|end_char=14
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=15|end_char=18
+6	statement	statement	NOUN	NN	Number=Sing	4	obj	_	start_char=19|end_char=28|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=28|end_char=29|SpacesAfter=\n\s\s
+
+# text = In nowdays, young people enjoy life more than older people do.
+# sent_id = 1
+1	In	in	ADP	IN	_	2	case	_	start_char=32|end_char=34
+2	nowdays	nowday	NOUN	NNS	Number=Plur	6	obl	_	start_char=35|end_char=42|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=42|end_char=43
+4	young	young	ADJ	JJ	Degree=Pos	5	amod	_	start_char=44|end_char=49
+5	people	person	NOUN	NNS	Number=Plur	6	nsubj	_	start_char=50|end_char=56
+6	enjoy	enjoy	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=57|end_char=62
+7	life	life	NOUN	NN	Number=Sing	6	obj	_	start_char=63|end_char=67
+8	more	more	ADJ	JJR	Degree=Cmp	6	obj	_	start_char=68|end_char=72
+9	than	than	ADP	IN	_	11	case	_	start_char=73|end_char=77
+10	older	old	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=78|end_char=83
+11	people	person	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=84|end_char=90
+12	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	advcl	_	start_char=91|end_char=93|SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	start_char=93|end_char=94|SpaceAfter=No
+
+# text = Because young guys or girls like their life.
+# sent_id = 2
+1	Because	because	SCONJ	IN	_	3	mark	_	start_char=94|end_char=101
+2	young	young	ADJ	JJ	Degree=Pos	3	amod	_	start_char=102|end_char=107
+3	guys	guy	NOUN	NNS	Number=Plur	0	root	_	start_char=108|end_char=112
+4	or	or	CCONJ	CC	_	5	cc	_	start_char=113|end_char=115
+5	girls	girl	NOUN	NNS	Number=Plur	3	conj	_	start_char=116|end_char=121
+6	like	like	ADP	IN	_	8	case	_	start_char=122|end_char=126
+7	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	_	start_char=127|end_char=132
+8	life	life	NOUN	NN	Number=Sing	5	nmod	_	start_char=133|end_char=137|SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	start_char=137|end_char=138|SpaceAfter=No
+
+# text = Surely, I am not saying the aged are don't like their life.
+# sent_id = 3
+1	Surely	surely	ADV	RB	_	6	advmod	_	start_char=138|end_char=144|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=144|end_char=145
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=146|end_char=147
+4	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=148|end_char=150
+5	not	not	PART	RB	_	6	advmod	_	start_char=151|end_char=154
+6	saying	say	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=155|end_char=161
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=162|end_char=165
+8	aged	aged	ADJ	JJ	Degree=Pos	12	nsubj	_	start_char=166|end_char=170
+9	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	aux	_	start_char=171|end_char=174
+10-11	don't	_	_	_	_	_	_	_	start_char=175|end_char=180
+10	do	do	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	aux	_	start_char=175|end_char=177
+11	n't	not	PART	RB	_	12	advmod	_	start_char=177|end_char=180
+12	like	like	VERB	VB	VerbForm=Inf	6	ccomp	_	start_char=181|end_char=185
+13	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=186|end_char=191
+14	life	life	NOUN	NN	Number=Sing	12	obj	_	start_char=192|end_char=196|SpaceAfter=No
+15	.	.	PUNCT	.	_	6	punct	_	start_char=196|end_char=197
+
+# text = I just mean, young people can use their time in pleased.
+# sent_id = 4
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=198|end_char=199
+2	just	just	ADV	RB	_	3	advmod	_	start_char=200|end_char=204
+3	mean	mean	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	parataxis	_	start_char=205|end_char=209|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=209|end_char=210
+5	young	young	ADJ	JJ	Degree=Pos	6	amod	_	start_char=211|end_char=216
+6	people	person	NOUN	NNS	Number=Plur	8	nsubj	_	start_char=217|end_char=223
+7	can	can	AUX	MD	VerbForm=Fin	8	aux	_	start_char=224|end_char=227
+8	use	use	VERB	VB	VerbForm=Inf	0	root	_	start_char=228|end_char=231
+9	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=232|end_char=237
+10	time	time	NOUN	NN	Number=Sing	8	obj	_	start_char=238|end_char=242
+11	in	in	ADP	IN	_	12	case	_	start_char=243|end_char=245
+12	pleased	pleased	ADJ	JJ	Degree=Pos	8	obl	_	start_char=246|end_char=253|SpaceAfter=No
+13	.	.	PUNCT	.	_	8	punct	_	start_char=253|end_char=254|SpacesAfter=\n\s\s
+
+# text = As you know,young people like travelling singing dancing and so on.
+# sent_id = 5
+1	As	as	SCONJ	IN	_	3	mark	_	start_char=257|end_char=259
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=260|end_char=263
+3	know	know	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=264|end_char=268|SpaceAfter=No
+4	,	,	PUNCT	,	_	3	punct	_	start_char=268|end_char=269|SpaceAfter=No
+5	young	young	ADJ	JJ	Degree=Pos	6	amod	_	start_char=269|end_char=274
+6	people	person	NOUN	NNS	Number=Plur	0	root	_	start_char=275|end_char=281
+7	like	like	SCONJ	IN	_	8	mark	_	start_char=282|end_char=286
+8	travelling	travel	VERB	VBG	VerbForm=Ger	6	acl	_	start_char=287|end_char=297
+9	singing	sing	VERB	VBG	VerbForm=Ger	8	xcomp	_	start_char=298|end_char=305
+10	dancing	dancing	NOUN	NN	Number=Sing	9	obj	_	start_char=306|end_char=313
+11	and	and	CCONJ	CC	_	13	cc	_	start_char=314|end_char=317
+12	so	so	ADV	RB	_	13	advmod	_	start_char=318|end_char=320
+13	on	on	ADV	RB	_	9	conj	_	start_char=321|end_char=323|SpaceAfter=No
+14	.	.	PUNCT	.	_	9	punct	_	start_char=323|end_char=324|SpaceAfter=No
+
+# text = In the part time, a bunch of young poeple have a trip.
+# sent_id = 6
+1	In	in	ADP	IN	_	4	case	_	start_char=324|end_char=326
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=327|end_char=330
+3	part	part	NOUN	NN	Number=Sing	4	compound	_	start_char=331|end_char=335
+4	time	time	NOUN	NN	Number=Sing	11	obl	_	start_char=336|end_char=340|SpaceAfter=No
+5	,	,	PUNCT	,	_	11	punct	_	start_char=340|end_char=341|SpacesAfter=\s\s
+6	a	a	DET	DT	Definite=Ind|PronType=Art	7	det	_	start_char=343|end_char=344
+7	bunch	bunch	NOUN	NN	Number=Sing	11	nsubj	_	start_char=345|end_char=350
+8	of	of	ADP	IN	_	10	case	_	start_char=351|end_char=353
+9	young	young	ADJ	JJ	Degree=Pos	10	amod	_	start_char=354|end_char=359
+10	poeple	poeple	NOUN	NNS	Number=Plur	7	nmod	_	start_char=360|end_char=366
+11	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=367|end_char=371
+12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	_	start_char=372|end_char=373
+13	trip	trip	NOUN	NN	Number=Sing	11	obj	_	start_char=374|end_char=378|SpaceAfter=No
+14	.	.	PUNCT	.	_	11	punct	_	start_char=378|end_char=379|SpaceAfter=No
+
+# text = Drive their cas, go to mountins, in the mountins, they sing a song in a big volume, it dose not mattter,it's funny ,no one will say :"hey, guy be quite!"
+# sent_id = 7
+1	Drive	drive	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=379|end_char=384
+2	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=385|end_char=390
+3	cas	cas	NOUN	NNS	Number=Plur	1	obj	_	start_char=391|end_char=394|SpaceAfter=No
+4	,	,	PUNCT	,	_	5	punct	_	start_char=394|end_char=395
+5	go	go	VERB	VB	Mood=Imp|VerbForm=Fin	1	conj	_	start_char=396|end_char=398
+6	to	to	ADP	IN	_	7	case	_	start_char=399|end_char=401
+7	mountins	mountin	NOUN	NNS	Number=Plur	5	obl	_	start_char=402|end_char=410|SpaceAfter=No
+8	,	,	PUNCT	,	_	1	punct	_	start_char=410|end_char=411|SpacesAfter=\s\s
+9	in	in	ADP	IN	_	11	case	_	start_char=413|end_char=415
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=416|end_char=419
+11	mountins	mountin	NOUN	NNS	Number=Plur	1	obl	_	start_char=420|end_char=428|SpaceAfter=No
+12	,	,	PUNCT	,	_	1	punct	_	start_char=428|end_char=429
+13	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	14	nsubj	_	start_char=430|end_char=434
+14	sing	sing	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	parataxis	_	start_char=435|end_char=439
+15	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=440|end_char=441
+16	song	song	NOUN	NN	Number=Sing	14	obj	_	start_char=442|end_char=446
+17	in	in	ADP	IN	_	20	case	_	start_char=447|end_char=449
+18	a	a	DET	DT	Definite=Ind|PronType=Art	20	det	_	start_char=450|end_char=451
+19	big	big	ADJ	JJ	Degree=Pos	20	amod	_	start_char=452|end_char=455
+20	volume	volume	NOUN	NN	Number=Sing	14	obl	_	start_char=456|end_char=462|SpaceAfter=No
+21	,	,	PUNCT	,	_	1	punct	_	start_char=462|end_char=463
+22	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	23	nsubj	_	start_char=464|end_char=466
+23	dose	dose	NOUN	NN	Number=Sing	25	nsubj	_	start_char=467|end_char=471
+24	not	not	PART	RB	_	25	advmod	_	start_char=472|end_char=475
+25	mattter	mattter	VERB	VB	VerbForm=Inf	1	parataxis	_	start_char=476|end_char=483|SpaceAfter=No
+26	,	,	PUNCT	,	_	1	punct	_	start_char=483|end_char=484|SpaceAfter=No
+27-28	it's	_	_	_	_	_	_	_	start_char=484|end_char=488
+27	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	29	nsubj	_	start_char=484|end_char=486
+28	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	cop	_	start_char=486|end_char=488
+29	funny	funny	ADJ	JJ	Degree=Pos	1	parataxis	_	start_char=489|end_char=494
+30	,	,	PUNCT	,	_	1	punct	_	start_char=495|end_char=496|SpaceAfter=No
+31	no	no	DET	DT	_	32	det	_	start_char=496|end_char=498
+32	one	one	PRON	NN	Number=Sing|PronType=Neg	34	nsubj	_	start_char=499|end_char=502
+33	will	will	AUX	MD	VerbForm=Fin	34	aux	_	start_char=503|end_char=507
+34	say	say	VERB	VB	VerbForm=Inf	1	parataxis	_	start_char=508|end_char=511
+35	:	:	PUNCT	:	_	34	punct	_	start_char=512|end_char=513|SpaceAfter=No
+36	"	"	PUNCT	``	_	34	punct	_	start_char=513|end_char=514|SpaceAfter=No
+37	hey	hey	INTJ	UH	_	41	discourse	_	start_char=514|end_char=517|SpaceAfter=No
+38	,	,	PUNCT	,	_	37	punct	_	start_char=517|end_char=518
+39	guy	guy	NOUN	NN	Number=Sing	41	nsubj	_	start_char=519|end_char=522|SpacesAfter=\s\s
+40	be	be	AUX	VB	Mood=Imp|VerbForm=Fin	41	cop	_	start_char=524|end_char=526
+41	quite	quite	ADV	RB	_	34	ccomp	_	start_char=527|end_char=532|SpaceAfter=No
+42	!	!	PUNCT	.	_	1	punct	_	start_char=532|end_char=533|SpaceAfter=No
+43	"	"	PUNCT	''	_	1	punct	_	start_char=533|end_char=534|SpaceAfter=No
+

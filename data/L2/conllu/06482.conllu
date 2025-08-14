@@ -1,0 +1,278 @@
+# text = The eggs and the chickins, which one comes first?
+# sent_id = 0
+1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	_	start_char=0|end_char=3
+2	eggs	egg	NOUN	NNS	Number=Plur	0	root	_	start_char=4|end_char=8
+3	and	and	CCONJ	CC	_	5	cc	_	start_char=9|end_char=12
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=13|end_char=16
+5	chickins	chickin	NOUN	NNS	Number=Plur	2	conj	_	start_char=17|end_char=25|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	start_char=25|end_char=26
+7	which	which	DET	WDT	PronType=Int	8	det	_	start_char=27|end_char=32
+8	one	one	PRON	PRP	Number=Sing|Person=3|PronType=Prs	9	nsubj	_	start_char=33|end_char=36
+9	comes	come	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	start_char=37|end_char=42
+10	first	first	ADV	RB	NumType=Ord	9	advmod	_	start_char=43|end_char=48|SpaceAfter=No
+11	?	?	PUNCT	.	_	2	punct	_	start_char=48|end_char=49|SpacesAfter=\s\n
+
+# text = This is one of the most frequently asked question to represent a complex matters and hard to find answer.
+# sent_id = 1
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	3	nsubj	_	start_char=51|end_char=55
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=56|end_char=58
+3	one	one	NUM	CD	NumForm=Word|NumType=Card	0	root	_	start_char=59|end_char=62
+4	of	of	ADP	IN	_	9	case	_	start_char=63|end_char=65
+5	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=66|end_char=69
+6	most	most	ADV	RBS	Degree=Sup	7	advmod	_	start_char=70|end_char=74
+7	frequently	frequently	ADV	RB	_	8	advmod	_	start_char=75|end_char=85
+8	asked	ask	VERB	VBN	Tense=Past|VerbForm=Part	9	amod	_	start_char=86|end_char=91
+9	question	question	NOUN	NN	Number=Sing	3	nmod	_	start_char=92|end_char=100
+10	to	to	PART	TO	_	11	mark	_	start_char=101|end_char=103
+11	represent	represent	VERB	VB	VerbForm=Inf	9	acl	_	start_char=104|end_char=113
+12	a	a	DET	DT	Definite=Ind|PronType=Art	14	det	_	start_char=114|end_char=115
+13	complex	complex	ADJ	JJ	Degree=Pos	14	amod	_	start_char=116|end_char=123
+14	matters	matter	NOUN	NNS	Number=Plur	11	obj	_	start_char=124|end_char=131
+15	and	and	CCONJ	CC	_	16	cc	_	start_char=132|end_char=135
+16	hard	hard	ADJ	JJ	Degree=Pos	14	conj	_	start_char=136|end_char=140
+17	to	to	PART	TO	_	18	mark	_	start_char=141|end_char=143
+18	find	find	VERB	VB	VerbForm=Inf	16	advcl	_	start_char=144|end_char=148
+19	answer	answer	NOUN	NN	Number=Sing	18	obj	_	start_char=149|end_char=155|SpaceAfter=No
+20	.	.	PUNCT	.	_	3	punct	_	start_char=155|end_char=156|SpacesAfter=\s\n
+
+# text = Understanding ideas and concepts is an important aspects of in learning processes and serve as foundations for future learning.
+# sent_id = 2
+1	Understanding	understand	VERB	VBG	VerbForm=Ger	8	csubj	_	start_char=158|end_char=171
+2	ideas	idea	NOUN	NNS	Number=Plur	1	obj	_	start_char=172|end_char=177
+3	and	and	CCONJ	CC	_	4	cc	_	start_char=178|end_char=181
+4	concepts	concept	NOUN	NNS	Number=Plur	2	conj	_	start_char=182|end_char=190
+5	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=191|end_char=193
+6	an	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=194|end_char=196
+7	important	important	ADJ	JJ	Degree=Pos	8	amod	_	start_char=197|end_char=206
+8	aspects	aspect	NOUN	NNS	Number=Plur	0	root	_	start_char=207|end_char=214
+9	of	of	ADP	IN	_	12	case	_	start_char=215|end_char=217
+10	in	in	ADP	IN	_	12	case	_	start_char=218|end_char=220
+11	learning	learning	NOUN	NN	Number=Sing	12	compound	_	start_char=221|end_char=229
+12	processes	process	NOUN	NNS	Number=Plur	8	nmod	_	start_char=230|end_char=239
+13	and	and	CCONJ	CC	_	14	cc	_	start_char=240|end_char=243
+14	serve	serve	VERB	VB	VerbForm=Fin	8	conj	_	start_char=244|end_char=249
+15	as	as	ADP	IN	_	16	case	_	start_char=250|end_char=252|SpacesAfter=\s\s
+16	foundations	foundation	NOUN	NNS	Number=Plur	14	obl	_	start_char=254|end_char=265
+17	for	for	ADP	IN	_	19	case	_	start_char=266|end_char=269
+18	future	future	ADJ	JJ	Degree=Pos	19	amod	_	start_char=270|end_char=276
+19	learning	learning	NOUN	NN	Number=Sing	16	nmod	_	start_char=277|end_char=285|SpaceAfter=No
+20	.	.	PUNCT	.	_	8	punct	_	start_char=285|end_char=286
+
+# text = However, I do not agree that understang ideas and concenpts is more important than learning facts for students.
+# sent_id = 3
+1	However	however	ADV	RB	_	6	advmod	_	start_char=287|end_char=294|SpaceAfter=No
+2	,	,	PUNCT	,	_	6	punct	_	start_char=294|end_char=295
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=296|end_char=297
+4	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=298|end_char=300
+5	not	not	PART	RB	_	6	advmod	_	start_char=301|end_char=304
+6	agree	agree	VERB	VB	VerbForm=Inf	0	root	_	start_char=305|end_char=310
+7	that	that	SCONJ	IN	_	14	mark	_	start_char=311|end_char=315
+8	understang	understang	ADJ	JJ	Degree=Pos	9	amod	_	start_char=316|end_char=326
+9	ideas	idea	NOUN	NNS	Number=Plur	14	nsubj	_	start_char=327|end_char=332
+10	and	and	CCONJ	CC	_	11	cc	_	start_char=333|end_char=336
+11	concenpts	concenpt	NOUN	NNS	Number=Plur	9	conj	_	start_char=337|end_char=346
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	start_char=347|end_char=349
+13	more	more	ADV	RBR	Degree=Cmp	14	advmod	_	start_char=350|end_char=354
+14	important	important	ADJ	JJ	Degree=Pos	6	ccomp	_	start_char=355|end_char=364
+15	than	than	ADP	IN	_	17	case	_	start_char=365|end_char=369
+16	learning	learning	NOUN	NN	Number=Sing	17	compound	_	start_char=370|end_char=378
+17	facts	fact	NOUN	NNS	Number=Plur	14	obl	_	start_char=379|end_char=384
+18	for	for	ADP	IN	_	19	case	_	start_char=385|end_char=388
+19	students	student	NOUN	NNS	Number=Plur	17	nmod	_	start_char=389|end_char=397|SpaceAfter=No
+20	.	.	PUNCT	.	_	6	punct	_	start_char=397|end_char=398
+
+# text = I do not think there is a royal road in learning process.
+# sent_id = 4
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=399|end_char=400
+2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=401|end_char=403
+3	not	not	PART	RB	_	4	advmod	_	start_char=404|end_char=407
+4	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=408|end_char=413
+5	there	there	PRON	EX	_	6	expl	_	start_char=414|end_char=419
+6	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	start_char=420|end_char=422
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=423|end_char=424
+8	royal	royal	ADJ	JJ	Degree=Pos	9	amod	_	start_char=425|end_char=430
+9	road	road	NOUN	NN	Number=Sing	6	nsubj	_	start_char=431|end_char=435
+10	in	in	ADP	IN	_	12	case	_	start_char=436|end_char=438
+11	learning	learning	NOUN	NN	Number=Sing	12	compound	_	start_char=439|end_char=447
+12	process	process	NOUN	NN	Number=Sing	9	nmod	_	start_char=448|end_char=455|SpaceAfter=No
+13	.	.	PUNCT	.	_	4	punct	_	start_char=455|end_char=456
+
+# text = The learning processes depend on situations.
+# sent_id = 5
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=457|end_char=460
+2	learning	learning	NOUN	NN	Number=Sing	3	compound	_	start_char=461|end_char=469
+3	processes	process	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=470|end_char=479
+4	depend	depend	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=480|end_char=486
+5	on	on	ADP	IN	_	6	case	_	start_char=487|end_char=489
+6	situations	situation	NOUN	NNS	Number=Plur	4	obl	_	start_char=490|end_char=500|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=500|end_char=501
+
+# text = Sometiems, learning the facts first gives better chance to have students understand the ideas and concepts.
+# sent_id = 6
+1	Sometiems	sometiem	NOUN	NNS	Number=Plur	7	vocative	_	start_char=502|end_char=511|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=511|end_char=512
+3	learning	learn	VERB	VBG	VerbForm=Ger	7	csubj	_	start_char=513|end_char=521
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=522|end_char=525
+5	facts	fact	NOUN	NNS	Number=Plur	3	obj	_	start_char=526|end_char=531
+6	first	first	ADV	RB	NumType=Ord	7	advmod	_	start_char=532|end_char=537
+7	gives	give	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=538|end_char=543
+8	better	good	ADJ	JJR	Degree=Cmp	9	amod	_	start_char=544|end_char=550
+9	chance	chance	NOUN	NN	Number=Sing	7	obj	_	start_char=551|end_char=557
+10	to	to	PART	TO	_	11	mark	_	start_char=558|end_char=560
+11	have	have	VERB	VB	VerbForm=Inf	9	acl	_	start_char=561|end_char=565
+12	students	student	NOUN	NNS	Number=Plur	11	obj	_	start_char=566|end_char=574
+13	understand	understand	VERB	VB	VerbForm=Inf	11	xcomp	_	start_char=575|end_char=585
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=586|end_char=589
+15	ideas	idea	NOUN	NNS	Number=Plur	13	obj	_	start_char=590|end_char=595
+16	and	and	CCONJ	CC	_	17	cc	_	start_char=596|end_char=599
+17	concepts	concept	NOUN	NNS	Number=Plur	15	conj	_	start_char=600|end_char=608|SpaceAfter=No
+18	.	.	PUNCT	.	_	7	punct	_	start_char=608|end_char=609
+
+# text = For example, in a class of lower grades elimentry school, if one explane what is the pH-the acidity of solution, of solutions in terms of chemistry and how to calculate the pH values, kids could easily lost from the subject.
+# sent_id = 7
+1	For	for	ADP	IN	_	2	case	_	start_char=610|end_char=613
+2	example	example	NOUN	NN	Number=Sing	43	obl	_	start_char=614|end_char=621|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=621|end_char=622
+4	in	in	ADP	IN	_	6	case	_	start_char=623|end_char=625
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=626|end_char=627
+6	class	class	NOUN	NN	Number=Sing	43	obl	_	start_char=628|end_char=633
+7	of	of	ADP	IN	_	11	case	_	start_char=634|end_char=636|SpacesAfter=\s\s
+8	lower	low	ADJ	JJR	Degree=Cmp	9	amod	_	start_char=638|end_char=643
+9	grades	grade	NOUN	NNS	Number=Plur	11	compound	_	start_char=644|end_char=650
+10	elimentry	elimentry	NOUN	NN	Number=Sing	11	compound	_	start_char=651|end_char=660
+11	school	school	NOUN	NN	Number=Sing	6	nmod	_	start_char=661|end_char=667|SpaceAfter=No
+12	,	,	PUNCT	,	_	6	punct	_	start_char=667|end_char=668
+13	if	if	SCONJ	IN	_	15	mark	_	start_char=669|end_char=671
+14	one	one	NUM	CD	NumForm=Word|NumType=Card	15	nsubj	_	start_char=672|end_char=675
+15	explane	explane	VERB	VBP	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	43	advcl	_	start_char=676|end_char=683
+16	what	what	PRON	WP	PronType=Int	15	obj	_	start_char=684|end_char=688
+17	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	start_char=689|end_char=691
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=692|end_char=695
+19	pH	pH	NOUN	NN	Number=Sing	16	nsubj	_	start_char=696|end_char=698|SpaceAfter=No
+20	-	-	PUNCT	HYPH	_	19	punct	_	start_char=698|end_char=699|SpaceAfter=No
+21	the	the	DET	DT	Definite=Def|PronType=Art	22	det	_	start_char=699|end_char=702
+22	acidity	acidity	NOUN	NN	Number=Sing	16	nsubj	_	start_char=703|end_char=710
+23	of	of	ADP	IN	_	24	case	_	start_char=711|end_char=713
+24	solution	solution	NOUN	NN	Number=Sing	22	nmod	_	start_char=714|end_char=722|SpaceAfter=No
+25	,	,	PUNCT	,	_	27	punct	_	start_char=722|end_char=723
+26	of	of	ADP	IN	_	27	case	_	start_char=724|end_char=726
+27	solutions	solution	NOUN	NNS	Number=Plur	22	nmod	_	start_char=727|end_char=736
+28	in	in	ADP	IN	_	29	case	_	start_char=737|end_char=739
+29	terms	term	NOUN	NNS	Number=Plur	27	nmod	_	start_char=740|end_char=745
+30	of	of	ADP	IN	_	31	case	_	start_char=746|end_char=748
+31	chemistry	chemistry	NOUN	NN	Number=Sing	29	nmod	_	start_char=749|end_char=758
+32	and	and	CCONJ	CC	_	33	cc	_	start_char=759|end_char=762
+33	how	how	ADV	WRB	PronType=Int	31	conj	_	start_char=763|end_char=766
+34	to	to	PART	TO	_	35	mark	_	start_char=767|end_char=769
+35	calculate	calculate	VERB	VB	VerbForm=Inf	33	acl	_	start_char=770|end_char=779
+36	the	the	DET	DT	Definite=Def|PronType=Art	38	det	_	start_char=780|end_char=783
+37	pH	pH	NOUN	NN	Number=Sing	38	compound	_	start_char=784|end_char=786
+38	values	value	NOUN	NNS	Number=Plur	35	obj	_	start_char=787|end_char=793|SpaceAfter=No
+39	,	,	PUNCT	,	_	6	punct	_	start_char=793|end_char=794
+40	kids	kid	NOUN	NNS	Number=Plur	43	nsubj	_	start_char=795|end_char=799
+41	could	could	AUX	MD	VerbForm=Fin	43	aux	_	start_char=800|end_char=805
+42	easily	easily	ADV	RB	_	43	advmod	_	start_char=806|end_char=812
+43	lost	lose	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=813|end_char=817
+44	from	from	ADP	IN	_	46	case	_	start_char=818|end_char=822
+45	the	the	DET	DT	Definite=Def|PronType=Art	46	det	_	start_char=823|end_char=826
+46	subject	subject	NOUN	NN	Number=Sing	43	obl	_	start_char=827|end_char=834|SpaceAfter=No
+47	.	.	PUNCT	.	_	43	punct	_	start_char=834|end_char=835
+
+# text = In stead, if one tell a simple mean of pH of solutions and begin to expore what are the pH of common solutions from our surroundings, it could drow more attentions and curiosities from young students.
+# sent_id = 8
+1	In	in	ADP	IN	_	2	case	_	start_char=836|end_char=838
+2	stead	stead	NOUN	NN	Number=Sing	31	obl	_	start_char=839|end_char=844|SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	start_char=844|end_char=845
+4	if	if	SCONJ	IN	_	6	mark	_	start_char=846|end_char=848
+5	one	one	NUM	CD	NumForm=Word|NumType=Card	6	nsubj	_	start_char=849|end_char=852
+6	tell	tell	VERB	VBP	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	advcl	_	start_char=853|end_char=857
+7	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=858|end_char=859
+8	simple	simple	ADJ	JJ	Degree=Pos	9	amod	_	start_char=860|end_char=866
+9	mean	mean	NOUN	NN	Number=Sing	6	obj	_	start_char=867|end_char=871
+10	of	of	ADP	IN	_	11	case	_	start_char=872|end_char=874
+11	pH	pH	NOUN	NN	Number=Sing	9	nmod	_	start_char=875|end_char=877
+12	of	of	ADP	IN	_	13	case	_	start_char=878|end_char=880
+13	solutions	solution	NOUN	NNS	Number=Plur	11	nmod	_	start_char=881|end_char=890
+14	and	and	CCONJ	CC	_	15	cc	_	start_char=891|end_char=894
+15	begin	begin	VERB	VB	Mood=Imp|Person=2|VerbForm=Fin	6	conj	_	start_char=895|end_char=900
+16	to	to	PART	TO	_	17	mark	_	start_char=901|end_char=903
+17	expore	expore	VERB	VB	VerbForm=Inf	15	xcomp	_	start_char=904|end_char=910
+18	what	what	PRON	WP	PronType=Rel	17	obj	_	start_char=911|end_char=915
+19	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	cop	_	start_char=916|end_char=919
+20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=920|end_char=923
+21	pH	pH	NOUN	NN	Number=Sing	18	acl:relcl	_	start_char=924|end_char=926
+22	of	of	ADP	IN	_	24	case	_	start_char=927|end_char=929
+23	common	common	ADJ	JJ	Degree=Pos	24	amod	_	start_char=930|end_char=936
+24	solutions	solution	NOUN	NNS	Number=Plur	21	nmod	_	start_char=937|end_char=946
+25	from	from	ADP	IN	_	27	case	_	start_char=947|end_char=951
+26	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	27	nmod:poss	_	start_char=952|end_char=955
+27	surroundings	surroundings	NOUN	NNS	Number=Plur	24	nmod	_	start_char=956|end_char=968|SpaceAfter=No
+28	,	,	PUNCT	,	_	6	punct	_	start_char=968|end_char=969
+29	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	31	nsubj	_	start_char=970|end_char=972
+30	could	could	AUX	MD	VerbForm=Fin	31	aux	_	start_char=973|end_char=978
+31	drow	drow	VERB	VB	VerbForm=Inf	0	root	_	start_char=979|end_char=983
+32	more	more	ADJ	JJR	Degree=Cmp	33	amod	_	start_char=984|end_char=988
+33	attentions	attention	NOUN	NNS	Number=Plur	31	obj	_	start_char=989|end_char=999
+34	and	and	CCONJ	CC	_	35	cc	_	start_char=1000|end_char=1003
+35	curiosities	curiosity	NOUN	NNS	Number=Plur	33	conj	_	start_char=1004|end_char=1015
+36	from	from	ADP	IN	_	38	case	_	start_char=1016|end_char=1020
+37	young	young	ADJ	JJ	Degree=Pos	38	amod	_	start_char=1021|end_char=1026
+38	students	student	NOUN	NNS	Number=Plur	31	obl	_	start_char=1027|end_char=1035|SpaceAfter=No
+39	.	.	PUNCT	.	_	31	punct	_	start_char=1035|end_char=1036
+
+# text = Then, students become more interested in pH of solutions and move onto deeper to how to calculate the pH value and chemical concept of acidity and basic of solutions.
+# sent_id = 9
+1	Then	then	ADV	RB	PronType=Dem	4	advmod	_	start_char=1037|end_char=1041|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=1041|end_char=1042
+3	students	student	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=1043|end_char=1051
+4	become	become	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1052|end_char=1058
+5	more	more	ADV	RBR	Degree=Cmp	6	advmod	_	start_char=1059|end_char=1063
+6	interested	interested	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=1064|end_char=1074
+7	in	in	ADP	IN	_	8	case	_	start_char=1075|end_char=1077
+8	pH	pH	NOUN	NN	Number=Sing	6	obl	_	start_char=1078|end_char=1080
+9	of	of	ADP	IN	_	10	case	_	start_char=1081|end_char=1083
+10	solutions	solution	NOUN	NNS	Number=Plur	8	nmod	_	start_char=1084|end_char=1093
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=1094|end_char=1097
+12	move	move	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	start_char=1098|end_char=1102
+13	onto	onto	ADP	IN	_	14	case	_	start_char=1103|end_char=1107
+14	deeper	deep	ADJ	JJR	Degree=Cmp	12	obl	_	start_char=1108|end_char=1114
+15	to	to	ADP	IN	_	16	case	_	start_char=1115|end_char=1117
+16	how	how	ADV	WRB	PronType=Int	12	obl	_	start_char=1118|end_char=1121
+17	to	to	PART	TO	_	18	mark	_	start_char=1122|end_char=1124
+18	calculate	calculate	VERB	VB	VerbForm=Inf	16	acl	_	start_char=1125|end_char=1134
+19	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=1135|end_char=1138
+20	pH	pH	NOUN	NN	Number=Sing	21	compound	_	start_char=1139|end_char=1141
+21	value	value	NOUN	NN	Number=Sing	18	obj	_	start_char=1142|end_char=1147
+22	and	and	CCONJ	CC	_	24	cc	_	start_char=1148|end_char=1151
+23	chemical	chemical	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1152|end_char=1160
+24	concept	concept	NOUN	NN	Number=Sing	21	conj	_	start_char=1161|end_char=1168
+25	of	of	ADP	IN	_	26	case	_	start_char=1169|end_char=1171
+26	acidity	acidity	NOUN	NN	Number=Sing	21	nmod	_	start_char=1172|end_char=1179
+27	and	and	CCONJ	CC	_	28	cc	_	start_char=1180|end_char=1183
+28	basic	basic	NOUN	NN	Number=Sing	26	conj	_	start_char=1184|end_char=1189
+29	of	of	ADP	IN	_	30	case	_	start_char=1190|end_char=1192
+30	solutions	solution	NOUN	NNS	Number=Plur	26	nmod	_	start_char=1193|end_char=1202|SpaceAfter=No
+31	.	.	PUNCT	.	_	4	punct	_	start_char=1202|end_char=1203
+
+# text = On the other hands, certain cases, we need to have a good undeerstanding of fundermentals before we
+# sent_id = 10
+1	On	on	ADP	IN	_	4	case	_	start_char=1204|end_char=1206
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1207|end_char=1210
+3	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=1211|end_char=1216
+4	hands	hand	NOUN	NNS	Number=Plur	10	obl	_	start_char=1217|end_char=1222|SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	start_char=1222|end_char=1223
+6	certain	certain	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1224|end_char=1231
+7	cases	case	NOUN	NNS	Number=Plur	10	dislocated	_	start_char=1232|end_char=1237|SpaceAfter=No
+8	,	,	PUNCT	,	_	7	punct	_	start_char=1237|end_char=1238
+9	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	10	nsubj	_	start_char=1239|end_char=1241
+10	need	need	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1242|end_char=1246
+11	to	to	PART	TO	_	12	mark	_	start_char=1247|end_char=1249
+12	have	have	VERB	VB	VerbForm=Inf	10	xcomp	_	start_char=1250|end_char=1254
+13	a	a	DET	DT	Definite=Ind|PronType=Art	15	det	_	start_char=1255|end_char=1256
+14	good	good	ADJ	JJ	Degree=Pos	15	amod	_	start_char=1257|end_char=1261
+15	undeerstanding	undeerstanding	NOUN	NN	Number=Sing	12	obj	_	start_char=1262|end_char=1276
+16	of	of	ADP	IN	_	17	case	_	start_char=1277|end_char=1279
+17	fundermentals	fundermental	NOUN	NNS	Number=Plur	15	nmod	_	start_char=1280|end_char=1293
+18	before	before	ADP	IN	_	19	case	_	start_char=1294|end_char=1300
+19	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	12	obl	_	start_char=1301|end_char=1303|SpaceAfter=No
+

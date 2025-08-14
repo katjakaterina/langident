@@ -1,0 +1,334 @@
+# text = This can be true or false.
+# sent_id = 0
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=0|end_char=4
+2	can	can	AUX	MD	VerbForm=Fin	4	aux	_	start_char=5|end_char=8
+3	be	be	AUX	VB	VerbForm=Inf	4	cop	_	start_char=9|end_char=11
+4	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=12|end_char=16
+5	or	or	CCONJ	CC	_	6	cc	_	start_char=17|end_char=19
+6	false	false	ADJ	JJ	Degree=Pos	4	conj	_	start_char=20|end_char=25|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=25|end_char=26
+
+# text = It depends on how you see it.
+# sent_id = 1
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	start_char=27|end_char=29
+2	depends	depend	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=30|end_char=37
+3	on	on	SCONJ	IN	_	4	case	_	start_char=38|end_char=40
+4	how	how	ADV	WRB	PronType=Int	2	obl	_	start_char=41|end_char=44
+5	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	6	nsubj	_	start_char=45|end_char=48
+6	see	see	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	4	advcl:relcl	_	start_char=49|end_char=52
+7	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	obj	_	start_char=53|end_char=55|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=55|end_char=56|SpacesAfter=\s\n
+
+# text = You can think that in few years time cars will desapear because we will use other kind of transport such as trains or planes to travel far away or the bus and the bicycle to go around the city.
+# sent_id = 2
+1	You	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=58|end_char=61
+2	can	can	AUX	MD	VerbForm=Fin	3	aux	_	start_char=62|end_char=65
+3	think	think	VERB	VB	VerbForm=Inf	0	root	_	start_char=66|end_char=71
+4	that	that	SCONJ	IN	_	11	mark	_	start_char=72|end_char=76
+5	in	in	ADP	IN	_	7	case	_	start_char=77|end_char=79
+6	few	few	ADJ	JJ	Degree=Pos	7	amod	_	start_char=80|end_char=83
+7	years	year	NOUN	NNS	Number=Plur	11	obl	_	start_char=84|end_char=89
+8	time	time	NOUN	NN	Number=Sing	9	compound	_	start_char=90|end_char=94
+9	cars	car	NOUN	NNS	Number=Plur	11	nsubj	_	start_char=95|end_char=99
+10	will	will	AUX	MD	VerbForm=Fin	11	aux	_	start_char=100|end_char=104
+11	desapear	desapear	VERB	VB	VerbForm=Inf	3	ccomp	_	start_char=105|end_char=113
+12	because	because	SCONJ	IN	_	15	mark	_	start_char=114|end_char=121
+13	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	15	nsubj	_	start_char=122|end_char=124
+14	will	will	AUX	MD	VerbForm=Fin	15	aux	_	start_char=125|end_char=129
+15	use	use	VERB	VB	VerbForm=Inf	11	advcl	_	start_char=130|end_char=133
+16	other	other	ADJ	JJ	Degree=Pos	17	amod	_	start_char=134|end_char=139
+17	kind	kind	NOUN	NN	Number=Sing	15	obj	_	start_char=140|end_char=144
+18	of	of	ADP	IN	_	19	case	_	start_char=145|end_char=147
+19	transport	transport	NOUN	NN	Number=Sing	17	nmod	_	start_char=148|end_char=157
+20	such	such	ADJ	JJ	Degree=Pos	22	case	_	start_char=158|end_char=162
+21	as	as	ADP	IN	_	20	fixed	_	start_char=163|end_char=165
+22	trains	train	NOUN	NNS	Number=Plur	19	nmod	_	start_char=166|end_char=172
+23	or	or	CCONJ	CC	_	24	cc	_	start_char=173|end_char=175
+24	planes	plane	NOUN	NNS	Number=Plur	22	conj	_	start_char=176|end_char=182
+25	to	to	PART	TO	_	26	mark	_	start_char=183|end_char=185
+26	travel	travel	VERB	VB	VerbForm=Inf	15	advcl	_	start_char=186|end_char=192
+27	far	far	ADV	RB	Degree=Pos	28	advmod	_	start_char=193|end_char=196
+28	away	away	ADV	RB	_	26	advmod	_	start_char=197|end_char=201
+29	or	or	CCONJ	CC	_	31	cc	_	start_char=202|end_char=204
+30	the	the	DET	DT	Definite=Def|PronType=Art	31	det	_	start_char=205|end_char=208
+31	bus	bus	NOUN	NN	Number=Sing	28	conj	_	start_char=209|end_char=212
+32	and	and	CCONJ	CC	_	34	cc	_	start_char=213|end_char=216
+33	the	the	DET	DT	Definite=Def|PronType=Art	34	det	_	start_char=217|end_char=220
+34	bicycle	bicycle	NOUN	NN	Number=Sing	31	conj	_	start_char=221|end_char=228
+35	to	to	PART	TO	_	36	mark	_	start_char=229|end_char=231
+36	go	go	VERB	VB	VerbForm=Inf	26	advcl	_	start_char=232|end_char=234
+37	around	around	ADP	IN	_	39	case	_	start_char=235|end_char=241
+38	the	the	DET	DT	Definite=Def|PronType=Art	39	det	_	start_char=242|end_char=245
+39	city	city	NOUN	NN	Number=Sing	36	obl	_	start_char=246|end_char=250|SpaceAfter=No
+40	.	.	PUNCT	.	_	3	punct	_	start_char=250|end_char=251|SpacesAfter=\s\n
+
+# text = Nowadays more and more people are conserned with the environment so in my opinion, there will be a large increase on the people who will use other kind of transport in state of cars.
+# sent_id = 3
+1	Nowadays	nowadays	ADV	RB	_	7	advmod	_	start_char=253|end_char=261
+2	more	more	ADJ	JJR	Degree=Cmp	5	amod	_	start_char=262|end_char=266
+3	and	and	CCONJ	CC	_	4	cc	_	start_char=267|end_char=270
+4	more	more	ADJ	JJR	Degree=Cmp	2	conj	_	start_char=271|end_char=275
+5	people	person	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=276|end_char=282
+6	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=283|end_char=286
+7	conserned	consern	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=287|end_char=296
+8	with	with	ADP	IN	_	10	case	_	start_char=297|end_char=301
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=302|end_char=305
+10	environment	environment	NOUN	NN	Number=Sing	7	obl	_	start_char=306|end_char=317
+11	so	so	ADV	RB	_	18	advmod	_	start_char=318|end_char=320
+12	in	in	ADP	IN	_	14	case	_	start_char=321|end_char=323
+13	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	14	nmod:poss	_	start_char=324|end_char=326
+14	opinion	opinion	NOUN	NN	Number=Sing	18	obl	_	start_char=327|end_char=334|SpaceAfter=No
+15	,	,	PUNCT	,	_	14	punct	_	start_char=334|end_char=335
+16	there	there	PRON	EX	_	18	expl	_	start_char=336|end_char=341
+17	will	will	AUX	MD	VerbForm=Fin	18	aux	_	start_char=342|end_char=346
+18	be	be	VERB	VB	VerbForm=Inf	7	parataxis	_	start_char=347|end_char=349
+19	a	a	DET	DT	Definite=Ind|PronType=Art	21	det	_	start_char=350|end_char=351
+20	large	large	ADJ	JJ	Degree=Pos	21	amod	_	start_char=352|end_char=357
+21	increase	increase	NOUN	NN	Number=Sing	18	nsubj	_	start_char=358|end_char=366
+22	on	on	ADP	IN	_	24	case	_	start_char=367|end_char=369
+23	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=370|end_char=373
+24	people	person	NOUN	NNS	Number=Plur	21	nmod	_	start_char=374|end_char=380
+25	who	who	PRON	WP	PronType=Rel	27	nsubj	_	start_char=381|end_char=384
+26	will	will	AUX	MD	VerbForm=Fin	27	aux	_	start_char=385|end_char=389
+27	use	use	VERB	VB	VerbForm=Inf	24	acl:relcl	_	start_char=390|end_char=393
+28	other	other	ADJ	JJ	Degree=Pos	29	amod	_	start_char=394|end_char=399
+29	kind	kind	NOUN	NN	Number=Sing	27	obj	_	start_char=400|end_char=404
+30	of	of	ADP	IN	_	31	case	_	start_char=405|end_char=407
+31	transport	transport	NOUN	NN	Number=Sing	29	nmod	_	start_char=408|end_char=417
+32	in	in	ADP	IN	_	33	case	_	start_char=418|end_char=420
+33	state	state	NOUN	NN	Number=Sing	27	obl	_	start_char=421|end_char=426
+34	of	of	ADP	IN	_	35	case	_	start_char=427|end_char=429
+35	cars	car	NOUN	NNS	Number=Plur	33	nmod	_	start_char=430|end_char=434|SpaceAfter=No
+36	.	.	PUNCT	.	_	7	punct	_	start_char=434|end_char=435|SpacesAfter=\s\n
+
+# text = On the other hand, it is true that sometimes it is the most cheaper, confortable and quicklier way to travel because you can take it when ever you want, with the people you want and go exackly to the place you want to go.
+# sent_id = 4
+1	On	on	ADP	IN	_	4	case	_	start_char=437|end_char=439
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=440|end_char=443
+3	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=444|end_char=449
+4	hand	hand	NOUN	NN	Number=Sing	8	obl	_	start_char=450|end_char=454|SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	start_char=454|end_char=455
+6	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	8	expl	_	start_char=456|end_char=458
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=459|end_char=461
+8	true	true	ADJ	JJ	Degree=Pos	0	root	_	start_char=462|end_char=466
+9	that	that	SCONJ	IN	_	20	mark	_	start_char=467|end_char=471
+10	sometimes	sometimes	ADV	RB	_	20	advmod	_	start_char=472|end_char=481
+11	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	20	expl	_	start_char=482|end_char=484
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	start_char=485|end_char=487
+13	the	the	DET	DT	Definite=Def|PronType=Art	20	det	_	start_char=488|end_char=491
+14	most	most	ADV	RBS	Degree=Sup	15	advmod	_	start_char=492|end_char=496
+15	cheaper	cheap	ADJ	JJR	Degree=Cmp	20	amod	_	start_char=497|end_char=504|SpaceAfter=No
+16	,	,	PUNCT	,	_	17	punct	_	start_char=504|end_char=505
+17	confortable	confortable	ADJ	JJ	Degree=Pos	15	conj	_	start_char=506|end_char=517
+18	and	and	CCONJ	CC	_	19	cc	_	start_char=518|end_char=521
+19	quicklier	quickly	ADJ	JJ	Degree=Pos	15	conj	_	start_char=522|end_char=531
+20	way	way	NOUN	NN	Number=Sing	8	csubj	_	start_char=532|end_char=535
+21	to	to	PART	TO	_	22	mark	_	start_char=536|end_char=538
+22	travel	travel	VERB	VB	VerbForm=Inf	20	acl	_	start_char=539|end_char=545
+23	because	because	SCONJ	IN	_	26	mark	_	start_char=546|end_char=553
+24	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	26	nsubj	_	start_char=554|end_char=557
+25	can	can	AUX	MD	VerbForm=Fin	26	aux	_	start_char=558|end_char=561
+26	take	take	VERB	VB	VerbForm=Inf	20	advcl	_	start_char=562|end_char=566
+27	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	26	obj	_	start_char=567|end_char=569
+28	when	when	ADV	WRB	PronType=Int	31	advmod	_	start_char=570|end_char=574
+29	ever	ever	ADV	RB	_	31	advmod	_	start_char=575|end_char=579
+30	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	31	nsubj	_	start_char=580|end_char=583
+31	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	26	advcl	_	start_char=584|end_char=588|SpaceAfter=No
+32	,	,	PUNCT	,	_	35	punct	_	start_char=588|end_char=589
+33	with	with	ADP	IN	_	35	case	_	start_char=590|end_char=594
+34	the	the	DET	DT	Definite=Def|PronType=Art	35	det	_	start_char=595|end_char=598
+35	people	person	NOUN	NNS	Number=Plur	26	obl	_	start_char=599|end_char=605
+36	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	37	nsubj	_	start_char=606|end_char=609
+37	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	35	acl:relcl	_	start_char=610|end_char=614|SpacesAfter=\s\s
+38	and	and	CCONJ	CC	_	39	cc	_	start_char=616|end_char=619
+39	go	go	VERB	VB	Mood=Imp|Person=2|VerbForm=Fin	37	conj	_	start_char=620|end_char=622
+40	exackly	exackly	ADV	RB	_	39	advmod	_	start_char=623|end_char=630
+41	to	to	ADP	IN	_	43	case	_	start_char=631|end_char=633
+42	the	the	DET	DT	Definite=Def|PronType=Art	43	det	_	start_char=634|end_char=637
+43	place	place	NOUN	NN	Number=Sing	39	obl	_	start_char=638|end_char=643
+44	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	45	nsubj	_	start_char=644|end_char=647
+45	want	want	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	43	acl:relcl	_	start_char=648|end_char=652
+46	to	to	PART	TO	_	47	mark	_	start_char=653|end_char=655
+47	go	go	VERB	VB	VerbForm=Inf	45	xcomp	_	start_char=656|end_char=658|SpaceAfter=No
+48	.	.	PUNCT	.	_	8	punct	_	start_char=658|end_char=659|SpacesAfter=\s\n
+
+# text = Because this reasons I think there won't be fewer cars in twenty years time.
+# sent_id = 5
+1	Because	because	ADP	IN	_	3	case	_	start_char=661|end_char=668
+2	this	this	DET	DT	Number=Sing|PronType=Dem	3	det	_	start_char=669|end_char=673
+3	reasons	reason	NOUN	NNS	Number=Plur	5	obl	_	start_char=674|end_char=681
+4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=682|end_char=683
+5	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=684|end_char=689
+6	there	there	PRON	EX	_	9	expl	_	start_char=690|end_char=695
+7-8	won't	_	_	_	_	_	_	_	start_char=696|end_char=701
+7	wo	will	AUX	MD	VerbForm=Fin	9	aux	_	start_char=696|end_char=698
+8	n't	not	PART	RB	_	9	advmod	_	start_char=698|end_char=701
+9	be	be	VERB	VB	VerbForm=Inf	5	ccomp	_	start_char=702|end_char=704
+10	fewer	few	ADJ	JJR	Degree=Cmp	11	amod	_	start_char=705|end_char=710
+11	cars	car	NOUN	NNS	Number=Plur	9	nsubj	_	start_char=711|end_char=715
+12	in	in	ADP	IN	_	15	case	_	start_char=716|end_char=718
+13	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	14	nummod	_	start_char=719|end_char=725
+14	years	year	NOUN	NNS	Number=Plur	15	compound	_	start_char=726|end_char=731
+15	time	time	NOUN	NN	Number=Sing	9	obl	_	start_char=732|end_char=736|SpaceAfter=No
+16	.	.	PUNCT	.	_	5	punct	_	start_char=736|end_char=737
+
+# text = Now I am studying to have my driving licence and there is a lot of people like me because it has been a thing that everybody needs not only to go on big trips but also to go to work or to university when you don't have buses.
+# sent_id = 6
+1	Now	now	ADV	RB	_	4	advmod	_	start_char=738|end_char=741
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=742|end_char=743
+3	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	start_char=744|end_char=746
+4	studying	study	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=747|end_char=755
+5	to	to	PART	TO	_	6	mark	_	start_char=756|end_char=758
+6	have	have	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=759|end_char=763
+7	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	9	nmod:poss	_	start_char=764|end_char=766
+8	driving	driving	NOUN	NN	Number=Sing	9	compound	_	start_char=767|end_char=774
+9	licence	licence	NOUN	NN	Number=Sing	6	obj	_	start_char=775|end_char=782
+10	and	and	CCONJ	CC	_	12	cc	_	start_char=783|end_char=786
+11	there	there	PRON	EX	_	12	expl	_	start_char=787|end_char=792
+12	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	start_char=793|end_char=795
+13	a	a	DET	DT	Definite=Ind|PronType=Art	14	det	_	start_char=796|end_char=797
+14	lot	lot	NOUN	NN	Number=Sing	12	nsubj	_	start_char=798|end_char=801
+15	of	of	ADP	IN	_	16	case	_	start_char=802|end_char=804
+16	people	person	NOUN	NNS	Number=Plur	14	nmod	_	start_char=805|end_char=811
+17	like	like	ADP	IN	_	18	case	_	start_char=812|end_char=816
+18	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	16	nmod	_	start_char=817|end_char=819
+19	because	because	SCONJ	IN	_	24	mark	_	start_char=820|end_char=827
+20	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	24	expl	_	start_char=828|end_char=830
+21	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux	_	start_char=831|end_char=834
+22	been	be	AUX	VBN	Tense=Past|VerbForm=Part	24	cop	_	start_char=835|end_char=839
+23	a	a	DET	DT	Definite=Ind|PronType=Art	24	det	_	start_char=840|end_char=841
+24	thing	thing	NOUN	NN	Number=Sing	12	advcl	_	start_char=842|end_char=847
+25	that	that	PRON	WDT	PronType=Rel	27	obj	_	start_char=848|end_char=852
+26	everybody	everybody	PRON	NN	Number=Sing|PronType=Tot	27	nsubj	_	start_char=853|end_char=862
+27	needs	need	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	acl:relcl	_	start_char=863|end_char=868
+28	not	not	PART	RB	_	31	advmod	_	start_char=869|end_char=872
+29	only	only	ADV	RB	_	31	advmod	_	start_char=873|end_char=877
+30	to	to	PART	TO	_	31	mark	_	start_char=878|end_char=880
+31	go	go	VERB	VB	VerbForm=Inf	27	xcomp	_	start_char=881|end_char=883
+32	on	on	ADP	IN	_	34	case	_	start_char=884|end_char=886
+33	big	big	ADJ	JJ	Degree=Pos	34	amod	_	start_char=887|end_char=890
+34	trips	trip	NOUN	NNS	Number=Plur	31	obl	_	start_char=891|end_char=896
+35	but	but	CCONJ	CC	_	38	cc	_	start_char=897|end_char=900
+36	also	also	ADV	RB	_	38	advmod	_	start_char=901|end_char=905
+37	to	to	PART	TO	_	38	mark	_	start_char=906|end_char=908
+38	go	go	VERB	VB	VerbForm=Inf	31	conj	_	start_char=909|end_char=911
+39	to	to	ADP	IN	_	40	case	_	start_char=912|end_char=914
+40	work	work	NOUN	NN	Number=Sing	38	obl	_	start_char=915|end_char=919
+41	or	or	CCONJ	CC	_	43	cc	_	start_char=920|end_char=922
+42	to	to	ADP	IN	_	43	case	_	start_char=923|end_char=925
+43	university	university	NOUN	NN	Number=Sing	40	conj	_	start_char=926|end_char=936
+44	when	when	ADV	WRB	PronType=Int	48	advmod	_	start_char=937|end_char=941
+45	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	48	nsubj	_	start_char=942|end_char=945
+46-47	don't	_	_	_	_	_	_	_	start_char=946|end_char=951
+46	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	48	aux	_	start_char=946|end_char=948
+47	n't	not	PART	RB	_	48	advmod	_	start_char=948|end_char=951
+48	have	have	VERB	VB	VerbForm=Inf	38	advcl	_	start_char=952|end_char=956
+49	buses	bus	NOUN	NNS	Number=Plur	48	obj	_	start_char=957|end_char=962|SpaceAfter=No
+50	.	.	PUNCT	.	_	4	punct	_	start_char=962|end_char=963|SpacesAfter=\s\n
+
+# text = To conclude I will say that the thing I supposes it is going to happen is that people will continue using their cars like today or more but the cars will be environmentanly friendly so they will consume less petrol than now or they won't consume it.
+# sent_id = 7
+1	To	to	PART	TO	_	2	mark	_	start_char=965|end_char=967
+2	conclude	conclude	VERB	VB	VerbForm=Inf	5	advcl	_	start_char=968|end_char=976
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=977|end_char=978
+4	will	will	AUX	MD	VerbForm=Fin	5	aux	_	start_char=979|end_char=983
+5	say	say	VERB	VB	VerbForm=Inf	0	root	_	start_char=984|end_char=987
+6	that	that	SCONJ	IN	_	20	mark	_	start_char=988|end_char=992
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=993|end_char=996
+8	thing	thing	NOUN	NN	Number=Sing	20	nsubj:outer	_	start_char=997|end_char=1002
+9	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	start_char=1003|end_char=1004
+10	supposes	suppose	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	start_char=1005|end_char=1013
+11	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	expl	_	start_char=1014|end_char=1016
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=1017|end_char=1019
+13	going	go	VERB	VBG	Tense=Pres|VerbForm=Part	10	ccomp	_	start_char=1020|end_char=1025
+14	to	to	PART	TO	_	15	mark	_	start_char=1026|end_char=1028
+15	happen	happen	VERB	VB	VerbForm=Inf	13	xcomp	_	start_char=1029|end_char=1035
+16	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	start_char=1036|end_char=1038
+17	that	that	SCONJ	IN	_	20	mark	_	start_char=1039|end_char=1043
+18	people	person	NOUN	NNS	Number=Plur	20	nsubj	_	start_char=1044|end_char=1050
+19	will	will	AUX	MD	VerbForm=Fin	20	aux	_	start_char=1051|end_char=1055
+20	continue	continue	VERB	VB	VerbForm=Inf	5	ccomp	_	start_char=1056|end_char=1064
+21	using	use	VERB	VBG	VerbForm=Ger	20	xcomp	_	start_char=1065|end_char=1070
+22	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	23	nmod:poss	_	start_char=1071|end_char=1076
+23	cars	car	NOUN	NNS	Number=Plur	21	obj	_	start_char=1077|end_char=1081
+24	like	like	ADP	IN	_	25	case	_	start_char=1082|end_char=1086
+25	today	today	NOUN	NN	Number=Sing	21	obl	_	start_char=1087|end_char=1092
+26	or	or	CCONJ	CC	_	27	cc	_	start_char=1093|end_char=1095
+27	more	more	ADJ	JJR	Degree=Cmp	25	conj	_	start_char=1096|end_char=1100
+28	but	but	CCONJ	CC	_	34	cc	_	start_char=1101|end_char=1104
+29	the	the	DET	DT	Definite=Def|PronType=Art	30	det	_	start_char=1105|end_char=1108
+30	cars	car	NOUN	NNS	Number=Plur	34	nsubj	_	start_char=1109|end_char=1113
+31	will	will	AUX	MD	VerbForm=Fin	34	aux	_	start_char=1114|end_char=1118
+32	be	be	AUX	VB	VerbForm=Inf	34	cop	_	start_char=1119|end_char=1121
+33	environmentanly	environmentanly	ADV	RB	_	34	advmod	_	start_char=1122|end_char=1137
+34	friendly	friendly	ADJ	JJ	Degree=Pos	20	conj	_	start_char=1138|end_char=1146
+35	so	so	SCONJ	IN	_	38	mark	_	start_char=1147|end_char=1149
+36	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	38	nsubj	_	start_char=1150|end_char=1154
+37	will	will	AUX	MD	VerbForm=Fin	38	aux	_	start_char=1155|end_char=1159
+38	consume	consume	VERB	VB	VerbForm=Inf	34	advcl	_	start_char=1160|end_char=1167
+39	less	less	ADJ	JJR	Degree=Cmp	40	amod	_	start_char=1168|end_char=1172
+40	petrol	petrol	NOUN	NN	Number=Sing	38	obj	_	start_char=1173|end_char=1179
+41	than	than	ADP	IN	_	42	case	_	start_char=1180|end_char=1184
+42	now	now	ADV	RB	_	38	obl	_	start_char=1185|end_char=1188
+43	or	or	CCONJ	CC	_	47	cc	_	start_char=1189|end_char=1191
+44	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	47	nsubj	_	start_char=1192|end_char=1196
+45-46	won't	_	_	_	_	_	_	_	start_char=1197|end_char=1202
+45	wo	will	AUX	MD	VerbForm=Fin	47	aux	_	start_char=1197|end_char=1199
+46	n't	not	PART	RB	_	47	advmod	_	start_char=1199|end_char=1202
+47	consume	consume	VERB	VB	VerbForm=Inf	38	conj	_	start_char=1203|end_char=1210
+48	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	47	obj	_	start_char=1211|end_char=1213|SpaceAfter=No
+49	.	.	PUNCT	.	_	5	punct	_	start_char=1213|end_char=1214
+
+# text = Maybe they will use solar energy.
+# sent_id = 8
+1	Maybe	maybe	ADV	RB	_	4	advmod	_	start_char=1215|end_char=1220
+2	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	start_char=1221|end_char=1225
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1226|end_char=1230
+4	use	use	VERB	VB	VerbForm=Inf	0	root	_	start_char=1231|end_char=1234
+5	solar	solar	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1235|end_char=1240
+6	energy	energy	NOUN	NN	Number=Sing	4	obj	_	start_char=1241|end_char=1247|SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	start_char=1247|end_char=1248
+
+# text = This would be grate.
+# sent_id = 9
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	_	start_char=1249|end_char=1253
+2	would	would	AUX	MD	VerbForm=Fin	4	aux	_	start_char=1254|end_char=1259
+3	be	be	AUX	VB	VerbForm=Inf	4	cop	_	start_char=1260|end_char=1262
+4	grate	grate	NOUN	NN	Number=Sing	0	root	_	start_char=1263|end_char=1268|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=1268|end_char=1269|SpacesAfter=\s\n
+
+# text = So last but not least I need to say that I expect myself in twenty years which a solar car traveling around the world and looking that everyone has his car.
+# sent_id = 10
+1	So	so	ADV	RB	_	2	advmod	_	start_char=1271|end_char=1273
+2	last	last	ADJ	JJ	Degree=Pos	7	advmod	_	start_char=1274|end_char=1278
+3	but	but	CCONJ	CC	_	7	cc	_	start_char=1279|end_char=1282
+4	not	not	PART	RB	_	7	advmod	_	start_char=1283|end_char=1286
+5	least	least	ADJ	JJS	Degree=Sup	4	fixed	_	start_char=1287|end_char=1292
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=1293|end_char=1294
+7	need	need	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1295|end_char=1299
+8	to	to	PART	TO	_	9	mark	_	start_char=1300|end_char=1302
+9	say	say	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=1303|end_char=1306
+10	that	that	SCONJ	IN	_	12	mark	_	start_char=1307|end_char=1311
+11	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	start_char=1312|end_char=1313
+12	expect	expect	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	ccomp	_	start_char=1314|end_char=1320
+13	myself	myself	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	12	obj	_	start_char=1321|end_char=1327
+14	in	in	ADP	IN	_	16	case	_	start_char=1328|end_char=1330
+15	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	16	nummod	_	start_char=1331|end_char=1337
+16	years	year	NOUN	NNS	Number=Plur	12	obl	_	start_char=1338|end_char=1343
+17	which	which	PRON	WDT	PronType=Rel	21	obj	_	start_char=1344|end_char=1349
+18	a	a	DET	DT	Definite=Ind|PronType=Art	20	det	_	start_char=1350|end_char=1351
+19	solar	solar	ADJ	JJ	Degree=Pos	20	amod	_	start_char=1352|end_char=1357
+20	car	car	NOUN	NN	Number=Sing	12	nsubj	_	start_char=1358|end_char=1361
+21	traveling	travel	VERB	VBG	VerbForm=Ger	20	acl	_	start_char=1362|end_char=1371
+22	around	around	ADP	IN	_	24	case	_	start_char=1372|end_char=1378
+23	the	the	DET	DT	Definite=Def|PronType=Art	24	det	_	start_char=1379|end_char=1382
+24	world	world	NOUN	NN	Number=Sing	21	obl	_	start_char=1383|end_char=1388
+25	and	and	CCONJ	CC	_	26	cc	_	start_char=1389|end_char=1392
+26	looking	look	VERB	VBG	VerbForm=Ger	21	conj	_	start_char=1393|end_char=1400
+27	that	that	SCONJ	IN	_	29	mark	_	start_char=1401|end_char=1405
+28	everyone	everyone	PRON	NN	Number=Sing|PronType=Tot	29	nsubj	_	start_char=1406|end_char=1414
+29	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	ccomp	_	start_char=1415|end_char=1418
+30	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	31	nmod:poss	_	start_char=1419|end_char=1422
+31	car	car	NOUN	NN	Number=Sing	29	obj	_	start_char=1423|end_char=1426|SpaceAfter=No
+32	.	.	PUNCT	.	_	7	punct	_	start_char=1426|end_char=1427|SpaceAfter=No
+

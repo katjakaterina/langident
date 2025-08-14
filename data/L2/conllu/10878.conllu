@@ -1,0 +1,301 @@
+# text = I agree with the following statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=7
+3	with	with	ADP	IN	_	6	case	_	start_char=8|end_char=12
+4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=13|end_char=16
+5	following	follow	VERB	VBG	VerbForm=Ger	6	amod	_	start_char=17|end_char=26
+6	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=27|end_char=36|SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	start_char=36|end_char=37|SpacesAfter=\n\n
+
+# text = There are two reasons why I think so.
+# sent_id = 1
+1	There	there	PRON	EX	_	2	expl	_	start_char=39|end_char=44
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=45|end_char=48
+3	two	two	NUM	CD	NumForm=Word|NumType=Card	4	nummod	_	start_char=49|end_char=52
+4	reasons	reason	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=53|end_char=60
+5	why	why	ADV	WRB	PronType=Rel	7	advmod	_	start_char=61|end_char=64
+6	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	start_char=65|end_char=66
+7	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	start_char=67|end_char=72
+8	so	so	ADV	RB	_	7	advmod	_	start_char=73|end_char=75|SpaceAfter=No
+9	.	.	PUNCT	.	_	2	punct	_	start_char=75|end_char=76|SpacesAfter=\n\n
+
+# text = First of all, if you just learn the facts you can't solve another quetions related what you learned because you just know one depending fact.
+# sent_id = 2
+1	First	first	ADV	RB	NumType=Ord	17	advmod	_	start_char=78|end_char=83
+2	of	of	ADP	IN	_	3	case	_	start_char=84|end_char=86
+3	all	all	DET	DT	_	1	obl	_	start_char=87|end_char=90|SpaceAfter=No
+4	,	,	PUNCT	,	_	17	punct	_	start_char=90|end_char=91
+5	if	if	SCONJ	IN	_	8	mark	_	start_char=92|end_char=94
+6	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	8	nsubj	_	start_char=95|end_char=98
+7	just	just	ADV	RB	_	8	advmod	_	start_char=99|end_char=103
+8	learn	learn	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	17	advcl	_	start_char=104|end_char=109
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=110|end_char=113
+10	facts	fact	NOUN	NNS	Number=Plur	8	obj	_	start_char=114|end_char=119
+11	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	14	nsubj	_	start_char=120|end_char=123
+12-13	can't	_	_	_	_	_	_	_	start_char=124|end_char=129
+12	ca	can	AUX	MD	VerbForm=Fin	14	aux	_	start_char=124|end_char=126
+13	n't	not	PART	RB	_	14	advmod	_	start_char=126|end_char=129
+14	solve	solve	VERB	VB	VerbForm=Inf	10	acl:relcl	_	start_char=130|end_char=135
+15	another	another	DET	DT	_	16	det	_	start_char=136|end_char=143
+16	quetions	quetion	NOUN	NNS	Number=Plur	14	obj	_	start_char=144|end_char=152
+17	related	related	ADJ	JJ	Degree=Pos	0	root	_	start_char=153|end_char=160
+18	what	what	PRON	WP	PronType=Rel	17	obj	_	start_char=161|end_char=165
+19	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	20	nsubj	_	start_char=166|end_char=169
+20	learned	learn	VERB	VBD	Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin	18	acl:relcl	_	start_char=170|end_char=177
+21	because	because	SCONJ	IN	_	24	mark	_	start_char=178|end_char=185
+22	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	24	nsubj	_	start_char=186|end_char=189
+23	just	just	ADV	RB	_	24	advmod	_	start_char=190|end_char=194
+24	know	know	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	17	advcl	_	start_char=195|end_char=199
+25	one	one	NUM	CD	NumForm=Word|NumType=Card	27	nummod	_	start_char=200|end_char=203
+26	depending	depend	VERB	VBG	VerbForm=Ger	27	case	_	start_char=204|end_char=213
+27	fact	fact	NOUN	NN	Number=Sing	24	obj	_	start_char=214|end_char=218|SpaceAfter=No
+28	.	.	PUNCT	.	_	17	punct	_	start_char=218|end_char=219|SpacesAfter=\n
+
+# text = On the other hand, if you know the idea and concept of somethintg, you could solve some another quetions related what you leaned because you can use the idea and concept for solving.
+# sent_id = 3
+1	On	on	ADP	IN	_	4	case	_	start_char=220|end_char=222
+2	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=223|end_char=226
+3	other	other	ADJ	JJ	Degree=Pos	4	amod	_	start_char=227|end_char=232
+4	hand	hand	NOUN	NN	Number=Sing	18	obl	_	start_char=233|end_char=237|SpaceAfter=No
+5	,	,	PUNCT	,	_	4	punct	_	start_char=237|end_char=238
+6	if	if	SCONJ	IN	_	8	mark	_	start_char=239|end_char=241
+7	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	8	nsubj	_	start_char=242|end_char=245
+8	know	know	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	18	advcl	_	start_char=246|end_char=250
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=251|end_char=254
+10	idea	idea	NOUN	NN	Number=Sing	8	obj	_	start_char=255|end_char=259
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=260|end_char=263
+12	concept	concept	NOUN	NN	Number=Sing	10	conj	_	start_char=264|end_char=271
+13	of	of	ADP	IN	_	14	case	_	start_char=272|end_char=274
+14	somethintg	somethintg	NOUN	NN	Number=Sing	10	nmod	_	start_char=275|end_char=285|SpaceAfter=No
+15	,	,	PUNCT	,	_	8	punct	_	start_char=285|end_char=286
+16	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	18	nsubj	_	start_char=287|end_char=290
+17	could	could	AUX	MD	VerbForm=Fin	18	aux	_	start_char=291|end_char=296
+18	solve	solve	VERB	VB	VerbForm=Inf	0	root	_	start_char=297|end_char=302
+19	some	some	DET	DT	_	21	det	_	start_char=303|end_char=307
+20	another	another	DET	DT	_	21	det	_	start_char=308|end_char=315
+21	quetions	quetion	NOUN	NNS	Number=Plur	18	obj	_	start_char=316|end_char=324
+22	related	related	ADJ	JJ	Degree=Pos	21	acl	_	start_char=325|end_char=332
+23	what	what	PRON	WP	PronType=Rel	25	obj	_	start_char=333|end_char=337
+24	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	25	nsubj	_	start_char=338|end_char=341
+25	leaned	learn	VERB	VBD	Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin	22	ccomp	_	start_char=342|end_char=348|SpacesAfter=\s\s
+26	because	because	SCONJ	IN	_	29	mark	_	start_char=350|end_char=357
+27	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	29	nsubj	_	start_char=358|end_char=361
+28	can	can	AUX	MD	VerbForm=Fin	29	aux	_	start_char=362|end_char=365
+29	use	use	VERB	VB	VerbForm=Inf	18	advcl	_	start_char=366|end_char=369
+30	the	the	DET	DT	Definite=Def|PronType=Art	31	det	_	start_char=370|end_char=373
+31	idea	idea	NOUN	NN	Number=Sing	29	obj	_	start_char=374|end_char=378
+32	and	and	CCONJ	CC	_	33	cc	_	start_char=379|end_char=382
+33	concept	concept	NOUN	NN	Number=Sing	31	conj	_	start_char=383|end_char=390
+34	for	for	SCONJ	IN	_	35	mark	_	start_char=391|end_char=394
+35	solving	solving	NOUN	NN	Number=Sing	31	acl	_	start_char=395|end_char=402|SpaceAfter=No
+36	.	.	PUNCT	.	_	18	punct	_	start_char=402|end_char=403
+
+# text = This is a very important thing.
+# sent_id = 4
+1	This	this	PRON	DT	Number=Sing|PronType=Dem	6	nsubj	_	start_char=404|end_char=408
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=409|end_char=411
+3	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=412|end_char=413
+4	very	very	ADV	RB	_	5	advmod	_	start_char=414|end_char=418
+5	important	important	ADJ	JJ	Degree=Pos	6	amod	_	start_char=419|end_char=428
+6	thing	thing	NOUN	NN	Number=Sing	0	root	_	start_char=429|end_char=434|SpaceAfter=No
+7	.	.	PUNCT	.	_	6	punct	_	start_char=434|end_char=435
+
+# text = For example when you have to soluve a ploblem at the company you work, it doen't work that you just learn facts ,but does work if you learn some idea and concept because you can use those for solving.
+# sent_id = 5
+1	For	for	ADP	IN	_	2	case	_	start_char=436|end_char=439
+2	example	example	NOUN	NN	Number=Sing	19	obl	_	start_char=440|end_char=447
+3	when	when	ADV	WRB	PronType=Int	5	advmod	_	start_char=448|end_char=452
+4	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	5	nsubj	_	start_char=453|end_char=456
+5	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	19	advcl	_	start_char=457|end_char=461
+6	to	to	PART	TO	_	7	mark	_	start_char=462|end_char=464
+7	soluve	soluve	VERB	VB	VerbForm=Inf	5	xcomp	_	start_char=465|end_char=471
+8	a	a	DET	DT	Definite=Ind|PronType=Art	9	det	_	start_char=472|end_char=473
+9	ploblem	ploblem	NOUN	NN	Number=Sing	7	obj	_	start_char=474|end_char=481
+10	at	at	ADP	IN	_	12	case	_	start_char=482|end_char=484
+11	the	the	DET	DT	Definite=Def|PronType=Art	12	det	_	start_char=485|end_char=488
+12	company	company	NOUN	NN	Number=Sing	7	obl	_	start_char=489|end_char=496
+13	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	14	nsubj	_	start_char=497|end_char=500
+14	work	work	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	19	parataxis	_	start_char=501|end_char=505|SpaceAfter=No
+15	,	,	PUNCT	,	_	5	punct	_	start_char=505|end_char=506
+16	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	start_char=507|end_char=509
+17-18	doen't	_	_	_	_	_	_	_	start_char=510|end_char=516
+17	doe	doe	AUX	VBP	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	aux	_	start_char=510|end_char=513
+18	n't	not	PART	RB	_	19	advmod	_	start_char=513|end_char=516
+19	work	work	VERB	VB	VerbForm=Inf	0	root	_	start_char=517|end_char=521
+20	that	that	SCONJ	IN	_	23	mark	_	start_char=522|end_char=526
+21	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	23	nsubj	_	start_char=527|end_char=530
+22	just	just	ADV	RB	_	23	advmod	_	start_char=531|end_char=535
+23	learn	learn	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	19	ccomp	_	start_char=536|end_char=541
+24	facts	fact	NOUN	NNS	Number=Plur	23	obj	_	start_char=542|end_char=547
+25	,	,	PUNCT	,	_	28	punct	_	start_char=548|end_char=549|SpaceAfter=No
+26	but	but	CCONJ	CC	_	28	cc	_	start_char=549|end_char=552|SpacesAfter=\n
+27	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	aux	_	start_char=553|end_char=557
+28	work	work	VERB	VB	VerbForm=Inf	23	conj	_	start_char=558|end_char=562
+29	if	if	SCONJ	IN	_	31	mark	_	start_char=563|end_char=565
+30	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	31	nsubj	_	start_char=566|end_char=569
+31	learn	learn	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	28	advcl	_	start_char=570|end_char=575
+32	some	some	DET	DT	_	33	det	_	start_char=576|end_char=580
+33	idea	idea	NOUN	NN	Number=Sing	31	obj	_	start_char=581|end_char=585
+34	and	and	CCONJ	CC	_	35	cc	_	start_char=586|end_char=589
+35	concept	concept	NOUN	NN	Number=Sing	33	conj	_	start_char=590|end_char=597
+36	because	because	SCONJ	IN	_	39	mark	_	start_char=598|end_char=605
+37	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	39	nsubj	_	start_char=606|end_char=609
+38	can	can	AUX	MD	VerbForm=Fin	39	aux	_	start_char=610|end_char=613
+39	use	use	VERB	VB	VerbForm=Inf	31	advcl	_	start_char=614|end_char=617
+40	those	that	PRON	DT	Number=Plur|PronType=Dem	39	obj	_	start_char=618|end_char=623
+41	for	for	ADP	IN	_	42	case	_	start_char=624|end_char=627
+42	solving	solving	NOUN	NN	Number=Sing	39	obl	_	start_char=628|end_char=635|SpaceAfter=No
+43	.	.	PUNCT	.	_	19	punct	_	start_char=635|end_char=636|SpacesAfter=\n
+
+# text = Therefore to understand ideas and concepts are important.
+# sent_id = 6
+1	Therefore	therefore	ADV	RB	_	8	advmod	_	start_char=637|end_char=646
+2	to	to	PART	TO	_	3	mark	_	start_char=647|end_char=649
+3	understand	understand	VERB	VB	VerbForm=Inf	8	csubj	_	start_char=650|end_char=660
+4	ideas	idea	NOUN	NNS	Number=Plur	3	obj	_	start_char=661|end_char=666
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=667|end_char=670
+6	concepts	concept	NOUN	NNS	Number=Plur	4	conj	_	start_char=671|end_char=679
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=680|end_char=683
+8	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=684|end_char=693|SpaceAfter=No
+9	.	.	PUNCT	.	_	8	punct	_	start_char=693|end_char=694|SpacesAfter=\n\n
+
+# text = Secondly.
+# sent_id = 7
+1	Secondly	secondly	ADV	RB	_	0	root	_	start_char=696|end_char=704|SpaceAfter=No
+2	.	.	PUNCT	.	_	1	punct	_	start_char=704|end_char=705
+
+# text = by understanding ideas and concept, you probably think why it was to be.
+# sent_id = 8
+1	by	by	SCONJ	IN	_	2	mark	_	start_char=706|end_char=708
+2	understanding	understand	VERB	VBG	VerbForm=Ger	9	advcl	_	start_char=709|end_char=722
+3	ideas	idea	NOUN	NNS	Number=Plur	2	obj	_	start_char=723|end_char=728
+4	and	and	CCONJ	CC	_	5	cc	_	start_char=729|end_char=732
+5	concept	concept	NOUN	NN	Number=Sing	3	conj	_	start_char=733|end_char=740|SpaceAfter=No
+6	,	,	PUNCT	,	_	2	punct	_	start_char=740|end_char=741
+7	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	9	nsubj	_	start_char=742|end_char=745
+8	probably	probably	ADV	RB	_	9	advmod	_	start_char=746|end_char=754
+9	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=755|end_char=760
+10	why	why	ADV	WRB	PronType=Int	9	ccomp	_	start_char=761|end_char=764
+11	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	start_char=765|end_char=767
+12	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	advcl:relcl	_	start_char=768|end_char=771
+13	to	to	PART	TO	_	14	mark	_	start_char=772|end_char=774
+14	be	be	AUX	VB	VerbForm=Inf	10	cop	_	start_char=775|end_char=777|SpaceAfter=No
+15	.	.	PUNCT	.	_	9	punct	_	start_char=777|end_char=778
+
+# text = To know why it was to be is not easy because you have think very much and .
+# sent_id = 9
+1	To	to	PART	TO	_	2	mark	_	start_char=779|end_char=781
+2	know	know	VERB	VB	VerbForm=Inf	0	root	_	start_char=782|end_char=786
+3	why	why	ADV	WRB	PronType=Int	2	obj	_	start_char=787|end_char=790
+4	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=791|end_char=793
+5	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	advcl:relcl	_	start_char=794|end_char=797
+6	to	to	PART	TO	_	10	mark	_	start_char=798|end_char=800
+7	be	be	AUX	VB	VerbForm=Inf	10	cop	_	start_char=801|end_char=803
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	start_char=804|end_char=806
+9	not	not	PART	RB	_	10	advmod	_	start_char=807|end_char=810
+10	easy	easy	ADJ	JJ	Degree=Pos	2	ccomp	_	start_char=811|end_char=815
+11	because	because	SCONJ	IN	_	14	mark	_	start_char=816|end_char=823
+12	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	14	nsubj	_	start_char=824|end_char=827
+13	have	have	AUX	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=828|end_char=832
+14	think	think	VERB	VBN	Tense=Past|VerbForm=Part	10	advcl	_	start_char=833|end_char=838
+15	very	very	ADV	RB	_	16	advmod	_	start_char=839|end_char=843
+16	much	much	ADV	RB	Degree=Pos	14	advmod	_	start_char=844|end_char=848
+17	and	and	CCONJ	CC	_	14	conj	_	start_char=849|end_char=852
+18	.	.	PUNCT	.	_	2	punct	_	start_char=853|end_char=854
+
+# text = But that is really benefital.
+# sent_id = 10
+1	But	but	CCONJ	CC	_	5	cc	_	start_char=855|end_char=858
+2	that	that	PRON	DT	Number=Sing|PronType=Dem	5	nsubj	_	start_char=859|end_char=863
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=864|end_char=866
+4	really	really	ADV	RB	_	5	advmod	_	start_char=867|end_char=873
+5	benefital	benefital	ADJ	JJ	Degree=Pos	0	root	_	start_char=874|end_char=883|SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	start_char=883|end_char=884|SpacesAfter=\n
+
+# text = Because nowaday most company reqire people who are not just smat but have great imagination.
+# sent_id = 11
+1	Because	because	SCONJ	IN	_	5	mark	_	start_char=885|end_char=892
+2	nowaday	nowaday	ADV	RB	_	5	advmod	_	start_char=893|end_char=900
+3	most	most	ADJ	JJS	Degree=Sup	4	amod	_	start_char=901|end_char=905
+4	company	company	NOUN	NN	Number=Sing	5	nsubj	_	start_char=906|end_char=913
+5	reqire	reqire	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=914|end_char=920
+6	people	person	NOUN	NNS	Number=Plur	5	obj	_	start_char=921|end_char=927
+7	who	who	PRON	WP	PronType=Rel	11	nsubj	_	start_char=928|end_char=931
+8	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=932|end_char=935
+9	not	not	PART	RB	_	11	advmod	_	start_char=936|end_char=939
+10	just	just	ADV	RB	_	11	advmod	_	start_char=940|end_char=944
+11	smat	smat	ADJ	JJ	Degree=Pos	6	acl:relcl	_	start_char=945|end_char=949
+12	but	but	CCONJ	CC	_	13	cc	_	start_char=950|end_char=953
+13	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	start_char=954|end_char=958
+14	great	great	ADJ	JJ	Degree=Pos	15	amod	_	start_char=959|end_char=964
+15	imagination	imagination	NOUN	NN	Number=Sing	13	obj	_	start_char=965|end_char=976|SpaceAfter=No
+16	.	.	PUNCT	.	_	5	punct	_	start_char=976|end_char=977
+
+# text = By thinking somethig is very helpful for imgination.
+# sent_id = 12
+1	By	by	SCONJ	IN	_	2	mark	_	start_char=978|end_char=980
+2	thinking	think	VERB	VBG	VerbForm=Ger	6	advcl	_	start_char=981|end_char=989
+3	somethig	somethig	NOUN	NN	Number=Sing	6	nsubj	_	start_char=990|end_char=998
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=999|end_char=1001
+5	very	very	ADV	RB	_	6	advmod	_	start_char=1002|end_char=1006
+6	helpful	helpful	ADJ	JJ	Degree=Pos	0	root	_	start_char=1007|end_char=1014
+7	for	for	ADP	IN	_	8	case	_	start_char=1015|end_char=1018
+8	imgination	imgination	NOUN	NN	Number=Sing	6	obl	_	start_char=1019|end_char=1029|SpaceAfter=No
+9	.	.	PUNCT	.	_	6	punct	_	start_char=1029|end_char=1030
+
+# text = So to understand ideas and concepts are very important.
+# sent_id = 13
+1	So	so	ADV	RB	_	9	advmod	_	start_char=1031|end_char=1033
+2	to	to	PART	TO	_	3	mark	_	start_char=1034|end_char=1036
+3	understand	understand	VERB	VB	VerbForm=Inf	9	csubj	_	start_char=1037|end_char=1047
+4	ideas	idea	NOUN	NNS	Number=Plur	3	obj	_	start_char=1048|end_char=1053
+5	and	and	CCONJ	CC	_	6	cc	_	start_char=1054|end_char=1057
+6	concepts	concept	NOUN	NNS	Number=Plur	4	conj	_	start_char=1058|end_char=1066|SpacesAfter=\s\s
+7	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1068|end_char=1071
+8	very	very	ADV	RB	_	9	advmod	_	start_char=1072|end_char=1076
+9	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=1077|end_char=1086|SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	start_char=1086|end_char=1087|SpacesAfter=\n\n
+
+# text = As i said, to understand Ideas and concepts are very important.
+# sent_id = 14
+1	As	as	SCONJ	IN	_	3	mark	_	start_char=1089|end_char=1091
+2	i	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=1092|end_char=1093
+3	said	say	VERB	VBD	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	12	advcl	_	start_char=1094|end_char=1098|SpaceAfter=No
+4	,	,	PUNCT	,	_	12	punct	_	start_char=1098|end_char=1099
+5	to	to	PART	TO	_	6	mark	_	start_char=1100|end_char=1102
+6	understand	understand	VERB	VB	VerbForm=Inf	12	csubj	_	start_char=1103|end_char=1113
+7	Ideas	idea	NOUN	NNS	Number=Plur	6	obj	_	start_char=1114|end_char=1119
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=1120|end_char=1123
+9	concepts	concept	NOUN	NNS	Number=Plur	7	conj	_	start_char=1124|end_char=1132
+10	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	start_char=1133|end_char=1136
+11	very	very	ADV	RB	_	12	advmod	_	start_char=1137|end_char=1141
+12	important	important	ADJ	JJ	Degree=Pos	0	root	_	start_char=1142|end_char=1151|SpaceAfter=No
+13	.	.	PUNCT	.	_	12	punct	_	start_char=1151|end_char=1152|SpacesAfter=\n
+
+# text = studying is impotant not only for students but for people who are working.
+# sent_id = 15
+1	studying	study	VERB	VBG	VerbForm=Ger	3	csubj	_	start_char=1153|end_char=1161
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=1162|end_char=1164
+3	impotant	impotant	ADJ	JJ	Degree=Pos	0	root	_	start_char=1165|end_char=1173
+4	not	not	PART	RB	_	7	advmod	_	start_char=1174|end_char=1177
+5	only	only	ADV	RB	_	7	cc:preconj	_	start_char=1178|end_char=1182
+6	for	for	ADP	IN	_	7	case	_	start_char=1183|end_char=1186
+7	students	student	NOUN	NNS	Number=Plur	3	obl	_	start_char=1187|end_char=1195
+8	but	but	CCONJ	CC	_	10	cc	_	start_char=1196|end_char=1199
+9	for	for	ADP	IN	_	10	case	_	start_char=1200|end_char=1203
+10	people	person	NOUN	NNS	Number=Plur	7	conj	_	start_char=1204|end_char=1210
+11	who	who	PRON	WP	PronType=Rel	13	nsubj	_	start_char=1211|end_char=1214
+12	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux	_	start_char=1215|end_char=1218
+13	working	work	VERB	VBG	Tense=Pres|VerbForm=Part	10	acl:relcl	_	start_char=1219|end_char=1226|SpaceAfter=No
+14	.	.	PUNCT	.	_	3	punct	_	start_char=1226|end_char=1227
+
+# text = so you have to careful when
+# sent_id = 16
+1	so	so	ADV	RB	_	3	advmod	_	start_char=1228|end_char=1230
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=1231|end_char=1234
+3	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1235|end_char=1239
+4	to	to	PART	TO	_	5	mark	_	start_char=1240|end_char=1242
+5	careful	careful	ADJ	JJ	Degree=Pos	3	xcomp	_	start_char=1243|end_char=1250
+6	when	when	ADV	WRB	PronType=Int	5	advmod	_	start_char=1251|end_char=1255|SpaceAfter=No
+

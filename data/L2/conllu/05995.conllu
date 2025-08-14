@@ -1,0 +1,105 @@
+# text = I agree with this statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=7
+3	with	with	ADP	IN	_	5	case	_	start_char=8|end_char=12|SpacesAfter=\s\s
+4	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=14|end_char=18
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=19|end_char=28|SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	start_char=28|end_char=29|SpacesAfter=\n
+
+# text = I have 3point about that reason.
+# sent_id = 1
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=30|end_char=31
+2	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=32|end_char=36
+3	3	3	NUM	CD	NumForm=Digit|NumType=Card	4	nummod	_	start_char=37|end_char=38|SpaceAfter=No
+4	point	point	NOUN	NN	Number=Sing	2	obj	_	start_char=38|end_char=43
+5	about	about	ADP	IN	_	7	case	_	start_char=44|end_char=49
+6	that	that	DET	DT	Number=Sing|PronType=Dem	7	det	_	start_char=50|end_char=54
+7	reason	reason	NOUN	NN	Number=Sing	4	nmod	_	start_char=55|end_char=61|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=61|end_char=62|SpacesAfter=\n
+
+# text = first,a group led by a tour guide travel can go famous spot in visited country.
+# sent_id = 2
+1	first	first	ADV	RB	NumType=Ord	12	advmod	_	start_char=63|end_char=68|SpaceAfter=No
+2	,	,	PUNCT	,	_	12	punct	_	start_char=68|end_char=69|SpaceAfter=No
+3	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=69|end_char=70
+4	group	group	NOUN	NN	Number=Sing	12	nsubj	_	start_char=71|end_char=76
+5	led	lead	VERB	VBN	Tense=Past|VerbForm=Part	4	acl	_	start_char=77|end_char=80
+6	by	by	ADP	IN	_	10	case	_	start_char=81|end_char=83
+7	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=84|end_char=85
+8	tour	tour	NOUN	NN	Number=Sing	9	compound	_	start_char=86|end_char=90
+9	guide	guide	NOUN	NN	Number=Sing	10	compound	_	start_char=91|end_char=96
+10	travel	travel	NOUN	NN	Number=Sing	5	obl	_	start_char=97|end_char=103
+11	can	can	AUX	MD	VerbForm=Fin	12	aux	_	start_char=104|end_char=107
+12	go	go	VERB	VB	VerbForm=Inf	0	root	_	start_char=108|end_char=110
+13	famous	famous	ADJ	JJ	Degree=Pos	14	amod	_	start_char=111|end_char=117
+14	spot	spot	NOUN	NN	Number=Sing	12	obj	_	start_char=118|end_char=122
+15	in	in	ADP	IN	_	17	case	_	start_char=123|end_char=125
+16	visited	visit	VERB	VBN	Tense=Past|VerbForm=Part	17	amod	_	start_char=126|end_char=133
+17	country	country	NOUN	NN	Number=Sing	12	obl	_	start_char=134|end_char=141|SpaceAfter=No
+18	.	.	PUNCT	.	_	12	punct	_	start_char=141|end_char=142|SpacesAfter=\s\n
+
+# text = second, as travel can feel happy together with tlaveling frends.
+# sent_id = 3
+1	second	second	ADJ	JJ	Degree=Pos|NumType=Ord	0	root	_	start_char=144|end_char=150|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=150|end_char=151
+3	as	as	SCONJ	IN	_	6	mark	_	start_char=152|end_char=154
+4	travel	travel	NOUN	NN	Number=Sing	6	nsubj	_	start_char=155|end_char=161
+5	can	can	AUX	MD	VerbForm=Fin	6	aux	_	start_char=162|end_char=165
+6	feel	feel	VERB	VB	VerbForm=Inf	1	advcl	_	start_char=166|end_char=170
+7	happy	happy	ADJ	JJ	Degree=Pos	6	xcomp	_	start_char=171|end_char=176
+8	together	together	ADV	RB	_	7	advmod	_	start_char=177|end_char=185
+9	with	with	ADP	IN	_	11	case	_	start_char=186|end_char=190
+10	tlaveling	tlaveling	NOUN	NN	Number=Sing	11	amod	_	start_char=191|end_char=200
+11	frends	frend	NOUN	NNS	Number=Plur	7	obl	_	start_char=201|end_char=207|SpaceAfter=No
+12	.	.	PUNCT	.	_	1	punct	_	start_char=207|end_char=208|SpacesAfter=\n
+
+# text = therd,as travel can travel in low cost.
+# sent_id = 4
+1	therd	therd	NOUN	NN	Number=Sing	0	root	_	start_char=209|end_char=214|SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	start_char=214|end_char=215|SpaceAfter=No
+3	as	as	SCONJ	IN	_	6	mark	_	start_char=215|end_char=217
+4	travel	travel	NOUN	NN	Number=Sing	6	nsubj	_	start_char=218|end_char=224
+5	can	can	AUX	MD	VerbForm=Fin	6	aux	_	start_char=225|end_char=228
+6	travel	travel	VERB	VB	VerbForm=Inf	1	advcl	_	start_char=229|end_char=235
+7	in	in	ADP	IN	_	9	case	_	start_char=236|end_char=238
+8	low	low	ADJ	JJ	Degree=Pos	9	amod	_	start_char=239|end_char=242
+9	cost	cost	NOUN	NN	Number=Sing	6	obl	_	start_char=243|end_char=247|SpaceAfter=No
+10	.	.	PUNCT	.	_	1	punct	_	start_char=247|end_char=248|SpacesAfter=\s\n
+
+# text = If it travel in a person, it is high risk.
+# sent_id = 5
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=250|end_char=252
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=253|end_char=255
+3	travel	travel	VERB	VBP	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	advcl	_	start_char=256|end_char=262
+4	in	in	ADP	IN	_	6	case	_	start_char=263|end_char=265
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=266|end_char=267
+6	person	person	NOUN	NN	Number=Sing	3	obl	_	start_char=268|end_char=274|SpaceAfter=No
+7	,	,	PUNCT	,	_	11	punct	_	start_char=274|end_char=275
+8	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	start_char=276|end_char=278
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=279|end_char=281
+10	high	high	ADJ	JJ	Degree=Pos	11	amod	_	start_char=282|end_char=286
+11	risk	risk	NOUN	NN	Number=Sing	0	root	_	start_char=287|end_char=291|SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	start_char=291|end_char=292
+
+# text = becouse support is nothing.
+# sent_id = 6
+1	becouse	because	ADJ	JJ	Degree=Pos	2	amod	_	start_char=293|end_char=300
+2	support	support	NOUN	NN	Number=Sing	4	nsubj	_	start_char=301|end_char=308
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=309|end_char=311
+4	nothing	nothing	PRON	NN	Number=Sing|PronType=Neg	0	root	_	start_char=312|end_char=319|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=319|end_char=320|SpacesAfter=\n
+
+# text = also native luangege must get.
+# sent_id = 7
+1	also	also	ADV	RB	_	5	advmod	_	start_char=321|end_char=325
+2	native	native	ADJ	JJ	Degree=Pos	3	amod	_	start_char=326|end_char=332
+3	luangege	luangege	NOUN	NN	Number=Sing	5	nsubj	_	start_char=333|end_char=341
+4	must	must	AUX	MD	VerbForm=Fin	5	aux	_	start_char=342|end_char=346
+5	get	get	VERB	VB	VerbForm=Inf	0	root	_	start_char=347|end_char=350|SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	start_char=350|end_char=351|SpacesAfter=\n
+
+# text = I
+# sent_id = 8
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	0	root	_	start_char=352|end_char=353|SpaceAfter=No
+

@@ -1,0 +1,367 @@
+# text = I agree with the statement proposed, here is why.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=7
+3	with	with	ADP	IN	_	5	case	_	start_char=8|end_char=12
+4	the	the	DET	DT	Definite=Def|PronType=Art	5	det	_	start_char=13|end_char=16
+5	statement	statement	NOUN	NN	Number=Sing	2	obl	_	start_char=17|end_char=26
+6	proposed	propose	VERB	VBN	Tense=Past|VerbForm=Part	5	acl	_	start_char=27|end_char=35|SpaceAfter=No
+7	,	,	PUNCT	,	_	2	punct	_	start_char=35|end_char=36
+8	here	here	ADV	RB	PronType=Dem	2	parataxis	_	start_char=37|end_char=41
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	start_char=42|end_char=44
+10	why	why	ADV	WRB	PronType=Int	8	advmod	_	start_char=45|end_char=48|SpaceAfter=No
+11	.	.	PUNCT	.	_	2	punct	_	start_char=48|end_char=49
+
+# text = Education has walked a long way to become what it is today.
+# sent_id = 1
+1	Education	education	NOUN	NN	Number=Sing	3	nsubj	_	start_char=50|end_char=59
+2	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=60|end_char=63
+3	walked	walk	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=64|end_char=70
+4	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=71|end_char=72
+5	long	long	ADJ	JJ	Degree=Pos	6	amod	_	start_char=73|end_char=77
+6	way	way	NOUN	NN	Number=Sing	3	obj	_	start_char=78|end_char=81
+7	to	to	PART	TO	_	8	mark	_	start_char=82|end_char=84
+8	become	become	VERB	VB	VerbForm=Inf	3	advcl	_	start_char=85|end_char=91
+9	what	what	PRON	WP	PronType=Rel	8	xcomp	_	start_char=92|end_char=96
+10	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	start_char=97|end_char=99
+11	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	start_char=100|end_char=102
+12	today	today	NOUN	NN	Number=Sing	11	obl:tmod	_	start_char=103|end_char=108|SpaceAfter=No
+13	.	.	PUNCT	.	_	3	punct	_	start_char=108|end_char=109
+
+# text = Take your father's class and you will be confronted by a "memory rules" approach.
+# sent_id = 2
+1	Take	take	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=110|end_char=114
+2	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	3	nmod:poss	_	start_char=115|end_char=119
+3-4	father's	_	_	_	_	_	_	_	start_char=120|end_char=128
+3	father	father	NOUN	NN	Number=Sing	5	nmod:poss	_	start_char=120|end_char=126
+4	's	's	PART	POS	_	3	case	_	start_char=126|end_char=128
+5	class	class	NOUN	NN	Number=Sing	1	obj	_	start_char=129|end_char=134
+6	and	and	CCONJ	CC	_	10	cc	_	start_char=135|end_char=138
+7	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	10	nsubj:pass	_	start_char=139|end_char=142
+8	will	will	AUX	MD	VerbForm=Fin	10	aux	_	start_char=143|end_char=147
+9	be	be	AUX	VB	VerbForm=Inf	10	aux:pass	_	start_char=148|end_char=150
+10	confronted	confront	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	1	conj	_	start_char=151|end_char=161
+11	by	by	ADP	IN	_	17	case	_	start_char=162|end_char=164
+12	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	_	start_char=165|end_char=166
+13	"	"	PUNCT	``	_	15	punct	_	start_char=167|end_char=168|SpaceAfter=No
+14	memory	memory	NOUN	NN	Number=Sing	15	compound	_	start_char=168|end_char=174
+15	rules	rule	NOUN	NNS	Number=Plur	17	compound	_	start_char=175|end_char=180|SpaceAfter=No
+16	"	"	PUNCT	''	_	15	punct	_	start_char=180|end_char=181
+17	approach	approach	NOUN	NN	Number=Sing	10	obl	_	start_char=182|end_char=190|SpaceAfter=No
+18	.	.	PUNCT	.	_	1	punct	_	start_char=190|end_char=191
+
+# text = Everything has changed and the place of the memory is one of the biggest victim of this evolution.
+# sent_id = 3
+1	Everything	everything	PRON	NN	Number=Sing|PronType=Tot	3	nsubj	_	start_char=192|end_char=202
+2	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=203|end_char=206
+3	changed	change	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=207|end_char=214
+4	and	and	CCONJ	CC	_	11	cc	_	start_char=215|end_char=218
+5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	_	start_char=219|end_char=222
+6	place	place	NOUN	NN	Number=Sing	11	nsubj	_	start_char=223|end_char=228
+7	of	of	ADP	IN	_	9	case	_	start_char=229|end_char=231
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=232|end_char=235
+9	memory	memory	NOUN	NN	Number=Sing	6	nmod	_	start_char=236|end_char=242
+10	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=243|end_char=245
+11	one	one	NUM	CD	NumForm=Word|NumType=Card	3	conj	_	start_char=246|end_char=249
+12	of	of	ADP	IN	_	15	case	_	start_char=250|end_char=252
+13	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=253|end_char=256
+14	biggest	big	ADJ	JJS	Degree=Sup	15	amod	_	start_char=257|end_char=264
+15	victim	victim	NOUN	NN	Number=Sing	11	nmod	_	start_char=265|end_char=271
+16	of	of	ADP	IN	_	18	case	_	start_char=272|end_char=274
+17	this	this	DET	DT	Number=Sing|PronType=Dem	18	det	_	start_char=275|end_char=279
+18	evolution	evolution	NOUN	NN	Number=Sing	15	nmod	_	start_char=280|end_char=289|SpaceAfter=No
+19	.	.	PUNCT	.	_	3	punct	_	start_char=289|end_char=290|SpacesAfter=\n\n
+
+# text = "Learning facts" has the fatal flaw of beign associated with memory, otherwise, how you will remember a date, an event or the name of one president?.
+# sent_id = 4
+1	"	"	PUNCT	``	_	3	punct	_	start_char=292|end_char=293|SpaceAfter=No
+2	Learning	learning	NOUN	NN	Number=Sing	3	compound	_	start_char=293|end_char=301
+3	facts	fact	NOUN	NNS	Number=Plur	5	nsubj	_	start_char=302|end_char=307|SpaceAfter=No
+4	"	"	PUNCT	''	_	3	punct	_	start_char=307|end_char=308
+5	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=309|end_char=312
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=313|end_char=316
+7	fatal	fatal	ADJ	JJ	Degree=Pos	8	amod	_	start_char=317|end_char=322
+8	flaw	flaw	NOUN	NN	Number=Sing	5	obj	_	start_char=323|end_char=327
+9	of	of	ADP	IN	_	10	case	_	start_char=328|end_char=330
+10	beign	beign	NOUN	NN	Number=Sing	8	nmod	_	start_char=331|end_char=336
+11	associated	associate	VERB	VBN	Tense=Past|VerbForm=Part	10	acl	_	start_char=337|end_char=347
+12	with	with	ADP	IN	_	13	case	_	start_char=348|end_char=352
+13	memory	memory	NOUN	NN	Number=Sing	11	obl	_	start_char=353|end_char=359|SpaceAfter=No
+14	,	,	PUNCT	,	_	15	punct	_	start_char=359|end_char=360
+15	otherwise	otherwise	ADV	RB	_	17	advmod	_	start_char=361|end_char=370|SpaceAfter=No
+16	,	,	PUNCT	,	_	15	punct	_	start_char=370|end_char=371
+17	how	how	ADV	WRB	PronType=Int	8	conj	_	start_char=372|end_char=375
+18	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	20	nsubj	_	start_char=376|end_char=379
+19	will	will	AUX	MD	VerbForm=Fin	20	aux	_	start_char=380|end_char=384
+20	remember	remember	VERB	VB	VerbForm=Inf	17	advcl:relcl	_	start_char=385|end_char=393
+21	a	a	DET	DT	Definite=Ind|PronType=Art	22	det	_	start_char=394|end_char=395
+22	date	date	NOUN	NN	Number=Sing	20	obj	_	start_char=396|end_char=400|SpaceAfter=No
+23	,	,	PUNCT	,	_	25	punct	_	start_char=400|end_char=401
+24	an	a	DET	DT	Definite=Ind|PronType=Art	25	det	_	start_char=402|end_char=404
+25	event	event	NOUN	NN	Number=Sing	8	conj	_	start_char=405|end_char=410
+26	or	or	CCONJ	CC	_	28	cc	_	start_char=411|end_char=413
+27	the	the	DET	DT	Definite=Def|PronType=Art	28	det	_	start_char=414|end_char=417
+28	name	name	NOUN	NN	Number=Sing	25	conj	_	start_char=418|end_char=422
+29	of	of	ADP	IN	_	31	case	_	start_char=423|end_char=425
+30	one	one	NUM	CD	NumForm=Word|NumType=Card	31	nummod	_	start_char=426|end_char=429
+31	president	president	NOUN	NN	Number=Sing	28	nmod	_	start_char=430|end_char=439|SpaceAfter=No
+32	?.	?.	PUNCT	.	_	5	punct	_	start_char=439|end_char=441
+
+# text = A fact is just a tale of something that happend.
+# sent_id = 5
+1	A	a	DET	DT	Definite=Ind|PronType=Art	2	det	_	start_char=442|end_char=443
+2	fact	fact	NOUN	NN	Number=Sing	6	nsubj	_	start_char=444|end_char=448
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=449|end_char=451
+4	just	just	ADV	RB	_	6	advmod	_	start_char=452|end_char=456
+5	a	a	DET	DT	Definite=Ind|PronType=Art	6	det	_	start_char=457|end_char=458
+6	tale	tale	NOUN	NN	Number=Sing	0	root	_	start_char=459|end_char=463
+7	of	of	ADP	IN	_	8	case	_	start_char=464|end_char=466
+8	something	something	PRON	NN	Number=Sing|PronType=Ind	6	nmod	_	start_char=467|end_char=476
+9	that	that	PRON	WDT	PronType=Rel	10	nsubj	_	start_char=477|end_char=481
+10	happend	happend	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	8	acl:relcl	_	start_char=482|end_char=489|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=489|end_char=490|SpacesAfter=\n\n
+
+# text = The last couple of years saw an increase in education research.
+# sent_id = 6
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=492|end_char=495
+2	last	last	ADJ	JJ	Degree=Pos	3	amod	_	start_char=496|end_char=500
+3	couple	couple	NOUN	NN	Number=Sing	6	nsubj	_	start_char=501|end_char=507
+4	of	of	ADP	IN	_	5	case	_	start_char=508|end_char=510
+5	years	year	NOUN	NNS	Number=Plur	3	nmod	_	start_char=511|end_char=516
+6	saw	see	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	start_char=517|end_char=520
+7	an	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=521|end_char=523
+8	increase	increase	NOUN	NN	Number=Sing	6	obj	_	start_char=524|end_char=532
+9	in	in	ADP	IN	_	11	case	_	start_char=533|end_char=535
+10	education	education	NOUN	NN	Number=Sing	11	compound	_	start_char=536|end_char=545
+11	research	research	NOUN	NN	Number=Sing	8	nmod	_	start_char=546|end_char=554|SpaceAfter=No
+12	.	.	PUNCT	.	_	6	punct	_	start_char=554|end_char=555
+
+# text = tens of theories has been proposed and in some cases, has been tested.
+# sent_id = 7
+1	tens	ten	NOUN	NNS	Number=Plur	6	nsubj:pass	_	start_char=556|end_char=560
+2	of	of	ADP	IN	_	3	case	_	start_char=561|end_char=563
+3	theories	theory	NOUN	NNS	Number=Plur	1	nmod	_	start_char=564|end_char=572
+4	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	start_char=573|end_char=576
+5	been	be	AUX	VBN	Tense=Past|VerbForm=Part	6	aux:pass	_	start_char=577|end_char=581
+6	proposed	propose	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=582|end_char=590
+7	and	and	CCONJ	CC	_	14	cc	_	start_char=591|end_char=594
+8	in	in	ADP	IN	_	10	case	_	start_char=595|end_char=597
+9	some	some	DET	DT	_	10	det	_	start_char=598|end_char=602
+10	cases	case	NOUN	NNS	Number=Plur	14	obl	_	start_char=603|end_char=608|SpaceAfter=No
+11	,	,	PUNCT	,	_	14	punct	_	start_char=608|end_char=609
+12	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	start_char=610|end_char=613
+13	been	be	AUX	VBN	Tense=Past|VerbForm=Part	14	aux:pass	_	start_char=614|end_char=618
+14	tested	test	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	6	conj	_	start_char=619|end_char=625|SpaceAfter=No
+15	.	.	PUNCT	.	_	6	punct	_	start_char=625|end_char=626
+
+# text = One has emerged as the current champion: Constructivity.
+# sent_id = 8
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	3	nsubj	_	start_char=627|end_char=630
+2	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	start_char=631|end_char=634
+3	emerged	emerge	VERB	VBN	Tense=Past|VerbForm=Part	0	root	_	start_char=635|end_char=642
+4	as	as	ADP	IN	_	7	case	_	start_char=643|end_char=645
+5	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=646|end_char=649
+6	current	current	ADJ	JJ	Degree=Pos	7	amod	_	start_char=650|end_char=657
+7	champion	champion	NOUN	NN	Number=Sing	3	obl	_	start_char=658|end_char=666|SpaceAfter=No
+8	:	:	PUNCT	:	_	9	punct	_	start_char=666|end_char=667
+9	Constructivity	constructivity	NOUN	NN	Number=Sing	7	appos	_	start_char=668|end_char=682|SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	start_char=682|end_char=683|SpacesAfter=\n\n
+
+# text = Constructivity means that everything we are going to learn has to be builted on the shoulders of something we already know.
+# sent_id = 9
+1	Constructivity	constructivity	NOUN	NN	Number=Sing	2	nsubj	_	start_char=685|end_char=699
+2	means	mean	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=700|end_char=705
+3	that	that	SCONJ	IN	_	10	mark	_	start_char=706|end_char=710
+4	everything	everything	PRON	NN	Number=Sing|PronType=Tot	10	nsubj	_	start_char=711|end_char=721
+5	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	start_char=722|end_char=724
+6	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=725|end_char=728
+7	going	go	VERB	VBG	Tense=Pres|VerbForm=Part	4	acl:relcl	_	start_char=729|end_char=734
+8	to	to	PART	TO	_	9	mark	_	start_char=735|end_char=737
+9	learn	learn	VERB	VB	VerbForm=Inf	7	xcomp	_	start_char=738|end_char=743
+10	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	start_char=744|end_char=747
+11	to	to	PART	TO	_	13	mark	_	start_char=748|end_char=750
+12	be	be	AUX	VB	VerbForm=Inf	13	aux:pass	_	start_char=751|end_char=753
+13	builted	built	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	10	xcomp	_	start_char=754|end_char=761
+14	on	on	ADP	IN	_	16	case	_	start_char=762|end_char=764
+15	the	the	DET	DT	Definite=Def|PronType=Art	16	det	_	start_char=765|end_char=768
+16	shoulders	shoulder	NOUN	NNS	Number=Plur	13	obl	_	start_char=769|end_char=778
+17	of	of	ADP	IN	_	18	case	_	start_char=779|end_char=781
+18	something	something	PRON	NN	Number=Sing|PronType=Ind	16	nmod	_	start_char=782|end_char=791
+19	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	21	nsubj	_	start_char=792|end_char=794
+20	already	already	ADV	RB	_	21	advmod	_	start_char=795|end_char=802
+21	know	know	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	18	acl:relcl	_	start_char=803|end_char=807|SpaceAfter=No
+22	.	.	PUNCT	.	_	2	punct	_	start_char=807|end_char=808
+
+# text = That way, we are not dealing with a million of separate facts to remember but with a few knowladge networks that will activate a couple of related ideas every single time we touch one of the ideas belonging to the same network.
+# sent_id = 10
+1	That	that	DET	DT	Number=Sing|PronType=Dem	2	det	_	start_char=809|end_char=813
+2	way	way	NOUN	NN	Number=Sing	7	obl:npmod	_	start_char=814|end_char=817|SpaceAfter=No
+3	,	,	PUNCT	,	_	7	punct	_	start_char=817|end_char=818
+4	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	start_char=819|end_char=821
+5	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	7	aux	_	start_char=822|end_char=825
+6	not	not	PART	RB	_	7	advmod	_	start_char=826|end_char=829
+7	dealing	deal	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=830|end_char=837
+8	with	with	ADP	IN	_	10	case	_	start_char=838|end_char=842
+9	a	a	DET	DT	Definite=Ind|PronType=Art	10	det	_	start_char=843|end_char=844
+10	million	million	NUM	CD	NumForm=Word|NumType=Card	7	obl	_	start_char=845|end_char=852
+11	of	of	ADP	IN	_	13	case	_	start_char=853|end_char=855
+12	separate	separate	ADJ	JJ	Degree=Pos	13	amod	_	start_char=856|end_char=864
+13	facts	fact	NOUN	NNS	Number=Plur	10	nmod	_	start_char=865|end_char=870
+14	to	to	PART	TO	_	15	mark	_	start_char=871|end_char=873
+15	remember	remember	VERB	VB	VerbForm=Inf	13	acl	_	start_char=874|end_char=882
+16	but	but	CCONJ	CC	_	21	cc	_	start_char=883|end_char=886
+17	with	with	ADP	IN	_	21	case	_	start_char=887|end_char=891
+18	a	a	DET	DT	Definite=Ind|PronType=Art	21	det	_	start_char=892|end_char=893
+19	few	few	ADJ	JJ	Degree=Pos	21	amod	_	start_char=894|end_char=897
+20	knowladge	knowladge	NOUN	NN	Number=Sing	21	compound	_	start_char=898|end_char=907
+21	networks	network	NOUN	NNS	Number=Plur	15	conj	_	start_char=908|end_char=916
+22	that	that	PRON	WDT	PronType=Rel	24	nsubj	_	start_char=917|end_char=921
+23	will	will	AUX	MD	VerbForm=Fin	24	aux	_	start_char=922|end_char=926
+24	activate	activate	VERB	VB	VerbForm=Inf	21	acl:relcl	_	start_char=927|end_char=935
+25	a	a	DET	DT	Definite=Ind|PronType=Art	26	det	_	start_char=936|end_char=937
+26	couple	couple	NOUN	NN	Number=Sing	24	obj	_	start_char=938|end_char=944
+27	of	of	ADP	IN	_	29	case	_	start_char=945|end_char=947
+28	related	related	ADJ	JJ	Degree=Pos	29	amod	_	start_char=948|end_char=955
+29	ideas	idea	NOUN	NNS	Number=Plur	26	nmod	_	start_char=956|end_char=961
+30	every	every	DET	DT	_	32	det	_	start_char=962|end_char=967
+31	single	single	ADJ	JJ	Degree=Pos	32	amod	_	start_char=968|end_char=974
+32	time	time	NOUN	NN	Number=Sing	24	obl:tmod	_	start_char=975|end_char=979
+33	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	34	nsubj	_	start_char=980|end_char=982
+34	touch	touch	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	32	acl:relcl	_	start_char=983|end_char=988
+35	one	one	NUM	CD	NumForm=Word|NumType=Card	34	obj	_	start_char=989|end_char=992
+36	of	of	ADP	IN	_	38	case	_	start_char=993|end_char=995
+37	the	the	DET	DT	Definite=Def|PronType=Art	38	det	_	start_char=996|end_char=999
+38	ideas	idea	NOUN	NNS	Number=Plur	35	nmod	_	start_char=1000|end_char=1005
+39	belonging	belong	VERB	VBG	VerbForm=Ger	38	acl	_	start_char=1006|end_char=1015
+40	to	to	ADP	IN	_	43	case	_	start_char=1016|end_char=1018
+41	the	the	DET	DT	Definite=Def|PronType=Art	43	det	_	start_char=1019|end_char=1022
+42	same	same	ADJ	JJ	Degree=Pos	43	amod	_	start_char=1023|end_char=1027
+43	network	network	NOUN	NN	Number=Sing	39	obl	_	start_char=1028|end_char=1035|SpaceAfter=No
+44	.	.	PUNCT	.	_	7	punct	_	start_char=1035|end_char=1036|SpacesAfter=\n\n
+
+# text = What's the magic of these?, that studies had proved that we have three tipes of memory, a short-term, a mid-term and a long term one.
+# sent_id = 11
+1-2	What's	_	_	_	_	_	_	_	start_char=1038|end_char=1044
+1	What	what	PRON	WP	PronType=Int	4	nsubj	_	start_char=1038|end_char=1042
+2	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=1042|end_char=1044
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=1045|end_char=1048
+4	magic	magic	NOUN	NN	Number=Sing	0	root	_	start_char=1049|end_char=1054
+5	of	of	ADP	IN	_	6	case	_	start_char=1055|end_char=1057
+6	these	this	PRON	DT	Number=Plur|PronType=Dem	4	nmod	_	start_char=1058|end_char=1063|SpaceAfter=No
+7	?	?	PUNCT	.	_	4	punct	_	start_char=1063|end_char=1064|SpaceAfter=No
+8	,	,	PUNCT	,	_	12	punct	_	start_char=1064|end_char=1065
+9	that	that	SCONJ	IN	_	12	mark	_	start_char=1066|end_char=1070
+10	studies	study	NOUN	NNS	Number=Plur	12	nsubj	_	start_char=1071|end_char=1078
+11	had	have	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	12	aux	_	start_char=1079|end_char=1082
+12	proved	prove	VERB	VBN	Tense=Past|VerbForm=Part	4	parataxis	_	start_char=1083|end_char=1089
+13	that	that	SCONJ	IN	_	15	mark	_	start_char=1090|end_char=1094
+14	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	15	nsubj	_	start_char=1095|end_char=1097
+15	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	12	ccomp	_	start_char=1098|end_char=1102
+16	three	three	NUM	CD	NumForm=Word|NumType=Card	17	nummod	_	start_char=1103|end_char=1108
+17	tipes	tipe	NOUN	NNS	Number=Plur	15	obj	_	start_char=1109|end_char=1114
+18	of	of	ADP	IN	_	19	case	_	start_char=1115|end_char=1117
+19	memory	memory	NOUN	NN	Number=Sing	17	nmod	_	start_char=1118|end_char=1124|SpaceAfter=No
+20	,	,	PUNCT	,	_	21	punct	_	start_char=1124|end_char=1125
+21	a	a	DET	DT	Definite=Ind|PronType=Art	24	det	_	start_char=1126|end_char=1127
+22	short	short	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1128|end_char=1133|SpaceAfter=No
+23	-	-	PUNCT	HYPH	_	24	punct	_	start_char=1133|end_char=1134|SpaceAfter=No
+24	term	term	NOUN	NN	Number=Sing	17	conj	_	start_char=1134|end_char=1138|SpaceAfter=No
+25	,	,	PUNCT	,	_	27	punct	_	start_char=1138|end_char=1139
+26	a	a	DET	DT	Definite=Ind|PronType=Art	27	det	_	start_char=1140|end_char=1141
+27	mid-term	mid-term	NOUN	NN	Number=Sing	17	conj	_	start_char=1142|end_char=1150
+28	and	and	CCONJ	CC	_	32	cc	_	start_char=1151|end_char=1154
+29	a	a	DET	DT	Definite=Ind|PronType=Art	32	det	_	start_char=1155|end_char=1156
+30	long	long	ADJ	JJ	Degree=Pos	31	amod	_	start_char=1157|end_char=1161
+31	term	term	NOUN	NN	Number=Sing	32	compound	_	start_char=1162|end_char=1166
+32	one	one	NOUN	NN	Number=Sing	17	conj	_	start_char=1167|end_char=1170|SpaceAfter=No
+33	.	.	PUNCT	.	_	1	punct	_	start_char=1170|end_char=1171|SpacesAfter=\n\n
+
+# text = Short term allow us to dig a lot of information but to lose it fast, medium will let us remember that we have touched the subject, but the details will be gone.
+# sent_id = 12
+1	Short	short	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1173|end_char=1178
+2	term	term	NOUN	NN	Number=Sing	3	nsubj	_	start_char=1179|end_char=1183
+3	allow	allow	VERB	VB	VerbForm=Fin	0	root	_	start_char=1184|end_char=1189
+4	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	3	iobj	_	start_char=1190|end_char=1192
+5	to	to	PART	TO	_	6	mark	_	start_char=1193|end_char=1195
+6	dig	dig	VERB	VB	VerbForm=Inf	3	xcomp	_	start_char=1196|end_char=1199
+7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	_	start_char=1200|end_char=1201
+8	lot	lot	NOUN	NN	Number=Sing	6	obj	_	start_char=1202|end_char=1205
+9	of	of	ADP	IN	_	10	case	_	start_char=1206|end_char=1208
+10	information	information	NOUN	NN	Number=Sing	8	nmod	_	start_char=1209|end_char=1220
+11	but	but	CCONJ	CC	_	19	cc	_	start_char=1221|end_char=1224
+12	to	to	PART	TO	_	13	mark	_	start_char=1225|end_char=1227
+13	lose	lose	VERB	VB	VerbForm=Inf	19	advcl	_	start_char=1228|end_char=1232
+14	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	obj	_	start_char=1233|end_char=1235
+15	fast	fast	ADV	RB	Degree=Pos	13	advmod	_	start_char=1236|end_char=1240|SpaceAfter=No
+16	,	,	PUNCT	,	_	19	punct	_	start_char=1240|end_char=1241
+17	medium	medium	NOUN	NN	Number=Sing	19	nsubj	_	start_char=1242|end_char=1248
+18	will	will	AUX	MD	VerbForm=Fin	19	aux	_	start_char=1249|end_char=1253
+19	let	let	VERB	VB	VerbForm=Inf	3	conj	_	start_char=1254|end_char=1257
+20	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	19	obj	_	start_char=1258|end_char=1260
+21	remember	remember	VERB	VB	VerbForm=Inf	19	xcomp	_	start_char=1261|end_char=1269
+22	that	that	SCONJ	IN	_	25	mark	_	start_char=1270|end_char=1274
+23	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	25	nsubj	_	start_char=1275|end_char=1277
+24	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	25	aux	_	start_char=1278|end_char=1282
+25	touched	touch	VERB	VBN	Tense=Past|VerbForm=Part	21	ccomp	_	start_char=1283|end_char=1290
+26	the	the	DET	DT	Definite=Def|PronType=Art	27	det	_	start_char=1291|end_char=1294
+27	subject	subject	NOUN	NN	Number=Sing	25	obj	_	start_char=1295|end_char=1302|SpaceAfter=No
+28	,	,	PUNCT	,	_	34	punct	_	start_char=1302|end_char=1303
+29	but	but	CCONJ	CC	_	34	cc	_	start_char=1304|end_char=1307
+30	the	the	DET	DT	Definite=Def|PronType=Art	31	det	_	start_char=1308|end_char=1311
+31	details	detail	NOUN	NNS	Number=Plur	34	nsubj	_	start_char=1312|end_char=1319
+32	will	will	AUX	MD	VerbForm=Fin	34	aux	_	start_char=1320|end_char=1324
+33	be	be	AUX	VB	VerbForm=Inf	34	aux	_	start_char=1325|end_char=1327
+34	gone	go	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	3	conj	_	start_char=1328|end_char=1332|SpaceAfter=No
+35	.	.	PUNCT	.	_	3	punct	_	start_char=1332|end_char=1333
+
+# text = Long term memory is composed of all the things that impact us in a unusual way or the things we use every day.
+# sent_id = 13
+1	Long	long	ADJ	JJ	Degree=Pos	2	amod	_	start_char=1334|end_char=1338
+2	term	term	NOUN	NN	Number=Sing	3	compound	_	start_char=1339|end_char=1343
+3	memory	memory	NOUN	NN	Number=Sing	5	nsubj:pass	_	start_char=1344|end_char=1350
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	start_char=1351|end_char=1353
+5	composed	compose	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1354|end_char=1362
+6	of	of	ADP	IN	_	9	case	_	start_char=1363|end_char=1365
+7	all	all	DET	PDT	_	9	det:predet	_	start_char=1366|end_char=1369
+8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1370|end_char=1373
+9	things	thing	NOUN	NNS	Number=Plur	5	obl	_	start_char=1374|end_char=1380
+10	that	that	PRON	WDT	PronType=Rel	11	nsubj	_	start_char=1381|end_char=1385
+11	impact	impact	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	start_char=1386|end_char=1392
+12	us	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	11	obj	_	start_char=1393|end_char=1395
+13	in	in	ADP	IN	_	16	case	_	start_char=1396|end_char=1398
+14	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	_	start_char=1399|end_char=1400
+15	unusual	unusual	ADJ	JJ	Degree=Pos	16	amod	_	start_char=1401|end_char=1408
+16	way	way	NOUN	NN	Number=Sing	11	obl	_	start_char=1409|end_char=1412
+17	or	or	CCONJ	CC	_	19	cc	_	start_char=1413|end_char=1415
+18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	_	start_char=1416|end_char=1419
+19	things	thing	NOUN	NNS	Number=Plur	16	conj	_	start_char=1420|end_char=1426
+20	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	21	nsubj	_	start_char=1427|end_char=1429
+21	use	use	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	19	acl:relcl	_	start_char=1430|end_char=1433
+22	every	every	DET	DT	PronType=Tot	23	det	_	start_char=1434|end_char=1439
+23	day	day	NOUN	NN	Number=Sing	21	obl:tmod	_	start_char=1440|end_char=1443|SpaceAfter=No
+24	.	.	PUNCT	.	_	5	punct	_	start_char=1443|end_char=1444
+
+# text = Constructivity tries to place our knowladge in the medium and large-term area by changing the frecuency of use.
+# sent_id = 14
+1	Constructivity	constructivity	NOUN	NN	Number=Sing	2	nsubj	_	start_char=1445|end_char=1459
+2	tries	try	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1460|end_char=1465
+3	to	to	PART	TO	_	4	mark	_	start_char=1466|end_char=1468
+4	place	place	VERB	VB	VerbForm=Inf	2	xcomp	_	start_char=1469|end_char=1474
+5	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	6	nmod:poss	_	start_char=1475|end_char=1478
+6	knowladge	knowladge	NOUN	NN	Number=Sing	4	obj	_	start_char=1479|end_char=1488
+7	in	in	ADP	IN	_	14	case	_	start_char=1489|end_char=1491
+8	the	the	DET	DT	Definite=Def|PronType=Art	14	det	_	start_char=1492|end_char=1495
+9	medium	medium	ADJ	JJ	Degree=Pos	14	amod	_	start_char=1496|end_char=1502
+10	and	and	CCONJ	CC	_	13	cc	_	start_char=1503|end_char=1506
+11	large	large	ADJ	JJ	Degree=Pos	13	amod	_	start_char=1507|end_char=1512|SpaceAfter=No
+12	-	-	PUNCT	HYPH	_	13	punct	_	start_char=1512|end_char=1513|SpaceAfter=No
+13	term	term	NOUN	NN	Number=Sing	9	conj	_	start_char=1513|end_char=1517
+14	area	area	NOUN	NN	Number=Sing	4	obl	_	start_char=1518|end_char=1522
+15	by	by	SCONJ	IN	_	16	mark	_	start_char=1523|end_char=1525
+16	changing	change	VERB	VBG	VerbForm=Ger	4	advcl	_	start_char=1526|end_char=1534
+17	the	the	DET	DT	Definite=Def|PronType=Art	18	det	_	start_char=1535|end_char=1538
+18	frecuency	frecuency	NOUN	NN	Number=Sing	16	obj	_	start_char=1539|end_char=1548
+19	of	of	ADP	IN	_	20	case	_	start_char=1549|end_char=1551
+20	use	use	NOUN	NN	Number=Sing	18	nmod	_	start_char=1552|end_char=1555|SpaceAfter=No
+21	.	.	PUNCT	.	_	2	punct	_	start_char=1555|end_char=1556|SpaceAfter=No
+

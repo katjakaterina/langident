@@ -1,0 +1,463 @@
+# text = I agree this statement.
+# sent_id = 0
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=0|end_char=1
+2	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=2|end_char=7
+3	this	this	DET	DT	Number=Sing|PronType=Dem	4	det	_	start_char=8|end_char=12
+4	statement	statement	NOUN	NN	Number=Sing	2	obj	_	start_char=13|end_char=22|SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	start_char=22|end_char=23|SpaceAfter=No
+
+# text = Because there are some problems in cars.
+# sent_id = 1
+1	Because	because	SCONJ	IN	_	3	mark	_	start_char=23|end_char=30
+2	there	there	PRON	EX	_	3	expl	_	start_char=31|end_char=36
+3	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=37|end_char=40
+4	some	some	DET	DT	_	5	det	_	start_char=41|end_char=45
+5	problems	problem	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=46|end_char=54
+6	in	in	ADP	IN	_	7	case	_	start_char=55|end_char=57
+7	cars	car	NOUN	NNS	Number=Plur	5	nmod	_	start_char=58|end_char=62|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=62|end_char=63|SpaceAfter=No
+
+# text = For example car accident,porution and trafic problems.
+# sent_id = 2
+1	For	for	ADP	IN	_	2	case	_	start_char=63|end_char=66
+2	example	example	NOUN	NN	Number=Sing	4	compound	_	start_char=67|end_char=74
+3	car	car	NOUN	NN	Number=Sing	4	compound	_	start_char=75|end_char=78
+4	accident	accident	NOUN	NN	Number=Sing	0	root	_	start_char=79|end_char=87|SpaceAfter=No
+5	,	,	PUNCT	,	_	6	punct	_	start_char=87|end_char=88|SpaceAfter=No
+6	porution	porution	NOUN	NN	Number=Sing	4	conj	_	start_char=88|end_char=96
+7	and	and	CCONJ	CC	_	8	cc	_	start_char=97|end_char=100
+8	trafic	trafic	NOUN	NN	Number=Sing	4	conj	_	start_char=101|end_char=107
+9	problems	problem	NOUN	NNS	Number=Plur	4	conj	_	start_char=108|end_char=116|SpaceAfter=No
+10	.	.	PUNCT	.	_	9	punct	_	start_char=116|end_char=117|SpaceAfter=No
+
+# text = I will explain why I think that in twenty years there will be fewer cars in use than there are to day.
+# sent_id = 3
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=117|end_char=118
+2	will	will	AUX	MD	VerbForm=Fin	3	aux	_	start_char=119|end_char=123
+3	explain	explain	VERB	VB	VerbForm=Inf	0	root	_	start_char=124|end_char=131
+4	why	why	ADV	WRB	PronType=Rel	6	advmod	_	start_char=132|end_char=135
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=136|end_char=137
+6	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	ccomp	_	start_char=138|end_char=143
+7	that	that	SCONJ	IN	_	13	mark	_	start_char=144|end_char=148
+8	in	in	ADP	IN	_	10	case	_	start_char=149|end_char=151
+9	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	10	nummod	_	start_char=152|end_char=158
+10	years	year	NOUN	NNS	Number=Plur	13	obl	_	start_char=159|end_char=164
+11	there	there	PRON	EX	_	13	expl	_	start_char=165|end_char=170
+12	will	will	AUX	MD	VerbForm=Fin	13	aux	_	start_char=171|end_char=175
+13	be	be	VERB	VB	VerbForm=Inf	6	ccomp	_	start_char=176|end_char=178
+14	fewer	few	ADJ	JJR	Degree=Cmp	15	amod	_	start_char=179|end_char=184
+15	cars	car	NOUN	NNS	Number=Plur	13	nsubj	_	start_char=185|end_char=189
+16	in	in	ADP	IN	_	17	case	_	start_char=190|end_char=192
+17	use	use	NOUN	NN	Number=Sing	15	nmod	_	start_char=193|end_char=196
+18	than	than	SCONJ	IN	_	20	mark	_	start_char=197|end_char=201
+19	there	there	PRON	EX	_	20	expl	_	start_char=202|end_char=207
+20	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	_	start_char=208|end_char=211
+21	to	to	ADP	IN	_	22	case	_	start_char=212|end_char=214
+22	day	day	NOUN	NN	Number=Sing	20	obl	_	start_char=215|end_char=218|SpaceAfter=No
+23	.	.	PUNCT	.	_	3	punct	_	start_char=218|end_char=219|SpaceAfter=No
+
+# text = Especialy I will forcus on the enviroment problems.
+# sent_id = 4
+1	Especialy	especialy	ADV	RB	_	4	advmod	_	start_char=219|end_char=228
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	start_char=229|end_char=230
+3	will	will	AUX	MD	VerbForm=Fin	4	aux	_	start_char=231|end_char=235|SpacesAfter=\s\s
+4	forcus	forcus	VERB	VB	VerbForm=Inf	0	root	_	start_char=237|end_char=243
+5	on	on	ADP	IN	_	8	case	_	start_char=244|end_char=246
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=247|end_char=250
+7	enviroment	enviroment	NOUN	NN	Number=Sing	8	compound	_	start_char=251|end_char=261
+8	problems	problem	NOUN	NNS	Number=Plur	4	obl	_	start_char=262|end_char=270|SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	start_char=270|end_char=271|SpacesAfter=\n\n
+
+# text = One major reason that I agree this statement is enviroment polution.
+# sent_id = 5
+1	One	one	NUM	CD	NumForm=Word|NumType=Card	3	nummod	_	start_char=273|end_char=276
+2	major	major	ADJ	JJ	Degree=Pos	3	amod	_	start_char=277|end_char=282
+3	reason	reason	NOUN	NN	Number=Sing	0	root	_	start_char=283|end_char=289
+4	that	that	SCONJ	IN	_	6	mark	_	start_char=290|end_char=294
+5	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	start_char=295|end_char=296
+6	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	acl	_	start_char=297|end_char=302
+7	this	this	DET	DT	Number=Sing|PronType=Dem	8	det	_	start_char=303|end_char=307
+8	statement	statement	NOUN	NN	Number=Sing	11	nsubj	_	start_char=308|end_char=317
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	start_char=318|end_char=320
+10	enviroment	enviroment	NOUN	NN	Number=Sing	11	compound	_	start_char=321|end_char=331
+11	polution	polution	NOUN	NN	Number=Sing	3	acl	_	start_char=332|end_char=340|SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	start_char=340|end_char=341|SpaceAfter=No
+
+# text = Recentry this is big problem.
+# sent_id = 6
+1	Recentry	recentry	NOUN	NN	Number=Sing	5	vocative	_	start_char=341|end_char=349
+2	this	this	PRON	DT	Number=Sing|PronType=Dem	5	nsubj	_	start_char=350|end_char=354
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=355|end_char=357
+4	big	big	ADJ	JJ	Degree=Pos	5	amod	_	start_char=358|end_char=361
+5	problem	problem	NOUN	NN	Number=Sing	0	root	_	start_char=362|end_char=369|SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	start_char=369|end_char=370|SpaceAfter=No
+
+# text = CO2 from cars destroyed ozon.
+# sent_id = 7
+1	CO2	CO2	NOUN	NN	Number=Sing	0	root	_	start_char=370|end_char=373
+2	from	from	ADP	IN	_	3	case	_	start_char=374|end_char=378
+3	cars	car	NOUN	NNS	Number=Plur	1	nmod	_	start_char=379|end_char=383
+4	destroyed	destroy	VERB	VBD	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	5	amod	_	start_char=384|end_char=393
+5	ozon	ozon	NOUN	NN	Number=Sing	1	vocative	_	start_char=394|end_char=398|SpaceAfter=No
+6	.	.	PUNCT	.	_	1	punct	_	start_char=398|end_char=399|SpaceAfter=No
+
+# text = As a lesult templeture becoming high.
+# sent_id = 8
+1	As	as	ADP	IN	_	4	case	_	start_char=399|end_char=401
+2	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=402|end_char=403
+3	lesult	lesult	ADJ	JJ	Degree=Pos	4	amod	_	start_char=404|end_char=410
+4	templeture	templeture	NOUN	NN	Number=Sing	5	nsubj	_	start_char=411|end_char=421
+5	becoming	become	VERB	VBG	VerbForm=Ger	0	root	_	start_char=422|end_char=430
+6	high	high	ADJ	JJ	Degree=Pos	5	xcomp	_	start_char=431|end_char=435|SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	start_char=435|end_char=436|SpaceAfter=No
+
+# text = So ice in north pole and south pole is melting.
+# sent_id = 9
+1	So	so	ADV	RB	_	10	advmod	_	start_char=436|end_char=438
+2	ice	ice	NOUN	NN	Number=Sing	10	nsubj	_	start_char=439|end_char=442
+3	in	in	ADP	IN	_	5	case	_	start_char=443|end_char=445
+4	north	north	ADJ	JJ	Degree=Pos	5	compound	_	start_char=446|end_char=451
+5	pole	pole	NOUN	NN	Number=Sing	2	nmod	_	start_char=452|end_char=456
+6	and	and	CCONJ	CC	_	8	cc	_	start_char=457|end_char=460
+7	south	south	ADJ	JJ	Degree=Pos	8	amod	_	start_char=461|end_char=466
+8	pole	pole	NOUN	NN	Number=Sing	5	conj	_	start_char=467|end_char=471
+9	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	aux	_	start_char=472|end_char=474
+10	melting	melt	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	_	start_char=475|end_char=482|SpaceAfter=No
+11	.	.	PUNCT	.	_	10	punct	_	start_char=482|end_char=483|SpaceAfter=No
+
+# text = Then water level becoming high.
+# sent_id = 10
+1	Then	then	ADV	RB	PronType=Dem	4	advmod	_	start_char=483|end_char=487
+2	water	water	NOUN	NN	Number=Sing	3	compound	_	start_char=488|end_char=493
+3	level	level	NOUN	NN	Number=Sing	4	nsubj	_	start_char=494|end_char=499
+4	becoming	become	VERB	VBG	VerbForm=Ger	0	root	_	start_char=500|end_char=508
+5	high	high	ADJ	JJ	Degree=Pos	4	xcomp	_	start_char=509|end_char=513|SpaceAfter=No
+6	.	.	PUNCT	.	_	4	punct	_	start_char=513|end_char=514|SpaceAfter=No
+
+# text = In a few years later,cost and city near cost will dissapear.
+# sent_id = 11
+1	In	in	ADP	IN	_	4	case	_	start_char=514|end_char=516
+2	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	_	start_char=517|end_char=518
+3	few	few	ADJ	JJ	Degree=Pos	4	amod	_	start_char=519|end_char=522
+4	years	year	NOUN	NNS	Number=Plur	5	obl:npmod	_	start_char=523|end_char=528
+5	later	late	ADV	RBR	Degree=Cmp	13	advmod	_	start_char=529|end_char=534|SpaceAfter=No
+6	,	,	PUNCT	,	_	13	punct	_	start_char=534|end_char=535|SpaceAfter=No
+7	cost	cost	NOUN	NN	Number=Sing	13	nsubj	_	start_char=535|end_char=539
+8	and	and	CCONJ	CC	_	9	cc	_	start_char=540|end_char=543
+9	city	city	NOUN	NN	Number=Sing	7	conj	_	start_char=544|end_char=548
+10	near	near	ADP	IN	_	11	case	_	start_char=549|end_char=553
+11	cost	cost	NOUN	NN	Number=Sing	7	nmod	_	start_char=554|end_char=558
+12	will	will	AUX	MD	VerbForm=Fin	13	aux	_	start_char=559|end_char=563
+13	dissapear	dissapear	VERB	VB	VerbForm=Inf	0	root	_	start_char=564|end_char=573|SpaceAfter=No
+14	.	.	PUNCT	.	_	13	punct	_	start_char=573|end_char=574|SpaceAfter=No
+
+# text = It is seriouse ploblem.
+# sent_id = 12
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	start_char=574|end_char=576
+2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	start_char=577|end_char=579
+3	seriouse	seriouse	ADJ	JJ	Degree=Pos	4	amod	_	start_char=580|end_char=588
+4	ploblem	ploblem	NOUN	NN	Number=Sing	0	root	_	start_char=589|end_char=596|SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	start_char=596|end_char=597|SpaceAfter=No
+
+# text = So many people try to stop this ploblems.
+# sent_id = 13
+1	So	so	ADV	RB	_	4	advmod	_	start_char=597|end_char=599
+2	many	many	ADJ	JJ	Degree=Pos	3	amod	_	start_char=600|end_char=604
+3	people	person	NOUN	NNS	Number=Plur	4	nsubj	_	start_char=605|end_char=611
+4	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=612|end_char=615
+5	to	to	PART	TO	_	6	mark	_	start_char=616|end_char=618
+6	stop	stop	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=619|end_char=623
+7	this	this	DET	DT	Number=Sing|PronType=Dem	8	det	_	start_char=624|end_char=628
+8	ploblems	ploblem	NOUN	NNS	Number=Plur	6	obj	_	start_char=629|end_char=637|SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	start_char=637|end_char=638|SpaceAfter=No
+
+# text = For example I always use pubric transformation such as train and bus.
+# sent_id = 14
+1	For	for	ADP	IN	_	2	case	_	start_char=638|end_char=641
+2	example	example	NOUN	NN	Number=Sing	5	obl	_	start_char=642|end_char=649
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	start_char=650|end_char=651
+4	always	always	ADV	RB	_	5	advmod	_	start_char=652|end_char=658
+5	use	use	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=659|end_char=662
+6	pubric	pubric	ADJ	JJ	Degree=Pos	7	amod	_	start_char=663|end_char=669
+7	transformation	transformation	NOUN	NN	Number=Sing	5	obj	_	start_char=670|end_char=684
+8	such	such	ADJ	JJ	Degree=Pos	10	case	_	start_char=685|end_char=689
+9	as	as	ADP	IN	_	8	fixed	_	start_char=690|end_char=692
+10	train	train	NOUN	NN	Number=Sing	7	nmod	_	start_char=693|end_char=698
+11	and	and	CCONJ	CC	_	12	cc	_	start_char=699|end_char=702
+12	bus	bus	NOUN	NN	Number=Sing	10	conj	_	start_char=703|end_char=706|SpaceAfter=No
+13	.	.	PUNCT	.	_	5	punct	_	start_char=706|end_char=707|SpaceAfter=No
+
+# text = But cause is not only car but also our life.
+# sent_id = 15
+1	But	but	CCONJ	CC	_	6	cc	_	start_char=707|end_char=710
+2	cause	cause	NOUN	NN	Number=Sing	6	nsubj	_	start_char=711|end_char=716
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	start_char=717|end_char=719
+4	not	not	PART	RB	_	6	advmod	_	start_char=720|end_char=723
+5	only	only	ADV	RB	_	6	advmod	_	start_char=724|end_char=728
+6	car	car	NOUN	NN	Number=Sing	0	root	_	start_char=729|end_char=732
+7	but	but	CCONJ	CC	_	10	cc	_	start_char=733|end_char=736
+8	also	also	ADV	RB	_	10	advmod	_	start_char=737|end_char=741
+9	our	our	PRON	PRP$	Case=Gen|Number=Plur|Person=1|Poss=Yes|PronType=Prs	10	nmod:poss	_	start_char=742|end_char=745
+10	life	life	NOUN	NN	Number=Sing	6	conj	_	start_char=746|end_char=750|SpaceAfter=No
+11	.	.	PUNCT	.	_	6	punct	_	start_char=750|end_char=751|SpaceAfter=No
+
+# text = For example plastic bag and air conditioner.
+# sent_id = 16
+1	For	for	ADP	IN	_	4	case	_	start_char=751|end_char=754
+2	example	example	NOUN	NN	Number=Sing	4	compound	_	start_char=755|end_char=762
+3	plastic	plastic	NOUN	NN	Number=Sing	4	compound	_	start_char=763|end_char=770
+4	bag	bag	NOUN	NN	Number=Sing	0	root	_	start_char=771|end_char=774
+5	and	and	CCONJ	CC	_	7	cc	_	start_char=775|end_char=778
+6	air	air	NOUN	NN	Number=Sing	7	compound	_	start_char=779|end_char=782
+7	conditioner	conditioner	NOUN	NN	Number=Sing	4	conj	_	start_char=783|end_char=794|SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	start_char=794|end_char=795|SpaceAfter=No
+
+# text = Govermant and people try to save earth recentry.
+# sent_id = 17
+1	Govermant	govermant	NOUN	NN	Number=Sing	4	nsubj	_	start_char=795|end_char=804
+2	and	and	CCONJ	CC	_	3	cc	_	start_char=805|end_char=808
+3	people	person	NOUN	NNS	Number=Plur	1	conj	_	start_char=809|end_char=815
+4	try	try	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=816|end_char=819
+5	to	to	PART	TO	_	6	mark	_	start_char=820|end_char=822
+6	save	save	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=823|end_char=827
+7	earth	earth	NOUN	NN	Number=Sing	8	compound	_	start_char=828|end_char=833
+8	recentry	recentry	NOUN	NN	Number=Sing	6	obj	_	start_char=834|end_char=842|SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	start_char=842|end_char=843|SpaceAfter=No
+
+# text = Because earth is good place to live.
+# sent_id = 18
+1	Because	because	SCONJ	IN	_	5	mark	_	start_char=843|end_char=850
+2	earth	earth	NOUN	NN	Number=Sing	5	nsubj	_	start_char=851|end_char=856
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=857|end_char=859
+4	good	good	ADJ	JJ	Degree=Pos	5	amod	_	start_char=860|end_char=864
+5	place	place	NOUN	NN	Number=Sing	0	root	_	start_char=865|end_char=870
+6	to	to	PART	TO	_	7	mark	_	start_char=871|end_char=873
+7	live	live	VERB	VB	VerbForm=Inf	5	acl	_	start_char=874|end_char=878|SpaceAfter=No
+8	.	.	PUNCT	.	_	5	punct	_	start_char=878|end_char=879|SpaceAfter=No
+
+# text = There are trees,airs and waters.
+# sent_id = 19
+1	There	there	PRON	EX	_	2	expl	_	start_char=879|end_char=884
+2	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=885|end_char=888
+3	trees	tree	NOUN	NNS	Number=Plur	2	nsubj	_	start_char=889|end_char=894|SpaceAfter=No
+4	,	,	PUNCT	,	_	5	punct	_	start_char=894|end_char=895|SpaceAfter=No
+5	airs	air	NOUN	NNS	Number=Plur	3	conj	_	start_char=895|end_char=899
+6	and	and	CCONJ	CC	_	7	cc	_	start_char=900|end_char=903
+7	waters	water	NOUN	NNS	Number=Plur	3	conj	_	start_char=904|end_char=910|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=910|end_char=911|SpaceAfter=No
+
+# text = So we realised that we have to clean the earth to live long time.
+# sent_id = 20
+1	So	so	ADV	RB	_	3	advmod	_	start_char=911|end_char=913
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=914|end_char=916
+3	realised	realise	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	0	root	_	start_char=917|end_char=925
+4	that	that	SCONJ	IN	_	6	mark	_	start_char=926|end_char=930
+5	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	start_char=931|end_char=933
+6	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	3	ccomp	_	start_char=934|end_char=938
+7	to	to	PART	TO	_	8	mark	_	start_char=939|end_char=941
+8	clean	clean	VERB	VB	VerbForm=Inf	6	xcomp	_	start_char=942|end_char=947
+9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	_	start_char=948|end_char=951
+10	earth	earth	NOUN	NN	Number=Sing	8	obj	_	start_char=952|end_char=957
+11	to	to	PART	TO	_	12	mark	_	start_char=958|end_char=960
+12	live	live	VERB	VB	VerbForm=Inf	8	advcl	_	start_char=961|end_char=965
+13	long	long	ADJ	JJ	Degree=Pos	14	amod	_	start_char=966|end_char=970
+14	time	time	NOUN	NN	Number=Sing	12	obl:tmod	_	start_char=971|end_char=975|SpaceAfter=No
+15	.	.	PUNCT	.	_	3	punct	_	start_char=975|end_char=976|SpaceAfter=No
+
+# text = However cars has no advantages for the earth.
+# sent_id = 21
+1	However	however	ADV	RB	_	3	advmod	_	start_char=976|end_char=983
+2	cars	car	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=984|end_char=988
+3	has	have	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=989|end_char=992
+4	no	no	DET	DT	_	5	det	_	start_char=993|end_char=995
+5	advantages	advantage	NOUN	NNS	Number=Plur	3	obj	_	start_char=996|end_char=1006
+6	for	for	ADP	IN	_	8	case	_	start_char=1007|end_char=1010
+7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=1011|end_char=1014
+8	earth	earth	NOUN	NN	Number=Sing	5	nmod	_	start_char=1015|end_char=1020|SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	start_char=1020|end_char=1021|SpaceAfter=No
+
+# text = It just polute.
+# sent_id = 22
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=1021|end_char=1023
+2	just	just	ADV	RB	_	3	advmod	_	start_char=1024|end_char=1028
+3	polute	polute	NOUN	NN	Number=Sing	0	root	_	start_char=1029|end_char=1035|SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	start_char=1035|end_char=1036|SpaceAfter=No
+
+# text = So it will be fewer cars in use than there are today.
+# sent_id = 23
+1	So	so	ADV	RB	_	6	advmod	_	start_char=1036|end_char=1038
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	start_char=1039|end_char=1041
+3	will	will	AUX	MD	VerbForm=Fin	6	aux	_	start_char=1042|end_char=1046
+4	be	be	AUX	VB	VerbForm=Inf	6	cop	_	start_char=1047|end_char=1049
+5	fewer	few	ADJ	JJR	Degree=Cmp	6	amod	_	start_char=1050|end_char=1055
+6	cars	car	NOUN	NNS	Number=Plur	0	root	_	start_char=1056|end_char=1060
+7	in	in	ADP	IN	_	8	case	_	start_char=1061|end_char=1063
+8	use	use	NOUN	NN	Number=Sing	6	nmod	_	start_char=1064|end_char=1067
+9	than	than	SCONJ	IN	_	11	mark	_	start_char=1068|end_char=1072
+10	there	there	PRON	EX	_	11	expl	_	start_char=1073|end_char=1078
+11	are	be	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	_	start_char=1079|end_char=1082
+12	today	today	NOUN	NN	Number=Sing	11	obl:tmod	_	start_char=1083|end_char=1088|SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	start_char=1088|end_char=1089|SpacesAfter=\n\n
+
+# text = The other example of these opinion is plastic bag.5 years ago it was usual to use plastic bag.
+# sent_id = 24
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1091|end_char=1094
+2	other	other	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1095|end_char=1100
+3	example	example	NOUN	NN	Number=Sing	9	nsubj	_	start_char=1101|end_char=1108
+4	of	of	ADP	IN	_	6	case	_	start_char=1109|end_char=1111
+5	these	this	DET	DT	Number=Plur|PronType=Dem	6	det	_	start_char=1112|end_char=1117
+6	opinion	opinion	NOUN	NN	Number=Sing	3	nmod	_	start_char=1118|end_char=1125
+7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1126|end_char=1128
+8	plastic	plastic	ADJ	JJ	Degree=Pos	9	compound	_	start_char=1129|end_char=1136
+9	bag	bag	NOUN	NN	Number=Sing	0	root	_	start_char=1137|end_char=1140|SpaceAfter=No
+10	.5	.5	NUM	CD	NumForm=Digit|NumType=Card	11	nummod	_	start_char=1140|end_char=1142
+11	years	year	NOUN	NNS	Number=Plur	12	obl:npmod	_	start_char=1143|end_char=1148
+12	ago	ago	ADV	RB	_	9	advmod	_	start_char=1149|end_char=1152
+13	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	15	expl	_	start_char=1153|end_char=1155
+14	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	15	cop	_	start_char=1156|end_char=1159
+15	usual	usual	ADJ	JJ	Degree=Pos	9	parataxis	_	start_char=1160|end_char=1165
+16	to	to	PART	TO	_	17	mark	_	start_char=1166|end_char=1168
+17	use	use	VERB	VB	VerbForm=Inf	15	csubj	_	start_char=1169|end_char=1172
+18	plastic	plastic	ADJ	JJ	Degree=Pos	19	compound	_	start_char=1173|end_char=1180
+19	bag	bag	NOUN	NN	Number=Sing	17	obj	_	start_char=1181|end_char=1184|SpaceAfter=No
+20	.	.	PUNCT	.	_	9	punct	_	start_char=1184|end_char=1185|SpaceAfter=No
+
+# text = We could get free at super market.
+# sent_id = 25
+1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=1185|end_char=1187
+2	could	could	AUX	MD	VerbForm=Fin	3	aux	_	start_char=1188|end_char=1193
+3	get	get	VERB	VB	VerbForm=Inf	0	root	_	start_char=1194|end_char=1197
+4	free	free	ADJ	JJ	Degree=Pos	3	xcomp	_	start_char=1198|end_char=1202
+5	at	at	ADP	IN	_	7	case	_	start_char=1203|end_char=1205
+6	super	super	ADJ	JJ	Degree=Pos	7	amod	_	start_char=1206|end_char=1211
+7	market	market	NOUN	NN	Number=Sing	4	obl	_	start_char=1212|end_char=1218|SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	start_char=1218|end_char=1219|SpaceAfter=No
+
+# text = But now we have to pay for it.
+# sent_id = 26
+1	But	but	CCONJ	CC	_	4	cc	_	start_char=1219|end_char=1222
+2	now	now	ADV	RB	_	4	advmod	_	start_char=1223|end_char=1226
+3	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	start_char=1227|end_char=1229
+4	have	have	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1230|end_char=1234
+5	to	to	PART	TO	_	6	mark	_	start_char=1235|end_char=1237
+6	pay	pay	VERB	VB	VerbForm=Inf	4	xcomp	_	start_char=1238|end_char=1241
+7	for	for	ADP	IN	_	8	case	_	start_char=1242|end_char=1245
+8	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	obl	_	start_char=1246|end_char=1248|SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	start_char=1248|end_char=1249|SpaceAfter=No
+
+# text = So people become using own bag.
+# sent_id = 27
+1	So	so	ADV	RB	_	3	advmod	_	start_char=1249|end_char=1251
+2	people	person	NOUN	NNS	Number=Plur	3	nsubj	_	start_char=1252|end_char=1258
+3	become	become	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1259|end_char=1265
+4	using	use	VERB	VBG	VerbForm=Ger	3	xcomp	_	start_char=1266|end_char=1271
+5	own	own	ADJ	JJ	Degree=Pos	6	amod	_	start_char=1272|end_char=1275
+6	bag	bag	NOUN	NN	Number=Sing	4	obj	_	start_char=1276|end_char=1279|SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	start_char=1279|end_char=1280|SpaceAfter=No
+
+# text = I think it is same as cars.
+# sent_id = 28
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	start_char=1280|end_char=1281
+2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1282|end_char=1287
+3	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=1288|end_char=1290
+4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1291|end_char=1293
+5	same	same	ADJ	JJ	Degree=Pos	2	ccomp	_	start_char=1294|end_char=1298
+6	as	as	ADP	IN	_	7	case	_	start_char=1299|end_char=1301
+7	cars	car	NOUN	NNS	Number=Plur	5	obl	_	start_char=1302|end_char=1306|SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	start_char=1306|end_char=1307|SpaceAfter=No
+
+# text = The plastic bag that 5 years ago is same as car in now.
+# sent_id = 29
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1307|end_char=1310
+2	plastic	plastic	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1311|end_char=1318
+3	bag	bag	NOUN	NN	Number=Sing	9	nsubj	_	start_char=1319|end_char=1322
+4	that	that	PRON	WDT	PronType=Rel	9	nsubj	_	start_char=1323|end_char=1327
+5	5	5	NUM	CD	NumForm=Digit|NumType=Card	6	nummod	_	start_char=1328|end_char=1329
+6	years	year	NOUN	NNS	Number=Plur	7	obl:tmod	_	start_char=1330|end_char=1335
+7	ago	ago	ADV	RB	_	9	advmod	_	start_char=1336|end_char=1339
+8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	start_char=1340|end_char=1342
+9	same	same	ADJ	JJ	Degree=Pos	0	root	_	start_char=1343|end_char=1347
+10	as	as	ADP	IN	_	11	case	_	start_char=1348|end_char=1350
+11	car	car	NOUN	NN	Number=Sing	9	obl	_	start_char=1351|end_char=1354
+12	in	in	ADP	IN	_	13	case	_	start_char=1355|end_char=1357
+13	now	now	ADV	RB	_	9	obl	_	start_char=1358|end_char=1361|SpaceAfter=No
+14	.	.	PUNCT	.	_	9	punct	_	start_char=1361|end_char=1362|SpaceAfter=No
+
+# text = The plastic bag in now is same as car in 5 years latter.
+# sent_id = 30
+1	The	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=1362|end_char=1365
+2	plastic	plastic	ADJ	JJ	Degree=Pos	3	amod	_	start_char=1366|end_char=1373
+3	bag	bag	NOUN	NN	Number=Sing	7	nsubj	_	start_char=1374|end_char=1377
+4	in	in	ADP	IN	_	5	case	_	start_char=1378|end_char=1380
+5	now	now	ADV	RB	_	3	nmod	_	start_char=1381|end_char=1384
+6	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	start_char=1385|end_char=1387
+7	same	same	ADJ	JJ	Degree=Pos	0	root	_	start_char=1388|end_char=1392
+8	as	as	ADP	IN	_	9	case	_	start_char=1393|end_char=1395
+9	car	car	NOUN	NN	Number=Sing	7	obl	_	start_char=1396|end_char=1399
+10	in	in	ADP	IN	_	12	case	_	start_char=1400|end_char=1402
+11	5	5	NUM	CD	NumForm=Digit|NumType=Card	12	nummod	_	start_char=1403|end_char=1404
+12	years	year	NOUN	NNS	Number=Plur	7	obl	_	start_char=1405|end_char=1410
+13	latter	latter	ADJ	JJ	Degree=Pos	7	advmod	_	start_char=1411|end_char=1417|SpaceAfter=No
+14	.	.	PUNCT	.	_	7	punct	_	start_char=1417|end_char=1418|SpaceAfter=No
+
+# text = It will less than now.
+# sent_id = 31
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	start_char=1418|end_char=1420
+2	will	will	AUX	MD	VerbForm=Fin	3	cop	_	start_char=1421|end_char=1425
+3	less	less	ADJ	JJR	Degree=Cmp	0	root	_	start_char=1426|end_char=1430
+4	than	than	ADP	IN	_	5	case	_	start_char=1431|end_char=1435
+5	now	now	ADV	RB	_	3	obl	_	start_char=1436|end_char=1439|SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	start_char=1439|end_char=1440|SpacesAfter=\n\n
+
+# text = In conclusion,cars will be fewer than now.
+# sent_id = 32
+1	In	in	ADP	IN	_	2	case	_	start_char=1442|end_char=1444
+2	conclusion	conclusion	NOUN	NN	Number=Sing	7	obl	_	start_char=1445|end_char=1455|SpaceAfter=No
+3	,	,	PUNCT	,	_	7	punct	_	start_char=1455|end_char=1456|SpaceAfter=No
+4	cars	car	NOUN	NNS	Number=Plur	7	nsubj	_	start_char=1456|end_char=1460
+5	will	will	AUX	MD	VerbForm=Fin	7	aux	_	start_char=1461|end_char=1465
+6	be	be	AUX	VB	VerbForm=Inf	7	cop	_	start_char=1466|end_char=1468
+7	fewer	few	ADJ	JJR	Degree=Cmp	0	root	_	start_char=1469|end_char=1474
+8	than	than	ADP	IN	_	9	case	_	start_char=1475|end_char=1479
+9	now	now	ADV	RB	_	7	obl	_	start_char=1480|end_char=1483|SpaceAfter=No
+10	.	.	PUNCT	.	_	7	punct	_	start_char=1483|end_char=1484|SpaceAfter=No
+
+# text = because it is not good for enviloment.
+# sent_id = 33
+1	because	because	SCONJ	IN	_	5	mark	_	start_char=1484|end_char=1491
+2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	start_char=1492|end_char=1494
+3	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	start_char=1495|end_char=1497
+4	not	not	PART	RB	_	5	advmod	_	start_char=1498|end_char=1501
+5	good	good	ADJ	JJ	Degree=Pos	0	root	_	start_char=1502|end_char=1506
+6	for	for	ADP	IN	_	7	case	_	start_char=1507|end_char=1510
+7	enviloment	enviloment	NOUN	NN	Number=Sing	5	obl	_	start_char=1511|end_char=1521|SpaceAfter=No
+8	.	.	PUNCT	.	_	5	punct	_	start_char=1521|end_char=1522|SpaceAfter=No
+
+# text = If we continued using it we could not live the earth in twenty years latter.
+# sent_id = 34
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=1522|end_char=1524
+2	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	start_char=1525|end_char=1527
+3	continued	continue	VERB	VBD	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	9	advcl	_	start_char=1528|end_char=1537
+4	using	use	VERB	VBG	VerbForm=Ger	3	xcomp	_	start_char=1538|end_char=1543
+5	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	obj	_	start_char=1544|end_char=1546
+6	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	9	nsubj	_	start_char=1547|end_char=1549
+7	could	could	AUX	MD	VerbForm=Fin	9	aux	_	start_char=1550|end_char=1555
+8	not	not	PART	RB	_	9	advmod	_	start_char=1556|end_char=1559
+9	live	live	VERB	VB	VerbForm=Inf	0	root	_	start_char=1560|end_char=1564
+10	the	the	DET	DT	Definite=Def|PronType=Art	11	det	_	start_char=1565|end_char=1568
+11	earth	earth	NOUN	NN	Number=Sing	9	obj	_	start_char=1569|end_char=1574
+12	in	in	ADP	IN	_	14	case	_	start_char=1575|end_char=1577
+13	twenty	twenty	NUM	CD	NumForm=Word|NumType=Card	14	nummod	_	start_char=1578|end_char=1584
+14	years	year	NOUN	NNS	Number=Plur	9	obl	_	start_char=1585|end_char=1590
+15	latter	latter	ADJ	JJ	Degree=Pos	9	advmod	_	start_char=1591|end_char=1597|SpaceAfter=No
+16	.	.	PUNCT	.	_	9	punct	_	start_char=1597|end_char=1598|SpaceAfter=No
+
+# text = So I agree that statement.
+# sent_id = 35
+1	So	so	ADV	RB	_	3	advmod	_	start_char=1598|end_char=1600
+2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=1601|end_char=1602
+3	agree	agree	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	start_char=1603|end_char=1608
+4	that	that	DET	DT	Number=Sing|PronType=Dem	5	det	_	start_char=1609|end_char=1613
+5	statement	statement	NOUN	NN	Number=Sing	3	obj	_	start_char=1614|end_char=1623|SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	start_char=1623|end_char=1624|SpaceAfter=No
+
